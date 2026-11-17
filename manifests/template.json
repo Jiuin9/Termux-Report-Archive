@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "",
+    "repository_path": "",
+    "size_bytes": null,
+    "sha256": "",
+    "source_device": "",
+    "source_environment": "Termux",
+    "created_at": "",
+    "uploaded_at": "",
+    "verification": {
+      "method": "SHA-256 read-back",
+      "status": "pending",
+      "source_sha256": "",
+      "repository_sha256": ""
+    }
+  }
+}
