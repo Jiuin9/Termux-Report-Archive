@@ -1,0 +1,4180 @@
+{
+  "schema_version": "1.0",
+  "stage": "seventh_stage",
+  "created_at": "2026-11-18T04:20:54+0800",
+  "device": {
+    "platform": "Android-12-aarch64-64bit-ELF",
+    "machine": "aarch64"
+  },
+  "image_root": "/data/local/tmp/system_img_ro",
+  "read_only": true,
+  "previous_report": "qtee_sixth_stage_20261118_041436.json",
+  "inventory": {
+    "library_entry_count": 2805,
+    "dependency_name_count": 26,
+    "source_elf_count": 9
+  },
+  "dependency_summary": {
+    "candidate_found_arch_match": 0,
+    "basename_found_but_arch_unmatched": 98,
+    "not_found_by_basename": 10
+  },
+  "key_dependency_inventory": {
+    "libQTEEConnector_system.so": [],
+    "vendor.qti.hardware.qteeconnector@1.0.so": [],
+    "vendor.qti.hardware.qteeconnector@1.0-impl.so": [],
+    "libqcbor.so": [],
+    "libQSEEComAPI.so": [
+      {
+        "path": "/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so",
+        "elf": {
+          "class": 2,
+          "machine": 183,
+          "architecture": "AArch64"
+        }
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so",
+        "elf": {
+          "class": 1,
+          "machine": 40,
+          "architecture": "ARM"
+        }
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so",
+        "elf": {
+          "class": 2,
+          "machine": 183,
+          "architecture": "AArch64"
+        }
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so",
+        "elf": {
+          "class": 1,
+          "machine": 40,
+          "architecture": "ARM"
+        }
+      }
+    ],
+    "libdrmfs.so": [
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so",
+        "elf": {
+          "class": 2,
+          "machine": 183,
+          "architecture": "AArch64"
+        }
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so",
+        "elf": {
+          "class": 1,
+          "machine": 40,
+          "architecture": "ARM"
+        }
+      }
+    ],
+    "vendor.trustonic.tee@1.0.so": [
+      {
+        "path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so",
+        "elf": {
+          "class": 2,
+          "machine": 183,
+          "architecture": "AArch64"
+        }
+      }
+    ],
+    "vendor.trustonic.teeregistry@1.0.so": [
+      {
+        "path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so",
+        "elf": {
+          "class": 2,
+          "machine": 183,
+          "architecture": "AArch64"
+        }
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so",
+        "resolved_path": "/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so",
+        "elf": {
+          "class": 1,
+          "machine": 40,
+          "architecture": "ARM"
+        }
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libhidlbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libQTEEConnector_system.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "source_architecture": "ARM",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libandroid.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libandroid.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libandroid.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libandroid.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libandroid.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libui.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libgui.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libgui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libgui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libgui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libgui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libhwbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libhidlbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libhidltransport.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libQTEEConnector_system.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "android.hidl.base@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "android.hidl.allocator@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "android.hidl.memory@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "source_architecture": "ARM",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libqcbor.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "source_architecture": "ARM",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libhidlbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libQTEEConnector_system.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "source_architecture": "AArch64",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libandroid.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libandroid.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libandroid.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libandroid.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libandroid.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libui.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libgui.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libgui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libgui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libgui.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libgui.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libhwbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libhidlbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libhidltransport.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libQTEEConnector_system.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.base@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.allocator@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.memory@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "source_architecture": "AArch64",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libqcbor.so",
+      "status": "not_found_by_basename",
+      "candidate_count": 0,
+      "candidates": []
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "source_architecture": "AArch64",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libhidlbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libhidltransport.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libhidlmemory.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libcutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.allocator@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.memory@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "vendor.trustonic.tee@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libbinder.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libbinder.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libhidlbase.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libhidltransport.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libhidlmemory.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.allocator@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "android.hidl.memory@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "vendor.trustonic.teeregistry@1.0.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "source_architecture": "AArch64",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libcutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libutils.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "liblog.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/liblog.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libQSEEComAPI.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libdrmfs.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libc++.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 4,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libc.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libc.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libm.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libm.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "source_architecture": "AArch64",
+      "needed": "libdl.so",
+      "status": "basename_found_but_arch_unmatched",
+      "candidate_count": 2,
+      "candidates": [
+        {
+          "path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib64/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 2,
+            "machine": 183,
+            "architecture": "AArch64"
+          },
+          "architecture_match": false
+        },
+        {
+          "path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "resolved_path": "/data/local/tmp/system_img_ro/lib/libdl.so",
+          "is_symlink": false,
+          "elf": {
+            "class": 1,
+            "machine": 40,
+            "architecture": "ARM"
+          },
+          "architecture_match": false
+        }
+      ]
+    }
+  ],
+  "interpretation_limits": [
+    "按文件 basename 找到候选，不代表动态链接器必然加载该文件。",
+    "架构匹配不代表 ABI、符号版本或接口兼容。",
+    "软链接最终目标存在不代表运行时挂载路径可见。",
+    "未检查所有 ELF 的递归 DT_NEEDED 依赖。",
+    "未进行动态加载、服务注册或 TEE 驱动测试。",
+    "没有执行、复制、替换或修改镜像中的任何文件。"
+  ]
+}
