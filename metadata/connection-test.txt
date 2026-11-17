@@ -1,4 +1,0 @@
-GitHub Contents API connection test
-Repository: Jiuin9/Termux-Report-Archive
-Purpose: verify private-repository write, read-back, and delete access.
-No report data or secrets.
