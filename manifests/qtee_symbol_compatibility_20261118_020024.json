@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "qtee_symbol_compatibility_20261118_020024.txt",
+    "repository_path": "reports/qtee_symbol_compatibility_20261118_020024.txt",
+    "size_bytes": 509742,
+    "sha256": "8abb762399ec936585f7be9c651550646c0ff8961c1d873a13cc822572a0c632",
+    "created_at": "2026-11-18T02:00:24+08:00",
+    "uploaded_at": "2026-11-18T02:00:32+08:00",
+    "verification": {
+      "method": "GitHub Contents API read-back and SHA-256",
+      "status": "passed",
+      "source_sha256": "8abb762399ec936585f7be9c651550646c0ff8961c1d873a13cc822572a0c632",
+      "repository_sha256": "8abb762399ec936585f7be9c651550646c0ff8961c1d873a13cc822572a0c632"
+    }
+  }
+}
