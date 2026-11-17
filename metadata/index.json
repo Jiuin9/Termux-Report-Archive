@@ -28,6 +28,15 @@
       "sha256": "6dc3d320af824734369a41ef222d12152e4bec9da7b4b6d184f283159fbd93cc",
       "created_at": "2026-11-17",
       "uploaded_at": "2026-11-17"
+    },
+    {
+      "filename": "qtee_symbol_compatibility_20261118_020024.txt",
+      "repository_path": "reports/qtee_symbol_compatibility_20261118_020024.txt",
+      "manifest_path": "manifests/qtee_symbol_compatibility_20261118_020024.json",
+      "size_bytes": 509742,
+      "sha256": "8abb762399ec936585f7be9c651550646c0ff8961c1d873a13cc822572a0c632",
+      "created_at": "2026-11-18T02:00:24+08:00",
+      "uploaded_at": "2026-11-18T02:00:32+08:00"
     }
   ]
 }
