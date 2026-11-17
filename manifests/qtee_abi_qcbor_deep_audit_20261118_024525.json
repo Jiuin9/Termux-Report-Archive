@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "qtee_abi_qcbor_deep_audit_20261118_024525.txt",
+    "repository_path": "reports/qtee_abi_qcbor_deep_audit_20261118_024525.txt",
+    "size_bytes": 582641,
+    "sha256": "c18407eef9ff0ffff0ef0c8a3e7b221dba155f13ce2e7111c89a18e0d241c74d",
+    "created_at": "2026-11-18T02:45:25+08:00",
+    "uploaded_at": "2026-11-18T02:49:18+08:00",
+    "verification": {
+      "method": "GitHub Contents API read-back and SHA-256",
+      "status": "passed",
+      "source_sha256": "c18407eef9ff0ffff0ef0c8a3e7b221dba155f13ce2e7111c89a18e0d241c74d",
+      "repository_sha256": "c18407eef9ff0ffff0ef0c8a3e7b221dba155f13ce2e7111c89a18e0d241c74d"
+    }
+  }
+}
