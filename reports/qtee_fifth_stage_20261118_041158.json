@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.0",
+  "stage": "fifth_stage",
+  "script_version": "5.0.0",
+  "created_at": "2026-11-18T04:11:46+08:00",
+  "completed_at": "2026-11-18T04:11:58+08:00",
+  "device": {
+    "platform": "Android-12-aarch64-64bit-ELF",
+    "machine": "aarch64",
+    "prefix": "/data/data/com.termux/files/usr"
+  },
+  "image_root": "/data/local/tmp/system_img_ro",
+  "access": {
+    "root_available": true,
+    "root_read_only_policy": true
+  },
+  "scan": {
+    "candidate_count": 114,
+    "find_returncode": 0,
+    "find_errors": [],
+    "file_limit": 1500,
+    "max_file_bytes": 4194304
+  },
+  "configuration_findings": [
+    {
+      "path": "/data/local/tmp/system_img_ro/compatibility_matrix.xml",
+      "readable": true,
+      "size": 121220,
+      "sha256": "de77004eb8b7985eaba5fd0774446347500cacffeff3a6f8c65a2cda0c2abbb5",
+      "match_count": 3,
+      "matches": [
+        {
+          "line": 913,
+          "text": "        <name>vendor.samsung.external.secure_storage</name>"
+        },
+        {
+          "line": 1084,
+          "text": "        <name>vendor.trustonic.tee</name>"
+        },
+        {
+          "line": 1092,
+          "text": "        <name>vendor.trustonic.teeregistry</name>"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/init/secure_storage_daemon_system.rc",
+      "readable": true,
+      "size": 439,
+      "sha256": "61d8ff170098deb36fb8f8489782c866f97037d14b86f7565b7270b68d7a6254",
+      "match_count": 8,
+      "matches": [
+        {
+          "line": 2,
+          "text": "service secure_storage /system/bin/secure_storage_daemon"
+        },
+        {
+          "line": 9,
+          "text": "    mkdir /dev/.secure_storage"
+        },
+        {
+          "line": 10,
+          "text": "    chmod 0711 /dev/.secure_storage"
+        },
+        {
+          "line": 11,
+          "text": "    chown system system /dev/.secure_storage"
+        },
+        {
+          "line": 12,
+          "text": "    mkdir /data/system/secure_storage"
+        },
+        {
+          "line": 13,
+          "text": "    chmod 0711 /data/system/secure_storage"
+        },
+        {
+          "line": 14,
+          "text": "    chown system system /data/system/secure_storage"
+        },
+        {
+          "line": 17,
+          "text": "    start secure_storage"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/ld.config.txt",
+      "readable": true,
+      "size": 1588,
+      "sha256": "f26fd0c967ecc7036a6732059f832ab3e56628c4ef9d831934de4b66fe302ec9",
+      "match_count": 12,
+      "matches": [
+        {
+          "line": 17,
+          "text": "namespace.default.isolated = false"
+        },
+        {
+          "line": 19,
+          "text": "namespace.default.search.paths  = /system/${LIB}"
+        },
+        {
+          "line": 20,
+          "text": "namespace.default.search.paths += /vendor/${LIB}"
+        },
+        {
+          "line": 21,
+          "text": "namespace.default.search.paths += /odm/${LIB}"
+        },
+        {
+          "line": 23,
+          "text": "namespace.default.asan.search.paths  = /data/asan/system/${LIB}"
+        },
+        {
+          "line": 24,
+          "text": "namespace.default.asan.search.paths +=           /system/${LIB}"
+        },
+        {
+          "line": 25,
+          "text": "namespace.default.asan.search.paths += /data/asan/odm/${LIB}"
+        },
+        {
+          "line": 26,
+          "text": "namespace.default.asan.search.paths +=           /odm/${LIB}"
+        },
+        {
+          "line": 27,
+          "text": "namespace.default.asan.search.paths += /data/asan/vendor/${LIB}"
+        },
+        {
+          "line": 28,
+          "text": "namespace.default.asan.search.paths +=           /vendor/${LIB}"
+        },
+        {
+          "line": 39,
+          "text": "namespace.default.isolated = false"
+        },
+        {
+          "line": 40,
+          "text": "namespace.default.search.paths = /system/${LIB}"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.device.xml",
+      "readable": true,
+      "size": 18639,
+      "sha256": "21cf0986e62dda85ae8b5637c85c0bb315d6509ffcf9474489e7000d161ac9d8",
+      "match_count": 3,
+      "matches": [
+        {
+          "line": 389,
+          "text": "        <name>vendor.samsung.external.secure_storage</name>"
+        },
+        {
+          "line": 560,
+          "text": "        <name>vendor.trustonic.tee</name>"
+        },
+        {
+          "line": 568,
+          "text": "        <name>vendor.trustonic.teeregistry</name>"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/hw/init.qcom.rc",
+      "readable": true,
+      "size": 40536,
+      "sha256": "37af955540c3a3d6d11b7ecf75019239908e492ad8886d4eb73421e73a659ff3",
+      "match_count": 3,
+      "matches": [
+        {
+          "line": 223,
+          "text": "    # connections on high-throughput links get dropped when"
+        },
+        {
+          "line": 313,
+          "text": "    # Create directory for apps access via QTEEConnector"
+        },
+        {
+          "line": 314,
+          "text": "    mkdir /data/vendor/qtee 0770 system system"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/hw/init.target.rc",
+      "readable": true,
+      "size": 21761,
+      "sha256": "6467dc245583ff289cea090f478c5e0699f9235dc1d146e6547e45ff0f057a43",
+      "match_count": 3,
+      "matches": [
+        {
+          "line": 86,
+          "text": "    start vendor.qseecomd"
+        },
+        {
+          "line": 87,
+          "text": "    exec - system system -- /vendor/bin/init.qti.qseecomd.sh"
+        },
+        {
+          "line": 355,
+          "text": "service vendor.qseecomd /vendor/bin/qseecomd"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/vendor.trustonic.tee@1.0-service.rc",
+      "readable": true,
+      "size": 111,
+      "sha256": "88792ce2688d0a6390c2d59236cc9828b85bdc0c7f478da587848d8ebdd69110",
+      "match_count": 1,
+      "matches": [
+        {
+          "line": 1,
+          "text": "service tee-1-0 /vendor/bin/hw/vendor.trustonic.tee@1.0-service"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/vendor.trustonic.teeregistry@1.0-service.rc",
+      "readable": true,
+      "size": 127,
+      "sha256": "afcb941cc0328fc9744127a813076c8b05b8c6aae9e074a6c216b3aa32876c99",
+      "match_count": 1,
+      "matches": [
+        {
+          "line": 1,
+          "text": "service teeregistry-1-0 /vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/vintf/manifest.xml",
+      "readable": true,
+      "size": 28914,
+      "sha256": "9a2ab762b94645a2857bbcdff6d5ae2230b6ab8747dd9797f240adcd588e3a14",
+      "match_count": 3,
+      "matches": [
+        {
+          "line": 626,
+          "text": "        <name>vendor.samsung.external.secure_storage</name>"
+        },
+        {
+          "line": 848,
+          "text": "        <name>vendor.trustonic.tee</name>"
+        },
+        {
+          "line": 858,
+          "text": "        <name>vendor.trustonic.teeregistry</name>"
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/ueventd.rc",
+      "readable": true,
+      "size": 17932,
+      "sha256": "8964e7c4557ba789e2bae56ea9d33b7e71132e84af1e57683a7b2d13ca4e08f8",
+      "match_count": 2,
+      "matches": [
+        {
+          "line": 132,
+          "text": "/dev/qseecom              0660   system     drmrpc"
+        },
+        {
+          "line": 134,
+          "text": "/dev/smcinvoke            0660   system     system"
+        }
+      ]
+    }
+  ],
+  "target_file_checks": [
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "relative_path": "vendor/bin/qseecomd",
+      "returncode": 0,
+      "output": "EXISTS\n-rwxr-xr-x|755|root|shell|68968",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/ueventd.rc",
+      "relative_path": "vendor/ueventd.rc",
+      "returncode": 0,
+      "output": "EXISTS\n-rw-r--r--|644|root|root|17932",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/ueventd.rc",
+      "relative_path": "vendor/etc/ueventd.rc",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/hw/init.target.rc",
+      "relative_path": "vendor/etc/init/hw/init.target.rc",
+      "returncode": 0,
+      "output": "EXISTS\n-rw-r--r--|644|root|root|21761",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/hw/init.qcom.rc",
+      "relative_path": "vendor/etc/init/hw/init.qcom.rc",
+      "returncode": 0,
+      "output": "EXISTS\n-rw-r--r--|644|root|root|40536",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/vintf/manifest.xml",
+      "relative_path": "vendor/etc/vintf/manifest.xml",
+      "returncode": 0,
+      "output": "EXISTS\n-rw-r--r--|644|root|root|28914",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/vintf/manifest.xml",
+      "relative_path": "etc/vintf/manifest.xml",
+      "returncode": 0,
+      "output": "EXISTS\n-rw-r--r--|644|root|root|4514",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/libQTEEConnector_system.so",
+      "relative_path": "lib64/libQTEEConnector_system.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/libQTEEConnector_vendor.so",
+      "relative_path": "lib64/libQTEEConnector_vendor.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/libqcbor.so",
+      "relative_path": "lib64/libqcbor.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+      "relative_path": "lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/lib64/libQTEEConnector_vendor.so",
+      "relative_path": "vendor/lib64/libQTEEConnector_vendor.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/lib64/libqcbor.so",
+      "relative_path": "vendor/lib64/libqcbor.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+      "relative_path": "vendor/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so",
+      "relative_path": "vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so",
+      "returncode": 0,
+      "output": "MISSING",
+      "error": ""
+    }
+  ],
+  "limits": [
+    "本阶段仅静态读取，不执行 ELF 或服务。",
+    "Root 检测成功不代表所有文件均可读取。",
+    "配置声明不代表运行时服务已注册。",
+    "路径不存在、不可访问和权限拒绝分别记录。",
+    "没有修改镜像、系统文件或设备分区。"
+  ]
+}
