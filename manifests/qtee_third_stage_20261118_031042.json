@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "qtee_third_stage_20261118_031042.txt",
+    "repository_path": "reports/qtee_third_stage_20261118_031042.txt",
+    "size_bytes": 325885,
+    "sha256": "1c4c4afa633e02ad646472fc72fd02b9ee89220ef3f680ec5d18e7e23409b1ac",
+    "verification": {
+      "status": "passed"
+    }
+  },
+  "structured_report": {
+    "filename": "qtee_third_stage_20261118_031042.json",
+    "repository_path": "reports/qtee_third_stage_20261118_031042.json",
+    "size_bytes": 643329,
+    "sha256": "ca68832c193232528592fdfa520e1eea2986946909fed108baee9d497999b3f5",
+    "verification": {
+      "status": "passed"
+    }
+  },
+  "uploaded_at": "2026-11-18T03:12:50.468609+08:00"
+}
