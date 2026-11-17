@@ -1,0 +1,3106 @@
+{
+  "schema_version": "1.0",
+  "stage": "fourth_stage",
+  "script_version": "4.0.0",
+  "created_at": "2026-11-18T04:09:57+08:00",
+  "completed_at": "2026-11-18T04:09:58+08:00",
+  "device": {
+    "platform": "Android-12-aarch64-64bit-ELF",
+    "machine": "aarch64",
+    "hostname": "localhost",
+    "prefix": "/data/data/com.termux/files/usr"
+  },
+  "image": {
+    "root": "/data/local/tmp/system_img_ro",
+    "read_only_policy": "只读取镜像；所有输出写入 Termux HOME。未修改、复制或执行镜像内文件。"
+  },
+  "scan": {
+    "file_count": 6290,
+    "config_candidate_count": 113,
+    "config_limit": 1200,
+    "max_config_file_bytes": 2097152,
+    "target_name_hits": [
+      {
+        "name": "libFidoCrypto_system.so",
+        "path": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+        "is_symlink": false,
+        "exists": true,
+        "size": 68760
+      },
+      {
+        "name": "libseccam.so",
+        "path": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+        "is_symlink": false,
+        "exists": true,
+        "size": 68664
+      },
+      {
+        "name": "libsmcinvokecred.so",
+        "path": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+        "is_symlink": false,
+        "exists": true,
+        "size": 68216
+      },
+      {
+        "name": "libFidoCrypto_system.so",
+        "path": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+        "is_symlink": false,
+        "exists": true,
+        "size": 33056
+      },
+      {
+        "name": "libseccam.so",
+        "path": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+        "is_symlink": false,
+        "exists": true,
+        "size": 53644
+      },
+      {
+        "name": "libsmcinvokecred.so",
+        "path": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+        "is_symlink": false,
+        "exists": true,
+        "size": 20052
+      }
+    ],
+    "target_names_not_found": [
+      "libQTEEConnector_system.so",
+      "libQTEEConnector_vendor.so",
+      "libqcbor.so",
+      "qseecomd",
+      "vendor.qti.hardware.qteeconnector@1.0-impl.so",
+      "vendor.qti.hardware.qteeconnector@1.0.so"
+    ],
+    "symlink_count": 490,
+    "symlink_details": [
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-QPerformance.vdex",
+        "target": "/system/framework/boot-QPerformance.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-SemAudioThumbnail.vdex",
+        "target": "/system/framework/boot-SemAudioThumbnail.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-UxPerformance.vdex",
+        "target": "/system/framework/boot-UxPerformance.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-android.hidl.base-V1.0-java.vdex",
+        "target": "/system/framework/boot-android.hidl.base-V1.0-java.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-android.hidl.manager-V1.0-java.vdex",
+        "target": "/system/framework/boot-android.hidl.manager-V1.0-java.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-android.test.base.vdex",
+        "target": "/system/framework/boot-android.test.base.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-apache-xml.vdex",
+        "target": "/system/framework/boot-apache-xml.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-bouncycastle.vdex",
+        "target": "/system/framework/boot-bouncycastle.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-conscrypt.vdex",
+        "target": "/system/framework/boot-conscrypt.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-core-libart.vdex",
+        "target": "/system/framework/boot-core-libart.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-drutils.vdex",
+        "target": "/system/framework/boot-drutils.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-esecomm.vdex",
+        "target": "/system/framework/boot-esecomm.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-ext.vdex",
+        "target": "/system/framework/boot-ext.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-fipstimakeystore.vdex",
+        "target": "/system/framework/boot-fipstimakeystore.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-framework-oahl-backward-compatibility.vdex",
+        "target": "/system/framework/boot-framework-oahl-backward-compatibility.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-framework.vdex",
+        "target": "/system/framework/boot-framework.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-ims-common.vdex",
+        "target": "/system/framework/boot-ims-common.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-knoxanalyticssdk.vdex",
+        "target": "/system/framework/boot-knoxanalyticssdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-knoxguard.vdex",
+        "target": "/system/framework/boot-knoxguard.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-knoxsdk.vdex",
+        "target": "/system/framework/boot-knoxsdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-knoxvpnuidtag.vdex",
+        "target": "/system/framework/boot-knoxvpnuidtag.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-oem-services.vdex",
+        "target": "/system/framework/boot-oem-services.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-okhttp.vdex",
+        "target": "/system/framework/boot-okhttp.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-sec_edm.vdex",
+        "target": "/system/framework/boot-sec_edm.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-sec_sdp_hidden_sdk.vdex",
+        "target": "/system/framework/boot-sec_sdp_hidden_sdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-sec_sdp_sdk.vdex",
+        "target": "/system/framework/boot-sec_sdp_sdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-securetimersdk.vdex",
+        "target": "/system/framework/boot-securetimersdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-smartbondingservice.vdex",
+        "target": "/system/framework/boot-smartbondingservice.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-sprengine.vdex",
+        "target": "/system/framework/boot-sprengine.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-tcmiface.vdex",
+        "target": "/system/framework/boot-tcmiface.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-telephony-common.vdex",
+        "target": "/system/framework/boot-telephony-common.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-telephony-ext.vdex",
+        "target": "/system/framework/boot-telephony-ext.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-timakeystore.vdex",
+        "target": "/system/framework/boot-timakeystore.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-ucmopensslenginehelper.vdex",
+        "target": "/system/framework/boot-ucmopensslenginehelper.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot-voip-common.vdex",
+        "target": "/system/framework/boot-voip-common.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm/boot.vdex",
+        "target": "/system/framework/boot.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-QPerformance.vdex",
+        "target": "/system/framework/boot-QPerformance.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-SemAudioThumbnail.vdex",
+        "target": "/system/framework/boot-SemAudioThumbnail.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-UxPerformance.vdex",
+        "target": "/system/framework/boot-UxPerformance.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-android.hidl.base-V1.0-java.vdex",
+        "target": "/system/framework/boot-android.hidl.base-V1.0-java.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-android.hidl.manager-V1.0-java.vdex",
+        "target": "/system/framework/boot-android.hidl.manager-V1.0-java.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-android.test.base.vdex",
+        "target": "/system/framework/boot-android.test.base.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-apache-xml.vdex",
+        "target": "/system/framework/boot-apache-xml.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-bouncycastle.vdex",
+        "target": "/system/framework/boot-bouncycastle.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-conscrypt.vdex",
+        "target": "/system/framework/boot-conscrypt.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-core-libart.vdex",
+        "target": "/system/framework/boot-core-libart.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-drutils.vdex",
+        "target": "/system/framework/boot-drutils.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-esecomm.vdex",
+        "target": "/system/framework/boot-esecomm.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-ext.vdex",
+        "target": "/system/framework/boot-ext.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-fipstimakeystore.vdex",
+        "target": "/system/framework/boot-fipstimakeystore.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-framework-oahl-backward-compatibility.vdex",
+        "target": "/system/framework/boot-framework-oahl-backward-compatibility.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-framework.vdex",
+        "target": "/system/framework/boot-framework.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-ims-common.vdex",
+        "target": "/system/framework/boot-ims-common.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-knoxanalyticssdk.vdex",
+        "target": "/system/framework/boot-knoxanalyticssdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-knoxguard.vdex",
+        "target": "/system/framework/boot-knoxguard.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-knoxsdk.vdex",
+        "target": "/system/framework/boot-knoxsdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-knoxvpnuidtag.vdex",
+        "target": "/system/framework/boot-knoxvpnuidtag.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-oem-services.vdex",
+        "target": "/system/framework/boot-oem-services.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-okhttp.vdex",
+        "target": "/system/framework/boot-okhttp.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-sec_edm.vdex",
+        "target": "/system/framework/boot-sec_edm.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-sec_sdp_hidden_sdk.vdex",
+        "target": "/system/framework/boot-sec_sdp_hidden_sdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-sec_sdp_sdk.vdex",
+        "target": "/system/framework/boot-sec_sdp_sdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-securetimersdk.vdex",
+        "target": "/system/framework/boot-securetimersdk.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-smartbondingservice.vdex",
+        "target": "/system/framework/boot-smartbondingservice.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-sprengine.vdex",
+        "target": "/system/framework/boot-sprengine.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-tcmiface.vdex",
+        "target": "/system/framework/boot-tcmiface.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-telephony-common.vdex",
+        "target": "/system/framework/boot-telephony-common.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-telephony-ext.vdex",
+        "target": "/system/framework/boot-telephony-ext.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-timakeystore.vdex",
+        "target": "/system/framework/boot-timakeystore.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-ucmopensslenginehelper.vdex",
+        "target": "/system/framework/boot-ucmopensslenginehelper.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot-voip-common.vdex",
+        "target": "/system/framework/boot-voip-common.vdex",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/framework/arm64/boot.vdex",
+        "target": "/system/framework/boot.vdex",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/PacProcessor/lib/arm64/libjni_pacprocessor.so",
+        "target": "/system/lib64/libjni_pacprocessor.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/Bluetooth/lib/arm64/libbluetooth_jni.so",
+        "target": "/system/lib64/libbluetooth_jni.so",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/SPrintSpooler/lib/arm64/libprintspooler_jniP.so",
+        "target": "/system/lib64/libprintspooler_jniP.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/NfcNci/lib/arm64/libnfc_nci_jni.so",
+        "target": "/system/lib64/libnfc_nci_jni.so",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/AllshareMediaShare/lib/arm/libasf_mediashare.so",
+        "target": "/system/lib/libasf_mediashare.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/sveservice/lib/arm64/librtppayload.so",
+        "target": "/system/lib64/librtppayload.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/sveservice/lib/arm64/libPSI.so",
+        "target": "/system/lib64/libPSI.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/sveservice/lib/arm64/libsamsung_videoengine_9_0.so",
+        "target": "/system/lib64/libsamsung_videoengine_9_0.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/sveservice/lib/arm64/librtp.so",
+        "target": "/system/lib64/librtp.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/sveservice/lib/arm64/libsvejni.so",
+        "target": "/system/lib64/libsvejni.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/RootPA/lib/arm64/libcommonpawrapper.so",
+        "target": "/system/lib64/libcommonpawrapper.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/AllshareFileShare/lib/arm/libasf_fileshare.so",
+        "target": "/system/lib/libasf_fileshare.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/AllshareFileShare/lib/arm/libasf_fileshareserver.so",
+        "target": "/system/lib/libasf_fileshareserver.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/BuiltInPrintService/lib/arm64/libwfds.so",
+        "target": "/system/lib64/libwfds.so",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/app/BuiltInPrintService/lib/arm64/libcups.so",
+        "target": "/system/lib64/libcups.so",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/fonts/DroidSans-Bold.ttf",
+        "target": "Roboto-Bold.ttf",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/fonts/DroidSans.ttf",
+        "target": "Roboto-Regular.ttf",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/fonts/SECRobotoCondensed-Bold.ttf",
+        "target": "RobotoCondensed-Bold.ttf",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/fonts/SECRobotoLight-Bold.ttf",
+        "target": "Roboto-Medium.ttf",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/fonts/SECRobotoLight-Regular.ttf",
+        "target": "Roboto-Regular.ttf",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/acpi",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/app_process",
+        "target": "app_process64",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/base64",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/basename",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/blockdev",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/bunzip2",
+        "target": "bzip2",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/bzcat",
+        "target": "bzip2",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cal",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cat",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/chcon",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/chgrp",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/chmod",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/chown",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/chroot",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/chrt",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cksum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/clear",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cmp",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/comm",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cp",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cpio",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/cut",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/dalvikvm",
+        "target": "dalvikvm64",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/date",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/dd",
+        "target": "toolbox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/df",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/diff",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/dirname",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/dmesg",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/dos2unix",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/du",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/echo",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/egrep",
+        "target": "grep",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/env",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/expand",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/expr",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/fallocate",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/false",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/fgrep",
+        "target": "grep",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/file",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/find",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/flock",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/fmt",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/free",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/getenforce",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/getevent",
+        "target": "toolbox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/getprop",
+        "target": "toolbox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/groups",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/gunzip",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/gzip",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/head",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/hostname",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/hwclock",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/id",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ifconfig",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/inotifyd",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/insmod",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ionice",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/iorenice",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ip-wrapper-1.0",
+        "target": "netutils-wrapper-1.0",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ip6tables-restore",
+        "target": "ip6tables",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ip6tables-save",
+        "target": "ip6tables",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ip6tables-wrapper-1.0",
+        "target": "netutils-wrapper-1.0",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/iptables-restore",
+        "target": "iptables",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/iptables-save",
+        "target": "iptables",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/iptables-wrapper-1.0",
+        "target": "netutils-wrapper-1.0",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/kill",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/killall",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/linker_asan",
+        "target": "linker",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/linker_asan64",
+        "target": "linker64",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ln",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/load_policy",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/log",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/logname",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/losetup",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ls",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/lsmod",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/lsof",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/lspci",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/lsusb",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/md5sum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/microcom",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mkdir",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mkfifo",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mkfs.ext2",
+        "target": "mke2fs",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mkfs.ext3",
+        "target": "mke2fs",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mkfs.ext4",
+        "target": "mke2fs",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mknod",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mkswap",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mktemp",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/modinfo",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/modprobe",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/more",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mount",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mountpoint",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/mv",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ndc-wrapper-1.0",
+        "target": "netutils-wrapper-1.0",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/netstat",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/newfs_msdos",
+        "target": "toolbox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/nice",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/nl",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/nohup",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/od",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/paste",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/patch",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/pgrep",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/pidof",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/pkill",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/pmap",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/printenv",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/printf",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ps",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/pwd",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/rm",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/readlink",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/realpath",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/renice",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/restorecon",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/rmdir",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/rmmod",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/runcon",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sed",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sendevent",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/seq",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/setenforce",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/setprop",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/setsid",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sha1sum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sha224sum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sha256sum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sha384sum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sha512sum",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sleep",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sort",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/split",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/start",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/stat",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/stop",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/strings",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/stty",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/swapoff",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/swapon",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sync",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/sysctl",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tac",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tail",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tar",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/taskset",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tc-wrapper-1.0",
+        "target": "netutils-wrapper-1.0",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tee",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/time",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/timeout",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/top",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/touch",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tr",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/true",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/truncate",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/tty",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/ulimit",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/umount",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/uname",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/uniq",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/unix2dos",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/uptime",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/usleep",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/uudecode",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/uuencode",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/vmstat",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/wc",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/which",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/whoami",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/xargs",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/xxd",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/yes",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/bin/zcat",
+        "target": "toybox",
+        "target_exists": true
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/carrier/VMU",
+        "target": "/system/carrier/SPR",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/carrier/BST",
+        "target": "/system/carrier/SPR",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/carrier/XAS",
+        "target": "/system/carrier/SPR",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/priv-app/DefaultContainerService/lib/arm64/libdefcontainer_jni.so",
+        "target": "/system/lib64/libdefcontainer_jni.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/priv-app/SKMSAgent/lib/arm64/libsem_jni.so",
+        "target": "/system/lib64/libsem_jni.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/priv-app/SVoicePLM/lib/arm/libsvoicedll.so",
+        "target": "/system/lib/libsvoicedll.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/priv-app/TeeService/lib/arm64/libTeeServiceJni.so",
+        "target": "/system/lib64/libTeeServiceJni.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/priv-app/imsservice/lib/arm64/libsec-ims.so",
+        "target": "/system/lib64/libsec-ims.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/priv-app/knoxvpnproxyhandler/lib/arm64/libjni_knoxvpnproxyhandler.so",
+        "target": "/system/lib64/libjni_knoxvpnproxyhandler.so",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/cdsp/readwrite",
+        "target": "/mnt/vendor/persist/rfs/mdm/cdsp",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/cdsp/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/cdsp/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/cdsp/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/cdsp",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/cdsp/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/slpi/readwrite",
+        "target": "/mnt/vendor/persist/rfs/mdm/slpi",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/slpi/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/slpi/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/slpi/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/slpi",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/slpi/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/adsp/readwrite",
+        "target": "/mnt/vendor/persist/rfs/mdm/adsp",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/adsp/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/adsp/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/adsp/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/lpass",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/adsp/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/adsp/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/tn/readwrite",
+        "target": "/mnt/vendor/persist/rfs/mdm/tn",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/tn/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/tn/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/tn/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/tn",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/tn/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/mpss/readwrite",
+        "target": "/mnt/vendor/persist/rfs/mdm/mpss",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/mpss/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/mpss/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/mpss/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/modem",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/mpss/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/mdm/mpss/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/apq/gnss/readwrite",
+        "target": "/mnt/vendor/persist/rfs/apq/gnss",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/apq/gnss/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/apq/gnss/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/apq/gnss/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/modem",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/apq/gnss/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/apq/gnss/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/cdsp/readwrite",
+        "target": "/mnt/vendor/persist/rfs/msm/cdsp",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/cdsp/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/cdsp/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/cdsp/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/cdsp",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/cdsp/readonly/firmware",
+        "target": "/vendor/firmware_mnt",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/cdsp/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/slpi/readwrite",
+        "target": "/mnt/vendor/persist/rfs/msm/slpi",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/slpi/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/slpi/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/slpi/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/slpi",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/slpi/readonly/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/slpi/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/adsp/readwrite",
+        "target": "/mnt/vendor/persist/rfs/msm/adsp",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/adsp/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/adsp/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/adsp/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/lpass",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/adsp/readonly/firmware",
+        "target": "/vendor/firmware-modem",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/adsp/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/mpss/readwrite",
+        "target": "/mnt/vendor/persist/rfs/msm/mpss",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/mpss/shared",
+        "target": "/mnt/vendor/persist/rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/mpss/hlos",
+        "target": "/mnt/vendor/persist/hlos_rfs/shared",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/mpss/ramdumps",
+        "target": "/data/vendor/tombstones/rfs/modem",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/mpss/readonly/firmware",
+        "target": "/vendor/firmware-modem",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/rfs/msm/mpss/readonly/vendor/firmware",
+        "target": "/vendor/firmware",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/acpi",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/base64",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/basename",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/blockdev",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cal",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cat",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/chcon",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/chgrp",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/chmod",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/chown",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/chroot",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/chrt",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cksum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/clear",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cmp",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/comm",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cp",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cpio",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/cut",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/date",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/dd",
+        "target": "toolbox",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/df",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/diff",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/dirname",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/dmesg",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/dos2unix",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/du",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/echo",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/egrep",
+        "target": "grep",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/env",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/expand",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/expr",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/fallocate",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/false",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/fgrep",
+        "target": "grep",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/file",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/find",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/flock",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/fmt",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/free",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/getenforce",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/getevent",
+        "target": "toolbox",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/getprop",
+        "target": "toolbox",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/groups",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/gunzip",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/gzip",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/head",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/hostname",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/hwclock",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/id",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/ifconfig",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/inotifyd",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/insmod",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/ionice",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/iorenice",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/kill",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/killall",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/ln",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/load_policy",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/log",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/logname",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/losetup",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/ls",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/lsmod",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/lsof",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/lspci",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/lsusb",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/md5sum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/microcom",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mkdir",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mkfifo",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mknod",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mkswap",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mktemp",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/modinfo",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/modprobe",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/more",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mount",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mountpoint",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/mv",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/netstat",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/newfs_msdos",
+        "target": "toolbox",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/nice",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/nl",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/nohup",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/od",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/paste",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/patch",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/pgrep",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/pidof",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/pkill",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/pmap",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/printenv",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/printf",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/ps",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/pwd",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/readlink",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/realpath",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/renice",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/restorecon",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/rm",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/rmdir",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/rmmod",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/runcon",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sed",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sendevent",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/seq",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/setenforce",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/setprop",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/setsid",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sha1sum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sha224sum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sha256sum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sha384sum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sha512sum",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sleep",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sort",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/split",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/start",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/stat",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/stop",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/strings",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/stty",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/swapoff",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/swapon",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sync",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/sysctl",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/tac",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/tail",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/tar",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/taskset",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/tee",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/time",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/timeout",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/top",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/touch",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/tr",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/true",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/truncate",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/tty",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/ulimit",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/umount",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/uname",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/uniq",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/unix2dos",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/uptime",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/wc",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/usleep",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/uudecode",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/uuencode",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/vmstat",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/which",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/whoami",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/xargs",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/xxd",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/yes",
+        "target": "toybox_vendor",
+        "target_exists": false
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/zcat",
+        "target": "toybox_vendor",
+        "target_exists": false
+      }
+    ],
+    "walk_errors": [
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/ueventd.rc",
+        "error": "[Errno 13] Permission denied: '/data/local/tmp/system_img_ro/vendor/ueventd.rc'"
+      },
+      {
+        "path": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+        "error": "[Errno 13] Permission denied: '/data/local/tmp/system_img_ro/vendor/bin/qseecomd'"
+      }
+    ],
+    "unreadable_configs": []
+  },
+  "configuration_findings": [
+    {
+      "path": "/data/local/tmp/system_img_ro/compatibility_matrix.xml",
+      "size": 121220,
+      "sha256": "de77004eb8b7985eaba5fd0774446347500cacffeff3a6f8c65a2cda0c2abbb5",
+      "matches": [
+        {
+          "line": 458,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>android.hardware.secure_element</name>",
+            "        <version>1.0</version>"
+          ]
+        },
+        {
+          "line": 461,
+          "context": [
+            "        <interface>",
+            "            <name>ISecureElement</name>",
+            "            <regex-instance>SIM[1-9][0-9]*</regex-instance>"
+          ]
+        },
+        {
+          "line": 913,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>vendor.samsung.external.secure_storage</name>",
+            "        <version>2.0</version>"
+          ]
+        },
+        {
+          "line": 916,
+          "context": [
+            "        <interface>",
+            "            <name>ISecureStorage</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 1084,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>vendor.trustonic.tee</name>",
+            "        <version>1.0</version>"
+          ]
+        },
+        {
+          "line": 1087,
+          "context": [
+            "        <interface>",
+            "            <name>ITee</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 1092,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>vendor.trustonic.teeregistry</name>",
+            "        <version>1.0</version>"
+          ]
+        },
+        {
+          "line": 1095,
+          "context": [
+            "        <interface>",
+            "            <name>ITeeRegistry</name>",
+            "            <instance>default</instance>"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/init/secure_storage_daemon_system.rc",
+      "size": 439,
+      "sha256": "61d8ff170098deb36fb8f8489782c866f97037d14b86f7565b7270b68d7a6254",
+      "matches": [
+        {
+          "line": 1,
+          "context": [
+            "# Secure Storage startup",
+            "service secure_storage /system/bin/secure_storage_daemon"
+          ]
+        },
+        {
+          "line": 2,
+          "context": [
+            "# Secure Storage startup",
+            "service secure_storage /system/bin/secure_storage_daemon",
+            "    class core"
+          ]
+        },
+        {
+          "line": 9,
+          "context": [
+            "on post-fs-data",
+            "    mkdir /dev/.secure_storage",
+            "    chmod 0711 /dev/.secure_storage"
+          ]
+        },
+        {
+          "line": 10,
+          "context": [
+            "    mkdir /dev/.secure_storage",
+            "    chmod 0711 /dev/.secure_storage",
+            "    chown system system /dev/.secure_storage"
+          ]
+        },
+        {
+          "line": 11,
+          "context": [
+            "    chmod 0711 /dev/.secure_storage",
+            "    chown system system /dev/.secure_storage",
+            "    mkdir /data/system/secure_storage"
+          ]
+        },
+        {
+          "line": 12,
+          "context": [
+            "    chown system system /dev/.secure_storage",
+            "    mkdir /data/system/secure_storage",
+            "    chmod 0711 /data/system/secure_storage"
+          ]
+        },
+        {
+          "line": 13,
+          "context": [
+            "    mkdir /data/system/secure_storage",
+            "    chmod 0711 /data/system/secure_storage",
+            "    chown system system /data/system/secure_storage"
+          ]
+        },
+        {
+          "line": 14,
+          "context": [
+            "    chmod 0711 /data/system/secure_storage",
+            "    chown system system /data/system/secure_storage",
+            ""
+          ]
+        },
+        {
+          "line": 17,
+          "context": [
+            "on boot",
+            "    start secure_storage"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/init/audioserver.rc",
+      "size": 996,
+      "sha256": "3088d8685af9eaaf19dbfc87e7860e89aef72e85d59505d556ec8b6d98bc44f4",
+      "matches": [
+        {
+          "line": 4,
+          "context": [
+            "    user audioserver",
+            "    # media gid needed for /dev/fm (radio) and for /data/misc/media (tee)",
+            "    # SEC_AUDIO_CALL_VOIP : add [log] for ap call pcm dump"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.3.xml",
+      "size": 88696,
+      "sha256": "02dcd4caca90cf4b08c4e8c1db1dca150864a691aef72c7b63f1a889dd0db591",
+      "matches": [
+        {
+          "line": 334,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>android.hardware.secure_element</name>",
+            "        <version>1.0</version>"
+          ]
+        },
+        {
+          "line": 337,
+          "context": [
+            "        <interface>",
+            "            <name>ISecureElement</name>",
+            "            <regex-instance>SIM[1-9][0-9]*</regex-instance>"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.device.xml",
+      "size": 18639,
+      "sha256": "21cf0986e62dda85ae8b5637c85c0bb315d6509ffcf9474489e7000d161ac9d8",
+      "matches": [
+        {
+          "line": 389,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>vendor.samsung.external.secure_storage</name>",
+            "        <version>2.0</version>"
+          ]
+        },
+        {
+          "line": 392,
+          "context": [
+            "        <interface>",
+            "            <name>ISecureStorage</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 560,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>vendor.trustonic.tee</name>",
+            "        <version>1.0</version>"
+          ]
+        },
+        {
+          "line": 563,
+          "context": [
+            "        <interface>",
+            "            <name>ITee</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 568,
+          "context": [
+            "    <hal format=\"hidl\" optional=\"true\">",
+            "        <name>vendor.trustonic.teeregistry</name>",
+            "        <version>1.0</version>"
+          ]
+        },
+        {
+          "line": 571,
+          "context": [
+            "        <interface>",
+            "            <name>ITeeRegistry</name>",
+            "            <instance>default</instance>"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/vendor.trustonic.teeregistry@1.0-service.rc",
+      "size": 127,
+      "sha256": "afcb941cc0328fc9744127a813076c8b05b8c6aae9e074a6c216b3aa32876c99",
+      "matches": [
+        {
+          "line": 1,
+          "context": [
+            "service teeregistry-1-0 /vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+            "    class hal"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/android.hardware.audio@2.0-service.rc",
+      "size": 722,
+      "sha256": "390fddc49b9ef0406c8dd44ac8931648da070a63ad1c72150d34aa535d3b50d0",
+      "matches": [
+        {
+          "line": 4,
+          "context": [
+            "    user audioserver",
+            "    # media gid needed for /dev/fm (radio) and for /data/misc/media (tee)",
+            "    group audio camera drmrpc inet media mediadrm net_bt net_bt_admin net_bw_acct oem_2901"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/nxp.android.hardware.nfc@1.1-service.rc",
+      "size": 157,
+      "sha256": "e418f59fa2a6557c503294a0fad97312b40ac8350dbc35d52692bd1d29310013",
+      "matches": [
+        {
+          "line": 1,
+          "context": [
+            "service nfc_hal_service /vendor/bin/hw/nxp.android.hardware.nfc@1.1-service",
+            "    class hal"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/android.hardware.wifi@1.0-service.rc",
+      "size": 173,
+      "sha256": "51e16c30b99057e14de3aaabe5a90d56c4b65042e2b84f289a111c40b25d62d7",
+      "matches": [
+        {
+          "line": 1,
+          "context": [
+            "service vendor.wifi_hal_legacy /vendor/bin/hw/android.hardware.wifi@1.0-service",
+            "    class hal"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/vendor.trustonic.tee@1.0-service.rc",
+      "size": 111,
+      "sha256": "88792ce2688d0a6390c2d59236cc9828b85bdc0c7f478da587848d8ebdd69110",
+      "matches": [
+        {
+          "line": 1,
+          "context": [
+            "service tee-1-0 /vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+            "    class hal"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/hw/init.target.rc",
+      "size": 21761,
+      "sha256": "6467dc245583ff289cea090f478c5e0699f9235dc1d146e6547e45ff0f057a43",
+      "matches": [
+        {
+          "line": 86,
+          "context": [
+            "on post-fs",
+            "    start vendor.qseecomd",
+            "    exec - system system -- /vendor/bin/init.qti.qseecomd.sh"
+          ]
+        },
+        {
+          "line": 87,
+          "context": [
+            "    start vendor.qseecomd",
+            "    exec - system system -- /vendor/bin/init.qti.qseecomd.sh",
+            "    write /dev/ipa 1"
+          ]
+        },
+        {
+          "line": 355,
+          "context": [
+            "#",
+            "service vendor.qseecomd /vendor/bin/qseecomd",
+            "   class core"
+          ]
+        },
+        {
+          "line": 458,
+          "context": [
+            "#    insmod /system/lib/modules/mhi.ko",
+            "## access permission for secure touch",
+            "#    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable"
+          ]
+        },
+        {
+          "line": 459,
+          "context": [
+            "## access permission for secure touch",
+            "#    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable",
+            "#    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch"
+          ]
+        },
+        {
+          "line": 460,
+          "context": [
+            "#    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable",
+            "#    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch",
+            "#    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable"
+          ]
+        },
+        {
+          "line": 461,
+          "context": [
+            "#    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch",
+            "#    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable",
+            "#    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch"
+          ]
+        },
+        {
+          "line": 462,
+          "context": [
+            "#    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable",
+            "#    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable"
+          ]
+        },
+        {
+          "line": 463,
+          "context": [
+            "#    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch"
+          ]
+        },
+        {
+          "line": 464,
+          "context": [
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable"
+          ]
+        },
+        {
+          "line": 465,
+          "context": [
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch"
+          ]
+        },
+        {
+          "line": 466,
+          "context": [
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable",
+            "#    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch",
+            "#"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/init/hw/init.qcom.rc",
+      "size": 40536,
+      "sha256": "37af955540c3a3d6d11b7ecf75019239908e492ad8886d4eb73421e73a659ff3",
+      "matches": [
+        {
+          "line": 313,
+          "context": [
+            "",
+            "    # Create directory for apps access via QTEEConnector",
+            "    mkdir /data/vendor/qtee 0770 system system"
+          ]
+        },
+        {
+          "line": 314,
+          "context": [
+            "    # Create directory for apps access via QTEEConnector",
+            "    mkdir /data/vendor/qtee 0770 system system",
+            ""
+          ]
+        },
+        {
+          "line": 1178,
+          "context": [
+            "",
+            "service qseeproxydaemon /system/vendor/bin/qseeproxydaemon",
+            "    class late_start"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/etc/vintf/manifest.xml",
+      "size": 28914,
+      "sha256": "9a2ab762b94645a2857bbcdff6d5ae2230b6ab8747dd9797f240adcd588e3a14",
+      "matches": [
+        {
+          "line": 259,
+          "context": [
+            "    <hal format=\"hidl\">",
+            "        <name>android.hardware.secure_element</name>",
+            "        <transport>hwbinder</transport>"
+          ]
+        },
+        {
+          "line": 263,
+          "context": [
+            "        <interface>",
+            "            <name>ISecureElement</name>",
+            "            <instance>SIM1</instance>"
+          ]
+        },
+        {
+          "line": 267,
+          "context": [
+            "        </interface>",
+            "        <fqname>@1.0::ISecureElement/SIM1</fqname>",
+            "        <fqname>@1.0::ISecureElement/SIM2</fqname>"
+          ]
+        },
+        {
+          "line": 268,
+          "context": [
+            "        <fqname>@1.0::ISecureElement/SIM1</fqname>",
+            "        <fqname>@1.0::ISecureElement/SIM2</fqname>",
+            "    </hal>"
+          ]
+        },
+        {
+          "line": 626,
+          "context": [
+            "    <hal format=\"hidl\">",
+            "        <name>vendor.samsung.external.secure_storage</name>",
+            "        <transport>hwbinder</transport>"
+          ]
+        },
+        {
+          "line": 630,
+          "context": [
+            "        <interface>",
+            "            <name>ISecureStorage</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 633,
+          "context": [
+            "        </interface>",
+            "        <fqname>@2.0::ISecureStorage/default</fqname>",
+            "    </hal>"
+          ]
+        },
+        {
+          "line": 848,
+          "context": [
+            "    <hal format=\"hidl\">",
+            "        <name>vendor.trustonic.tee</name>",
+            "        <transport>hwbinder</transport>"
+          ]
+        },
+        {
+          "line": 852,
+          "context": [
+            "        <interface>",
+            "            <name>ITee</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 855,
+          "context": [
+            "        </interface>",
+            "        <fqname>@1.0::ITee/default</fqname>",
+            "    </hal>"
+          ]
+        },
+        {
+          "line": 858,
+          "context": [
+            "    <hal format=\"hidl\">",
+            "        <name>vendor.trustonic.teeregistry</name>",
+            "        <transport>hwbinder</transport>"
+          ]
+        },
+        {
+          "line": 862,
+          "context": [
+            "        <interface>",
+            "            <name>ITeeRegistry</name>",
+            "            <instance>default</instance>"
+          ]
+        },
+        {
+          "line": 865,
+          "context": [
+            "        </interface>",
+            "        <fqname>@1.0::ITeeRegistry/default</fqname>",
+            "    </hal>"
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation_limits": [
+    "本阶段只检索静态配置文本，不证明 linker 实际加载结果。",
+    "VINTF 声明不证明 HAL 服务成功注册或 TEE 驱动可用。",
+    "init、ueventd、SELinux 文本不代表运行时状态。",
+    "未匹配到关键词不等于对应配置在其他位置不存在。",
+    "不执行 ELF、不加载库、不修改镜像、系统文件或分区。"
+  ],
+  "conclusion": "静态配置证据不能单独证明 QTEE/QSEE/TEE 运行时兼容性。"
+}
