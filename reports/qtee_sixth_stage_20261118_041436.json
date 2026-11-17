@@ -1,0 +1,1139 @@
+{
+  "schema_version": "1.0",
+  "stage": "sixth_stage",
+  "script_version": "6.0.0",
+  "created_at": "2026-11-18T04:14:36+08:00",
+  "device": {
+    "platform": "Android-12-aarch64-64bit-ELF",
+    "machine": "aarch64"
+  },
+  "image_root": "/data/local/tmp/system_img_ro",
+  "read_only": true,
+  "scan": {
+    "target_count": 11,
+    "find_returncode": 0,
+    "find_errors": []
+  },
+  "components": [
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/ld.config.txt",
+      "name": "ld.config.txt",
+      "stat": "-rw-r--r--|644|root|root|1588",
+      "size": 1588,
+      "sha256": "f26fd0c967ecc7036a6732059f832ab3e56628c4ef9d831934de4b66fe302ec9",
+      "elf": {
+        "is_elf": false
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "name": "libFidoCrypto_system.so",
+      "stat": "-rw-r--r--|644|root|root|33056",
+      "size": 33056,
+      "sha256": "9de1e9c30659f8a6fb4e5bdae64c129d6dacc9291b2bf2da6951a6f37d604e06",
+      "elf": {
+        "is_elf": true,
+        "class": 32,
+        "machine": 40,
+        "architecture": "ARM",
+        "needed": [
+          "libutils.so",
+          "liblog.so",
+          "libhidlbase.so",
+          "libQTEEConnector_system.so",
+          "vendor.qti.hardware.qteeconnector@1.0.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": "libFidoCrypto_system.so",
+        "rpath": null,
+        "runpath": null,
+        "build_id": "07f75d9d25a88fa9ce5b0db54fcf2b3e"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "name": "libseccam.so",
+      "stat": "-rw-r--r--|644|root|root|53644",
+      "size": 53644,
+      "sha256": "6d959a2dd824ac8ef443e840902d5a1ae093db6905a61bb1e3509e4af15fa94a",
+      "elf": {
+        "is_elf": true,
+        "class": 32,
+        "machine": 40,
+        "architecture": "ARM",
+        "needed": [
+          "liblog.so",
+          "libandroid.so",
+          "libbinder.so",
+          "libutils.so",
+          "libui.so",
+          "libgui.so",
+          "libhwbinder.so",
+          "libhidlbase.so",
+          "libhidltransport.so",
+          "libbase.so",
+          "libQTEEConnector_system.so",
+          "vendor.qti.hardware.qteeconnector@1.0.so",
+          "android.hidl.base@1.0.so",
+          "android.hidl.allocator@1.0.so",
+          "android.hidl.memory@1.0.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": "libseccam.so",
+        "rpath": null,
+        "runpath": null,
+        "build_id": "8483ee40f7bb8b52990da2a46cf16a4b"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "name": "libsmcinvokecred.so",
+      "stat": "-rw-r--r--|644|root|root|20052",
+      "size": 20052,
+      "sha256": "05b43aa3d32a489f2a8cfa99803bba540692b8a790880bb64bf424bcc76c15a3",
+      "elf": {
+        "is_elf": true,
+        "class": 32,
+        "machine": 40,
+        "architecture": "ARM",
+        "needed": [
+          "liblog.so",
+          "libutils.so",
+          "libbinder.so",
+          "libqcbor.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": "libsmcinvokecred.so",
+        "rpath": null,
+        "runpath": null,
+        "build_id": "42f0466b38cc35bb058fc3f27b309901"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "name": "libFidoCrypto_system.so",
+      "stat": "-rw-r--r--|644|root|root|68760",
+      "size": 68760,
+      "sha256": "fa0a67e8f02259399b3e1c1aef7c79b65e5e14bd362c5bdca803effb47c9dc8b",
+      "elf": {
+        "is_elf": true,
+        "class": 64,
+        "machine": 183,
+        "architecture": "AArch64",
+        "needed": [
+          "libutils.so",
+          "liblog.so",
+          "libhidlbase.so",
+          "libQTEEConnector_system.so",
+          "vendor.qti.hardware.qteeconnector@1.0.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": "libFidoCrypto_system.so",
+        "rpath": null,
+        "runpath": null,
+        "build_id": "29d2297220e71d3b5b11c87bfd6a9eba"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "name": "libseccam.so",
+      "stat": "-rw-r--r--|644|root|root|68664",
+      "size": 68664,
+      "sha256": "1f27d7de934bfce63b273769cf78168945e53d82d355990f530bdc060b8f4070",
+      "elf": {
+        "is_elf": true,
+        "class": 64,
+        "machine": 183,
+        "architecture": "AArch64",
+        "needed": [
+          "liblog.so",
+          "libandroid.so",
+          "libbinder.so",
+          "libutils.so",
+          "libui.so",
+          "libgui.so",
+          "libhwbinder.so",
+          "libhidlbase.so",
+          "libhidltransport.so",
+          "libbase.so",
+          "libQTEEConnector_system.so",
+          "vendor.qti.hardware.qteeconnector@1.0.so",
+          "android.hidl.base@1.0.so",
+          "android.hidl.allocator@1.0.so",
+          "android.hidl.memory@1.0.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": "libseccam.so",
+        "rpath": null,
+        "runpath": null,
+        "build_id": "e4db09c38d38cf2cbff0b2115bc00a7b"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "name": "libsmcinvokecred.so",
+      "stat": "-rw-r--r--|644|root|root|68216",
+      "size": 68216,
+      "sha256": "022c2b02ebef220f31c71e546ff8bf113772c25c567cf3111a5d44f5e96af18b",
+      "elf": {
+        "is_elf": true,
+        "class": 64,
+        "machine": 183,
+        "architecture": "AArch64",
+        "needed": [
+          "liblog.so",
+          "libutils.so",
+          "libbinder.so",
+          "libqcbor.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": "libsmcinvokecred.so",
+        "rpath": null,
+        "runpath": null,
+        "build_id": "ba36fc6c329ad762acb1a9439d76bfac"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "name": "vendor.trustonic.tee@1.0-service",
+      "stat": "-rwxr-xr-x|755|root|shell|136640",
+      "size": 136640,
+      "sha256": "22eeb3f36eeb781bbbff2d31899a8d4f4cc9a9aa3889778335c1a0c913d2fb11",
+      "elf": {
+        "is_elf": true,
+        "class": 64,
+        "machine": 183,
+        "architecture": "AArch64",
+        "needed": [
+          "libbinder.so",
+          "liblog.so",
+          "libutils.so",
+          "libhidlbase.so",
+          "libhidltransport.so",
+          "libhidlmemory.so",
+          "libcutils.so",
+          "android.hidl.allocator@1.0.so",
+          "android.hidl.memory@1.0.so",
+          "vendor.trustonic.tee@1.0.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": null,
+        "rpath": null,
+        "runpath": null,
+        "build_id": "5725506cb89d20798aa29a25dd22ab8a"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "name": "vendor.trustonic.teeregistry@1.0-service",
+      "stat": "-rwxr-xr-x|755|root|shell|69456",
+      "size": 69456,
+      "sha256": "0991e9ae22e51e8c29b86b23e8704820dcd3440841b5d19ecf9267895637456c",
+      "elf": {
+        "is_elf": true,
+        "class": 64,
+        "machine": 183,
+        "architecture": "AArch64",
+        "needed": [
+          "libbinder.so",
+          "liblog.so",
+          "libutils.so",
+          "libhidlbase.so",
+          "libhidltransport.so",
+          "libhidlmemory.so",
+          "android.hidl.allocator@1.0.so",
+          "android.hidl.memory@1.0.so",
+          "vendor.trustonic.teeregistry@1.0.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": null,
+        "rpath": null,
+        "runpath": null,
+        "build_id": "8e8cb1e80431aa2f8c58b497d7d91914"
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/bin/init.qti.qseecomd.sh",
+      "name": "init.qti.qseecomd.sh",
+      "stat": "-rwxr-xr-x|755|root|shell|1701",
+      "size": 1701,
+      "sha256": "3ede06620cf3d00dac603c9892fb2f71491a4f78d533012e5c61760aa359b738",
+      "elf": {
+        "is_elf": false
+      }
+    },
+    {
+      "path": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "name": "qseecomd",
+      "stat": "-rwxr-xr-x|755|root|shell|68968",
+      "size": 68968,
+      "sha256": "77522b4e3f67d582ee6708fde1f10ec0484d1957ab301df5991547791fe74d2b",
+      "elf": {
+        "is_elf": true,
+        "class": 64,
+        "machine": 183,
+        "architecture": "AArch64",
+        "needed": [
+          "libcutils.so",
+          "libutils.so",
+          "liblog.so",
+          "libQSEEComAPI.so",
+          "libdrmfs.so",
+          "libc++.so",
+          "libc.so",
+          "libm.so",
+          "libdl.so"
+        ],
+        "soname": null,
+        "rpath": null,
+        "runpath": null,
+        "build_id": "7f4acd19bcf9a0889625bcb2fef50b72"
+      }
+    }
+  ],
+  "dependency_candidates": [
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libhidlbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libQTEEConnector_system.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libandroid.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libui.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libgui.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libhwbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libhidlbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libhidltransport.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libQTEEConnector_system.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "android.hidl.base@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "android.hidl.allocator@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "android.hidl.memory@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libseccam.so",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libqcbor.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libhidlbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libQTEEConnector_system.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libandroid.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libui.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libgui.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libhwbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libhidlbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libhidltransport.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libQTEEConnector_system.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "android.hidl.base@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "android.hidl.allocator@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "android.hidl.memory@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libseccam.so",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libqcbor.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libhidlbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libhidltransport.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libhidlmemory.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libcutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "android.hidl.allocator@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "android.hidl.memory@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "vendor.trustonic.tee@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libbinder.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libhidlbase.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libhidltransport.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libhidlmemory.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "android.hidl.allocator@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "android.hidl.memory@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "vendor.trustonic.teeregistry@1.0.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libcutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libutils.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "liblog.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libQSEEComAPI.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libdrmfs.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libc++.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libc.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libm.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    },
+    {
+      "source": "/data/local/tmp/system_img_ro/vendor/bin/qseecomd",
+      "needed": "libdl.so",
+      "candidate_paths": [],
+      "candidate_count": 0,
+      "status": "not_found_in_target_inventory"
+    }
+  ],
+  "linker_config": [
+    {
+      "path": "/data/local/tmp/system_img_ro/etc/ld.config.txt",
+      "sha256": "f26fd0c967ecc7036a6732059f832ab3e56628c4ef9d831934de4b66fe302ec9",
+      "lines": [
+        {
+          "line": 17,
+          "text": "namespace.default.isolated = false"
+        },
+        {
+          "line": 19,
+          "text": "namespace.default.search.paths  = /system/${LIB}"
+        },
+        {
+          "line": 20,
+          "text": "namespace.default.search.paths += /vendor/${LIB}"
+        },
+        {
+          "line": 21,
+          "text": "namespace.default.search.paths += /odm/${LIB}"
+        },
+        {
+          "line": 23,
+          "text": "namespace.default.asan.search.paths  = /data/asan/system/${LIB}"
+        },
+        {
+          "line": 24,
+          "text": "namespace.default.asan.search.paths +=           /system/${LIB}"
+        },
+        {
+          "line": 25,
+          "text": "namespace.default.asan.search.paths += /data/asan/odm/${LIB}"
+        },
+        {
+          "line": 26,
+          "text": "namespace.default.asan.search.paths +=           /odm/${LIB}"
+        },
+        {
+          "line": 27,
+          "text": "namespace.default.asan.search.paths += /data/asan/vendor/${LIB}"
+        },
+        {
+          "line": 28,
+          "text": "namespace.default.asan.search.paths +=           /vendor/${LIB}"
+        },
+        {
+          "line": 39,
+          "text": "namespace.default.isolated = false"
+        },
+        {
+          "line": 40,
+          "text": "namespace.default.search.paths = /system/${LIB}"
+        }
+      ]
+    }
+  ],
+  "interpretation_limits": [
+    "DT_NEEDED 只表示 ELF 声明的直接依赖。",
+    "候选文件按 basename 对应，不代表动态链接器一定能加载。",
+    "未找到候选文件不代表整个镜像或运行时不存在。",
+    "未执行目标 ELF，也未进行动态加载测试。",
+    "没有修改、复制或替换任何镜像文件。"
+  ]
+}
