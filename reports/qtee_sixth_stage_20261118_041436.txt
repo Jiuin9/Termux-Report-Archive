@@ -1,0 +1,238 @@
+QTEE 第六阶段：TEE 组件与 ELF 依赖闭包审计
+时间：2026-11-18T04:14:36+08:00
+镜像：/data/local/tmp/system_img_ro
+目标文件数量：11
+
+=== 组件 ELF 信息 ===
+
+[文件] /data/local/tmp/system_img_ro/etc/ld.config.txt
+属性：-rw-r--r--|644|root|root|1588
+SHA256：f26fd0c967ecc7036a6732059f832ab3e56628c4ef9d831934de4b66fe302ec9
+ELF 信息：{'is_elf': False}
+
+[文件] /data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so
+属性：-rw-r--r--|644|root|root|33056
+SHA256：9de1e9c30659f8a6fb4e5bdae64c129d6dacc9291b2bf2da6951a6f37d604e06
+架构：ARM
+SONAME：libFidoCrypto_system.so
+Build ID：07f75d9d25a88fa9ce5b0db54fcf2b3e
+DT_NEEDED：libutils.so, liblog.so, libhidlbase.so, libQTEEConnector_system.so, vendor.qti.hardware.qteeconnector@1.0.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/lib/libseccam.so
+属性：-rw-r--r--|644|root|root|53644
+SHA256：6d959a2dd824ac8ef443e840902d5a1ae093db6905a61bb1e3509e4af15fa94a
+架构：ARM
+SONAME：libseccam.so
+Build ID：8483ee40f7bb8b52990da2a46cf16a4b
+DT_NEEDED：liblog.so, libandroid.so, libbinder.so, libutils.so, libui.so, libgui.so, libhwbinder.so, libhidlbase.so, libhidltransport.so, libbase.so, libQTEEConnector_system.so, vendor.qti.hardware.qteeconnector@1.0.so, android.hidl.base@1.0.so, android.hidl.allocator@1.0.so, android.hidl.memory@1.0.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/lib/libsmcinvokecred.so
+属性：-rw-r--r--|644|root|root|20052
+SHA256：05b43aa3d32a489f2a8cfa99803bba540692b8a790880bb64bf424bcc76c15a3
+架构：ARM
+SONAME：libsmcinvokecred.so
+Build ID：42f0466b38cc35bb058fc3f27b309901
+DT_NEEDED：liblog.so, libutils.so, libbinder.so, libqcbor.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so
+属性：-rw-r--r--|644|root|root|68760
+SHA256：fa0a67e8f02259399b3e1c1aef7c79b65e5e14bd362c5bdca803effb47c9dc8b
+架构：AArch64
+SONAME：libFidoCrypto_system.so
+Build ID：29d2297220e71d3b5b11c87bfd6a9eba
+DT_NEEDED：libutils.so, liblog.so, libhidlbase.so, libQTEEConnector_system.so, vendor.qti.hardware.qteeconnector@1.0.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/lib64/libseccam.so
+属性：-rw-r--r--|644|root|root|68664
+SHA256：1f27d7de934bfce63b273769cf78168945e53d82d355990f530bdc060b8f4070
+架构：AArch64
+SONAME：libseccam.so
+Build ID：e4db09c38d38cf2cbff0b2115bc00a7b
+DT_NEEDED：liblog.so, libandroid.so, libbinder.so, libutils.so, libui.so, libgui.so, libhwbinder.so, libhidlbase.so, libhidltransport.so, libbase.so, libQTEEConnector_system.so, vendor.qti.hardware.qteeconnector@1.0.so, android.hidl.base@1.0.so, android.hidl.allocator@1.0.so, android.hidl.memory@1.0.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so
+属性：-rw-r--r--|644|root|root|68216
+SHA256：022c2b02ebef220f31c71e546ff8bf113772c25c567cf3111a5d44f5e96af18b
+架构：AArch64
+SONAME：libsmcinvokecred.so
+Build ID：ba36fc6c329ad762acb1a9439d76bfac
+DT_NEEDED：liblog.so, libutils.so, libbinder.so, libqcbor.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service
+属性：-rwxr-xr-x|755|root|shell|136640
+SHA256：22eeb3f36eeb781bbbff2d31899a8d4f4cc9a9aa3889778335c1a0c913d2fb11
+架构：AArch64
+SONAME：None
+Build ID：5725506cb89d20798aa29a25dd22ab8a
+DT_NEEDED：libbinder.so, liblog.so, libutils.so, libhidlbase.so, libhidltransport.so, libhidlmemory.so, libcutils.so, android.hidl.allocator@1.0.so, android.hidl.memory@1.0.so, vendor.trustonic.tee@1.0.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service
+属性：-rwxr-xr-x|755|root|shell|69456
+SHA256：0991e9ae22e51e8c29b86b23e8704820dcd3440841b5d19ecf9267895637456c
+架构：AArch64
+SONAME：None
+Build ID：8e8cb1e80431aa2f8c58b497d7d91914
+DT_NEEDED：libbinder.so, liblog.so, libutils.so, libhidlbase.so, libhidltransport.so, libhidlmemory.so, android.hidl.allocator@1.0.so, android.hidl.memory@1.0.so, vendor.trustonic.teeregistry@1.0.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+[文件] /data/local/tmp/system_img_ro/vendor/bin/init.qti.qseecomd.sh
+属性：-rwxr-xr-x|755|root|shell|1701
+SHA256：3ede06620cf3d00dac603c9892fb2f71491a4f78d533012e5c61760aa359b738
+ELF 信息：{'is_elf': False}
+
+[文件] /data/local/tmp/system_img_ro/vendor/bin/qseecomd
+属性：-rwxr-xr-x|755|root|shell|68968
+SHA256：77522b4e3f67d582ee6708fde1f10ec0484d1957ab301df5991547791fe74d2b
+架构：AArch64
+SONAME：None
+Build ID：7f4acd19bcf9a0889625bcb2fef50b72
+DT_NEEDED：libcutils.so, libutils.so, liblog.so, libQSEEComAPI.so, libdrmfs.so, libc++.so, libc.so, libm.so, libdl.so
+RPATH：None
+RUNPATH：None
+
+=== 依赖候选关系 ===
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libhidlbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libQTEEConnector_system.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libandroid.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libui.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libgui.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libhwbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libhidlbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libhidltransport.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libQTEEConnector_system.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> android.hidl.base@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> android.hidl.allocator@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> android.hidl.memory@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libqcbor.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libhidlbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libQTEEConnector_system.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libandroid.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libui.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libgui.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libhwbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libhidlbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libhidltransport.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libQTEEConnector_system.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> android.hidl.base@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> android.hidl.allocator@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> android.hidl.memory@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libqcbor.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libhidlbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libhidltransport.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libhidlmemory.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libcutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> android.hidl.allocator@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> android.hidl.memory@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> vendor.trustonic.tee@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libbinder.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libhidlbase.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libhidltransport.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libhidlmemory.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> android.hidl.allocator@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> android.hidl.memory@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> vendor.trustonic.teeregistry@1.0.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libdl.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libcutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libutils.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> liblog.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libQSEEComAPI.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libdrmfs.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libc++.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libc.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libm.so | not_found_in_target_inventory
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libdl.so | not_found_in_target_inventory
+
+=== Linker Namespace 配置 ===
+[文件] /data/local/tmp/system_img_ro/etc/ld.config.txt
+  17: namespace.default.isolated = false
+  19: namespace.default.search.paths  = /system/${LIB}
+  20: namespace.default.search.paths += /vendor/${LIB}
+  21: namespace.default.search.paths += /odm/${LIB}
+  23: namespace.default.asan.search.paths  = /data/asan/system/${LIB}
+  24: namespace.default.asan.search.paths +=           /system/${LIB}
+  25: namespace.default.asan.search.paths += /data/asan/odm/${LIB}
+  26: namespace.default.asan.search.paths +=           /odm/${LIB}
+  27: namespace.default.asan.search.paths += /data/asan/vendor/${LIB}
+  28: namespace.default.asan.search.paths +=           /vendor/${LIB}
+  39: namespace.default.isolated = false
+  40: namespace.default.search.paths = /system/${LIB}
+
+=== 结论限制 ===
+- DT_NEEDED 只表示 ELF 声明的直接依赖。
+- 候选文件按 basename 对应，不代表动态链接器一定能加载。
+- 未找到候选文件不代表整个镜像或运行时不存在。
+- 未执行目标 ELF，也未进行动态加载测试。
+- 没有修改、复制或替换任何镜像文件。
