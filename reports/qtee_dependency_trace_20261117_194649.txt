@@ -1,0 +1,187 @@
+========== 三个未解析依赖引用者追踪 ==========
+镜像：/data/local/tmp/system_img_ro
+原始 ELF 扫描数量：844
+原始唯一依赖数量：528
+
+========== 依赖：libQTEEConnector_system.so ==========
+[镜像内同名文件搜索]
+[ELF 引用者]
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so
+/data/local/tmp/system_img_ro/lib64/libseccam.so
+引用者数量：2
+
+========== 依赖：libqcbor.so ==========
+[镜像内同名文件搜索]
+[ELF 引用者]
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so
+引用者数量：1
+
+========== 依赖：vendor.qti.hardware.qteeconnector@1.0.so ==========
+[镜像内同名文件搜索]
+[ELF 引用者]
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so
+/data/local/tmp/system_img_ro/lib64/libseccam.so
+引用者数量：2
+
+========== Vendor 目录结构 ==========
+
+---------- /data/local/tmp/system_img_ro/vendor ----------
+total 112K
+drwxr-xr-x 14 root shell 4.0K 2008-12-31 23:00 .
+drwxr-xr-x 27 root root  4.0K 2008-12-31 23:00 ..
+drwxr-xr-x  4 root shell 4.0K 2008-12-31 23:00 app
+drwxr-xr-x  4 root shell 8.0K 2008-12-31 23:00 bin
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 bt_firmware
+-rw-------  1 root root   730 2008-12-31 23:00 build.prop
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 dsp
+drwxr-xr-x 14 root shell 4.0K 2008-12-31 23:00 etc
+drwxr-xr-x  3 root shell 4.0K 2008-12-31 23:00 firmware
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 firmware-modem
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 firmware_mnt
+drwxr-xr-x  9 root shell  24K 2008-12-31 23:00 lib
+drwxr-xr-x  7 root shell 8.0K 2008-12-31 23:00 lib64
+drwxr-xr-x  7 root shell 4.0K 2008-12-31 23:00 overlay
+drwxr-xr-x  5 root shell 4.0K 2008-12-31 23:00 rfs
+-rw-r--r--  1 root root   18K 2008-12-31 23:00 ueventd.rc
+
+---------- /data/local/tmp/system_img_ro/vendor/lib64 ----------
+total 149M
+drwxr-xr-x  7 root shell 8.0K 2008-12-31 23:00 .
+drwxr-xr-x 14 root shell 4.0K 2008-12-31 23:00 ..
+-rw-r--r--  1 root root  196K 2008-12-31 23:00 android.hardware.automotive.vehicle@2.0-manager-lib.so
+-rw-r--r--  1 root root  196K 2008-12-31 23:00 camera.device@1.0-impl.so
+-rw-r--r--  1 root root  260K 2008-12-31 23:00 camera.device@3.2-impl.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 camera.device@3.3-impl.so
+-rw-r--r--  1 root root  325K 2008-12-31 23:00 camera.device@3.4-external-impl.so
+-rw-r--r--  1 root root  196K 2008-12-31 23:00 camera.device@3.4-impl.so
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 egl
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 ftm_fm_lib.so
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 hw
+-rw-r--r--  1 root root  131K 2008-12-31 23:00 libAlacSwDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libApeSwDec.so
+-rw-r--r--  1 root root  192K 2008-12-31 23:00 libC2D2.so
+-rw-r--r--  1 root root  1.9M 2008-12-31 23:00 libCB.so
+-rw-r--r--  1 root root   66K 2008-12-31 23:00 libDLInterface.camera.samsung.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libDRPlugin.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libFidoCrypto_vendor.so
+-rw-r--r--  1 root root   68K 2008-12-31 23:00 libFlacSwDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libGPTEE_vendor.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libGPreqcancel.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libGPreqcancel_svc.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libI420colorconvert.so
+-rw-r--r--  1 root root   68K 2008-12-31 23:00 libMcClient.so
+-rw-r--r--  1 root root  131K 2008-12-31 23:00 libOmxAacDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxAacEnc.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxAlacDec.so
+-rw-r--r--  1 root root  131K 2008-12-31 23:00 libOmxAlacDecSw.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxAmrDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxAmrEnc.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxAmrwbplusDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxApeDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxApeDecSw.so
+-rw-r--r--  1 root root  196K 2008-12-31 23:00 libOmxBlackBar.so
+-rw-r--r--  1 root root   74K 2008-12-31 23:00 libOmxCore.so
+-rw-r--r--  1 root root  259K 2008-12-31 23:00 libOmxEvrcDec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxEvrcEnc.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxG711Dec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxG711Enc.so
+-rw-r--r--  1 root root  259K 2008-12-31 23:00 libOmxQcelp13Dec.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxQcelp13Enc.so
+-rw-r--r--  1 root root  323K 2008-12-31 23:00 libOmxVdec.so
+-rw-r--r--  1 root root  323K 2008-12-31 23:00 libOmxVenc.so
+-rw-r--r--  1 root root  131K 2008-12-31 23:00 libOmxVpp.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libOmxWmaDec.so
+-rw-r--r--  1 root root  102K 2008-12-31 23:00 libOpenCL.so
+-rw-r--r--  1 root root   17M 2008-12-31 23:00 libOpenCv.camera.samsung.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libQSEEComAPI.so
+-rw-r--r--  1 root root  195K 2008-12-31 23:00 libRSDriver_adreno.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libSecureUILib.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libStDrvInt.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libSubSystemShutdown.so
+-rw-r--r--  1 root root  259K 2008-12-31 23:00 libUBWC.so
+-rw-r--r--  1 root root  131K 2008-12-31 23:00 lib_drplugin_server.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libacdb-fts.so
+-rw-r--r--  1 root root  133K 2008-12-31 23:00 libacdbloader.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libacdbrtac.so
+-rw-r--r--  1 root root   67K 2008-12-31 23:00 libadiertac.so
+-rw-r--r--  1 root root   71K 2008-12-31 23:00 libadreno_utils.so
+
+---------- /data/local/tmp/system_img_ro/vendor/lib ----------
+total 195M
+drwxr-xr-x  9 root shell  24K 2008-12-31 23:00 .
+drwxr-xr-x 14 root shell 4.0K 2008-12-31 23:00 ..
+-rw-r--r--  1 root root   32K 2008-12-31 23:00 F12QL_libTsAccm.so
+-rw-r--r--  1 root root  154K 2008-12-31 23:00 F12QL_libTsAe.so
+-rw-r--r--  1 root root  253K 2008-12-31 23:00 F12QL_libTsAf.so
+-rw-r--r--  1 root root   89K 2008-12-31 23:00 F12QL_libTsAwb.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_common.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_common_video.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_preview_3rd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_preview_fhd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_promode_long.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_promode_manual.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_snapshot_dual.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_snapshot_mf_hdrauto.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_snapshot_mf_hdron.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_snapshot_mfhr_hdrauto.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_snapshot_sf_hdrauto.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_snapshot_sf_hdron.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_dual_fhd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_fhd_hdrauto.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_fhd_hdron.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_hfr240_hd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_livebroadcast.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_uhd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_vga_hdrauto.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_vga_hdron.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_cpp_video_vtcall.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_hfr_60.so
+-rw-r--r--  1 root root   25K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_postproc.so
+-rw-r--r--  1 root root  634K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_preview_fhd.so
+-rw-r--r--  1 root root  634K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_promode_long.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_promode_manual.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_snapshot_dual.so
+-rw-r--r--  1 root root  634K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_snapshot_mf_hdrauto.so
+-rw-r--r--  1 root root  634K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_snapshot_mf_hdron.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_snapshot_sf_hdrauto.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_snapshot_sf_hdron.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_dual_fhd.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_fhd_hdrauto.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_fhd_hdron.so
+-rw-r--r--  1 root root  634K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_hfr240_hd.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_livebroadcast.so
+-rw-r--r--  1 root root  634K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_uhd.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_vga_hdrauto.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_vga_hdron.so
+-rw-r--r--  1 root root  118K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_video_vtcall.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_zsl_preview.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QL_libchromatix_s5k2l2sa_zsl_video.so
+-rw-r--r--  1 root root   32K 2008-12-31 23:00 F12QS_libTsAccm.so
+-rw-r--r--  1 root root  154K 2008-12-31 23:00 F12QS_libTsAe.so
+-rw-r--r--  1 root root  253K 2008-12-31 23:00 F12QS_libTsAf.so
+-rw-r--r--  1 root root  105K 2008-12-31 23:00 F12QS_libTsAwb.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QS_libchromatix_imx333_common.so
+-rw-r--r--  1 root root  109K 2008-12-31 23:00 F12QS_libchromatix_imx333_common_video.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QS_libchromatix_imx333_cpp_preview_3rd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QS_libchromatix_imx333_cpp_preview_fhd.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QS_libchromatix_imx333_cpp_promode_long.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QS_libchromatix_imx333_cpp_promode_manual.so
+-rw-r--r--  1 root root  161K 2008-12-31 23:00 F12QS_libchromatix_imx333_cpp_snapshot_dual.so
+
+---------- /data/local/tmp/system_img_ro/vendor/etc/vintf ----------
+total 44K
+drwxr-xr-x  2 root shell 4.0K 2008-12-31 23:00 .
+drwxr-xr-x 14 root shell 4.0K 2008-12-31 23:00 ..
+-rw-r--r--  1 root root  2.1K 2008-12-31 23:00 compatibility_matrix.xml
+-rw-r--r--  1 root root   28K 2008-12-31 23:00 manifest.xml
+
+========== 前序扫描结果核验 ==========
+SO 文件数量：844
+唯一依赖数量：528
+未解析依赖数量：3
+未解析依赖清单：
+libQTEEConnector_system.so
+libqcbor.so
+vendor.qti.hardware.qteeconnector@1.0.so
+
+========== 检查结束 ==========
