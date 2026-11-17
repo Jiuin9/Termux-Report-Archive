@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "oneui_image_audit_20261118_050300.txt",
+    "repository_path": "reports/oneui_image_audit_20261118_050300.txt",
+    "size_bytes": 53751,
+    "sha256": "2da997e8b3f0036ab6a19e0aa5ef238cb281999799dbb8dd85844bcd10631038",
+    "verification": {
+      "status": "passed"
+    }
+  },
+  "structured_report": {
+    "filename": "oneui_image_audit_20261118_050300.json",
+    "repository_path": "reports/oneui_image_audit_20261118_050300.json",
+    "size_bytes": 54732,
+    "sha256": "a35cfb53a8e9d9d5520ae1ebb148334076c5237e064847d1d4e16cb3e67dec0c",
+    "verification": {
+      "status": "passed"
+    }
+  },
+  "uploaded_at": "2026-11-18T05:03:11.210409+08:00"
+}
