@@ -1,0 +1,111 @@
+QTEE 第四阶段：Android 配置静态审计
+时间：2026-11-18T04:09:57+08:00
+镜像：/data/local/tmp/system_img_ro
+遍历文件数：6290
+配置候选数：113
+命中配置文件数：13
+未命中目标名称：libQTEEConnector_system.so, libQTEEConnector_vendor.so, libqcbor.so, qseecomd, vendor.qti.hardware.qteeconnector@1.0-impl.so, vendor.qti.hardware.qteeconnector@1.0.so
+
+=== 目标文件命中 ===
+libFidoCrypto_system.so | /data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so | symlink=False | size=68760
+libseccam.so | /data/local/tmp/system_img_ro/lib64/libseccam.so | symlink=False | size=68664
+libsmcinvokecred.so | /data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so | symlink=False | size=68216
+libFidoCrypto_system.so | /data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so | symlink=False | size=33056
+libseccam.so | /data/local/tmp/system_img_ro/lib/libseccam.so | symlink=False | size=53644
+libsmcinvokecred.so | /data/local/tmp/system_img_ro/lib/libsmcinvokecred.so | symlink=False | size=20052
+
+=== 配置命中及上下文 ===
+
+[文件] /data/local/tmp/system_img_ro/compatibility_matrix.xml | SHA256=de77004eb8b7985eaba5fd0774446347500cacffeff3a6f8c65a2cda0c2abbb5
+  行 458:     <hal format="hidl" optional="true"> ||         <name>android.hardware.secure_element</name> ||         <version>1.0</version>
+  行 461:         <interface> ||             <name>ISecureElement</name> ||             <regex-instance>SIM[1-9][0-9]*</regex-instance>
+  行 913:     <hal format="hidl" optional="true"> ||         <name>vendor.samsung.external.secure_storage</name> ||         <version>2.0</version>
+  行 916:         <interface> ||             <name>ISecureStorage</name> ||             <instance>default</instance>
+  行 1084:     <hal format="hidl" optional="true"> ||         <name>vendor.trustonic.tee</name> ||         <version>1.0</version>
+  行 1087:         <interface> ||             <name>ITee</name> ||             <instance>default</instance>
+  行 1092:     <hal format="hidl" optional="true"> ||         <name>vendor.trustonic.teeregistry</name> ||         <version>1.0</version>
+  行 1095:         <interface> ||             <name>ITeeRegistry</name> ||             <instance>default</instance>
+
+[文件] /data/local/tmp/system_img_ro/etc/init/secure_storage_daemon_system.rc | SHA256=61d8ff170098deb36fb8f8489782c866f97037d14b86f7565b7270b68d7a6254
+  行 1: # Secure Storage startup || service secure_storage /system/bin/secure_storage_daemon
+  行 2: # Secure Storage startup || service secure_storage /system/bin/secure_storage_daemon ||     class core
+  行 9: on post-fs-data ||     mkdir /dev/.secure_storage ||     chmod 0711 /dev/.secure_storage
+  行 10:     mkdir /dev/.secure_storage ||     chmod 0711 /dev/.secure_storage ||     chown system system /dev/.secure_storage
+  行 11:     chmod 0711 /dev/.secure_storage ||     chown system system /dev/.secure_storage ||     mkdir /data/system/secure_storage
+  行 12:     chown system system /dev/.secure_storage ||     mkdir /data/system/secure_storage ||     chmod 0711 /data/system/secure_storage
+  行 13:     mkdir /data/system/secure_storage ||     chmod 0711 /data/system/secure_storage ||     chown system system /data/system/secure_storage
+  行 14:     chmod 0711 /data/system/secure_storage ||     chown system system /data/system/secure_storage || 
+  行 17: on boot ||     start secure_storage
+
+[文件] /data/local/tmp/system_img_ro/etc/init/audioserver.rc | SHA256=3088d8685af9eaaf19dbfc87e7860e89aef72e85d59505d556ec8b6d98bc44f4
+  行 4:     user audioserver ||     # media gid needed for /dev/fm (radio) and for /data/misc/media (tee) ||     # SEC_AUDIO_CALL_VOIP : add [log] for ap call pcm dump
+
+[文件] /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.3.xml | SHA256=02dcd4caca90cf4b08c4e8c1db1dca150864a691aef72c7b63f1a889dd0db591
+  行 334:     <hal format="hidl" optional="true"> ||         <name>android.hardware.secure_element</name> ||         <version>1.0</version>
+  行 337:         <interface> ||             <name>ISecureElement</name> ||             <regex-instance>SIM[1-9][0-9]*</regex-instance>
+
+[文件] /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.device.xml | SHA256=21cf0986e62dda85ae8b5637c85c0bb315d6509ffcf9474489e7000d161ac9d8
+  行 389:     <hal format="hidl" optional="true"> ||         <name>vendor.samsung.external.secure_storage</name> ||         <version>2.0</version>
+  行 392:         <interface> ||             <name>ISecureStorage</name> ||             <instance>default</instance>
+  行 560:     <hal format="hidl" optional="true"> ||         <name>vendor.trustonic.tee</name> ||         <version>1.0</version>
+  行 563:         <interface> ||             <name>ITee</name> ||             <instance>default</instance>
+  行 568:     <hal format="hidl" optional="true"> ||         <name>vendor.trustonic.teeregistry</name> ||         <version>1.0</version>
+  行 571:         <interface> ||             <name>ITeeRegistry</name> ||             <instance>default</instance>
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/vendor.trustonic.teeregistry@1.0-service.rc | SHA256=afcb941cc0328fc9744127a813076c8b05b8c6aae9e074a6c216b3aa32876c99
+  行 1: service teeregistry-1-0 /vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service ||     class hal
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/android.hardware.audio@2.0-service.rc | SHA256=390fddc49b9ef0406c8dd44ac8931648da070a63ad1c72150d34aa535d3b50d0
+  行 4:     user audioserver ||     # media gid needed for /dev/fm (radio) and for /data/misc/media (tee) ||     group audio camera drmrpc inet media mediadrm net_bt net_bt_admin net_bw_acct oem_2901
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/nxp.android.hardware.nfc@1.1-service.rc | SHA256=e418f59fa2a6557c503294a0fad97312b40ac8350dbc35d52692bd1d29310013
+  行 1: service nfc_hal_service /vendor/bin/hw/nxp.android.hardware.nfc@1.1-service ||     class hal
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/android.hardware.wifi@1.0-service.rc | SHA256=51e16c30b99057e14de3aaabe5a90d56c4b65042e2b84f289a111c40b25d62d7
+  行 1: service vendor.wifi_hal_legacy /vendor/bin/hw/android.hardware.wifi@1.0-service ||     class hal
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/vendor.trustonic.tee@1.0-service.rc | SHA256=88792ce2688d0a6390c2d59236cc9828b85bdc0c7f478da587848d8ebdd69110
+  行 1: service tee-1-0 /vendor/bin/hw/vendor.trustonic.tee@1.0-service ||     class hal
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/hw/init.target.rc | SHA256=6467dc245583ff289cea090f478c5e0699f9235dc1d146e6547e45ff0f057a43
+  行 86: on post-fs ||     start vendor.qseecomd ||     exec - system system -- /vendor/bin/init.qti.qseecomd.sh
+  行 87:     start vendor.qseecomd ||     exec - system system -- /vendor/bin/init.qti.qseecomd.sh ||     write /dev/ipa 1
+  行 355: # || service vendor.qseecomd /vendor/bin/qseecomd ||    class core
+  行 458: #    insmod /system/lib/modules/mhi.ko || ## access permission for secure touch || #    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable
+  行 459: ## access permission for secure touch || #    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable || #    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch
+  行 460: #    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable || #    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch || #    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable
+  行 461: #    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch || #    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable || #    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch
+  行 462: #    chmod 0660 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable || #    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable
+  行 463: #    chmod 0440 /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch
+  行 464: #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch_enable || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable
+  行 465: #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-004a/secure_touch || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch
+  行 466: #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch_enable || #    chown system drmrpc /sys/devices/f9966000.i2c/i2c-1/1-0020/secure_touch || #
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/init/hw/init.qcom.rc | SHA256=37af955540c3a3d6d11b7ecf75019239908e492ad8886d4eb73421e73a659ff3
+  行 313:  ||     # Create directory for apps access via QTEEConnector ||     mkdir /data/vendor/qtee 0770 system system
+  行 314:     # Create directory for apps access via QTEEConnector ||     mkdir /data/vendor/qtee 0770 system system || 
+  行 1178:  || service qseeproxydaemon /system/vendor/bin/qseeproxydaemon ||     class late_start
+
+[文件] /data/local/tmp/system_img_ro/vendor/etc/vintf/manifest.xml | SHA256=9a2ab762b94645a2857bbcdff6d5ae2230b6ab8747dd9797f240adcd588e3a14
+  行 259:     <hal format="hidl"> ||         <name>android.hardware.secure_element</name> ||         <transport>hwbinder</transport>
+  行 263:         <interface> ||             <name>ISecureElement</name> ||             <instance>SIM1</instance>
+  行 267:         </interface> ||         <fqname>@1.0::ISecureElement/SIM1</fqname> ||         <fqname>@1.0::ISecureElement/SIM2</fqname>
+  行 268:         <fqname>@1.0::ISecureElement/SIM1</fqname> ||         <fqname>@1.0::ISecureElement/SIM2</fqname> ||     </hal>
+  行 626:     <hal format="hidl"> ||         <name>vendor.samsung.external.secure_storage</name> ||         <transport>hwbinder</transport>
+  行 630:         <interface> ||             <name>ISecureStorage</name> ||             <instance>default</instance>
+  行 633:         </interface> ||         <fqname>@2.0::ISecureStorage/default</fqname> ||     </hal>
+  行 848:     <hal format="hidl"> ||         <name>vendor.trustonic.tee</name> ||         <transport>hwbinder</transport>
+  行 852:         <interface> ||             <name>ITee</name> ||             <instance>default</instance>
+  行 855:         </interface> ||         <fqname>@1.0::ITee/default</fqname> ||     </hal>
+  行 858:     <hal format="hidl"> ||         <name>vendor.trustonic.teeregistry</name> ||         <transport>hwbinder</transport>
+  行 862:         <interface> ||             <name>ITeeRegistry</name> ||             <instance>default</instance>
+  行 865:         </interface> ||         <fqname>@1.0::ITeeRegistry/default</fqname> ||     </hal>
+
+=== 结论与限制 ===
+- 本阶段只检索静态配置文本，不证明 linker 实际加载结果。
+- VINTF 声明不证明 HAL 服务成功注册或 TEE 驱动可用。
+- init、ueventd、SELinux 文本不代表运行时状态。
+- 未匹配到关键词不等于对应配置在其他位置不存在。
+- 不执行 ELF、不加载库、不修改镜像、系统文件或分区。
+
+结论：静态配置证据不能单独证明 QTEE/QSEE/TEE 运行时兼容性。
