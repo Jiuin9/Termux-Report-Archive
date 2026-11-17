@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "stage": "fifth_stage",
+  "script_version": "5.0.0",
+  "created_at": "2026-11-18T04:11:46+08:00",
+  "image_root": "/data/local/tmp/system_img_ro",
+  "artifacts": [
+    {
+      "name": "qtee_fifth_stage_20261118_041158.txt",
+      "size": 7181,
+      "sha256": "0594999f6d0ff2f0f6ce59dd6e3ffdef7733bdd58afc569736c381b73c9acf24"
+    },
+    {
+      "name": "qtee_fifth_stage_20261118_041158.json",
+      "size": 11632,
+      "sha256": "b91baef8104fac8ea0554215cafde64a0d0bda899e57240a60e63773a139cc42"
+    }
+  ],
+  "github_uploads": [
+    {
+      "path": "reports/qtee_fifth_stage_20261118_041158.txt",
+      "size": 7181,
+      "sha256": "0594999f6d0ff2f0f6ce59dd6e3ffdef7733bdd58afc569736c381b73c9acf24",
+      "readback_verified": true,
+      "github_blob_sha": "f505dc22f75de89aad189acbd3e9dc45284d88b3"
+    },
+    {
+      "path": "reports/qtee_fifth_stage_20261118_041158.json",
+      "size": 11632,
+      "sha256": "b91baef8104fac8ea0554215cafde64a0d0bda899e57240a60e63773a139cc42",
+      "readback_verified": true,
+      "github_blob_sha": "391666d41315e5c9ac7afab465e4d0cc35652de1"
+    }
+  ],
+  "verification": "TXT 和 JSON 已完成回读及 SHA256 校验"
+}
