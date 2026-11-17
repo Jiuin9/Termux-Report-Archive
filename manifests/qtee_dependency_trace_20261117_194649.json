@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "qtee_dependency_trace_20261117_194649.txt",
+    "repository_path": "reports/qtee_dependency_trace_20261117_194649.txt",
+    "size_bytes": 11589,
+    "sha256": "8ad60530ffce2ed09095160faac8736a794304caf9b047a76aad70f017f52028",
+    "source_device": "ONEPLUS A5010 (OnePlus 5T)",
+    "source_environment": "Termux",
+    "created_at": "2026-11-17T19:46:49+08:00",
+    "uploaded_at": "2026-11-17T21:53:48+08:00",
+    "verification": {
+      "method": "SHA-256 read-back",
+      "status": "passed",
+      "source_sha256": "8ad60530ffce2ed09095160faac8736a794304caf9b047a76aad70f017f52028",
+      "repository_sha256": "8ad60530ffce2ed09095160faac8736a794304caf9b047a76aad70f017f52028"
+    }
+  }
+}
