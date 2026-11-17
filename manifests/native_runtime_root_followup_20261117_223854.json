@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "native_runtime_root_followup_20261117_223854.txt",
+    "repository_path": "reports/native_runtime_root_followup_20261117_223854.txt",
+    "size_bytes": 31853,
+    "sha256": "72cc440ab03bfabd1d1d3806878533b99f1265c20a6d43dc2cb43cb459be917e",
+    "source_device": "ONEPLUS A5010 (dumpling)",
+    "source_environment": "Termux with Magisk Root",
+    "created_at": "2026-11-17T22:38:54+08:00",
+    "uploaded_at": "2026-11-17T23:04:10+08:00",
+    "verification": {
+      "method": "SHA-256 read-back",
+      "status": "passed",
+      "source_sha256": "72cc440ab03bfabd1d1d3806878533b99f1265c20a6d43dc2cb43cb459be917e",
+      "repository_sha256": "72cc440ab03bfabd1d1d3806878533b99f1265c20a6d43dc2cb43cb459be917e"
+    }
+  }
+}
