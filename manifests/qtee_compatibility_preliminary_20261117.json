@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "qtee_compatibility_preliminary_20261117.md",
+    "repository_path": "reports/qtee_compatibility_preliminary_20261117.md",
+    "size_bytes": 6219,
+    "sha256": "6dc3d320af824734369a41ef222d12152e4bec9da7b4b6d184f283159fbd93cc",
+    "source_device": "Static analysis of archived reports; execution device OnePlus 5T (dumpling)",
+    "source_environment": "ChatGPT analysis based on archived Termux reports",
+    "created_at": "2026-11-17",
+    "uploaded_at": "2026-11-17",
+    "verification": {
+      "method": "GitHub read-back and SHA-256",
+      "status": "passed",
+      "source_sha256": "6dc3d320af824734369a41ef222d12152e4bec9da7b4b6d184f283159fbd93cc",
+      "repository_sha256": "6dc3d320af824734369a41ef222d12152e4bec9da7b4b6d184f283159fbd93cc"
+    }
+  }
+}
