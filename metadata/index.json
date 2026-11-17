@@ -19,6 +19,15 @@
       "sha256": "72cc440ab03bfabd1d1d3806878533b99f1265c20a6d43dc2cb43cb459be917e",
       "created_at": "2026-11-17T22:38:54+08:00",
       "uploaded_at": "2026-11-17T23:04:10+08:00"
+    },
+    {
+      "filename": "qtee_compatibility_preliminary_20261117.md",
+      "repository_path": "reports/qtee_compatibility_preliminary_20261117.md",
+      "manifest_path": "manifests/qtee_compatibility_preliminary_20261117.json",
+      "size_bytes": 6219,
+      "sha256": "6dc3d320af824734369a41ef222d12152e4bec9da7b4b6d184f283159fbd93cc",
+      "created_at": "2026-11-17",
+      "uploaded_at": "2026-11-17"
     }
   ]
 }
