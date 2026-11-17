@@ -1,0 +1,453 @@
+QTEE 第七阶段：全镜像共享库依赖定位审计
+时间：2026-11-18T04:25:51+0800
+镜像：/data/local/tmp/system_img_ro
+
+=== 扫描统计 ===
+共享库及软链接条目：2805
+ELF 组件：9
+依赖名称：26
+
+=== 依赖匹配统计 ===
+candidate_found_arch_match：98
+basename_found_but_arch_unmatched：0
+not_found_by_basename：10
+
+=== 关键依赖库位置 ===
+[库] libQTEEConnector_system.so
+  未找到 basename 候选
+[库] vendor.qti.hardware.qteeconnector@1.0.so
+  未找到 basename 候选
+[库] vendor.qti.hardware.qteeconnector@1.0-impl.so
+  未找到 basename 候选
+[库] libqcbor.so
+  未找到 basename 候选
+[库] libQSEEComAPI.so
+  路径：/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so
+  最终目标：/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so
+  ELF：{'class': 2, 'machine': 183, 'architecture': 'AArch64'}
+  路径：/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so
+  最终目标：/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so
+  ELF：{'class': 1, 'machine': 40, 'architecture': 'ARM'}
+  路径：/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so
+  最终目标：/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so
+  ELF：{'class': 2, 'machine': 183, 'architecture': 'AArch64'}
+  路径：/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so
+  最终目标：/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so
+  ELF：{'class': 1, 'machine': 40, 'architecture': 'ARM'}
+[库] libdrmfs.so
+  路径：/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so
+  最终目标：/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so
+  ELF：{'class': 2, 'machine': 183, 'architecture': 'AArch64'}
+  路径：/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so
+  最终目标：/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so
+  ELF：{'class': 1, 'machine': 40, 'architecture': 'ARM'}
+[库] vendor.trustonic.tee@1.0.so
+  路径：/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so
+  最终目标：/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so
+  ELF：{'class': 2, 'machine': 183, 'architecture': 'AArch64'}
+[库] vendor.trustonic.teeregistry@1.0.so
+  路径：/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so
+  最终目标：/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so
+  ELF：{'class': 2, 'machine': 183, 'architecture': 'AArch64'}
+  路径：/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so
+  最终目标：/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so
+  ELF：{'class': 1, 'machine': 40, 'architecture': 'ARM'}
+
+=== 各组件依赖匹配 ===
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libhidlbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libQTEEConnector_system.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libFidoCrypto_system.so -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libandroid.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libandroid.so | target=/data/local/tmp/system_img_ro/lib64/libandroid.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libandroid.so | target=/data/local/tmp/system_img_ro/lib/libandroid.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbinder.so | target=/data/local/tmp/system_img_ro/lib64/libbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libbinder.so | target=/data/local/tmp/system_img_ro/lib/libbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libui.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libui.so | target=/data/local/tmp/system_img_ro/lib64/libui.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libui.so | target=/data/local/tmp/system_img_ro/lib/libui.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libgui.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libgui.so | target=/data/local/tmp/system_img_ro/lib64/libgui.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libgui.so | target=/data/local/tmp/system_img_ro/lib/libgui.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libhwbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib64/libhwbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib/libhwbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libhidlbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libhidltransport.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbase.so | target=/data/local/tmp/system_img_ro/lib64/libbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libbase.so | target=/data/local/tmp/system_img_ro/lib/libbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libQTEEConnector_system.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib/libseccam.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib/libseccam.so -> android.hidl.base@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> android.hidl.allocator@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> android.hidl.memory@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libseccam.so -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbinder.so | target=/data/local/tmp/system_img_ro/lib64/libbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libbinder.so | target=/data/local/tmp/system_img_ro/lib/libbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libqcbor.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib/libsmcinvokecred.so -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=True
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libhidlbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libQTEEConnector_system.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libFidoCrypto_system.so -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libandroid.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libandroid.so | target=/data/local/tmp/system_img_ro/lib64/libandroid.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libandroid.so | target=/data/local/tmp/system_img_ro/lib/libandroid.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbinder.so | target=/data/local/tmp/system_img_ro/lib64/libbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libbinder.so | target=/data/local/tmp/system_img_ro/lib/libbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libui.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libui.so | target=/data/local/tmp/system_img_ro/lib64/libui.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libui.so | target=/data/local/tmp/system_img_ro/lib/libui.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libgui.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libgui.so | target=/data/local/tmp/system_img_ro/lib64/libgui.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libgui.so | target=/data/local/tmp/system_img_ro/lib/libgui.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libhwbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib64/libhwbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhwbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib/libhwbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhwbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libhidlbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libhidltransport.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbase.so | target=/data/local/tmp/system_img_ro/lib64/libbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libbase.so | target=/data/local/tmp/system_img_ro/lib/libbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libQTEEConnector_system.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> vendor.qti.hardware.qteeconnector@1.0.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> android.hidl.base@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.base@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.base@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.base@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.base@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> android.hidl.allocator@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> android.hidl.memory@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libseccam.so -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbinder.so | target=/data/local/tmp/system_img_ro/lib64/libbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libbinder.so | target=/data/local/tmp/system_img_ro/lib/libbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libqcbor.so | not_found_by_basename
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/lib64/libsmcinvokecred.so -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbinder.so | target=/data/local/tmp/system_img_ro/lib64/libbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libbinder.so | target=/data/local/tmp/system_img_ro/lib/libbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libhidlbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libhidltransport.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libhidlmemory.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib64/libhidlmemory.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib/libhidlmemory.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libcutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libcutils.so | target=/data/local/tmp/system_img_ro/lib64/libcutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libcutils.so | target=/data/local/tmp/system_img_ro/lib/libcutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> android.hidl.allocator@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> android.hidl.memory@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> vendor.trustonic.tee@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vendor.trustonic.tee@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.tee@1.0-service -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libbinder.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libbinder.so | target=/data/local/tmp/system_img_ro/lib64/libbinder.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libbinder.so | target=/data/local/tmp/system_img_ro/lib/libbinder.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libhidlbase.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlbase.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlbase.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libhidltransport.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidltransport.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidltransport.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libhidlmemory.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib64/libhidlmemory.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libhidlmemory.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib/libhidlmemory.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libhidlmemory.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> android.hidl.allocator@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.allocator@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.allocator@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> android.hidl.memory@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/android.hidl.memory@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> vendor.trustonic.teeregistry@1.0.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so | target=/data/local/tmp/system_img_ro/lib64/vendor.trustonic.teeregistry@1.0.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so | target=/data/local/tmp/system_img_ro/lib/vendor.trustonic.teeregistry@1.0.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/hw/vendor.trustonic.teeregistry@1.0-service -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libcutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libcutils.so | target=/data/local/tmp/system_img_ro/lib64/libcutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libcutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libcutils.so | target=/data/local/tmp/system_img_ro/lib/libcutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libcutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libutils.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libutils.so | target=/data/local/tmp/system_img_ro/lib64/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libutils.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libutils.so | target=/data/local/tmp/system_img_ro/lib/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libutils.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> liblog.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/liblog.so | target=/data/local/tmp/system_img_ro/lib64/liblog.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/liblog.so | target=/data/local/tmp/system_img_ro/lib/liblog.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libQSEEComAPI.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so | target=/data/local/tmp/system_img_ro/lib64/libQSEEComAPI.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libQSEEComAPI.so | target=/data/local/tmp/system_img_ro/lib/libQSEEComAPI.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so | target=/data/local/tmp/system_img_ro/vendor/lib64/libQSEEComAPI.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so | target=/data/local/tmp/system_img_ro/vendor/lib/libQSEEComAPI.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libdrmfs.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so | target=/data/local/tmp/system_img_ro/vendor/lib64/libdrmfs.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so | target=/data/local/tmp/system_img_ro/vendor/lib/libdrmfs.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libc++.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc++.so | target=/data/local/tmp/system_img_ro/lib64/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib64/vndk-sp-28/libc++.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc++.so | target=/data/local/tmp/system_img_ro/lib/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+  /data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | target=/data/local/tmp/system_img_ro/lib/vndk-sp-28/libc++.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libc.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libc.so | target=/data/local/tmp/system_img_ro/lib64/libc.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libc.so | target=/data/local/tmp/system_img_ro/lib/libc.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libm.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libm.so | target=/data/local/tmp/system_img_ro/lib64/libm.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libm.so | target=/data/local/tmp/system_img_ro/lib/libm.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+/data/local/tmp/system_img_ro/vendor/bin/qseecomd -> libdl.so | candidate_found_arch_match
+  /data/local/tmp/system_img_ro/lib64/libdl.so | target=/data/local/tmp/system_img_ro/lib64/libdl.so | ELF={'class': 2, 'machine': 183, 'architecture': 'AArch64'} | arch_match=True
+  /data/local/tmp/system_img_ro/lib/libdl.so | target=/data/local/tmp/system_img_ro/lib/libdl.so | ELF={'class': 1, 'machine': 40, 'architecture': 'ARM'} | arch_match=False
+
+=== 结论限制 ===
+- 按文件 basename 找到候选，不代表动态链接器必然加载该文件。
+- 架构匹配不代表 ABI、符号版本或接口兼容。
+- 软链接最终目标存在不代表运行时挂载路径可见。
+- 未检查所有 ELF 的递归 DT_NEEDED 依赖。
+- 未进行动态加载、服务注册或 TEE 驱动测试。
+- 没有执行、复制、替换或修改镜像中的任何文件。
