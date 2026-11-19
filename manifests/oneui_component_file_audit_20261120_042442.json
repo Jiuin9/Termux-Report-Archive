@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "report": {
+    "filename": "oneui_component_file_audit_20261120_042442.txt",
+    "repository_path": "reports/oneui_component_file_audit_20261120_042442.txt",
+    "size_bytes": 206475,
+    "sha256": "733c6a037d5ecd80e69264a78148917de4406a6915e06718f2c3c1558f441b52",
+    "created_at": "2026-11-20T04:26:20+08:00",
+    "uploaded_at": "2026-11-20T04:38:35+08:00",
+    "verification": {
+      "method": "GitHub Contents API read-back and SHA-256",
+      "status": "passed",
+      "repository_sha256": "733c6a037d5ecd80e69264a78148917de4406a6915e06718f2c3c1558f441b52",
+      "source_sha256": "733c6a037d5ecd80e69264a78148917de4406a6915e06718f2c3c1558f441b52"
+    }
+  }
+}
