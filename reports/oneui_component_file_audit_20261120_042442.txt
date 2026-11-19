@@ -1,0 +1,5088 @@
+OneUI Samsung 核心组件文件级核验
+时间：Fri Nov 20 04:24:42 CST 2026
+设备：OnePlus 5T A5010
+镜像：/data/local/tmp/samsung_system_recovery.raw.img
+挂载：/data/local/tmp/system_img_ro
+模式：只读
+================================================
+
+[3/8] 核心组件目录检查
+[存在] /data/local/tmp/system_img_ro/priv-app/SecSettings
+[存在] /data/local/tmp/system_img_ro/priv-app/SystemUI
+[存在] /data/local/tmp/system_img_ro/priv-app/TouchWizHome_2017
+[存在] /data/local/tmp/system_img_ro/priv-app/SamsungCamera
+
+[4/8] 核心组件文件级检查
+
+========== SecSettings ==========
+文件数量：3
+
+文件：/data/local/tmp/system_img_ro/priv-app/SecSettings/oat/arm64/SecSettings.vdex
+大小：10682264 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/priv-app/SecSettings/oat/arm64/SecSettings.odex
+大小：25812336 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d4496416cf89801e749f8cdc8b97aeac575ed2d6, stripped
+
+文件：/data/local/tmp/system_img_ro/priv-app/SecSettings/SecSettings.apk
+大小：32616898 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/priv-app/SecSettings/SecSettings.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1348  2009-01-01 00:00   res/layout/video_preference.xml
+      456  2009-01-01 00:00   res/animator-ldrtl-v17/suw_slide_back_out.xml
+      310  2009-01-01 00:00   res/drawable/sec_icon_glossary_other_icons_blocking_mode.spr
+     9096  2009-01-01 00:00   res/drawable-xhdpi-v4/sec_motion_link_to_calling_tablet_03.webp
+      200  2009-01-01 00:00   res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+      300  2009-01-01 00:00   res/drawable/sswl_voice_guide_button_on.xml
+     2640  2009-01-01 00:00   res/layout-sw600dp-v13/crypt_keeper_progress.xml
+     1676  2009-01-01 00:00   res/layout/bluetooth_pin_entry.xml
+     1568  2009-01-01 00:00   res/layout/sec_guide_wifi_step_1_on.xml
+      524  2009-01-01 00:00   res/layout/sec_icon_preference_divider.xml
+     1504  2009-01-01 00:00   res/layout/suw_items_description.xml
+      992  2009-01-01 00:00   res/layout/suw_list_template_header.xml
+     1308  2009-01-01 00:00   res/anim/enrollment_fingerprint_isolated_ridge_5_path_animation.xml
+      276  2009-01-01 00:00   res/xml/vpn_settings2.xml
+     2024  2009-01-01 00:00   res/xml/sec_wifi_modify_menu_fragment.xml
+类型：Zip archive data, requires at least v1.0 to extract
+
+========== SystemUI ==========
+文件数量：3
+
+文件：/data/local/tmp/system_img_ro/priv-app/SystemUI/oat/arm64/SystemUI.odex
+大小：25705960 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=eeccdf0371f3d4ede6a982dcba4dea69b7c149f3, stripped
+
+文件：/data/local/tmp/system_img_ro/priv-app/SystemUI/oat/arm64/SystemUI.vdex
+大小：13046044 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/priv-app/SystemUI/SystemUI.apk
+大小：44872378 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/priv-app/SystemUI/SystemUI.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     1104  2009-01-01 00:00   res/drawable-xxhdpi-v4/sim_card_tray_dual_sub_display_04.webp
+      200  2009-01-01 00:00   res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+     1261  2009-01-01 00:00   res/drawable/list_ic_car.spr
+     1076  2009-01-01 00:00   res/drawable/ic_qs_cast_off.xml
+      922  2009-01-01 00:00   res/drawable-xxhdpi-v4/ic_mr_button_disconnected_dark.webp
+      924  2009-01-01 00:00   res/drawable/list_ic_game_device.spr
+      895  2009-01-01 00:00   res/drawable/stat_sys_data_saver.spr
+     1820  2009-01-01 00:00   res/layout/qs_detail_item.xml
+     2505  2009-01-01 00:00   res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+      784  2009-01-01 00:00   res/anim/dismiss_all_shape_animation_rectangle_path_1_2.xml
+     6372  2009-01-01 00:00   res/drawable-nodpi-v4/dessert_donutburger.webp
+     1104  2009-01-01 00:00   res/anim/major_c_b_dot_animation.xml
+      412  2009-01-01 00:00   res/drawable/$$fingerprint_dialog_error_to_fp__8__0.xml
+     1296  2009-01-01 00:00   res/anim/trusted_state_to_error_lock_top_animation.xml
+     2720  2009-01-01 00:00   res/drawable/sec_ic_wifi_signal_lock_shift_0.spr
+类型：Zip archive data, requires at least v1.0 to extract
+
+========== TouchWizHome_2017 ==========
+文件数量：1
+
+文件：/data/local/tmp/system_img_ro/priv-app/TouchWizHome_2017/TouchWizHome_2017.apk
+大小：9738869 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/priv-app/TouchWizHome_2017/TouchWizHome_2017.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+     2044  2009-01-01 00:00   res/layout/apps_picker_hidden_item.xml
+     3620  2009-01-01 00:00   res/xml-sw320dp-w593dp-v13/default_workspace_easy.xml
+      508  2009-01-01 00:00   res/drawable/abc_list_selector_background_transition_holo_dark.xml
+      204  2009-01-01 00:00   res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+     1908  2009-01-01 00:00   res/drawable-v21/abc_btn_colored_material.xml
+      614  2009-01-01 00:00   res/drawable-nodpi-v4/edge_light_013.webp
+     2216  2009-01-01 00:00   res/layout-v11/preference.xml
+      468  2009-01-01 00:00   res/color/sesl_tablayout_text_color_dark.xml
+     1060  2009-01-01 00:00   res/drawable-v23/sesl_switch_thumb_disabled_off.xml
+      686  2009-01-01 00:00   res/drawable-xxhdpi-v4/design_ic_visibility.webp
+      282  2009-01-01 00:00   res/drawable-mdpi-v4/design_ic_visibility_off.webp
+     2238  2009-01-01 00:00   res/drawable-xxhdpi-v4/apps_pair_app_bg.webp
+      566  2009-01-01 00:00   res/drawable-nodpi-v4/edge_light_043.webp
+      216  2009-01-01 00:00   res/drawable-xxhdpi-v4/sesl_textfield_activated_alpha.9.png
+      211  2009-01-01 00:00   res/drawable-mdpi-v4/abc_list_pressed_holo_dark.9.png
+类型：Zip archive data, requires at least v1.0 to extract
+
+========== SamsungCamera ==========
+文件数量：1
+
+文件：/data/local/tmp/system_img_ro/priv-app/SamsungCamera/SamsungCamera.apk
+大小：21468377 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/priv-app/SamsungCamera/SamsungCamera.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      204  2009-01-01 00:00   res/drawable-xxhdpi-v4/abc_textfield_default_mtrl_alpha.9.png
+      443  2009-01-01 00:00   res/drawable/camera_ar_btn_item_delete.bmp
+     3385  2009-01-01 00:00   res/drawable/camera_scene_baby.bmp
+      468  2009-01-01 00:00   res/color/sesl_tablayout_text_color_dark.xml
+     7787  2009-01-01 00:00   res/drawable/camera_sticker_gesture_peace_thumbs_up.bmp
+      936  2009-01-01 00:00   res/drawable/sesl_switch_track_disabled_on.xml
+     7556  2009-01-01 00:00   res/drawable/camera_shutter_slow_recording_06.bmp
+      646  2009-01-01 00:00   res/drawable-xxhdpi-v4/camera_frame_left01_02.webp
+     3524  2009-01-01 00:00   res/drawable-xxxhdpi-v4/abc_btn_switch_to_on_mtrl_00001.9.png
+      356  2009-01-01 00:00   res/drawable-xxxhdpi-v4/sesl_text_select_handle_right_light.webp
+     4076  2009-01-01 00:00   res/drawable/vcut_timer_on_17.bmp
+      140  2009-01-01 00:00   res/drawable-ldrtl-hdpi-v17/abc_ic_menu_copy_mtrl_am_alpha.webp
+      842  2009-01-01 00:00   res/drawable/camera_zoom_dot_default_bar.bmp
+      669  2009-01-01 00:00   res/drawable/labs_composition_08.bmp
+     1416  2009-01-01 00:00   res/drawable/sesl_fastscroll_thumb_alpha.xml
+类型：Zip archive data, requires at least v1.0 to extract
+
+[5/8] Framework 文件检查
+
+文件：/data/local/tmp/system_img_ro/framework/ActivityExt.jar
+大小：3881 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/ActivityExt.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+     7760  2008-01-01 00:00   classes.dex
+---------                     -------
+     7821                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/EpdgManager.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/EpdgManager.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/QPerformance.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/QPerformance.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/SemAudioThumbnail.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/SemAudioThumbnail.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/UxPerformance.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/UxPerformance.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/allshare.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/allshare.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/am.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/am.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/android.hidl.base-V1.0-java.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/android.hidl.base-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/android.hidl.manager-V1.0-java.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/android.hidl.manager-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/android.test.base.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/android.test.base.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/android.test.mock.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/android.test.mock.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/android.test.runner.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/android.test.runner.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/apache-xml.jar
+大小：17706 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/apache-xml.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+     4720  2008-01-01 00:00   org/apache/xml/serializer/Version.src
+     1525  2008-01-01 00:00   org/apache/xml/serializer/output_text.properties
+     4126  2008-01-01 00:00   org/apache/xalan/processor/XSLProcessorVersion.src
+     4353  2008-01-01 00:00   org/apache/xml/serializer/HTMLEntities.properties
+     1086  2008-01-01 00:00   org/apache/xml/serializer/XMLEntities.properties
+     4999  2008-01-01 00:00   org/apache/xalan/Version.src
+     1841  2008-01-01 00:00   org/apache/xml/serializer/output_html.properties
+     1818  2008-01-01 00:00   org/apache/xml/serializer/output_xml.properties
+     1769  2008-01-01 00:00   org/apache/xml/serializer/output_unknown.properties
+    11338  2008-01-01 00:00   org/apache/xml/serializer/Encodings.properties
+     1061  2008-01-01 00:00   org/apache/xalan/res/XSLTInfo.properties
+---------                     -------
+    38697                     12 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/appwidget.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/appwidget.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-QPerformance.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-QPerformance.oat
+大小：29968 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=73300abef0a44885e91b111dc9efeca391df3890, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-SemAudioThumbnail.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-SemAudioThumbnail.oat
+大小：29848 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=02fab55bbb3840623d3b22e3d4ede493a0078a62, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-UxPerformance.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-UxPerformance.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=d1f1c4e694d04f2489b01bac6a1ac73eb78b884d, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-android.hidl.base-V1.0-java.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-android.hidl.base-V1.0-java.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=3436ad9c276dc6bc7e4676b66832cc260862eebf, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-android.hidl.manager-V1.0-java.art
+大小：24576 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-android.hidl.manager-V1.0-java.oat
+大小：30004 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=9d3cf1a4144dafde295e1b477a9454785750b241, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-android.test.base.art
+大小：24576 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-android.test.base.oat
+大小：29720 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=61956fc24783ccf5be3db7c6380626369068b522
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-apache-xml.art
+大小：380928 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-apache-xml.oat
+大小：153244 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=325e0fcb769ece8996bdd03ff3f72bfd6729e6ca
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-bouncycastle.art
+大小：385024 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-bouncycastle.oat
+大小：329416 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=8c7899792c0b770aab84ebd26deec081065ef404
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-conscrypt.art
+大小：221184 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-conscrypt.oat
+大小：290668 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=28b075cfd0fa0004556bf1af4773639c0b884185
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-core-libart.art
+大小：1101824 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-core-libart.oat
+大小：1642856 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=5017873b4c1ccc7be6f59dad629fadf0e50fc25f
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-drutils.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-drutils.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=173cf636b9108a53174d3dde3e2d1922dfd55277, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-esecomm.art
+大小：28672 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-esecomm.oat
+大小：30116 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=bd3af1745c065cf1d1e10a4bd4e5ee37fb4ea527
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-ext.art
+大小：290816 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-ext.oat
+大小：166596 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=868234300b876d8c0c2277d505efe6dd7705e49b
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-fipstimakeystore.art
+大小：36864 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-fipstimakeystore.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=34064880a1695b349c0a671deab3fcc2fd561b33
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-framework-oahl-backward-compatibility.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-framework-oahl-backward-compatibility.oat
+大小：29736 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=de9a56e3062d2562975cdef621c05995871cdd73, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-framework.art
+大小：10293248 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-framework.oat
+大小：13993352 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=90ee6048768b217af6d6dd89884f9d24d40e48d5
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-ims-common.art
+大小：102400 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-ims-common.oat
+大小：103064 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=ae380d0f7bf74b14e0ee5b968242098f4a788ffe
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxanalyticssdk.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxanalyticssdk.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=8dcaf03cf33ebfb586a67719a921f6fbb0f53a65, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxguard.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxguard.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=4fe24d279462273e5c4d45fe11dbff1abd0b5879, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxsdk.art
+大小：262144 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxsdk.oat
+大小：42232 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=19752a7d51eeff2c34f21171fc1e944a68af052e
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxvpnuidtag.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-knoxvpnuidtag.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=4b4ba735707c56af262e0d225553f3eabe7e3906, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-oem-services.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-oem-services.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=28551cdeab92a747c9d45e29926a6719a4206285, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-okhttp.art
+大小：249856 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-okhttp.oat
+大小：389228 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=78fd6f4630358eb8d8b61d9b1f3109d08030acf5
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sec_edm.art
+大小：110592 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sec_edm.oat
+大小：37716 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=0d3af5a92ea289fa0ff1baf974052b7f74616d1b
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sec_sdp_hidden_sdk.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sec_sdp_hidden_sdk.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=8dc7886d378323a54fe93bb5f4ca783bb0b17a5c, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sec_sdp_sdk.art
+大小：40960 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sec_sdp_sdk.oat
+大小：29888 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=40eeb941e59e6da852b4d2693bf0a2d7e02e3b05
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-securetimersdk.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-securetimersdk.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=7d891c98762670bdf09ad4f90bf3fbe580f78dd3, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-smartbondingservice.art
+大小：45056 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-smartbondingservice.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=6fe6588e95c94af7bdbfab93352dd0d606922c94
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sprengine.art
+大小：28672 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-sprengine.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=d6877cdbc6d6b9055eecf96b5ea7ce05a94484df
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-tcmiface.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-tcmiface.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=ff159d16e74014a24d642b96014919d803409409, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-telephony-common.art
+大小：1458176 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-telephony-common.oat
+大小：2289792 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=c17369ef1050ad8b57bdefe60a96bf25146bcefe
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-telephony-ext.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-telephony-ext.oat
+大小：29520 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=0dc843972eac146be7598d8835f22a9651177296, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-timakeystore.art
+大小：65536 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-timakeystore.oat
+大小：34628 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=901dad634a9e5cf45e7dc72063d60c10c6455434
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-ucmopensslenginehelper.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-ucmopensslenginehelper.oat
+大小：29808 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=008b120805a4a1f3802cb2da47631733139e3b62, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-voip-common.art
+大小：57344 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot-voip-common.oat
+大小：34276 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=0d994d64b0c9ae9d240fc01be3f831d3e7d91e6b
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot.art
+大小：2363392 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm/boot.oat
+大小：4008452 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=c3162370d0058e93c2f15237fdd38fade5fe5d3f
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-QPerformance.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-QPerformance.oat
+大小：30264 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=92d2754c00e74c6ab31c49bfb829791f1222c46a, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-SemAudioThumbnail.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-SemAudioThumbnail.oat
+大小：30152 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=27cd8413673ff4d5ccb3e656d7674abb4e1fd294, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-UxPerformance.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-UxPerformance.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d8bd7b8b48631027b6a32a61d50b43b50e9c26db, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-android.hidl.base-V1.0-java.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-android.hidl.base-V1.0-java.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=8e54348abbb9e1e64066174f97f901ef4cd2b190, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-android.hidl.manager-V1.0-java.art
+大小：28672 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-android.hidl.manager-V1.0-java.oat
+大小：34464 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=3f384dcdca15142b5706c09ec2d8007c67d00327, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-android.test.base.art
+大小：28672 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-android.test.base.oat
+大小：30016 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=f9771b9fda651caef78f89f0841490dc7d3199ff
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-apache-xml.art
+大小：434176 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-apache-xml.oat
+大小：182368 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=855a37414beb0892a1c1b2ff2559508d96963c63
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-bouncycastle.art
+大小：450560 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-bouncycastle.oat
+大小：383128 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=c9fa27523cc5f9364c4eb8444533c2dc8c6bceab
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-conscrypt.art
+大小：278528 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-conscrypt.oat
+大小：344080 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=3f16cd8f89e77e94cb2bc003850c9aae83662e33
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-core-libart.art
+大小：1351680 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-core-libart.oat
+大小：1930104 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=0697900b82f99ac4e8e198751cbd74297421e363
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-drutils.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-drutils.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=3dabbdc3e51876d9340df58d176941f3b99d34f4, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-esecomm.art
+大小：32768 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-esecomm.oat
+大小：30408 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=7662d4e6359e4883af9b97ddc8a8182059019067
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-ext.art
+大小：327680 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-ext.oat
+大小：191736 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d0679ef69466596b376ff41991c1b0b110ccdc52
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-fipstimakeystore.art
+大小：53248 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-fipstimakeystore.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b16bcbc856633493c07eb8fb5b684528816b9c05
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-framework-oahl-backward-compatibility.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-framework-oahl-backward-compatibility.oat
+大小：30048 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=19fbbd471bfc0fc9a6931446b06f671d9c10c064, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-framework.art
+大小：13164544 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-framework.oat
+大小：16581648 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=0e6b95de995846446f8d0f645546d56cb4946be7
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-ims-common.art
+大小：131072 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-ims-common.oat
+大小：115672 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=a504cd19ab8f48e190b3376424143197082356de
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxanalyticssdk.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxanalyticssdk.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=512adefa24a4dbbd1f203bb8e397caea6577aad8, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxguard.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxguard.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b205ae904cddfcc3e3ddc502bd8af684af90f3f1, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxsdk.art
+大小：278528 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxsdk.oat
+大小：42528 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=915e95c422f3bf42221808ed73e96f7b56cc554e
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxvpnuidtag.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-knoxvpnuidtag.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=0f38772c910400e0a6269796d781cd75aae0baff, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-oem-services.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-oem-services.oat
+大小：30080 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=8d99c0cd0a1e45fbe0ef32c1b310b68821d9f9ba, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-okhttp.art
+大小：311296 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-okhttp.oat
+大小：447056 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b593814e6aebee844e7d34b5041bdf5631f6ac1d
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sec_edm.art
+大小：126976 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sec_edm.oat
+大小：37984 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=245ba6daa508b011aa1cd4ba492a27f694390814
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sec_sdp_hidden_sdk.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sec_sdp_hidden_sdk.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=687de1e189443130e3ee02dd10bb59cd3b046b57, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sec_sdp_sdk.art
+大小：49152 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sec_sdp_sdk.oat
+大小：30176 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=2aad3f8de3a46afdf28bcf564e32901c260c2182
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-securetimersdk.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-securetimersdk.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d2bc000ca6537835115995a8e644405327d09460, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-smartbondingservice.art
+大小：53248 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-smartbondingservice.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=a8adb2ae906730c9429eb461d48bc1a6857daa7d
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sprengine.art
+大小：40960 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-sprengine.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=fc7c1a0ad9dca2f749efeb1489a20e37a1e1363c
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-tcmiface.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-tcmiface.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=bfbb66160ae1d3b33bd5c517c8fa94c61b6ab64b, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-telephony-common.art
+大小：1757184 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-telephony-common.oat
+大小：2626712 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=585a6b8311bf293fa73e02bce1b575b5b17d5eae
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-telephony-ext.art
+大小：16384 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-telephony-ext.oat
+大小：29784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=9c1a427a965e35c7862f58d84fcbb6eb6c3d7cc5, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-timakeystore.art
+大小：81920 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-timakeystore.oat
+大小：38920 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=71c0a48e17cad26dbe3bf1b98be205f86a57936a
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-ucmopensslenginehelper.art
+大小：12288 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-ucmopensslenginehelper.oat
+大小：30104 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=2972ec9e8e941426a29d8ea45e0b60e7e1aa38e2, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-voip-common.art
+大小：73728 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot-voip-common.oat
+大小：38712 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=dc01a543b884c694642a24ecac6dc621d8cd1e02
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot.art
+大小：3108864 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/arm64/boot.oat
+大小：4630544 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=4b6558face62b6af7763588f75f6fc9c9a315716
+
+文件：/data/local/tmp/system_img_ro/framework/audiosphere.jar
+大小：2493 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/audiosphere.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+     4200  2008-01-01 00:00   classes.dex
+---------                     -------
+     4261                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/bmgr.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/bmgr.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/boot-QPerformance.vdex
+大小：11336 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-SemAudioThumbnail.vdex
+大小：5464 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-UxPerformance.vdex
+大小：4840 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-android.hidl.base-V1.0-java.vdex
+大小：11776 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-android.hidl.manager-V1.0-java.vdex
+大小：29192 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-android.test.base.vdex
+大小：32476 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-apache-xml.vdex
+大小：1187464 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-bouncycastle.vdex
+大小：1315572 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-conscrypt.vdex
+大小：415264 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-core-libart.vdex
+大小：3114400 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-drutils.vdex
+大小：6992 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-esecomm.vdex
+大小：57668 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-ext.vdex
+大小：958856 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-fipstimakeystore.vdex
+大小：149784 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-framework-oahl-backward-compatibility.vdex
+大小：1160 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-framework.vdex
+大小：29212292 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-ims-common.vdex
+大小：150032 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-knoxanalyticssdk.vdex
+大小：9648 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-knoxguard.vdex
+大小：16236 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-knoxsdk.vdex
+大小：2141512 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-knoxvpnuidtag.vdex
+大小：7700 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-oem-services.vdex
+大小：1412 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-okhttp.vdex
+大小：621996 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-sec_edm.vdex
+大小：1387632 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-sec_sdp_hidden_sdk.vdex
+大小：4320 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-sec_sdp_sdk.vdex
+大小：117320 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-securetimersdk.vdex
+大小：10168 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-smartbondingservice.vdex
+大小：107236 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-sprengine.vdex
+大小：123220 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-tcmiface.vdex
+大小：560 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-telephony-common.vdex
+大小：4525192 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-telephony-ext.vdex
+大小：15284 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-timakeystore.vdex
+大小：173512 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-ucmopensslenginehelper.vdex
+大小：2324 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot-voip-common.vdex
+大小：149684 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/boot.vdex
+大小：4711548 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/bouncycastle.jar
+大小：185 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/bouncycastle.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/bu.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/bu.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/cneapiclient.jar
+大小：5609 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/cneapiclient.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    11740  2008-01-01 00:00   classes.dex
+---------                     -------
+    11801                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/codecsolution.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/codecsolution.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.android.future.usb.accessory.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.android.future.usb.accessory.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.android.location.provider.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.android.location.provider.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.android.media.remotedisplay.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.android.media.remotedisplay.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.android.mediadrm.signer.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.android.mediadrm.signer.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.android.nfc_extras.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.android.nfc_extras.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.dsi.ant.antradio_library.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.dsi.ant.antradio_library.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.google.android.maps.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.google.android.maps.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.gsma.services.nfc.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.gsma.services.nfc.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.publicnfc.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.publicnfc.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.qti.dpmframework.jar
+大小：18994 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.qti.dpmframework.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    39488  2008-01-01 00:00   classes.dex
+---------                     -------
+    39549                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.qti.location.sdk.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.qti.location.sdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.api-V1.0-java.jar
+大小：20187 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.api-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+    60620  2008-01-01 00:00   classes.dex
+---------                     -------
+    60665                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.api-V1.1-java.jar
+大小：23606 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.api-V1.1-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+    76212  2008-01-01 00:00   classes.dex
+---------                     -------
+    76257                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.constants-V1.0-java.jar
+大小：3547 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.constants-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     9104  2008-01-01 00:00   classes.dex
+---------                     -------
+     9149                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.constants-V2.0-java.jar
+大小：3596 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.constants-V2.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     9260  2008-01-01 00:00   classes.dex
+---------                     -------
+     9305                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.constants-V2.1-java.jar
+大小：2849 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.constants-V2.1-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     4416  2008-01-01 00:00   classes.dex
+---------                     -------
+     4461                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.jar
+大小：179629 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+   561636  2008-01-01 00:00   classes.dex
+---------                     -------
+   561697                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V1.0-java.jar
+大小：31138 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+    99720  2008-01-01 00:00   classes.dex
+---------                     -------
+    99765                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V2.0-java.jar
+大小：31176 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V2.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+   100016  2008-01-01 00:00   classes.dex
+---------                     -------
+   100061                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V2.1-java.jar
+大小：37002 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V2.1-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+   123408  2008-01-01 00:00   classes.dex
+---------                     -------
+   123453                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V2.2-java.jar
+大小：41485 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.quicinc.cne.server-V2.2-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+   147168  2008-01-01 00:00   classes.dex
+---------                     -------
+   147213                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.samsung.android.nfc.mpos.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.samsung.android.nfc.mpos.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.samsung.bbccommon.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.samsung.bbccommon.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/com.samsung.device.jar
+大小：786 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/com.samsung.device.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       71  2011-03-15 02:08   META-INF/MANIFEST.MF
+        0  2011-03-15 02:08   META-INF/
+      636  2011-03-15 02:08   classes.dex
+---------                     -------
+      707                     3 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/conscrypt.jar
+大小：185 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/conscrypt.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/content.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/content.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/core-libart.jar
+大小：18667 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/core-libart.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     4701  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_zh_Hant.xml
+     6324  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_it.xml
+      717  2008-01-01 00:00   android/icu/impl/duration/impl/data/index.txt
+     6065  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_ar_EG.xml
+     4220  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_zh_Hant_HK.xml
+     4763  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_zh_Hans.xml
+     4720  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_en.xml
+     4627  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_th.xml
+     3995  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_fr.xml
+     5619  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_ar_EG.xml.escaped
+     4686  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_zh_Hans_SG.xml
+     5187  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_he_IL.xml
+     2808  2008-01-01 00:00   android/icu/ICUConfig.properties
+     4247  2008-01-01 00:00   android/icu/impl/duration/impl/data/pfd_hi.xml
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/core-oj.jar
+大小：126391 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/core-oj.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     1934  2008-01-01 00:00   sun/util/logging/resources/logging_fr.properties
+     1953  2008-01-01 00:00   sun/util/logging/resources/logging_pt_BR.properties
+     1970  2008-01-01 00:00   sun/util/logging/resources/logging_ko.properties
+     1884  2008-01-01 00:00   sun/util/logging/resources/logging_sv.properties
+     1880  2008-01-01 00:00   sun/util/logging/resources/logging.properties
+    14959  2008-01-01 00:00   hijrah-config-umalqura.properties
+     7931  2008-01-01 00:00   sun/nio/cs/standard-charsets
+     1913  2008-01-01 00:00   sun/util/logging/resources/logging_it.properties
+     1933  2008-01-01 00:00   sun/util/logging/resources/logging_es.properties
+     2375  2008-01-01 00:00   calendars.properties
+     2727  2008-01-01 00:00   java/security/security.properties
+     1962  2008-01-01 00:00   sun/util/logging/resources/logging_zh_CN.properties
+     1962  2008-01-01 00:00   sun/util/logging/resources/logging_ja.properties
+     3123  2008-01-01 00:00   java/util/logging/logging.properties
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/dpm.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/dpm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/dpmapi.jar
+大小：6042 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/dpmapi.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    12320  2008-01-01 00:00   classes.dex
+---------                     -------
+    12381                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/drutils.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/drutils.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/embmslibrary.jar
+大小：6549 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/embmslibrary.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    19252  2008-01-01 00:00   classes.dex
+---------                     -------
+    19313                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/esecomm.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/esecomm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/ethernet-service.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/ethernet-service.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/ext.jar
+大小：1958901 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/ext.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      252  2008-01-01 00:00   com/android/i18n/phonenumbers/data/ShortNumberMetadataProto_CY
+      103  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/1682_en
+      175  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/257_en
+      354  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/51_en
+      209  2008-01-01 00:00   com/android/i18n/phonenumbers/data/ShortNumberMetadataProto_UA
+      340  2008-01-01 00:00   com/android/i18n/phonenumbers/data/PhoneNumberMetadataProto_BI
+      517  2008-01-01 00:00   com/android/i18n/phonenumbers/data/PhoneNumberMetadataProto_DM
+       32  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/1463_en
+      746  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/370_en
+      613  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/387_sr
+       33  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/1531_en
+       34  2008-01-01 00:00   com/android/i18n/phonenumbers/geocoding/data/46_sv
+      497  2008-01-01 00:00   com/android/i18n/phonenumbers/data/PhoneNumberMetadataProto_SV
+      300  2008-01-01 00:00   com/android/i18n/phonenumbers/data/PhoneNumberMetadataProto_TK
+      754  2008-01-01 00:00   com/android/i18n/phonenumbers/data/ShortNumberMetadataProto_IN
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/fipstimakeystore.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/fipstimakeystore.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/framework-oahl-backward-compatibility.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/framework-oahl-backward-compatibility.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/framework-res.apk
+大小：22035753 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/framework-res.apk
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      817  2009-01-01 00:00   res/drawable-xhdpi-v4/ic_secure.png
+     1102  2009-01-01 00:00   res/drawable-xxhdpi-v4/themes_ic_page_selected.png
+     1595  2009-01-01 00:00   res/drawable-xxhdpi-v4/menu_hardkey_panel_holo_dark.9.png
+     2224  2009-01-01 00:00   res/drawable-xxhdpi-v4/fastscroll_label_right_holo_dark.9.png
+      110  2009-01-01 00:00   res/drawable-xxhdpi-v4/lockscreen_protection_pattern.png
+     2368  2009-01-01 00:00   res/drawable/ic_doc_certificate.xml
+     1328  2009-01-01 00:00   res/color/secondary_text_light.xml
+      952  2009-01-01 00:00   res/layout/always_use_checkbox.xml
+      466  2009-01-01 00:00   res/drawable-xxhdpi-v4/stat_notify_gmail.png
+      614  2009-01-01 00:00   res/drawable-xxhdpi-v4/emo_im_laughing.png
+     1584  2009-01-01 00:00   res/layout/tw_input_method_switch_item.xml
+    16397  2009-01-01 00:00   res/drawable-xhdpi-v4/settings_header_raw.9.png
+     2649  2009-01-01 00:00   res/drawable-xxhdpi-v4/btn_star_on_disabled_focused_holo_light.png
+     1581  2009-01-01 00:00   res/drawable-xhdpi-v4/sym_action_chat.png
+     1740  2009-01-01 00:00   res/anim-ldrtl/task_close_enter.xml
+类型：Zip archive data, requires at least v1.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/framework.jar
+大小：2933 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/framework.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     2875  2016-10-05 17:50   vertexshader3d.glsl
+      703  2016-10-05 17:50   fragmentshadernv21.glsl
+     1827  2016-10-05 17:50   vertexshader.glsl
+      707  2016-10-05 17:50   fragmentshadernv12.glsl
+     1827  2016-10-05 17:50   vertexshader2d.glsl
+---------                     -------
+     7984                     6 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/gamemanager.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/gamemanager.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/gamesdk.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/gamesdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/gamesdkWrapper.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/gamesdkWrapper.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/hcm.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/hcm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/hid.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/hid.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/hqm.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/hqm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/ims-common.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/ims-common.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/imsmanager.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/imsmanager.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/input.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/input.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/izat.xt.srv.jar
+大小：5807 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/izat.xt.srv.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    11368  2008-01-01 00:00   classes.dex
+---------                     -------
+    11429                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/javax.obex.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/javax.obex.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/knoxanalyticssdk.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/knoxanalyticssdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/knoxguard.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/knoxguard.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/knoxsdk.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/knoxsdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/knoxvpnuidtag.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/knoxvpnuidtag.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/locksettings.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/locksettings.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/mdcservice.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/mdcservice.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/media_cmd.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/media_cmd.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/monkey.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/monkey.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/motionrecognitionservice.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/motionrecognitionservice.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/nextradio.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/nextradio.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/EpdgManager.odex
+大小：85368 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=ec9fb0d3032c20a1e04a70a750cbe493329da292
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/EpdgManager.vdex
+大小：26012 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/allshare.odex
+大小：946792 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=57856156c1091a457a15955431b9b9fa5c977820
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/allshare.vdex
+大小：364432 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/am.odex
+大小：51608 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=37fa1e570ac3ea555875cf0f54ca29d2bab34902
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/am.vdex
+大小：19876 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/android.test.mock.odex
+大小：44024 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=526e224e63c9291161b985e098ecbc30045f32d3
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/android.test.mock.vdex
+大小：45992 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/android.test.runner.odex
+大小：230256 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b3543e6b035193976c53ed8be78d7fac366f6180
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/android.test.runner.vdex
+大小：102708 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/appwidget.odex
+大小：30496 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=001550c026c39fb04427acdd6a648a31a5cdc5e6
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/appwidget.vdex
+大小：5440 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/bmgr.odex
+大小：68440 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b2e50e22965f1fd20b0c47744a63e862e6fc4b0e
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/bmgr.vdex
+大小：23756 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/bu.odex
+大小：30400 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=94268650118b14e0d5aa165d05d0f2cedf5af089
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/bu.vdex
+大小：6204 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/codecsolution.odex
+大小：136352 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=ae0d862ebd0fdab7d29b63e5d67fc1b5a12cdda4
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/codecsolution.vdex
+大小：79292 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.future.usb.accessory.odex
+大小：30584 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=7379f6f0ca075ad9cf23021b7ae4efce564cd1b0
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.future.usb.accessory.vdex
+大小：5024 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.location.provider.odex
+大小：43752 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=90ad3e40b6e41c7a4b177c2754a8d274df3ab912
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.location.provider.vdex
+大小：17684 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.media.remotedisplay.odex
+大小：35056 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=f7204d10fe940c226f32d5d57b7957e95394c1bd
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.media.remotedisplay.vdex
+大小：8620 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.mediadrm.signer.odex
+大小：26200 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b6cc1e3cdb606160147a15c0eec6c306c2ac271f, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.mediadrm.signer.vdex
+大小：2616 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.nfc_extras.odex
+大小：30688 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=bb4ea9dd88a09af27e6410fd028fd450c9b02323
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.android.nfc_extras.vdex
+大小：7560 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.dsi.ant.antradio_library.odex
+大小：25776 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=bcea25dd6dd148da0cb4313c7445fcf53411c25b, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.dsi.ant.antradio_library.vdex
+大小：604 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.google.android.maps.odex
+大小：643640 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=bc26d586fbc8f54f334bd22c59dfbca49e84b352
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.google.android.maps.vdex
+大小：352452 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.gsma.services.nfc.odex
+大小：85760 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d948b5fc4577ff90b3a02bf94d135a60f231c336
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.gsma.services.nfc.vdex
+大小：28612 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.publicnfc.odex
+大小：34672 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=e195044f2771992c9c1be8dabb5e9e542a2c2e4d
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.publicnfc.vdex
+大小：5628 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.qti.location.sdk.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.qti.location.sdk.odex
+大小：267352 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=cb068a1763a7006526a0c2d5e032501391efcfbb
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.qti.location.sdk.vdex
+大小：149996 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.samsung.android.nfc.mpos.odex
+大小：47424 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=217ace538d59ad1c7a88d754dd640c2bfb5c8eb5
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.samsung.android.nfc.mpos.vdex
+大小：9936 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.samsung.bbccommon.odex
+大小：104112 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=b7635b60c12c8c7013fab9df4040f0f8fb71675e
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.samsung.bbccommon.vdex
+大小：57856 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.samsung.device.odex
+大小：25800 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=e11a4e012d06036a1b6caeceb523226303e223e2, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/com.samsung.device.vdex
+大小：716 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/content.odex
+大小：51464 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=268624391f13a14b860d1a301655a2d0fba8f372
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/content.vdex
+大小：19032 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/dpm.odex
+大小：34640 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=e485cbe1682276e5bf0343a78e8b3e33db83911e
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/dpm.vdex
+大小：8100 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/ethernet-service.odex
+大小：111712 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d033f9d3574bab355e9bff30f601e2d2d0272acc
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/ethernet-service.vdex
+大小：48208 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/gamemanager.odex
+大小：177536 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=ff6170225f9e6c5b311d9953151d827bf119bfc9
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/gamemanager.vdex
+大小：82892 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/gamesdk.odex
+大小：77480 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=e6e71e3a26400954ac74cf16fc8bba81aef2bedc
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/gamesdk.vdex
+大小：29664 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/gamesdkWrapper.odex
+大小：30496 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=2b2f95854d89fc3f0dd8d716b614a53437e83f4c
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/gamesdkWrapper.vdex
+大小：4100 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/hcm.odex
+大小：318184 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=726c83ac7838d78b73d6ac9c8b7df520747ed605
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/hcm.vdex
+大小：99340 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/hid.odex
+大小：51936 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=282432ed769f87dd9c58004910359581111fbfb5
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/hid.vdex
+大小：14472 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/hqm.odex
+大小：422280 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=e4665259c1cc2db17b9385fd88cb4ea860989cea
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/hqm.vdex
+大小：138932 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/imsmanager.odex
+大小：1039104 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=c34f13137eb85e6849c70552865478434f02165b, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/imsmanager.vdex
+大小：565912 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/input.odex
+大小：38976 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=804696a472217c47d9bd03c2ffc45443f8254c1b
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/input.vdex
+大小：9584 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/javax.obex.odex
+大小：139528 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=6b1e184d1da36f794b239e0c9c4231993f95478a
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/javax.obex.vdex
+大小：53724 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/locksettings.odex
+大小：26136 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=befca3c60db4a3c3ba815ac5d3663e5da6318773
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/locksettings.vdex
+大小：3720 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/mdcservice.odex
+大小：143168 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=dd0e41653c5474528d79f0451c27709193e7fe5c
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/mdcservice.vdex
+大小：49264 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/media_cmd.odex
+大小：51488 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=5a2ca5796750fa370e5771ca85ecac0220e9c083
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/media_cmd.vdex
+大小：16608 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/monkey.odex
+大小：249088 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=4622c4a328ba92a37063d11b5a259f909796cab2
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/monkey.vdex
+大小：112944 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/motionrecognitionservice.odex
+大小：357856 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=7352e16b4304772bd3895db4855c5a244a85be59
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/motionrecognitionservice.vdex
+大小：162456 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/nextradio.odex
+大小：56616 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d1f84687ef4c3be9e1ec12b834322c77c814a0ca
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/nextradio.vdex
+大小：20288 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/org.apache.http.legacy.boot.odex
+大小：1694808 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=78d3f561ae686266a10d34eaf249b27cfe1220b3, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/org.apache.http.legacy.boot.vdex
+大小：676820 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/org.simalliance.openmobileapi.odex
+大小：161784 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=67eddd417646093f90ca632536bf68700104f60d
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/org.simalliance.openmobileapi.vdex
+大小：72184 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/perfsdk.odex
+大小：69016 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=a203846878ab9130d375d1893686851769735926
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/perfsdk.vdex
+大小：18056 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/perfsdkservice.odex
+大小：43056 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=3592250d9112f5fe41b241d48898a4ed4f056445
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/perfsdkservice.vdex
+大小：13900 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/qcom.fmradio.odex
+大小：182832 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=02ba0bc8dee3fd19f9a14ca0e94b34c388375f50
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/qcom.fmradio.vdex
+大小：84052 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/rcsopenapi.odex
+大小：686104 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=56c36ba1a59a9d03ef46e91edeeff7133aaab690
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/rcsopenapi.vdex
+大小：326888 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/requestsync.odex
+大小：42984 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=16dfa3c3974c0fc0c4678b8c37b915fd24c05c61
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/requestsync.vdex
+大小：12240 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/saiv.odex
+大小：216376 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=336a768880ee07ae175eb2a4a1167dfaa52f8593
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/saiv.vdex
+大小：131172 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/samsungkeystoreutils.odex
+大小：30432 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=95ccadb4658cae25c4a70d006aa7efcbd4d5d3d2
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/samsungkeystoreutils.vdex
+大小：7296 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/scamera_sdk_util.odex
+大小：30824 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=227af3938b8f7af0b425784c54e7a83f26cc9723
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/scamera_sdk_util.vdex
+大小：8460 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sec_feature.odex
+大小：25776 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=97e3a128c455cca5a9797414550e38adff5cd632, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sec_feature.vdex
+大小：596 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sec_platform_library.odex
+大小：34952 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=ec442cae3eb5bbc6e7f2478eac6e52225a527296
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sec_platform_library.vdex
+大小：9648 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/secimaging.odex
+大小：69296 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=182335847a55b493b3b6f01ccc02291f6addedc8
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/secimaging.vdex
+大小：26644 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/secsmartcard.odex
+大小：140944 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=5d490c640f35e30b57e31095c12fb6cca6e399e5
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/secsmartcard.vdex
+大小：187404 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semcamera.odex
+大小：21488 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=12512bcc54d89854cb278d9b5eb2ab922fef6fd2
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semcamera.vdex
+大小：123304 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semcamera2.odex
+大小：21488 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=3220325871ceb9d46c535df81b6d2c1bfc8afd3a
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semcamera2.vdex
+大小：30916 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semcontextservice.odex
+大小：282456 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=6f0bfdde672db8693cbd6e6d92c5380c699d0bce
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semcontextservice.vdex
+大小：127408 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semextendedformat.odex
+大小：21488 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=a19f17e53cb9a25020201a0db91975f7d35fb0ef
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semextendedformat.vdex
+大小：246104 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semsdrvideoconverter.odex
+大小：26352 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=6d1e1c4b5baa0a81fe2a03b356b86c79fddbdf18
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/semsdrvideoconverter.vdex
+大小：38708 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sercsapi.odex
+大小：531272 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=176be31d916a104956fde64ca7c4005f8431b497
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sercsapi.vdex
+大小：259888 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/services.art
+大小：1093632 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/services.odex
+大小：54844736 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=c02360de588742eebaa5c7fd339fd2dc9de343e5, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/services.vdex
+大小：23203816 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sfeffect.odex
+大小：21488 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=4c7e0c5cf7913a3eef8d996ec078074f526960cb
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sfeffect.vdex
+大小：22516 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sm.odex
+大小：51544 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=4346a02cfa01fa99af4f3b4b1ab4463df3f0c277
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/sm.vdex
+大小：12656 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/ssrm.odex
+大小：633648 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=689914151e92de6d96fab326d3e30b7d26c336bb
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/ssrm.vdex
+大小：268804 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/stayrotation.odex
+大小：25960 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=a3798d2d28fb5721b184ac675deef1766d56673b, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/stayrotation.vdex
+大小：1096 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/svc.odex
+大小：39136 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=87d3678f4b56dda763b4551c3732a81871e95566
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/svc.vdex
+大小：10280 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/svemanager.odex
+大小：202080 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=f2602052cceacd9d687d89e2b43aa3c45f3c39e9
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/svemanager.vdex
+大小：69772 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/telecom.odex
+大小：34648 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=64d86b35975b6043371b91ab19cfc02c4419e2a6
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/telecom.vdex
+大小：8204 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/uiautomator.odex
+大小：877432 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=ef888caff9a56db76d0ff63d7b5a8d45a0f38d6d
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/uiautomator.vdex
+大小：342744 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vendor.qti.hardware.data.latency-V1.0-java.odex
+大小：64360 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=597cdab1bcd18e59d96359ab5c3d54d93148ad1b
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vendor.qti.hardware.data.latency-V1.0-java.vdex
+大小：30388 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vendor.qti.voiceprint-V1.0-java.odex
+大小：131544 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=ec58e1bff464b4b91d292358276ae840ac43dda8
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/videoeditor_sdk.odex
+大小：218480 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=d3066390ff42e1b7c01ba0eae0b6e2fb10073abe
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vendor.qti.voiceprint-V1.0-java.vdex
+大小：54272 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/videoeditor_sdk.vdex
+大小：135592 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vr.odex
+大小：26248 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=c84dbecaefd9a17c0d963771112046357dc0cab2
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vr.vdex
+大小：4268 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vsimmanager.odex
+大小：733400 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=4b7cf76a54c983ca6f002daaef57feb0bd1f5bb5
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/vsimmanager.vdex
+大小：640728 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/wifi-service.odex
+大小：9669168 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 64-bit LSB arm64, BuildID=32823eb7f3fac175a7483c7213ce3a712c6fdf6c, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm64/wifi-service.vdex
+大小：4500140 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/svc.odex
+大小：34620 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=8bc3f4365752d030b5ff94da754f0e2e71e40f43
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/saiv.odex
+大小：191608 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=2c21799f5c68495a72405a3af035401cfd6424f8
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/input.odex
+大小：38560 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=a2f618312d28d8529f66e2b67067e2bed2c22c3c
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/perfsdk.odex
+大小：64468 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=214511b0cdb45df9fb2700b761f185dff7d0ef2b
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.dsi.ant.antradio_library.odex
+大小：25364 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=70cbd3aac36ed6bda5208a0107a3c988d35b2ee4, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.samsung.bbccommon.vdex
+大小：57856 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.qti.location.sdk.art
+大小：8192 bytes
+文件头：6172740a
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sfeffect.odex
+大小：21216 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=f788906631e1c19f015d85f325f8bb7fdc221f62
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/content.odex
+大小：46956 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=6923da37374d80665dba2b8da5eddccfaff69fe4
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vr.vdex
+大小：4268 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/qcom.fmradio.vdex
+大小：84052 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.google.android.maps.odex
+大小：557012 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=7520eea774a41406a15c869e5c5563a5e729e708
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vendor.qti.voiceprint-V1.0-java.odex
+大小：114840 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=993267b73f58f618dd363f7f92b5b7e0dfaf641e
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/am.odex
+大小：47048 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e97b28b16b0f2d7183dce0798edc6ad002b8689c
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.samsung.android.nfc.mpos.vdex
+大小：9936 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/android.test.runner.vdex
+大小：102708 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sercsapi.vdex
+大小：259888 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/imsmanager.odex
+大小：866116 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=4d437cf6d6d9530c53508d1fd8f5fba27d89df66
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/bmgr.odex
+大小：63948 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e563eb64aa982791baaedb5af6aa0902d2d6b819
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semextendedformat.odex
+大小：21216 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=cc398be6c0b7fc532af08c74830a48d61eedb919
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/imsmanager.vdex
+大小：565912 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.nfc_extras.vdex
+大小：7560 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/videoeditor_sdk.odex
+大小：193588 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=ec3240d349b3084ba0492a98d337cfbdcd6e26e7
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/perfsdkservice.vdex
+大小：13900 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/telecom.vdex
+大小：8204 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/dpm.odex
+大小：30128 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=9407c44283e29bfe6c5e899a13af2df4a1634a2d
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/locksettings.odex
+大小：25800 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=7fc80811f146d744d33e1e7bdef7b10e78589baf
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.nfc_extras.odex
+大小：30368 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=0f4aaf5831983518867e9a4183c7c94b5081b2b6
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/perfsdkservice.odex
+大小：42648 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=1f8d67be2beb04269ecbbc093e7fcabfa8f2f31b
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vsimmanager.vdex
+大小：640728 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sec_platform_library.odex
+大小：34576 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=f5dcafab443c4132061f24fa939da452d3eede27
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/saiv.vdex
+大小：131172 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/telecom.odex
+大小：30160 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=c6b10ea033ee0f617ed9796ea4e564909b5237a7
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/ssrm.odex
+大小：563696 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=a65a01389af9efdad72f842e3ee6992320aff28b
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/media_cmd.vdex
+大小：16608 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/media_cmd.odex
+大小：47008 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=cc950504f934a57fe802c92267e7062252593140
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/gamemanager.odex
+大小：156624 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=6381b144aa453cfab0e5e47733e9c6c08379a757
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.media.remotedisplay.odex
+大小：30620 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e2e9267e9931c4d1f47979f010255117d3fe468a
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/monkey.vdex
+大小：112944 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/gamesdk.odex
+大小：68908 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=1156c8c65ea6d1b085d092b47629900ce9ffbbba
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/uiautomator.odex
+大小：758744 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=03a7c5a8c9f57a728291051d0e77542300f00de0
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/android.test.mock.odex
+大小：39512 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=571038944dadaf83976b954ab78faaac00860f11
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/gamemanager.vdex
+大小：82892 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/allshare.vdex
+大小：364432 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/requestsync.vdex
+大小：12240 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/motionrecognitionservice.vdex
+大小：162456 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/mdcservice.vdex
+大小：49264 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.samsung.device.odex
+大小：25384 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=5a3fa5aef6298fb867d74fbfffa6a860bfbc50f3, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/ssrm.vdex
+大小：268804 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sec_platform_library.vdex
+大小：9648 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/secimaging.vdex
+大小：26644 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semsdrvideoconverter.odex
+大小：26016 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=361022eb8ddfedae1e11afc6b08c80b8fbf0a06b
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/nextradio.odex
+大小：52164 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=16c17a54219f71c7b759cf3ffb19c968e6edb0af
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/org.simalliance.openmobileapi.vdex
+大小：72184 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.samsung.bbccommon.odex
+大小：91376 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=078b624d94e58793c72afa229ab5ec18dce85934
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/appwidget.vdex
+大小：5440 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/org.apache.http.legacy.boot.vdex
+大小：676820 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/EpdgManager.vdex
+大小：26012 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/gamesdkWrapper.odex
+大小：26064 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=9fd2e7ed51fe84191276cbc05b1965e149a6e6df
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.samsung.android.nfc.mpos.odex
+大小：42912 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e63f8d41b7afc9dce6d985479a19c96491c198d2
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/qcom.fmradio.odex
+大小：166072 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=4c462c2914ebfd2437f97530d3f3063dec32746c
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/secimaging.odex
+大小：56736 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=855307ab0d97b5288bce888cfd6b9131346ff457
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/rcsopenapi.vdex
+大小：326888 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vendor.qti.voiceprint-V1.0-java.vdex
+大小：54272 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/nextradio.vdex
+大小：20288 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/android.test.runner.odex
+大小：197336 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=176413d8d06738b82f5dc216c132ae5cf70601de
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/appwidget.odex
+大小：26016 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e4a12a84930c4f57c70e97eadd319d2c9827de4f
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/dpm.vdex
+大小：8100 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.publicnfc.vdex
+大小：5628 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/org.simalliance.openmobileapi.odex
+大小：136832 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=c3cdba1d1391b52e30a1e1838d7bb51ae76229c1
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/requestsync.odex
+大小：38536 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=bd7a83b0753e18922fc410b7e12d13c1d74f041f
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.mediadrm.signer.vdex
+大小：2616 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/locksettings.vdex
+大小：3720 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semextendedformat.vdex
+大小：246104 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sm.odex
+大小：47092 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=7593a082320378e572efdcda693f5ec0f5404bcb
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sec_feature.odex
+大小：25360 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=bd33c4f2158efb39ddaf7a06eec8454112b1db21, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/gamesdkWrapper.vdex
+大小：4100 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/stayrotation.odex
+大小：25652 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=ea20e8d5e8b7d6831b512e0d8f62b3a4ded7161b, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/javax.obex.vdex
+大小：53724 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/bu.vdex
+大小：6204 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/EpdgManager.odex
+大小：72620 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=069d22287357088cc5a310878d177267fc4c76fa
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semcamera.vdex
+大小：123304 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vendor.qti.hardware.data.latency-V1.0-java.vdex
+大小：30388 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semcontextservice.vdex
+大小：127408 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semcamera2.vdex
+大小：30916 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/codecsolution.odex
+大小：115412 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=9bdd9b9d25170bde3064238dc378e3b482ba5325
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/scamera_sdk_util.vdex
+大小：8460 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semcontextservice.odex
+大小：249372 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e60a6be47a721458289382ef20c9d5770a46c45c
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/scamera_sdk_util.odex
+大小：30480 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=51cdf460820ebf3cb6276c2c8048749485264224
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/samsungkeystoreutils.vdex
+大小：7296 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semsdrvideoconverter.vdex
+大小：38708 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/samsungkeystoreutils.odex
+大小：30040 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=f548059a3cab2a34a27a1c68cf82ec19b240b9da
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.samsung.device.vdex
+大小：716 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/android.test.mock.vdex
+大小：45992 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.mediadrm.signer.odex
+大小：25840 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=94b7d9934d78aca51a12ba7d16b233bb195767ff, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/rcsopenapi.odex
+大小：579432 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=ca6e96a4ff0a69bd6a1a00ffe239ada080c81738
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/am.vdex
+大小：19876 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/input.vdex
+大小：9584 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/hid.odex
+大小：47516 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=75e7711c174c2a452fa5b90809152a6a7d526398
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/motionrecognitionservice.odex
+大小：320700 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e69e0a129174f1da38726a05b064644a8694c149
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/svc.vdex
+大小：10280 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.gsma.services.nfc.odex
+大小：77048 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=a741bca737734e8062423779b7c32053e9c23f21
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.future.usb.accessory.odex
+大小：30228 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=deb95513d1d4ffaf57f4797e1add21ff05a1f046
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/monkey.odex
+大小：219916 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=986dd5aee69d5d1f3ac02fdfc1a08519f27407c4
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/codecsolution.vdex
+大小：79292 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semcamera2.odex
+大小：21216 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=a741b68783970384e41e9a9ac6caf2bfe9b2a77f
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vr.odex
+大小：25904 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=3237e418ecb4f1c0ce6369b884e8938c0161e646
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/secsmartcard.odex
+大小：124240 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=15d7cd3215d0820b0a5f4c545ceaad4580daaa24
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.dsi.ant.antradio_library.vdex
+大小：604 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.google.android.maps.vdex
+大小：352452 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/hid.vdex
+大小：14472 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/bu.odex
+大小：30036 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=e0871d18d97f9c2d1865a9c081c136c212f99221
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.qti.location.sdk.odex
+大小：234300 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=40b810733fab75829e6524173162744cc1217dfc
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vsimmanager.odex
+大小：630688 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=3a92d2ee4dd9cdb1d61f2ed48207502457ba1b33
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sec_feature.vdex
+大小：596 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sm.vdex
+大小：12656 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sercsapi.odex
+大小：453544 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=d5db9e0e5ae5451e5d8493577882e38f936096e5
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.gsma.services.nfc.vdex
+大小：28612 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/semcamera.odex
+大小：21216 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=09ad326d5a5a2f124a5473b1784112e5bf1f379e
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/bmgr.vdex
+大小：23756 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/sfeffect.vdex
+大小：22516 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.qti.location.sdk.vdex
+大小：149996 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/secsmartcard.vdex
+大小：187404 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/svemanager.vdex
+大小：69772 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/perfsdk.vdex
+大小：18056 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/javax.obex.odex
+大小：122744 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=b7e893d6a375a1694bbf9e25c5aa242fc8d4da28
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.future.usb.accessory.vdex
+大小：5024 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/svemanager.odex
+大小：164848 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=5a3ff896fc10478e802a4637cbaf889d8011654a
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.android.media.remotedisplay.vdex
+大小：8620 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/content.vdex
+大小：19032 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/vendor.qti.hardware.data.latency-V1.0-java.odex
+大小：55772 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=f32084c04aece9742630421d0391d216092d7bf2
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/gamesdk.vdex
+大小：29664 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/mdcservice.odex
+大小：122260 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=a7ecd1cc7630e4581357d75841463662cd1fa8e9
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/allshare.odex
+大小：852124 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=77763a77f0dfb2b09f6528e4a97f495bf8be089e
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/org.apache.http.legacy.boot.odex
+大小：1501792 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=c534407df4490e81285b97976e34284bd9178263, stripped
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/stayrotation.vdex
+大小：1096 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/uiautomator.vdex
+大小：342744 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/videoeditor_sdk.vdex
+大小：135592 bytes
+文件头：76646578
+[运行库] ART/Dalvik 相关文件
+类型：data
+
+文件：/data/local/tmp/system_img_ro/framework/oat/arm/com.publicnfc.odex
+大小：34316 bytes
+文件头：7f454c46
+[运行库] ART/Dalvik 相关文件
+类型：ELF shared object, 32-bit LSB arm, BuildID=994f0ed708406613f8ae264e36f62b4105ae3927
+
+文件：/data/local/tmp/system_img_ro/framework/oem-services.jar
+大小：1057 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/oem-services.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+     1364  2008-01-01 00:00   classes.dex
+---------                     -------
+     1425                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/okhttp.jar
+大小：185 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/okhttp.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/org.apache.http.legacy.boot.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/org.apache.http.legacy.boot.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/org.simalliance.openmobileapi.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/org.simalliance.openmobileapi.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/perfsdk.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/perfsdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/perfsdkservice.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/perfsdkservice.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/qcom.fmradio.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/qcom.fmradio.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/qmapbridge.jar
+大小：9412 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/qmapbridge.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    22332  2008-01-01 00:00   classes.dex
+---------                     -------
+    22393                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/qtiNetworkLib.jar
+大小：7022 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/qtiNetworkLib.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+    18260  2008-01-01 00:00   classes.dex
+---------                     -------
+    18321                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/rcsopenapi.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/rcsopenapi.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/requestsync.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/requestsync.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/saiv.jar
+大小：8339 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/saiv.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+     4180  2008-01-01 00:00   assets/imageScreener/Low&OutFocusing.txt
+     4181  2008-01-01 00:00   assets/imageScreener/Low&Pet.txt
+     4184  2008-01-01 00:00   assets/imageScreener/Low&Black.txt
+     4182  2008-01-01 00:00   assets/imageScreener/Low&Beach.txt
+     4123  2008-01-01 00:00   assets/imageScreener/Low&Desert.txt
+     4309  2008-01-01 00:00   assets/imageScreener/AutoAdjust_Incline.txt
+     4155  2008-01-01 00:00   assets/imageScreener/Low&NotLow.txt
+     4190  2008-01-01 00:00   assets/imageScreener/Low&White.txt
+---------                     -------
+    33565                     9 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/samsungkeystoreutils.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/samsungkeystoreutils.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/scamera_sdk_util.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/scamera_sdk_util.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sec_edm.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sec_edm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sec_feature.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sec_feature.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sec_platform_library.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sec_platform_library.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sec_sdp_sdk.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sec_sdp_sdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sec_sdp_hidden_sdk.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sec_sdp_hidden_sdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/secimaging.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/secimaging.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/secsmartcard.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/secsmartcard.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/securetimersdk.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/securetimersdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/semcamera.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/semcamera.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/semcamera2.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/semcamera2.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/semcontextservice.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/semcontextservice.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/semextendedformat.jar
+大小：2933 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/semextendedformat.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+     2875  2016-10-05 17:50   vertexshader3d.glsl
+      703  2016-10-05 17:50   fragmentshadernv21.glsl
+     1827  2016-10-05 17:50   vertexshader.glsl
+      707  2016-10-05 17:50   fragmentshadernv12.glsl
+     1827  2016-10-05 17:50   vertexshader2d.glsl
+---------                     -------
+     7984                     6 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/semsdrvideoconverter.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/semsdrvideoconverter.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sercsapi.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sercsapi.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/services.jar
+大小：4262 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/services.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+    11560  2013-07-08 21:17   META-INF/LICENSE.txt
+---------                     -------
+    11605                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sfeffect.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sfeffect.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sm.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/smartbondingservice.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/smartbondingservice.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/sprengine.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/sprengine.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/ssrm.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/ssrm.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/stayrotation.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/stayrotation.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/svc.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/svc.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/svemanager.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/svemanager.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/tcmclient.jar
+大小：4032 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/tcmclient.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+     6676  2008-01-01 00:00   classes.dex
+---------                     -------
+     6737                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/tcmiface.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/tcmiface.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/telecom.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/telecom.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/telephony-common.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/telephony-common.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/telephony-ext.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/telephony-ext.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/timakeystore.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/timakeystore.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/ucmopensslenginehelper.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/ucmopensslenginehelper.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/uiautomator.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/uiautomator.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/vendor.qti.data.factory-V1.0-java.jar
+大小：77510 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/vendor.qti.data.factory-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+   304900  2008-01-01 00:00   classes.dex
+---------                     -------
+   304945                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/vendor.qti.hardware.data.latency-V1.0-java.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/vendor.qti.hardware.data.latency-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/vendor.qti.hardware.data.qmi-V1.0-java.jar
+大小：13102 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/vendor.qti.hardware.data.qmi-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+    35028  2008-01-01 00:00   classes.dex
+---------                     -------
+    35073                     2 files
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/vendor.qti.voiceprint-V1.0-java.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/vendor.qti.voiceprint-V1.0-java.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/videoeditor_sdk.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/videoeditor_sdk.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/voip-common.jar
+大小：183 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/voip-common.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       45  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       45                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/vr.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/vr.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/vsimmanager.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/vsimmanager.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+文件：/data/local/tmp/system_img_ro/framework/wifi-service.jar
+大小：200 bytes
+文件头：504b0304
+[ZIP] 文件头符合 ZIP 格式
+内部目录结构（前 18 行）：
+Archive:  /data/local/tmp/system_img_ro/framework/wifi-service.jar
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+       61  2008-01-01 00:00   META-INF/MANIFEST.MF
+---------                     -------
+       61                     1 file
+类型：Zip archive data, requires at least v2.0 to extract
+
+[6/8] 系统权限 XML 检查
+154 bytes | /data/local/tmp/system_img_ro/etc/permissions/SemAudioThumbnail_library.xml
+136 bytes | /data/local/tmp/system_img_ro/etc/permissions/allshare_library.xml
+924 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.hardware.audio.low_latency.xml
+917 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.hardware.audio.pro.xml
+834 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.hardware.fingerprint.xml
+822 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.hardware.sensor.heartrate.xml
+767 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.freeform_window_management.xml
+1050 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.live_wallpaper.xml
+745 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.midi.xml
+880 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.sip.voip.xml
+828 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.sip.xml
+753 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.verified_boot.xml
+748 bytes | /data/local/tmp/system_img_ro/etc/permissions/android.software.webview.xml
+343 bytes | /data/local/tmp/system_img_ro/etc/permissions/audiosphere.xml
+754 bytes | /data/local/tmp/system_img_ro/etc/permissions/authfw.xml
+826 bytes | /data/local/tmp/system_img_ro/etc/permissions/biofaceservice.xml
+828 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.android.location.provider.xml
+828 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.android.media.remotedisplay.xml
+820 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.android.mediadrm.signer.xml
+189 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.dsi.ant.antradio_library.xml
+816 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.google.android.maps.xml
+808 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.gsma.services.nfc.xml
+792 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.publicnfc.xml
+578 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.qti.location.sdk.xml
+744 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.qualcomm.location.xml
+200 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.qualcomm.qcom_diag.xml
+428 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.api.version.xml
+822 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.nfc.mpos.xml
+142 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.dof.xml
+143 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.effect.xml
+136 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.gif.xml
+137 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.haze.xml
+140 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.hdr.xml
+140 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.lls.xml
+136 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.android.sdk.camera.processor.xml
+157 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.bbc.xml
+169 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.device.xml
+801 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.aodservice_v06.xml
+807 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.device_category_phone.xml
+816 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.device_category_phone_high_end.xml
+792 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.galaxyfinder_v7.xml
+750 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.hmt.xml
+814 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.ipsgeofence.xml
+800 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.mirrorlink_fw_level8.xml
+824 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.samsung_experience_mobile.xml
+883 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.samsung.feature.samsungpositioning.xml
+126 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.android.secimaging.faceAR.xml
+118 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.android.secimaging.xml
+128 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.android.smartface.smart_stay.xml
+792 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.esecomm.xml
+818 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.barcode_emulator.xml
+786 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.cocktailpanel.xml
+836 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.cover.clearcover.xml
+834 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.cover.flip.xml
+757 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.cover.nfcledcover.xml
+835 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.cover.sview.xml
+825 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.cover.xml
+784 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.edge_v03.xml
+155 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.findo.xml
+183 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.fingerprint_manager_service.xml
+832 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.motionrecognition_service.xml
+171 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.nfc_authentication.xml
+177 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.nfc_authentication_cover.xml
+813 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.nsflp_level_351.xml
+823 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.overlaymagnifier.xml
+797 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.people_edge_notification.xml
+170 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.saccessorymanager.xml
+818 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.sensorhub_level25.xml
+807 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.slocation_level3.xml
+802 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.spo2.xml
+808 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.support_mst.xml
+171 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.feature.usb_authentication.xml
+804 bytes | /data/local/tmp/system_img_ro/etc/permissions/com.sec.smartcard.auth.xml
+143 bytes | /data/local/tmp/system_img_ro/etc/permissions/epdgmanager_library.xml
+4825 bytes | /data/local/tmp/system_img_ro/etc/permissions/handheld_core_hardware.xml
+141 bytes | /data/local/tmp/system_img_ro/etc/permissions/imsmanager_library.xml
+829 bytes | /data/local/tmp/system_img_ro/etc/permissions/irisservice.xml
+295 bytes | /data/local/tmp/system_img_ro/etc/permissions/izat.xt.srv.xml
+136 bytes | /data/local/tmp/system_img_ro/etc/permissions/knoxanalytics.xml
+1119 bytes | /data/local/tmp/system_img_ro/etc/permissions/knoxsdk_edm.xml
+760 bytes | /data/local/tmp/system_img_ro/etc/permissions/knoxsdk_mdm.xml
+177 bytes | /data/local/tmp/system_img_ro/etc/permissions/org.nablabs.libFmRadioImpl.FmRadio.xml
+824 bytes | /data/local/tmp/system_img_ro/etc/permissions/org.simalliance.openmobileapi.xml
+321 bytes | /data/local/tmp/system_img_ro/etc/permissions/permissions-com.sec.android.mdc.xml
+18323 bytes | /data/local/tmp/system_img_ro/etc/permissions/platform.xml
+338 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-alipay.xml
+899 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.phone.xml
+1013 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.providers.calendar.xml
+744 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.providers.contacts.xml
+1012 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.providers.downloads.xml
+1173 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.providers.media.xml
+274 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.server.telecom.xml
+462 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.settings.xml
+315 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.vpndialogs.xml
+131 bytes | /data/local/tmp/system_img_ro/etc/permissions/saiv.xml
+1147 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.android.wallpaper.livepicker.xml
+1448 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.baidu.map.location.xml
+1274 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.bst.spamcall.xml
+318 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.knox.vpn.proxyhandler.xml
+264 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.osp.app.signin.xml
+920 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.qualcomm.location.xml
+2132 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.accessibility.xml
+841 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.MtpApplication.xml
+738 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.SettingsReceiver.xml
+1665 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.aodservice.xml
+1296 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.appsedge.xml
+2004 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.cocktailbarservice.xml
+1625 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.galaxyfinder.xml
+307 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.ledcoverdream.xml
+1176 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.qragent.xml
+1961 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.samsungcloud.enabler.xml
+1290 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.settings.bixby.xml
+2058 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.spage.xml
+1079 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.taskedge.xml
+3661 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.app.telephonyui.xml
+398 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.applock.xml
+1679 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.authfw.xml
+842 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.beaconmanager.xml
+1738 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.bixby.agent.xml
+727 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.bixby.service.xml
+1366 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.bixby.wakeup.xml
+1017 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.bluelightfilter.xml
+1044 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.contacts.xml
+1214 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.dialer.xml
+1138 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.dqagent.xml
+563 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.dynamiclock.xml
+658 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.easysetup.xml
+1469 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.email.provider.xml
+842 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.fmm.xml
+1912 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.game.gamehome.xml
+2509 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.game.gametools.xml
+1091 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.hmt.vrsvc.xml
+3322 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.incallui.xml
+1017 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.keyguardwallpaperupdator.xml
+211 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.knox.analytics.uploader.xml
+1024 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.knox.containeragent.xml
+1080 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.knox.containercore.xml
+874 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.knox.containerdesktop.xml
+1236 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.mateagent.xml
+2430 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.messaging.xml
+1283 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.mobileservice.xml
+1387 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.networkdiagnostic.xml
+1451 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.packageinstaller.xml
+1405 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.providers.context.xml
+261 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.pushservice.xml
+546 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.rubin.app.xml
+540 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.samsungpositioning.xml
+1063 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.samsungsocial.xml
+315 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.server.iris.xml
+1047 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.service.peoplestripe.xml
+562 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.setting.multisound.xml
+678 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.sm.devicesecurity.tcm_v6.xml
+2680 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.sm_cn.xml
+1000 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.smartface.xml
+1813 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.spay.xml
+1411 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.spayfw.xml
+1311 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.svcagent.xml
+145 bytes | /data/local/tmp/system_img_ro/etc/permissions/rcsopenapi_library.xml
+1500 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.themecenter.xml
+508 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.timezone.updater.xml
+1044 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.tncpage.xml
+2132 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.android.video.xml
+2105 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.chn.apps.devicemanagement.xml
+2889 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.cmh.xml
+4626 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.desktopsystemui.xml
+394 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.klmsagent.xml
+1418 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.knox.securefolder.xml
+1926 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.sec.android.application.csc.xml
+183 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.samsung.systemui.bixby2.xml
+1148 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.AutoPreconfig.xml
+1470 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.RilServiceModeApp.xml
+263 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.SecSetupWizard.xml
+508 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.billing.xml
+1840 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.camera.xml
+1339 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.desktoplauncher.xml
+952 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.factorykeystring.xml
+338 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.firewall.xml
+603 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.fm.xml
+547 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.hwmoduletest.xml
+1376 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.launcher.xml
+1079 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.magnifier.xml
+700 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.myfiles.xml
+197 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.popupcalculator.xml
+1146 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.ringtoneBR.xml
+1385 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.safetyassurance.xml
+1113 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.samsungapps.xml
+788 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.servicemodeapp.xml
+1015 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.shealth.xml
+543 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.simsettingmgr.xml
+1274 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.app.soundalive.xml
+495 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.cover.ledcover.xml
+1007 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.daemonapp.xml
+1292 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.diagmonagent.xml
+1599 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.gallery3d.xml
+216 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.mimage.gear360editor.xml
+590 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.mimage.photoretouching.xml
+336 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.ofviewer.xml
+313 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.preloadinstaller.xml
+1068 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.provider.badge.xml
+1002 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.service.health.xml
+1183 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.soagent.xml
+198 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.uibcvirtualsoftkey.xml
+235 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.wallpapercropper2.xml
+277 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.android.widgetapp.samsungapps.xml
+1341 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.app.RilErrorNotifier.xml
+997 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.epdg.xml
+1138 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.epdgtestapp.xml
+697 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.factory.xml
+1075 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.hearingadjust-v7P.xml
+176 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.ims.xml
+297 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.imslogger.xml
+457 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.imsservice.xml
+1573 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.location.nsflp2_v3_5.xml
+376 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sec.spp.push.xml
+519 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.sgmc.phonenumberlocatorservice.xml
+1151 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.skms.android.agent.xml
+1202 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.wsomacp.xml
+2193 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-com.wssyncmldm.xml
+21222 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-google.xml
+24585 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-platform.xml
+4782 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-qti.xml
+926 bytes | /data/local/tmp/system_img_ro/etc/permissions/privapp-permissions-themestore.xml
+161 bytes | /data/local/tmp/system_img_ro/etc/permissions/samsungkeystoreutils.xml
+155 bytes | /data/local/tmp/system_img_ro/etc/permissions/scamera_sdk_util.xml
+1106 bytes | /data/local/tmp/system_img_ro/etc/permissions/sec_edm.xml
+145 bytes | /data/local/tmp/system_img_ro/etc/permissions/sec_feature.xml
+747 bytes | /data/local/tmp/system_img_ro/etc/permissions/sec_mdm.xml
+160 bytes | /data/local/tmp/system_img_ro/etc/permissions/sec_platform_library.xml
+141 bytes | /data/local/tmp/system_img_ro/etc/permissions/secimaging.xml
+136 bytes | /data/local/tmp/system_img_ro/etc/permissions/securetimersdk.xml
+141 bytes | /data/local/tmp/system_img_ro/etc/permissions/semcamera.xml
+143 bytes | /data/local/tmp/system_img_ro/etc/permissions/semcamera2.xml
+138 bytes | /data/local/tmp/system_img_ro/etc/permissions/sfeffect.xml
+159 bytes | /data/local/tmp/system_img_ro/etc/permissions/semextendedformat.xml
+165 bytes | /data/local/tmp/system_img_ro/etc/permissions/semsdrvideoconverter.xml
+141 bytes | /data/local/tmp/system_img_ro/etc/permissions/sercsapi_library.xml
+263 bytes | /data/local/tmp/system_img_ro/etc/permissions/services.cn.google.xml
+39 bytes | /data/local/tmp/system_img_ro/etc/permissions/shealth_sw_pedometer_paused.xml
+144 bytes | /data/local/tmp/system_img_ro/etc/permissions/stayrotation.xml
+141 bytes | /data/local/tmp/system_img_ro/etc/permissions/svemanager_library.xml
+155 bytes | /data/local/tmp/system_img_ro/etc/permissions/ve_sdk.xml
+220 bytes | /data/local/tmp/system_img_ro/etc/permissions/vsimservice_library.xml
+
+[7/8] 生成核验统计
+核心组件目录：
+SecSettings：3 个文件
+SystemUI：3 个文件
+TouchWizHome_2017：1 个文件
+SamsungCamera：1 个文件
+Framework 文件总数：
+680
+权限 XML 数量：
+242
+
+[8/8] 只读状态复核
+Loop 后端：/data/local/tmp/samsung_system_recovery.raw.img
+Loop 只读：1
+[通过] Samsung 镜像仍然只读挂载
+
+================================================
+报告生成完毕
+================================================
