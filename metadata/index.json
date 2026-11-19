@@ -64,6 +64,15 @@
       "sha256": "2da997e8b3f0036ab6a19e0aa5ef238cb281999799dbb8dd85844bcd10631038",
       "created_at": "2026-11-18T05:03:00.806142+08:00",
       "uploaded_at": "2026-11-18T05:03:11.210409+08:00"
+    },
+    {
+      "filename": "oneui_compatibility_inventory_20261120_035106.txt",
+      "repository_path": "reports/oneui_compatibility_inventory_20261120_035106.txt",
+      "manifest_path": "manifests/oneui_compatibility_inventory_20261120_035106.json",
+      "size_bytes": 65283,
+      "sha256": "51ddd67fca8fc434fca94a67927902ae014ccbe799d8e0fefb9978ad09a9fab4",
+      "created_at": "2026-11-20T03:51:06+08:00",
+      "uploaded_at": "2026-11-20T03:57:22+08:00"
     }
   ]
 }
