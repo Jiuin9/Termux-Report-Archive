@@ -1,0 +1,32 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：faf5ded7f28b46eebe9a9ab2bd474aff
+开始时间：2026-11-21T21:25:46.588080+08:00
+命令：python /data/data/com.termux/files/home/oneui_native_hal_final.py
+源码状态：captured
+源码 SHA256：06a805506c21bf7a333dd289ea62d3bec5d1283d1daf16d2d49123ade0add502
+------------------------------------------------
+================================================
+[1;92m                  执行[0m
+================================================
+[项目] /storage/emulated/0/Dumpling_OneUI_Project
+[输出] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547
+[1/7] 收集历史审计报告
+[历史报告] 20261121_111659
+[收集文件] 11
+[2/7] 检查镜像分析工具
+[3/7] 扫描分区镜像
+[镜像] 2
+[4/7] Sparse 镜像转换
+[可分析 ext4] 1
+[5/7] Native ELF / VINTF / init 分析
+[6/7] 生成兼容性分析报告
+[7/7] 敏感信息检查、归档上传、SHA256 回读
+[上传] ZIP SHA256 回读通过
+[上传] Manifest SHA256 回读通过
+[归档] https://github.com/Jiuin9/Termux-Report-Archive/blob/main/archives/20261121_212547_557a9bc715/manifest.json
+[本地报告] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547
+[Native] ELF=2775
+[HAL] 配置=111；候选=1718
+[警告] 0
+
+[命令退出状态] 0
