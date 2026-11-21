@@ -1,0 +1,157 @@
+{
+  "project": "PixelExperience Plus 12.1 / OnePlus 5T dumpling",
+  "created_at": "2026-11-22T05:24:44.543828+08:00",
+  "safety": "Read-only with respect to system.img, vendor.img and OTA inputs; no mounting or flashing.",
+  "github_cli": {
+    "status": "READY",
+    "path": "/data/data/com.termux/files/usr/bin/gh",
+    "credential_source": "/data/data/com.termux/files/home/.config/gpt-logbridge/github_token",
+    "new_token_created": false
+  },
+  "gpu_opencl": {
+    "status": "INTEGRATED_NO_RESCAN",
+    "source": "Previously completed GPU/OpenCL scan evidence supplied in project records; counters are carried forward and were not re-measured by this run.",
+    "counts": {
+      "system": {
+        "libOpenCL.so": 7,
+        "OpenCL": 162,
+        "Adreno": 40,
+        "KGSL": 15,
+        "vulkan": 236,
+        "egl": 11253,
+        "gralloc": 2145,
+        "gpu": 6749,
+        "clGetPlatformIDs": 3,
+        "clCreateContext": 5
+      },
+      "vendor": {
+        "libCB.so": 10,
+        "libOpenCL.so": 16,
+        "OpenCL": 809,
+        "Adreno": 1641,
+        "KGSL": 550,
+        "vulkan": 57,
+        "egl": 2490,
+        "gralloc": 905,
+        "gpu": 4785,
+        "clGetPlatformIDs": 41,
+        "clCreateContext": 55
+      }
+    },
+    "interpretation": "These are string/feature evidence counts, not proof that the GPU driver or OpenCL runtime works. Runtime validation is not claimed."
+  },
+  "prior_native_hal_directory_evidence": {
+    "system": {
+      "directories_listed": "15/15",
+      "hal_related_clues": 93
+    },
+    "vendor": {
+      "directories_listed": "15/15",
+      "hal_related_clues": 201
+    },
+    "source": "Previous completed PE12 completion audit; carried forward without rescanning."
+  },
+  "vintf_hal": {
+    "system": {
+      "partition": "system",
+      "files_examined": 0,
+      "vintf_xml": [],
+      "manifest_hal_declarations": 0,
+      "matrix_hal_requirements": 0,
+      "init_services": [],
+      "manifest_to_init_candidates": [],
+      "manifest_interface_to_init_candidates": [],
+      "hal_services_missing_executable": [],
+      "hal_services_without_exec_bit": [],
+      "duplicate_fqnames": [],
+      "xml_parse_errors": [],
+      "directory_errors": [
+        {
+          "path": "/etc/init/hw",
+          "detail": "debugfs 1.47.4 (6-Mar-2025)\n"
+        },
+        {
+          "path": "/etc/vintf/manifest",
+          "detail": "debugfs 1.47.4 (6-Mar-2025)\n"
+        }
+      ],
+      "status": "SKIPPED",
+      "checkvintf_available": false,
+      "checkvintf_executed": false,
+      "limitations": [
+        "Static file-level review only; no Android runtime service inspection.",
+        "HAL name-to-init mapping is heuristic; absence of a candidate is not proof that a HAL is missing.",
+        "Full VINTF compatibility requires the platform checkvintf tool and matching device/product matrices."
+      ]
+    },
+    "vendor": {
+      "partition": "vendor",
+      "files_examined": 0,
+      "vintf_xml": [],
+      "manifest_hal_declarations": 0,
+      "matrix_hal_requirements": 0,
+      "init_services": [],
+      "manifest_to_init_candidates": [],
+      "manifest_interface_to_init_candidates": [],
+      "hal_services_missing_executable": [],
+      "hal_services_without_exec_bit": [],
+      "duplicate_fqnames": [],
+      "xml_parse_errors": [],
+      "directory_errors": [
+        {
+          "path": "/etc/init/hw",
+          "detail": "debugfs 1.47.4 (6-Mar-2025)\n"
+        },
+        {
+          "path": "/etc/vintf/manifest",
+          "detail": "debugfs 1.47.4 (6-Mar-2025)\n"
+        }
+      ],
+      "status": "SKIPPED",
+      "checkvintf_available": false,
+      "checkvintf_executed": false,
+      "limitations": [
+        "Static file-level review only; no Android runtime service inspection.",
+        "HAL name-to-init mapping is heuristic; absence of a candidate is not proof that a HAL is missing.",
+        "Full VINTF compatibility requires the platform checkvintf tool and matching device/product matrices."
+      ]
+    }
+  },
+  "vintf_cross_partition_advisory": {
+    "system_manifest_vs_vendor_matrix": {
+      "manifest_names": [],
+      "matrix_names": [],
+      "not_named_in_vendor_matrix": []
+    },
+    "vendor_manifest_vs_system_matrix": {
+      "manifest_names": [],
+      "matrix_names": [],
+      "not_named_in_system_matrix": []
+    },
+    "status": "ADVISORY_ONLY",
+    "note": "名称集合差异仅供人工复核；矩阵可使用 optional、版本范围、regex、level 等规则，不能据此单独判定 VINTF 不兼容。需 checkvintf 才能进行正式兼容性判定。"
+  },
+  "previous_completion_audit_dir": "/data/data/com.termux/files/home/PE12_Completion_Audit_20261122_050248",
+  "image_baseline": {
+    "system": {
+      "size": 3221225472,
+      "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+      "status": "UNCHANGED_BASELINE_MATCH"
+    },
+    "vendor": {
+      "size": 1073741824,
+      "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+      "status": "UNCHANGED_BASELINE_MATCH"
+    }
+  },
+  "ota_input_baseline": {
+    "system.transfer.list": {
+      "size": 15789,
+      "sha256": "592543a117b241e2a15b3dd49beb24e5e3342a9dc9006c0520f98d858299656f"
+    },
+    "vendor.transfer.list": {
+      "size": 1954,
+      "sha256": "db52b3fc767d98724beb6f08a6fc64e1fd1f1460102b8f08f29b2cf93e473cea"
+    }
+  }
+}
