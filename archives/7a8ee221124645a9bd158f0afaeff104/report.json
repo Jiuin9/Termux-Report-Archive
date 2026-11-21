@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "7a8ee221124645a9bd158f0afaeff104",
+  "started_at": "2026-11-21T11:10:33.501572+08:00",
+  "ended_at": "2026-11-21T11:10:34.001281+08:00",
+  "duration_seconds": 0.542,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "sh -c \nD=\"/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510\"\necho \"===== OneUI 兼容性审计报告 =====\"\necho \"报告目录：$D\"\nif [ ! -d \"$D\" ]; then\n  echo \"[错误] 报告目录不存在\"\n  exit 2\nfi\necho \"===== 文件清单 =====\"\nls -lahR \"$D\"\nfor n in inventory.json art_boot_image.json dex_parse_errors.json REPORT.md; do\n  f=\"$D/$n\"\n  echo\n  echo \"===== $n =====\"\n  if [ -f \"$f\" ]; then\n    cat \"$f\"\n  else\n    echo \"[缺失] $f\"\n  fi\ndone\n",
+  "command_argv": [
+    "sh",
+    "-c",
+    "\nD=\"/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510\"\necho \"===== OneUI 兼容性审计报告 =====\"\necho \"报告目录：$D\"\nif [ ! -d \"$D\" ]; then\n  echo \"[错误] 报告目录不存在\"\n  exit 2\nfi\necho \"===== 文件清单 =====\"\nls -lahR \"$D\"\nfor n in inventory.json art_boot_image.json dex_parse_errors.json REPORT.md; do\n  f=\"$D/$n\"\n  echo\n  echo \"===== $n =====\"\n  if [ -f \"$f\" ]; then\n    cat \"$f\"\n  else\n    echo \"[缺失] $f\"\n  fi\ndone\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "be815219bdef6a03b6e98b2a97730a1f23031a3f7f854f3b4039b7fbca56b66a",
+    "size_bytes": 672,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 48139440128
+    }
+  },
+  "log": {
+    "local_raw_sha256": "f72687645131d183096d972ed495547b57915b87e35040ee8ce08c72284b5e0b",
+    "uploaded_redacted_sha256": "f72687645131d183096d972ed495547b57915b87e35040ee8ce08c72284b5e0b",
+    "raw_size_bytes": 28607,
+    "redacted_size_bytes": 28607
+  }
+}
