@@ -1,0 +1,31 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：db68d7e2cc2c429b8c4768fe046da1ed
+开始时间：2026-11-21T11:16:59.213358+08:00
+命令：python /data/data/com.termux/files/home/oneui_final_compat_audit.py
+源码状态：captured
+源码 SHA256：c79c6d751890796b4e6274dead0a009061444b529ed61e280ae9f7299a32a259
+------------------------------------------------
+================================================
+[1;92m                  执行[0m
+================================================
+[项目] /storage/emulated/0/Dumpling_OneUI_Project
+[报告] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659
+[1/8] 项目文件清点
+[文件] 110
+[2/8] 复用 Framework / Services 历史索引
+[3/8] ART / Boot Image / 分区镜像
+[4/8] Native ELF 初始扫描
+[5/8] ext4 镜像目录提取
+[6/8] HAL / VINTF / init 配置分析
+[7/8] 生成最终兼容性结论
+[8/8] 报告完整性验证
+[完成] 最终报告目录：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659
+[Framework] 类记录：27172
+[Framework] 方法记录：215492
+[Native] ELF：0
+[HAL] 配置：0；候选：0
+[警告] 3
+[校验] 所有必需报告文件已生成并计算 SHA256
+[说明] 未修改原始 ROM、镜像和历史索引。
+
+[命令退出状态] 0
