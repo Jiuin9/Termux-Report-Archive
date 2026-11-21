@@ -1,0 +1,463 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：b2c118dbd6b449fe96a979e74a1b7aee
+开始时间：2026-11-21T11:12:32.461653+08:00
+命令：sh -c 
+set -eu
+P="/storage/emulated/0/Dumpling_OneUI_Project"
+A="$P/_OneUI_Compatibility_Audit/20261121_110510"
+I="$P/Framework_Check/DEX_Converted/Framework_Index_20261116_084058"
+
+echo "================================================"
+printf "\033[1;92m                  执行\033[0m\n"
+echo "================================================"
+
+for f in \
+ "$A/framework_dependencies.json" \
+ "$A/native_elf.json" \
+ "$A/hal_vintf.json" \
+ "$I/summary.json" \
+ "$I/dependency_summary.json" \
+ "$I/README.txt" \
+ "$I/Samsung_Service_Dependency_Analysis_20261116_213757_309092/ANALYSIS_REPORT.txt" \
+ "$I/Samsung_Service_Dependency_Analysis_20261116_213757_309092/summary.json" \
+ "$I/Samsung_Analysis_20261116_211903/samsung_namespace_summary.csv"
+do
+ echo
+ echo "========== ${f#"$P"/} =========="
+ if [ -f "$f" ]; then
+   cat "$f"
+ else
+   echo "[缺失]"
+ fi
+done
+
+echo
+echo "========== 现有索引 CSV 结构 =========="
+for f in classes.csv methods.csv dependency_edges.csv samsung_classes.csv package_summary.csv; do
+ echo "--- $f ---"
+ if [ -f "$I/$f" ]; then
+   head -n 4 "$I/$f"
+   wc -l "$I/$f"
+ else
+   echo "[缺失]"
+ fi
+done
+
+源码状态：not_detected
+源码 SHA256：8d25e7bb84e4085d2651473fe8a578def1549bdaa865372200b3c780b58113a2
+------------------------------------------------
+================================================
+[1;92m                  执行[0m
+================================================
+
+========== _OneUI_Compatibility_Audit/20261121_110510/framework_dependencies.json ==========
+[
+  {
+    "source": "Framework_Check/test_convert/services_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/services_dex/services_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/services_dex/services_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/boot-framework_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/boot-framework_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/boot-framework_classes3.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/services_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/services_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes3.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Verification/services_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes3.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/services_classes.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes2.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/services_classes_signature_fixed.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/services_classes2.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/services_classes2.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes2.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes3.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes.dex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes3.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_Verification_Test_20261116_082418/services_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/framework_dex/boot-framework_classes.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/framework_dex/boot-framework_classes2.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  },
+  {
+    "source": "Framework_Check/framework_dex/boot-framework_classes3.cdex",
+    "defined_classes": 0,
+    "referenced_type_count": 0,
+    "external_type_references": []
+  }
+]
+
+========== _OneUI_Compatibility_Audit/20261121_110510/native_elf.json ==========
+[]
+
+========== _OneUI_Compatibility_Audit/20261121_110510/hal_vintf.json ==========
+[]
+
+========== Framework_Check/DEX_Converted/Framework_Index_20261116_084058/summary.json ==========
+{
+  "generated_at": "2026-11-16 08:41:47",
+  "input_directory": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Analysis_Input",
+  "output_directory": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058",
+  "dex_count": 5,
+  "per_dex": {
+    "services_classes.dex": {
+      "classes": 5052,
+      "inheritance": 6982,
+      "methods": 43612,
+      "parameters": 70647,
+      "fields": 32779,
+      "constructors": 5975
+    },
+    "services_classes2.dex": {
+      "classes": 4233,
+      "inheritance": 6210,
+      "fields": 27224,
+      "methods": 36872,
+      "parameters": 54509,
+      "constructors": 5166
+    },
+    "boot-framework_classes.dex": {
+      "classes": 5913,
+      "inheritance": 8865,
+      "fields": 39386,
+      "constructors": 7188,
+      "parameters": 68996,
+      "methods": 46591
+    },
+    "boot-framework_classes2.dex": {
+      "classes": 6304,
+      "inheritance": 9695,
+      "fields": 41700,
+      "methods": 45846,
+      "parameters": 70052,
+      "constructors": 8029
+    },
+    "boot-framework_classes3.dex": {
+      "classes": 5670,
+      "inheritance": 8230,
+      "fields": 47288,
+      "methods": 42571,
+      "parameters": 58698,
+      "constructors": 6927
+    }
+  },
+  "totals": {
+    "classes": 27172,
+    "inheritance": 39982,
+    "methods": 215492,
+    "parameters": 322902,
+    "fields": 188377,
+    "constructors": 33285
+  },
+  "unique_class_names": 27050,
+  "duplicate_class_names": 122,
+  "notes": [
+    "数据来自 Android ART dexdump XML",
+    "重复类按完整类名统计，不代表一定存在冲突",
+    "参数顺序按 XML 原始顺序保留",
+    "这是结构索引，不是完整反编译结果"
+  ]
+}
+========== Framework_Check/DEX_Converted/Framework_Index_20261116_084058/dependency_summary.json ==========
+{
+  "generated_at": "2026-11-16 08:44:13",
+  "known_unique_classes": 27050,
+  "dependency_edge_records": 212986,
+  "cross_group_edge_records": 42902,
+  "samsung_namespace_classes": 4131,
+  "duplicate_class_names": 122,
+  "group_relationships": {
+    "services_to_services": 44443,
+    "services_to_framework": 42493,
+    "framework_to_services": 409,
+    "framework_to_framework": 125641
+  },
+  "analysis_scope": "继承、接口、字段类型、方法参数和返回类型引用",
+  "limitation": "不是方法体调用图，不代表真实运行时调用关系"
+}
+========== Framework_Check/DEX_Converted/Framework_Index_20261116_084058/README.txt ==========
+Framework / Services DEX 结构索引报告
+================================================
+
+DEX文件数量：5
+类记录总数：27172
+唯一类名数量：27050
+重复类名数量：122
+字段数量：188377
+普通方法数量：215492
+构造方法数量：33285
+参数数量：322902
+继承关系记录：39982
+
+========== Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/ANALYSIS_REPORT.txt ==========
+Samsung 核心服务入口与依赖分析
+============================================================
+生成时间：2026-11-16T21:37:58
+重点类数量：36
+方法记录：430
+字段记录：653
+依赖记录：411
+全局入口线索：3471
+
+Binder 继承链复核：
+com.samsung.android.allaroundsensing.SemAllAroundSensingManagerService | Binder继承=True | 父类链=com.samsung.android.allaroundsensing.ISemAllAroundSensingManager$Stub -> android.os.Binder -> com.samsung.android.allaroundsensing.ISemAllAroundSensingManager -> java.lang.Object -> android.os.IBinder -> java.lang.Object -> android.os.IInterface -> java.lang.Object -> java.lang.Object
+com.samsung.android.displaysolution.AdaptiveDisplaySolutionService | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.displaysolution.AdaptiveDisplaySolutionService$1 | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.displaysolution.AdaptiveDisplaySolutionService$ADSControlHandler | Binder继承=False | 父类链=android.os.Handler -> java.lang.Object
+com.samsung.android.displaysolution.AdaptiveDisplaySolutionService$ScreenWatchingReceiver | Binder继承=False | 父类链=android.content.BroadcastReceiver -> java.lang.Object
+com.samsung.android.displaysolution.AdaptiveDisplaySolutionService$SettingsObserver | Binder继承=False | 父类链=android.database.ContentObserver -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$1 | Binder继承=True | 父类链=android.app.IProcessObserver$Stub -> android.os.Binder -> android.app.IProcessObserver -> java.lang.Object -> android.os.IBinder -> java.lang.Object -> android.os.IInterface -> java.lang.Object -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$2 | Binder继承=False | 父类链=com.samsung.android.cover.CoverManager$StateListener -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$3 | Binder继承=False | 父类链=java.lang.Object -> com.samsung.android.desktopmode.SemDesktopModeManager$EventListener -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$MSCSControlHandler | Binder继承=False | 父类链=android.os.Handler -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$MultiWindowEventListener | Binder继承=True | 父类链=com.samsung.android.multiwindow.IMultiWindowEventListener$Stub -> android.os.Binder -> com.samsung.android.multiwindow.IMultiWindowEventListener -> java.lang.Object -> android.os.IBinder -> java.lang.Object -> android.os.IInterface -> java.lang.Object -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$ScreenWatchingReceiver | Binder继承=False | 父类链=android.content.BroadcastReceiver -> java.lang.Object
+com.samsung.android.displaysolution.MdnieScenarioControlService$SettingsObserver | Binder继承=False | 父类链=android.database.ContentObserver -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$1 | Binder继承=True | 父类链=android.app.IProcessObserver$Stub -> android.os.Binder -> android.app.IProcessObserver -> java.lang.Object -> android.os.IBinder -> java.lang.Object -> android.os.IInterface -> java.lang.Object -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$2 | Binder继承=False | 父类链=java.lang.Object -> android.hardware.SensorEventListener -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$3 | Binder继承=False | 父类链=java.lang.Object -> android.hardware.scontext.SContextListener -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$4 | Binder继承=False | 父类链=com.samsung.android.cover.CoverManager$StateListener -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$ScrControlHandler | Binder继承=False | 父类链=android.os.Handler -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$ScreenWatchingReceiver | Binder继承=False | 父类链=android.content.BroadcastReceiver -> java.lang.Object
+com.samsung.android.hardware.display.AdaptiveDisplayColorService$SettingsObserver | Binder继承=False | 父类链=android.database.ContentObserver -> java.lang.Object
+com.samsung.android.hardware.display.AfterimageCompensationService | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.hardware.display.AfterimageCompensationService$1 | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.hardware.display.AfterimageCompensationService$AfcThread | Binder继承=False | 父类链=java.lang.Thread
+com.samsung.android.hardware.display.AfterimageCompensationService$ScreenWatchingReceiver | Binder继承=False | 父类链=android.content.BroadcastReceiver -> java.lang.Object
+com.samsung.android.hardware.display.SemMdnieManagerService | Binder继承=True | 父类链=com.samsung.android.hardware.display.ISemMdnieManager$Stub -> android.os.Binder -> com.samsung.android.hardware.display.ISemMdnieManager -> java.lang.Object -> android.os.IBinder -> java.lang.Object -> android.os.IInterface -> java.lang.Object -> java.lang.Object
+com.samsung.android.hardware.display.SemMdnieManagerService$1 | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.hardware.display.SemMdnieManagerService$ScreenWatchingReceiver | Binder继承=False | 父类链=android.content.BroadcastReceiver -> java.lang.Object
+com.samsung.android.hardware.display.SemMdnieManagerService$SettingsObserver | Binder继承=False | 父类链=android.database.ContentObserver -> java.lang.Object
+com.samsung.android.server.corestate.CoreStateObserverController | Binder继承=False | 父类链=java.lang.Object
+com.samsung.android.server.corestate.CoreStateSettingObserver | Binder继承=False | 父类链=android.database.ContentObserver -> com.samsung.android.server.corestate.CoreStateObserver -> java.lang.Object -> java.lang.Object
+com.samsung.android.server.corestate.CoreStateSystemFeatureObserver | Binder继承=False | 父类链=java.lang.Object -> com.samsung.android.server.corestate.CoreStateObserver -> java.lang.Object
+com.samsung.android.server.corestate.CoreStateVolatileObserver | Binder继承=False | 父类链=java.lang.Object -> com.samsung.android.server.corestate.CoreStateObserver -> java.lang.Object
+com.samsung.android.server.virtualspace.VSManagerService | Binder继承=True | 父类链=com.samsung.android.virtualspace.IVSManagerService$Stub -> android.os.Binder -> com.samsung.android.virtualspace.IVSManagerService -> java.lang.Object -> android.os.IBinder -> java.lang.Object -> android.os.IInterface -> java.lang.Object -> java.lang.Object
+com.samsung.android.server.virtualspace.VSManagerService$Lifecycle | Binder继承=False | 父类链=com.android.server.SystemService -> java.lang.Object
+
+依赖分类：
+Samsung: 277
+Android_Framework: 119
+Hardware_or_Interface: 15
+
+分析限制：
+1. 当前索引包含类、方法、字段和类型依赖信息。
+2. 方法声明不包含方法体，不能证明方法实际执行。
+3. 方法名称匹配只能提供入口线索。
+4. 类型依赖不能证明运行时调用关系。
+5. 硬件依赖分类仅为初步名称判断。
+6. 尚未验证 Android 12 兼容性。
+
+========== Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/summary.json ==========
+{
+  "focus_classes": 36,
+  "methods": 430,
+  "fields": 653,
+  "dependencies": 411,
+  "binder_classes": 6,
+  "global_entry_hints": 3471,
+  "dependency_types": {
+    "Samsung": 277,
+    "Android_Framework": 119,
+    "Hardware_or_Interface": 15
+  },
+  "target_groups": {
+    "framework": 157,
+    "services": 254
+  }
+}
+========== Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Analysis_20261116_211903/samsung_namespace_summary.csv ==========
+﻿source_group,namespace,outgoing_references,incoming_references
+framework,com.samsung,17174,15717
+services,com.samsung,13969,9989
+services,com.sec,962,144
+framework,com.sec,199,134
+
+========== 现有索引 CSV 结构 ==========
+--- classes.csv ---
+﻿source_group,dex_file,package,class_name,superclass,interfaces,interface,abstract,static,final,visibility
+services,services_classes.dex,android.app.enterprise,android.app.enterprise.IApplicationPermissionControlPolicy,java.lang.Object,android.os.IInterface,true,true,false,false,public
+services,services_classes.dex,android.app.enterprise,android.app.enterprise.IDataFadePolicy,java.lang.Object,android.os.IInterface,true,true,false,false,public
+services,services_classes.dex,android.app.enterprise,android.app.enterprise.IDatafadeWipeCallback,java.lang.Object,android.os.IInterface,true,true,false,false,public
+27173 /storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058/classes.csv
+--- methods.csv ---
+﻿source_group,dex_file,class_name,kind,name,return_type,parameters,parameter_count,abstract,native,synchronized,static,final,visibility
+services,services_classes.dex,android.app.enterprise.IApplicationPermissionControlPolicy,method,addPackagesToPermissionBlackList,boolean,com.samsung.android.knox.ContextInfo;java.lang.String;java.util.List,3,true,false,false,false,false,public
+services,services_classes.dex,android.app.enterprise.IApplicationPermissionControlPolicy,method,addPackagesToPermissionWhiteList,boolean,com.samsung.android.knox.ContextInfo;java.lang.String;java.util.List,3,true,false,false,false,false,public
+services,services_classes.dex,android.app.enterprise.IApplicationPermissionControlPolicy,method,clearPackagesFromPermissionBlackList,boolean,com.samsung.android.knox.ContextInfo,1,true,false,false,false,false,public
+248778 /storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058/methods.csv
+--- dependency_edges.csv ---
+﻿source_group,source_dex,source_class,relation,member,target_group,target_dex,target_class
+services,services_classes.dex,android.app.enterprise.IApplicationPermissionControlPolicy,implements,,framework,boot-framework_classes2.dex,android.os.IInterface
+services,services_classes.dex,android.app.enterprise.IDataFadePolicy,implements,,framework,boot-framework_classes2.dex,android.os.IInterface
+services,services_classes.dex,android.app.enterprise.IDatafadeWipeCallback,implements,,framework,boot-framework_classes2.dex,android.os.IInterface
+212987 /storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058/dependency_edges.csv
+--- samsung_classes.csv ---
+﻿source_group,dex_file,package,class_name,superclass,interfaces,interface,abstract,static,final,visibility
+services,services_classes2.dex,com.android.server.samsungnotes,com.android.server.samsungnotes.SamsungNotesService$1,java.lang.Object,,false,false,false,false,package
+services,services_classes2.dex,com.android.server.samsungnotes,com.android.server.samsungnotes.SamsungNotesService$UpdateReceiver,android.content.BroadcastReceiver,,false,false,false,false,package
+services,services_classes2.dex,com.android.server.samsungnotes,com.android.server.samsungnotes.SamsungNotesService,android.os.Binder,,false,false,false,false,public
+4132 /storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058/samsung_classes.csv
+--- package_summary.csv ---
+﻿source_group,package,class_count
+framework,android,28
+framework,android.accessibilityservice,42
+framework,android.accounts,89
+921 /storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058/package_summary.csv
+
+[命令退出状态] 0
