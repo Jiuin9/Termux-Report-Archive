@@ -1,0 +1,965 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：4787a795d57847b8ae0688b2572564a7
+开始时间：2026-11-22T03:51:47.437167+08:00
+命令：cat /data/data/com.termux/files/home/PE12_FINAL_AUDIT.txt
+源码状态：not_detected
+源码 SHA256：23cd6201e1c5f3a1491862a28724cd3ff1305b5628ea20f4d389445a74fb8997
+------------------------------------------------
+================================================
+                  执行
+================================================
+PE12 OnePlus 5T 统一只读审计
+时间：2026-11-22T03:50:18.167705+08:00
+设备：ONEPLUS A5010
+Android：12
+架构：arm64-v8a
+
+[1] 重建脚本核验
+脚本：/storage/emulated/0/Download/pe12_blockota_rebuild_fixed.py
+  大小=15312 SHA256=5e6d26794c78a8062420117dbdfa21a9a47cb5e91eeebdf333e3bb6e1c463ae0
+  [通过] 与已记录正式脚本哈希一致
+  [通过] Python AST语法检查
+  代码包含 brotli：True
+  代码包含 transfer：True
+  代码包含 zero：True
+  代码包含 erase：True
+  代码包含 new：True
+  代码包含 written_blocks：True
+  代码包含 expected_written_blocks：True
+脚本：/data/data/com.termux/files/home/pe12_blockota_rebuild.py
+  大小=7927 SHA256=3fa66ba8e966fe12967ccc8655d6ea524ea3aadca5b2d73054a6754df68c05d6
+  [提示] 与已记录正式脚本哈希不同
+  [通过] Python AST语法检查
+  代码包含 brotli：True
+  代码包含 transfer：True
+  代码包含 zero：True
+  代码包含 erase：True
+  代码包含 new：True
+  代码包含 written_blocks：True
+  代码包含 expected_written_blocks：True
+脚本：/storage/emulated/0/Download/pe12_blockota_rebuild-2.py
+  大小=7927 SHA256=3fa66ba8e966fe12967ccc8655d6ea524ea3aadca5b2d73054a6754df68c05d6
+  [提示] 与已记录正式脚本哈希不同
+  [通过] Python AST语法检查
+  代码包含 brotli：True
+  代码包含 transfer：True
+  代码包含 zero：True
+  代码包含 erase：True
+  代码包含 new：True
+  代码包含 written_blocks：True
+  代码包含 expected_written_blocks：True
+脚本：/storage/emulated/0/Download/pe12_blockota_rebuild.py
+  大小=6760 SHA256=c31138dee206e6357f1fa159bf96e4bdd04ad1a2686caf964dab24248ea5609a
+  [提示] 与已记录正式脚本哈希不同
+  [通过] Python AST语法检查
+  代码包含 brotli：True
+  代码包含 transfer：True
+  代码包含 zero：True
+  代码包含 erase：True
+  代码包含 new：True
+  代码包含 written_blocks：False
+  代码包含 expected_written_blocks：False
+脚本：/storage/emulated/0/Download/pe12_blockota_rebuild-3.py
+  大小=8111 SHA256=8284027a8b136640459cfa40c6d22376c3066d638c73969204b8d552761fe7f8
+  [提示] 与已记录正式脚本哈希不同
+  [通过] Python AST语法检查
+  代码包含 brotli：True
+  代码包含 transfer：True
+  代码包含 zero：True
+  代码包含 erase：True
+  代码包含 new：True
+  代码包含 written_blocks：True
+  代码包含 expected_written_blocks：True
+脚本：/storage/emulated/0/Download/pe12_blockota_rebuild-1.py
+  大小=7655 SHA256=4341f84a545a7256d4c5cf359e88485c717059a972400775b82ce5e840d0b5ff
+  [提示] 与已记录正式脚本哈希不同
+  [通过] Python AST语法检查
+  代码包含 brotli：True
+  代码包含 transfer：True
+  代码包含 zero：True
+  代码包含 erase：True
+  代码包含 new：True
+  代码包含 written_blocks：True
+  代码包含 expected_written_blocks：True
+
+[2] 已有 system/vendor 镜像
+输出目录：/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445
+  system.img 大小=3221225472
+    SHA256=f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0
+  vendor.img 大小=1073741824
+    SHA256=81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7
+  rebuild_report.json 大小=2228
+报告文件：/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/rebuild_report.json
+  block_size = 4096
+  results.[0].partition = system
+  results.[0].transfer_list_version = 4
+  results.[0].expected_written_blocks_from_header = 781824
+  results.[0].actual_written_blocks_verified = 781824
+  results.[0].expected_new_dat_blocks = 768911
+  results.[0].actual_new_dat_blocks_written = 768911
+  results.[0].zero_blocks_expected = 12913
+  results.[0].zero_blocks_materialized = 12913
+  results.[0].erase_blocks = 4608
+  results.[0].image_extent_blocks = 786432
+  results.[0].image_bytes = 3221225472
+  results.[0].decompressed_new_dat_bytes = 3149459456
+  results.[0].consumed_new_dat_bytes = 3149459456
+  results.[0].operation_counts.erase = 1
+  results.[0].operation_counts.new = 751
+  results.[0].operation_counts.zero = 13
+  results.[0].patch_dat_bytes = 0
+  results.[0].patch_dat_used = False
+  results.[0].owner_uid = 10190
+  results.[0].owner_gid = 10190
+  results.[0].permission_mode_octal = 0o600
+  results.[0].sha256 = f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0
+  results.[0].image = /data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img
+  results.[1].partition = vendor
+  results.[1].transfer_list_version = 4
+  results.[1].expected_written_blocks_from_header = 96234
+  results.[1].actual_written_blocks_verified = 96234
+  results.[1].expected_new_dat_blocks = 91226
+  results.[1].actual_new_dat_blocks_written = 91226
+  results.[1].zero_blocks_expected = 5008
+  results.[1].zero_blocks_materialized = 5008
+  results.[1].erase_blocks = 165910
+  results.[1].image_extent_blocks = 262144
+  results.[1].image_bytes = 1073741824
+  results.[1].decompressed_new_dat_bytes = 373661696
+  results.[1].consumed_new_dat_bytes = 373661696
+  results.[1].operation_counts.erase = 1
+  results.[1].operation_counts.new = 90
+  results.[1].operation_counts.zero = 5
+  results.[1].patch_dat_bytes = 0
+  results.[1].patch_dat_used = False
+  results.[1].owner_uid = 10190
+  results.[1].owner_gid = 10190
+  results.[1].permission_mode_octal = 0o600
+  results.[1].sha256 = 81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7
+  results.[1].image = /data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img
+输出目录：/data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205
+  [缺少] system.img
+  [缺少] vendor.img
+  [缺少] rebuild_report.json
+输出目录：/data/data/com.termux/files/home/PE12_Rebuilt_20261121_222721
+  [缺少] system.img
+  [缺少] vendor.img
+  [缺少] rebuild_report.json
+输出目录：/data/data/com.termux/files/home/PE12_Rebuilt_20261121_221437
+  [缺少] system.img
+  [缺少] vendor.img
+  [缺少] rebuild_report.json
+输出目录：/data/data/com.termux/files/home/PE12_Rebuilt_20261121_230256
+  system.img 大小=3221225472
+    SHA256=f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0
+  [缺少] vendor.img
+  [缺少] rebuild_report.json
+输出目录：/data/data/com.termux/files/home/PE12_Rebuilt_20261121_222055
+  [缺少] system.img
+  [缺少] vendor.img
+  [缺少] rebuild_report.json
+输出目录：/data/data/com.termux/files/home/PE12_Rebuilt_20261121_221811
+  [缺少] system.img
+  [缺少] vendor.img
+  [缺少] rebuild_report.json
+
+[3] OTA源与Transfer List v4
+OTA输入目录：/storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL
+目录存在：True
+
+Transfer List：/storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL/system.transfer.list
+  版本=4，分区总块数=781824
+  操作块数：{"new": 0, "zero": 0, "erase": 0}
+  命令类型：{"781824": 1, "0": 2, "erase": 1, "new": 751, "zero": 13}
+  未识别命令：['第2行：781824', '第3行：0', '第4行：0']
+  范围错误：['第5行：范围数量不匹配', '第6行：范围数量不匹配', '第7行：范围数量不匹配', '第8行：范围数量不匹配', '第9行：范围数量不匹配', '第10行：范围数量不匹配', '第11行：范围数量不匹配', '第12行：范围数量不匹配', '第13行：范围数量不匹配', '第14行：范围数量不匹配', '第15行：范围数量不匹配', '第16行：范围数量不匹配', '第17行：范围数量不匹配', '第18行：范围数量不匹配', '第19行：范围数量不匹配', '第20行：范围数量不匹配', '第21行：范围数量不匹配', '第22行：范围数量不匹配', '第23行：范围数量不匹配', '第24行：范围数量不匹配']
+  NEW/ZERO/ERASE块数合计=0
+  NEW数据文件：/storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL/system.new.dat.br，压缩大小=1459143701
+  Brotli退出码=0
+  解压后字节数=3149459456
+  解压后SHA256=47b5fa2bbd31fb3fc3f9d30aa167e8abcacef9688a1ec4322adfd7a4118a6706
+  预期NEW数据字节数=0
+  [失败] 解压状态或长度不匹配
+
+Transfer List：/storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL/vendor.transfer.list
+  版本=4，分区总块数=96234
+  操作块数：{"new": 0, "zero": 0, "erase": 0}
+  命令类型：{"96234": 1, "0": 2, "erase": 1, "new": 90, "zero": 5}
+  未识别命令：['第2行：96234', '第3行：0', '第4行：0']
+  范围错误：['第5行：范围数量不匹配', '第6行：范围数量不匹配', '第7行：范围数量不匹配', '第8行：范围数量不匹配', '第9行：范围数量不匹配', '第10行：范围数量不匹配', '第11行：范围数量不匹配', '第12行：范围数量不匹配', '第13行：范围数量不匹配', '第14行：范围数量不匹配', '第15行：范围数量不匹配', '第16行：范围数量不匹配', '第17行：范围数量不匹配', '第18行：范围数量不匹配', '第19行：范围数量不匹配', '第20行：范围数量不匹配', '第21行：范围数量不匹配', '第22行：范围数量不匹配', '第23行：范围数量不匹配', '第24行：范围数量不匹配']
+  NEW/ZERO/ERASE块数合计=0
+  NEW数据文件：/storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL/vendor.new.dat.br，压缩大小=120594319
+  Brotli退出码=0
+  解压后字节数=373661696
+  解压后SHA256=14ae8d505bb9e250f0462906417560b86f04a3dc39b231a7aa88fbf78affab83
+  预期NEW数据字节数=0
+  [失败] 解压状态或长度不匹配
+
+[4] 两份GitHub归档的本地副本
+归档：1413c13d452e4f48ba83f9bcb066e570 存在=True
+  文件=source.json 大小=199 SHA256=e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+  文件=report.json 大小=2513 SHA256=4043b0dc087541bf5f4710fd2dee2df8155fd0ece0d5cad1c2660bdae3a74688
+报告文件：/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/1413c13d452e4f48ba83f9bcb066e570/report.json
+  source.status = not_detected
+  source.sha256 = e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+  source.size_bytes = 199
+  environment.system = Android
+  log.local_raw_sha256 = 207b15f02ee2a4cae98d7f4453a2af789f87eeab3acd403cf7eb8aed5a46b75c
+  log.uploaded_redacted_sha256 = 391d92ebf890bffd42b543e8f06d2735731e91281f9ea37ae931d0d6d1eeaebd
+  log.raw_size_bytes = 2353379
+  log.redacted_size_bytes = 2353398
+  文件=execution.redacted.log 大小=2353398 SHA256=391d92ebf890bffd42b543e8f06d2735731e91281f9ea37ae931d0d6d1eeaebd
+  日志行数=43118
+  日志首尾：
+    GPT LOG BRIDGE ARCHIVE
+    任务 UUID：1413c13d452e4f48ba83f9bcb066e570
+    开始时间：2026-11-22T03:26:11.199998+08:00
+    命令：cat /data/data/com.termux/files/home/PE12_LOCAL_READBACK.txt
+    源码状态：not_detected
+    源码 SHA256：e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+    ------------------------------------------------
+    PE12 本地资料包回读报告
+    ============================================================
+    文件：/data/data/com.termux/files/home/PE12_READ_DELIVERY_20261122_022820/PE12_analysis_materials.zip
+    大小：867962 bytes
+    SHA256：c4fb913b2058eceaa5113a05613f174a9a62db5d8b0bb946f2b1f84f27a09b34
+    ...日志中段省略...
+          "path": "extracted/system/system/app/CarrierDefaultApp/oat/arm64/CarrierDefaultApp.odex",
+          "size": 17328,
+          "sha256": "e2b28b65f20ffbf19a6fa7575d56abeee8822d0bd3fe10e7eb8e947d17fd877c"
+        },
+        {
+          "path": "extracted/system/system/app/CarrierDefaultApp/oat/arm64/CarrierDefaultApp.vdex",
+          "size": 536,
+          "sha256": "f64e56d3896315a785cb6e6e1183d3b94094833fc2d58ba98d3b43a3c6f4c0bd"
+        }
+      ]
+    }
+    [命令退出状态] 0
+  关键记录数=5419
+    L6 源码 SHA256：e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+    L12 SHA256：c4fb913b2058eceaa5113a05613f174a9a62db5d8b0bb946f2b1f84f27a09b34
+    L31 materials/reports/06_gpu.json
+    L228 materials/extracted/system/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml
+    L355   "source_sha256": "4e6974b213376e7516dbe40d6f253d50905cd18957e28a1b35a9e8473350a5eb",
+    L714 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+    L715 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256
+    L716 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
+    L894 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libCB.so
+    L1074 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libgpu_tonemapper.so
+    L1075 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libgpustats.so
+    L1632 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib64/libgpu_tonemapper.so
+    L1633 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib64/libgpustats.so
+    L2190 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/bin/cameraserver
+    L2219 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/bin/gpuservice
+    L2373 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/bpf/gpu_mem.o
+    L2410 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/init/cameraserver.rc
+    L2417 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/init/gpuservice.rc
+    L2671 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/selinux/plat_sepolicy_and_mapping.sha256
+    L2707 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml
+    L2904 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/fonts/NotoSerifNyiakengPuachueHmong-VF.ttf
+    L3512 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.common@2.0.so
+    L3513 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.device@2.0.so
+    L3514 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.device@2.1.so
+    L3515 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.0.so
+    L3516 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.1.so
+    L3517 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.2.so
+    L3812 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libcameraservice.so
+    L3888 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpumem.so
+    L3889 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpumemtracer.so
+    L3890 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpuservice.so
+    L4089 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libthiserror.dylib.so
+    L4543 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/etc/selinux/product_sepolicy_and_mapping.sha256
+    L4690 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/media/audio/ui/NFCTransferComplete.ogg
+    L4691 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/media/audio/ui/NFCTransferInitiated.ogg
+    L5229 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/system_ext/etc/selinux/system_ext_sepolicy_and_mapping.sha256
+    L5785   "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+    L5802 - system: `/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img`
+    L5803   - SHA256: `f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0`
+    L5804 - vendor: `/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img`
+    L5805   - SHA256: `81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7`
+    L5807   - SHA256: `4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d`
+    L5814 - 5. Native HAL分析: SUCCESS
+    L5815 - 6. GPU及libCB.so分析: SUCCESS
+    L5834     "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img",
+    L5836     "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+    L5837     "file": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img: Linux rev 1.0 ext2 filesystem data, UUID=84e9bece-7963-5709-a158-39a7ab93e6eb (extents) (large files) (huge files)"
+    L5841     "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img",
+    L5843     "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+    L5844     "file": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img: Linux rev 1.0 ext2 filesystem data, UUID=22ef408e-d320-5aee-bae6-c8050afd779c, volume name \"vendor\" (extents) (large files) (huge files)"
+    L5850     "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+    L5867       "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img",
+    L5868       "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+    L5872       "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img",
+    L5873       "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+    L5878       "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+    L5887       "result": "镜像尺寸、格式、SHA256及可用文件系统检查完成"
+    L5909       "name": "Native HAL分析",
+    L5915       "name": "GPU及libCB.so分析",
+    L5917       "result": "GPU相关文件=73，libCB.so=1"
+    L5923       "result": "{'boot_found': True, 'boot_path': '/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Backup/boot.img', 'tools': {'unpackbootimg': None, 'magiskboot': None, 'avbtool': '/data/data/com.termux/files/usr/bin/avbtool'}, 'size': 67108864, 'sha256': '4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d', 'file': '/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Backup/boot.img: Android bootimg, kernel (0x8000), ramdisk (0x1000000), page size: 4096, cm
+    L6321     "system/lib64/libgpumem.so",
+    L6400     "system/lib64/libgpuservice.so",
+    L6441     "system/lib64/libthiserror.dylib.so",
+    L6457     "system/lib64/libcameraservice.so",
+    L6468     "system/lib64/libgpumemtracer.so",
+    L6486     "system/lib64/android.frameworks.cameraservice.service@2.2.so",
+    L6540     "system/lib64/android.frameworks.cameraservice.device@2.0.so",
+    L6610     "system/lib64/android.frameworks.cameraservice.service@2.1.so",
+    L6737     "system/lib64/android.frameworks.cameraservice.common@2.0.so",
+    L6843     "system/lib64/android.frameworks.cameraservice.service@2.0.so",
+    L6899     "system/lib64/android.frameworks.cameraservice.device@2.1.so",
+    L7113     "lib64/libgpu_tonemapper.so",
+    L7225     "lib64/libgpustats.so",
+    L7615     "lib/libgpu_tonemapper.so",
+    L7670     "lib/libCB.so",
+    L7996     "lib/libgpustats.so",
+    L8627     "system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml",
+    L9082     "system/lib64/libgpumem.so",
+    L9161     "system/lib64/libgpuservice.so",
+    L9202     "system/lib64/libthiserror.dylib.so",
+    L9218     "system/lib64/libcameraservice.so",
+    L9229     "system/lib64/libgpumemtracer.so",
+    L9247     "system/lib64/android.frameworks.cameraservice.service@2.2.so",
+    L9301     "system/lib64/android.frameworks.cameraservice.device@2.0.so",
+    L9371     "system/lib64/android.frameworks.cameraservice.service@2.1.so",
+    L9498     "system/lib64/android.frameworks.cameraservice.common@2.0.so",
+    L9604     "system/lib64/android.frameworks.cameraservice.service@2.0.so",
+    L9660     "system/lib64/android.frameworks.cameraservice.device@2.1.so",
+    L9836 文件：materials/reports/06_gpu.json
+    L9841     "path": "system/bin/gpuservice",
+    L9843     "sha256": "a4bfad54eac2b7ceff0642b2024afe33298545e1aef42f6f6494fbb716966743"
+    L9846     "path": "system/fonts/NotoSerifNyiakengPuachueHmong-VF.ttf",
+    L9848     "sha256": "b3ff4d8f0a592a484ffeb2066f4d9bf73a1506fa2b725852c10a2b8c747834a6"
+    L9853     "sha256": "0e6c678e673833152103857fd69846fd59897a991d4a4817755595c7438db0ca"
+    L9858     "sha256": "aa39ddbfb2fb720449089897000c54b72974b6c436adab3ef46f06db3fb5c687"
+    L9863     "sha256": "300e21f161312032319669a99d403490ee5a74f92b8604a7d063891bf28ab0db"
+    L9868     "sha256": "1e39e08b35ddf97e57f351cbe15389b09fe31a08c1be79fab3d8e3bc9d2786d1"
+    L9873     "sha256": "67a8c6b0e3f2ae73bb998241b924943dc7037f72832060d1f156911182ff3088"
+    L9878     "sha256": "d4e51e5604a49d3d4efc4497deaa993414c04031aa613cf61b906bc908b56c44"
+归档：a6894b510081449582237c37e93775be 存在=True
+  文件=source.json 大小=199 SHA256=e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+  文件=report.json 大小=2513 SHA256=b4ce7d55077da6ff10166214d166b9c54f8aae24054fb330ab3f12f6ad9d34e9
+报告文件：/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/a6894b510081449582237c37e93775be/report.json
+  source.status = not_detected
+  source.sha256 = e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+  source.size_bytes = 199
+  environment.system = Android
+  log.local_raw_sha256 = 1421e4b9faa05506e5e51f3da1b23bc4adc992fd18634e67339cd4d08ba83131
+  log.uploaded_redacted_sha256 = 2ad0ee5c37d878ce053a3eb1cda94e45bb9777fb97bb5b824d804dde62fcf788
+  log.raw_size_bytes = 2353379
+  log.redacted_size_bytes = 2353398
+  文件=execution.redacted.log 大小=2353398 SHA256=2ad0ee5c37d878ce053a3eb1cda94e45bb9777fb97bb5b824d804dde62fcf788
+  日志行数=43118
+  日志首尾：
+    GPT LOG BRIDGE ARCHIVE
+    任务 UUID：a6894b510081449582237c37e93775be
+    开始时间：2026-11-22T03:25:10.690050+08:00
+    命令：cat /data/data/com.termux/files/home/PE12_LOCAL_READBACK.txt
+    源码状态：not_detected
+    源码 SHA256：e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+    ------------------------------------------------
+    PE12 本地资料包回读报告
+    ============================================================
+    文件：/data/data/com.termux/files/home/PE12_READ_DELIVERY_20261122_022820/PE12_analysis_materials.zip
+    大小：867962 bytes
+    SHA256：c4fb913b2058eceaa5113a05613f174a9a62db5d8b0bb946f2b1f84f27a09b34
+    ...日志中段省略...
+          "path": "extracted/system/system/app/CarrierDefaultApp/oat/arm64/CarrierDefaultApp.odex",
+          "size": 17328,
+          "sha256": "e2b28b65f20ffbf19a6fa7575d56abeee8822d0bd3fe10e7eb8e947d17fd877c"
+        },
+        {
+          "path": "extracted/system/system/app/CarrierDefaultApp/oat/arm64/CarrierDefaultApp.vdex",
+          "size": 536,
+          "sha256": "f64e56d3896315a785cb6e6e1183d3b94094833fc2d58ba98d3b43a3c6f4c0bd"
+        }
+      ]
+    }
+    [命令退出状态] 0
+  关键记录数=5419
+    L6 源码 SHA256：e82a7eeac3daeeedcec2db0fa5379a21a16b4378aba6587ae2fdf5cc49de468a
+    L12 SHA256：c4fb913b2058eceaa5113a05613f174a9a62db5d8b0bb946f2b1f84f27a09b34
+    L31 materials/reports/06_gpu.json
+    L228 materials/extracted/system/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml
+    L355   "source_sha256": "4e6974b213376e7516dbe40d6f253d50905cd18957e28a1b35a9e8473350a5eb",
+    L714 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+    L715 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256
+    L716 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
+    L894 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libCB.so
+    L1074 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libgpu_tonemapper.so
+    L1075 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libgpustats.so
+    L1632 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib64/libgpu_tonemapper.so
+    L1633 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib64/libgpustats.so
+    L2190 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/bin/cameraserver
+    L2219 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/bin/gpuservice
+    L2373 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/bpf/gpu_mem.o
+    L2410 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/init/cameraserver.rc
+    L2417 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/init/gpuservice.rc
+    L2671 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/selinux/plat_sepolicy_and_mapping.sha256
+    L2707 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml
+    L2904 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/fonts/NotoSerifNyiakengPuachueHmong-VF.ttf
+    L3512 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.common@2.0.so
+    L3513 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.device@2.0.so
+    L3514 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.device@2.1.so
+    L3515 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.0.so
+    L3516 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.1.so
+    L3517 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.2.so
+    L3812 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libcameraservice.so
+    L3888 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpumem.so
+    L3889 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpumemtracer.so
+    L3890 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpuservice.so
+    L4089 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libthiserror.dylib.so
+    L4543 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/etc/selinux/product_sepolicy_and_mapping.sha256
+    L4690 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/media/audio/ui/NFCTransferComplete.ogg
+    L4691 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/media/audio/ui/NFCTransferInitiated.ogg
+    L5229 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/system_ext/etc/selinux/system_ext_sepolicy_and_mapping.sha256
+    L5785   "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+    L5802 - system: `/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img`
+    L5803   - SHA256: `f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0`
+    L5804 - vendor: `/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img`
+    L5805   - SHA256: `81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7`
+    L5807   - SHA256: `4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d`
+    L5814 - 5. Native HAL分析: SUCCESS
+    L5815 - 6. GPU及libCB.so分析: SUCCESS
+    L5834     "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img",
+    L5836     "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+    L5837     "file": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img: Linux rev 1.0 ext2 filesystem data, UUID=84e9bece-7963-5709-a158-39a7ab93e6eb (extents) (large files) (huge files)"
+    L5841     "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img",
+    L5843     "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+    L5844     "file": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img: Linux rev 1.0 ext2 filesystem data, UUID=22ef408e-d320-5aee-bae6-c8050afd779c, volume name \"vendor\" (extents) (large files) (huge files)"
+    L5850     "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+    L5867       "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img",
+    L5868       "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+    L5872       "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img",
+    L5873       "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+    L5878       "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+    L5887       "result": "镜像尺寸、格式、SHA256及可用文件系统检查完成"
+    L5909       "name": "Native HAL分析",
+    L5915       "name": "GPU及libCB.so分析",
+    L5917       "result": "GPU相关文件=73，libCB.so=1"
+    L5923       "result": "{'boot_found': True, 'boot_path': '/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Backup/boot.img', 'tools': {'unpackbootimg': None, 'magiskboot': None, 'avbtool': '/data/data/com.termux/files/usr/bin/avbtool'}, 'size': 67108864, 'sha256': '4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d', 'file': '/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Backup/boot.img: Android bootimg, kernel (0x8000), ramdisk (0x1000000), page size: 4096, cm
+    L6321     "system/lib64/libgpumem.so",
+    L6400     "system/lib64/libgpuservice.so",
+    L6441     "system/lib64/libthiserror.dylib.so",
+    L6457     "system/lib64/libcameraservice.so",
+    L6468     "system/lib64/libgpumemtracer.so",
+    L6486     "system/lib64/android.frameworks.cameraservice.service@2.2.so",
+    L6540     "system/lib64/android.frameworks.cameraservice.device@2.0.so",
+    L6610     "system/lib64/android.frameworks.cameraservice.service@2.1.so",
+    L6737     "system/lib64/android.frameworks.cameraservice.common@2.0.so",
+    L6843     "system/lib64/android.frameworks.cameraservice.service@2.0.so",
+    L6899     "system/lib64/android.frameworks.cameraservice.device@2.1.so",
+    L7113     "lib64/libgpu_tonemapper.so",
+    L7225     "lib64/libgpustats.so",
+    L7615     "lib/libgpu_tonemapper.so",
+    L7670     "lib/libCB.so",
+    L7996     "lib/libgpustats.so",
+    L8627     "system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml",
+    L9082     "system/lib64/libgpumem.so",
+    L9161     "system/lib64/libgpuservice.so",
+    L9202     "system/lib64/libthiserror.dylib.so",
+    L9218     "system/lib64/libcameraservice.so",
+    L9229     "system/lib64/libgpumemtracer.so",
+    L9247     "system/lib64/android.frameworks.cameraservice.service@2.2.so",
+    L9301     "system/lib64/android.frameworks.cameraservice.device@2.0.so",
+    L9371     "system/lib64/android.frameworks.cameraservice.service@2.1.so",
+    L9498     "system/lib64/android.frameworks.cameraservice.common@2.0.so",
+    L9604     "system/lib64/android.frameworks.cameraservice.service@2.0.so",
+    L9660     "system/lib64/android.frameworks.cameraservice.device@2.1.so",
+    L9836 文件：materials/reports/06_gpu.json
+    L9841     "path": "system/bin/gpuservice",
+    L9843     "sha256": "a4bfad54eac2b7ceff0642b2024afe33298545e1aef42f6f6494fbb716966743"
+    L9846     "path": "system/fonts/NotoSerifNyiakengPuachueHmong-VF.ttf",
+    L9848     "sha256": "b3ff4d8f0a592a484ffeb2066f4d9bf73a1506fa2b725852c10a2b8c747834a6"
+    L9853     "sha256": "0e6c678e673833152103857fd69846fd59897a991d4a4817755595c7438db0ca"
+    L9858     "sha256": "aa39ddbfb2fb720449089897000c54b72974b6c436adab3ef46f06db3fb5c687"
+    L9863     "sha256": "300e21f161312032319669a99d403490ee5a74f92b8604a7d063891bf28ab0db"
+    L9868     "sha256": "1e39e08b35ddf97e57f351cbe15389b09fe31a08c1be79fab3d8e3bc9d2786d1"
+    L9873     "sha256": "67a8c6b0e3f2ae73bb998241b924943dc7037f72832060d1f156911182ff3088"
+    L9878     "sha256": "d4e51e5604a49d3d4efc4497deaa993414c04031aa613cf61b906bc908b56c44"
+
+[5] 本地完整读取报告
+文件大小=2353009 SHA256=a4e5bedc198276563d03b91c21325fed6221127fa8d360e1d9aa1fa0be17bd7c
+行数=43111
+关键记录数=5418
+  L5 SHA256：c4fb913b2058eceaa5113a05613f174a9a62db5d8b0bb946f2b1f84f27a09b34
+  L24 materials/reports/06_gpu.json
+  L221 materials/extracted/system/system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml
+  L348   "source_sha256": "4e6974b213376e7516dbe40d6f253d50905cd18957e28a1b35a9e8473350a5eb",
+  L708 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.plat_sepolicy_and_mapping.sha256
+  L709 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.product_sepolicy_and_mapping.sha256
+  L710 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//etc/selinux/precompiled_sepolicy.system_ext_sepolicy_and_mapping.sha256
+  L888 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libCB.so
+  L1068 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libgpu_tonemapper.so
+  L1069 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib/libgpustats.so
+  L1626 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib64/libgpu_tonemapper.so
+  L1627 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/vendor//lib64/libgpustats.so
+  L2184 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/bin/cameraserver
+  L2213 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/bin/gpuservice
+  L2367 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/bpf/gpu_mem.o
+  L2404 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/init/cameraserver.rc
+  L2411 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/init/gpuservice.rc
+  L2665 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/selinux/plat_sepolicy_and_mapping.sha256
+  L2701 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml
+  L2898 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/fonts/NotoSerifNyiakengPuachueHmong-VF.ttf
+  L3506 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.common@2.0.so
+  L3507 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.device@2.0.so
+  L3508 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.device@2.1.so
+  L3509 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.0.so
+  L3510 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.1.so
+  L3511 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/android.frameworks.cameraservice.service@2.2.so
+  L3806 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libcameraservice.so
+  L3882 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpumem.so
+  L3883 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpumemtracer.so
+  L3884 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libgpuservice.so
+  L4083 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/lib64/libthiserror.dylib.so
+  L4537 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/etc/selinux/product_sepolicy_and_mapping.sha256
+  L4684 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/media/audio/ui/NFCTransferComplete.ogg
+  L4685 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/product/media/audio/ui/NFCTransferInitiated.ogg
+  L5223 dump_file: Operation not permitted while changing ownership of /data/data/com.termux/files/home/PE12_10_STAGE_20261122_014205/extracted/system//system/system_ext/etc/selinux/system_ext_sepolicy_and_mapping.sha256
+  L5779   "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+  L5796 - system: `/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img`
+  L5797   - SHA256: `f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0`
+  L5798 - vendor: `/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img`
+  L5799   - SHA256: `81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7`
+  L5801   - SHA256: `4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d`
+  L5808 - 5. Native HAL分析: SUCCESS
+  L5809 - 6. GPU及libCB.so分析: SUCCESS
+  L5828     "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img",
+  L5830     "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+  L5831     "file": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img: Linux rev 1.0 ext2 filesystem data, UUID=84e9bece-7963-5709-a158-39a7ab93e6eb (extents) (large files) (huge files)"
+  L5835     "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img",
+  L5837     "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+  L5838     "file": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img: Linux rev 1.0 ext2 filesystem data, UUID=22ef408e-d320-5aee-bae6-c8050afd779c, volume name \"vendor\" (extents) (large files) (huge files)"
+  L5844     "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+  L5861       "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/system.img",
+  L5862       "sha256": "f7cacce31a1c6e9d1edf9b0fd905f314a1e983dd9f5985d333a7396e9048b9b0",
+  L5866       "path": "/data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445/vendor.img",
+  L5867       "sha256": "81b7347c2ecff46deb317fb3c021b20c5596262818516eb4ec0c4152ea201cd7",
+  L5872       "sha256": "4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d",
+  L5881       "result": "镜像尺寸、格式、SHA256及可用文件系统检查完成"
+  L5903       "name": "Native HAL分析",
+  L5909       "name": "GPU及libCB.so分析",
+  L5911       "result": "GPU相关文件=73，libCB.so=1"
+  L5917       "result": "{'boot_found': True, 'boot_path': '/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Backup/boot.img', 'tools': {'unpackbootimg': None, 'magiskboot': None, 'avbtool': '/data/data/com.termux/files/usr/bin/avbtool'}, 'size': 67108864, 'sha256': '4da8fdbff25e1a9ee6b64dbcd103837fc1d2f230607dda0e97c348f95f23052d', 'file': '/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Backup/boot.img: Android bootimg, kernel (0x8000), ramdisk (0x1000000), page size: 4096, cmdline (androidboot.hardware=qcom user_debug=31 msm_rtb.filter=0x37 ehci-hcd.park=3 service_locator.e
+  L6315     "system/lib64/libgpumem.so",
+  L6394     "system/lib64/libgpuservice.so",
+  L6435     "system/lib64/libthiserror.dylib.so",
+  L6451     "system/lib64/libcameraservice.so",
+  L6462     "system/lib64/libgpumemtracer.so",
+  L6480     "system/lib64/android.frameworks.cameraservice.service@2.2.so",
+  L6534     "system/lib64/android.frameworks.cameraservice.device@2.0.so",
+  L6604     "system/lib64/android.frameworks.cameraservice.service@2.1.so",
+  L6731     "system/lib64/android.frameworks.cameraservice.common@2.0.so",
+  L6837     "system/lib64/android.frameworks.cameraservice.service@2.0.so",
+  L6893     "system/lib64/android.frameworks.cameraservice.device@2.1.so",
+  L7107     "lib64/libgpu_tonemapper.so",
+  L7219     "lib64/libgpustats.so",
+  L7609     "lib/libgpu_tonemapper.so",
+  L7664     "lib/libCB.so",
+  L7990     "lib/libgpustats.so",
+  L8621     "system/etc/vintf/manifest/manifest_android.frameworks.cameraservice.service@2.2.xml",
+  L9076     "system/lib64/libgpumem.so",
+  L9155     "system/lib64/libgpuservice.so",
+  L9196     "system/lib64/libthiserror.dylib.so",
+  L9212     "system/lib64/libcameraservice.so",
+  L9223     "system/lib64/libgpumemtracer.so",
+  L9241     "system/lib64/android.frameworks.cameraservice.service@2.2.so",
+  L9295     "system/lib64/android.frameworks.cameraservice.device@2.0.so",
+  L9365     "system/lib64/android.frameworks.cameraservice.service@2.1.so",
+  L9492     "system/lib64/android.frameworks.cameraservice.common@2.0.so",
+  L9598     "system/lib64/android.frameworks.cameraservice.service@2.0.so",
+  L9654     "system/lib64/android.frameworks.cameraservice.device@2.1.so",
+  L9830 文件：materials/reports/06_gpu.json
+  L9835     "path": "system/bin/gpuservice",
+  L9837     "sha256": "a4bfad54eac2b7ceff0642b2024afe33298545e1aef42f6f6494fbb716966743"
+  L9840     "path": "system/fonts/NotoSerifNyiakengPuachueHmong-VF.ttf",
+  L9842     "sha256": "b3ff4d8f0a592a484ffeb2066f4d9bf73a1506fa2b725852c10a2b8c747834a6"
+  L9847     "sha256": "0e6c678e673833152103857fd69846fd59897a991d4a4817755595c7438db0ca"
+  L9852     "sha256": "aa39ddbfb2fb720449089897000c54b72974b6c436adab3ef46f06db3fb5c687"
+  L9857     "sha256": "300e21f161312032319669a99d403490ee5a74f92b8604a7d063891bf28ab0db"
+  L9862     "sha256": "1e39e08b35ddf97e57f351cbe15389b09fe31a08c1be79fab3d8e3bc9d2786d1"
+  L9867     "sha256": "67a8c6b0e3f2ae73bb998241b924943dc7037f72832060d1f156911182ff3088"
+  L9872     "sha256": "d4e51e5604a49d3d4efc4497deaa993414c04031aa613cf61b906bc908b56c44"
+  L9875     "path": "system/lib64/libgpumem.so",
+  L9877     "sha256": "c4ff0a2c56265a8339e7ba1ac19ce3c869d4ab43f45b6a2dd9c7f253eccb662f"
+  L9882     "sha256": "254d4e89b508deb5d9b2eca9b08c42b75e8a1b676387b58dda82bcac9b788f64"
+  L9885     "path": "system/lib64/libgpuservice.so",
+  L9887     "sha256": "3eded96a381de7ff1b2c272b5e280ab8bb63e5d5d802424610161f5d2e43dcd3"
+  L9892     "sha256": "04e77616c9f2507194a80b633282455adf2f28e0473c2acd20649db2eea59395"
+  L9895     "path": "system/lib64/libgpumemtracer.so",
+  L9897     "sha256": "94adbc56416d70f6ddd61276322a88face1ad07bc5d6fa2e74252a4972c31fa8"
+  L9902     "sha256": "83b89a01ed01b1066c46381fcbdf362d3debb63b02039d539630403aed87ec17"
+  L9907     "sha256": "2229272c0548a5b72a8cf008ca2a9be0f3fa32a5d97a2762563db82f6543756e"
+  L9912     "sha256": "9de6c7a8b30996db1137142fc9e78d3230063d1c07ec00d1ac9c5d5684b7c0dd"
+  L9917     "sha256": "2fffbe33ab94072a5a6f1b5144c83eaa63d92c26a5ee56dcf691decd60f1ddb3"
+  L9920     "path": "system/etc/bpf/gpu_mem.o",
+  L9922     "sha256": "5ab0dce83bdb5dea25a5b9ab8ea7a944a8d29d8bc64a7ac19da507c29433fbfa"
+  L9925     "path": "system/etc/init/gpuservice.rc",
+  L9927     "sha256": "a4f71d84d4c830c08aae58a434727691fa972a40a2b5cb8e2288d2d80d42f7de"
+  L9932     "sha256": "6251e4deb7d81989108cb791daf5eef80dc72eb0fca85cb7b5d915799bba56c6"
+  L9937     "sha256": "987499b5d86fffbec7ecedf1746803bdc2fefafb1bca7297404467989b476988"
+  L9942     "sha256": "d4a56481a0984ca1c4ee95476f2ea3a15e418e3247ebaf39f8099b95ed51f133"
+  L9947     "sha256": "5511ca38615b19e550825b80e10ec0b103935062072976538fd78b2031743b42"
+  L9952     "sha256": "b73d71153d4fc95534d85019792df597cde9fe543d67b1dcd9fb1f8c8e8e444f"
+  L9957     "sha256": "1714925aa47ae19c1cfe3f723c2ba0a5d35a90c1961da2ded3deb845e4e2874d"
+  L9962     "sha256": "5447d31a089eb9ef2401e703d1fa104f613f6e0067b9c2e0ea6970352c4981b0"
+  L9965     "path": "lib64/libgpu_tonemapper.so",
+  L9967     "sha256": "17a6e5be213c05ba81c0b985df72d7f3290da424276cd0a2d7a19d4a1ad6475f"
+  L9970     "path": "lib64/libgpustats.so",
+  L9972     "sha256": "2577929ad7cb4b4a15f2a0d01a6c9b91e45c047712ed3ba1ce88f98a9e14e756"
+  L9977     "sha256": "0af4da14c92af745ff5da86cb104259a069f04db82171112ecf4dc79b825db2d"
+  L9982     "sha256": "7ba71ca1d2be2bc4917fbe998b0b7cafa55f37a5e48e790d5c79da7c1277fc51"
+  L9987     "sha256": "0572bf83c877b14ce42b82ba17d8905fa6c9c4f2d19df5efe88fd6f28cbc90d3"
+  L9992     "sha256": "392d69a27f21275393ff92229bfd933d38727b19679ffa31bdba83d67fcb248b"
+  L9995     "path": "lib/libgpu_tonemapper.so",
+  L9997     "sha256": "5d463a3e9888c720f98f708b7f56a239d27286f935342022e74d48e593bea659"
+  L10000     "path": "lib/libCB.so",
+  L10002     "sha256": "960575f8c724349573d6b9c23231c84fcd624cd26d15afd82adfddbec2b0b5a7"
+  L10007     "sha256": "16609b79ec24dfa20ff2f231b763c38252e7441e0ad441031e34a2122f138a40"
+  L10012     "sha256": "c27d3aa9985f75c7e9f55f269525523b95dd13b9221f2e8bc4289ae7a285bff4"
+  L10017     "sha256": "0abd1937f30fa0aa2b97667c6177f25a227084adc8e867e3e4a87e7156779f1a"
+  L10022     "sha256": "9b472c743d9738f83d485d82a79768fa075e8a6dabc7be7ce7b5deedebd8bb84"
+  L10027     "sha256": "ae0bc91dd8563d86baffb2b9e856499ca85eca5753c8154f2973e54d3dca14e6"
+  L10030     "path": "lib/libgpustats.so",
+  L10032     "sha256": "f759e16dd7740b8cfb947c1aab3929b253a42d98d331b3b39979f51884f951e6"
+  L10037     "sha256": "0abd1937f30fa0aa2b97667c6177f25a227084adc8e867e3e4a87e7156779f1a"
+  L10042     "sha256": "46b1e75474247dbab5d06c66cab26ecf1dc644ee87ea577a530a7b7e448399cf"
+  L10047     "sha256": "abc2f741e7736563dd3d7f1bb1f6e3680a90f7aa3899f810645f2919fdb3cd67"
+  L10052     "sha256": "c3ef7423be50c13b1e9c90d16e0ff6662776b90801043ab7142e76f62f06932d"
+  L10057     "sha256": "6ccf57869e7194f6f079bee30fb857b296b6b489950206d839286a51f028b94f"
+  L10062     "sha256": "c27d3aa9985f75c7e9f55f269525523b95dd13b9221f2e8bc4289ae7a285bff4"
+  L10067     "sha256": "70326b411e9441287295e66933a0bd2e3b4147201a76edb10b63392395cfac22"
+  L10072     "sha256": "f42ad0fdd8f93a31200611540431ee8317d232b2a174fab19301c3d1d59ae1d6"
+  L10077     "sha256": "a0d611eeb3bbb68d640494806be451c6432d3b153d6a222523ecb431db47a8d3"
+  L10082     "sha256": "7d261d26f917550d3a738d9dad2273e7f1ee55128896ce10ee4b207a6f10ec4c"
+  L10087     "sha256": "5975d35a142c723225117f8368b07d8092c2af31402a0c05d5cc6cc472ac3436"
+  L10092     "sha256": "d129c09a41cb963a87e3be6c62eaf32077ba951f8d7472b3e4be37883a7daeb6"
+  L10097     "sha256": "f3b8f3d5fba028984ec64785c69b4686aad62586dba6480cf394b890187c65f3"
+  L10102     "sha256": "108abf3d147a92192ef9d0d32dc48eef7d6fb6afa345d503c7e0a9b34c269a40"
+  L10107     "sha256": "e97ea6f289685888a222ffc123caeb246d40e779990d8109ece51373d74115d0"
+  L10112     "sha256": "904ce44cd954fa20847d989317ff2163867ab7bc391360a82c468dd7b91ffc6e"
+  L10117     "sha256": "0af4da14c92af745ff5da86cb104259a069f04db82171112ecf4dc79b825db2d"
+  L10122     "sha256": "8b688badd51c55e10a04b89bc48b0845c8d0a044e747b532ed3b9008b75597aa"
+  L10127     "sha256": "643e8059e9afa572b241fb0e60bb6e8d99c0271d2401846f31523dba6a95d4ef"
+
+[6] GPU、libCB.so与Native HAL
+/vendor/lib/libCB.so 存在=True
+  大小=1744076
+  SHA256=960575f8c724349573d6b9c23231c84fcd624cd26d15afd82adfddbec2b0b5a7
+  file=/vendor/lib/libCB.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 29, BuildID[md5/uuid]=e325692a9581a6c699329493e689a188, stripped
+/vendor/lib64/libCB.so 存在=False
+/vendor/lib64/libOpenCL.so 存在=True
+  大小=116272
+  SHA256=4ebc5a801315073dd9011696a248243832665ea4773e986d5a737ac242f06707
+  file=/vendor/lib64/libOpenCL.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, for Android 29, BuildID[md5/uuid]=159daf7674fe824be6413d1c4d04c1d0, stripped
+/vendor/lib/libOpenCL.so 存在=True
+  大小=92164
+  SHA256=5ae9bc20dde0fc5a1a3b9abed94a9042b67dccdfbc3e3d93e714dcdae0971d12
+  file=/vendor/lib/libOpenCL.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, for Android 29, BuildID[md5/uuid]=54f3db866c443febcecb3e79f8318cc0, stripped
+/vendor/lib64/egl 存在=True
+  文件=libq3dtools_esx.so, eglSubDriverAndroid.so, libGLESv2_adreno.so, libEGL_adreno.so, libQTapGLES.so, libq3dtools_adreno.so, libGLESv1_CM_adreno.so
+/vendor/lib/egl 存在=True
+  文件=libq3dtools_esx.so, eglSubDriverAndroid.so, libGLESv2_adreno.so, libEGL_adreno.so, libQTapGLES.so, libq3dtools_adreno.so, libGLESv1_CM_adreno.so
+/vendor/lib64/hw 存在=True
+  文件=memtrack.msm8998.so, vendor.qti.hardware.btconfigstore@1.0-impl.so, vendor.qti.hardware.soter@1.0-impl.so, audio.primary.default.so, hwcomposer.msm8998.so, android.hardware.graphics.allocator@2.0-impl.so, gralloc.default.so, vulkan.msm8998.so, audio.usb.default.so, android.hardware.bluetooth@1.0-impl-qti.so, vendor.qti.hardware.bluetooth_sar@1.0-impl.so, vendor.qti.gnss@3.0-impl.so, activity_recognition.msm8998.so, vendor.qti.hardware.qteeconnector@1.0-impl.so, local_time.default.so, android.hardware.gatekeeper@1.0-impl.so, android.hardware.graphics.mapper@2.0-impl-2.1.so, gatekeeper.msm8998.so, android.hardware.health@2.0-impl-2.1.so, vibrator.default.so, fingerprint.fpc.so, vendor.qti.hardware.sensorscalibrate@1.0-impl.so, gralloc.msm8998.so, com.qualcomm.qti.ant@1.0-impl.so, android.hardware.renderscript@1.0-impl.so, android.hardware.memtrack@1.0-impl.so, keystore.msm8998.so, android.hardware.audio@6.0-impl.so, android.hardware.keymaster@3.0-impl.so, android.hardware.sensors@1.0-impl.so, audio.primary.msm8998.so, vendor.qti.hardware.alarm@1.0-impl.so, android.hardware.gnss@2.0-impl-qti.so, android.hardware.audio.effect@6.0-impl.so, audio.bluetooth.default.so, android.hardware.drm@1.0-impl.so, power.default.so, fingerprint.goodix.so, audio.r_submix.default.so, vendor.qti.esepowermanager@1.0-impl.so
+/vendor/lib/hw 存在=True
+  文件=memtrack.msm8998.so, vendor.qti.hardware.soter@1.0-impl.so, audio.primary.default.so, hwcomposer.msm8998.so, gralloc.default.so, vulkan.msm8998.so, audio.usb.default.so, vendor.qti.gnss@3.0-impl.so, activity_recognition.msm8998.so, android.hardware.bluetooth.audio@2.0-impl.so, camera.msm8998.so, vendor.qti.hardware.qteeconnector@1.0-impl.so, local_time.default.so, android.hardware.gatekeeper@1.0-impl.so, android.hardware.graphics.mapper@2.0-impl-2.1.so, gatekeeper.msm8998.so, vibrator.default.so, vendor.qti.hardware.sensorscalibrate@1.0-impl.so, gralloc.msm8998.so, android.hardware.renderscript@1.0-impl.so, android.hardware.memtrack@1.0-impl.so, keystore.msm8998.so, android.hardware.audio@6.0-impl.so, android.hardware.keymaster@3.0-impl.so, audio.primary.msm8998.so, vendor.qti.hardware.alarm@1.0-impl.so, android.hardware.gnss@2.0-impl-qti.so, android.hardware.camera.provider@2.4-impl.so, android.hardware.audio.effect@6.0-impl.so, audio.bluetooth.default.so, power.default.so, audio.r_submix.default.so, vendor.qti.esepowermanager@1.0-impl.so
+/vendor/bin/hw 存在=True
+  无法列出：PermissionError
+/vendor/etc/vintf/manifest.xml 存在=True
+  大小=22324
+Native HAL manifest关键条目：
+  L6 <hal format="hidl">
+  L7 <name>android.hardware.audio</name>
+  L11 <name>IDevicesFactory</name>
+  L14 <fqname>@6.0::IDevicesFactory/default</fqname>
+  L16 <hal format="hidl">
+  L17 <name>android.hardware.audio.effect</name>
+  L21 <name>IEffectsFactory</name>
+  L24 <fqname>@6.0::IEffectsFactory/default</fqname>
+  L26 <hal format="hidl">
+  L27 <name>android.hardware.bluetooth</name>
+  L31 <name>IBluetoothHci</name>
+  L34 <fqname>@1.0::IBluetoothHci/default</fqname>
+  L36 <hal format="hidl">
+  L37 <name>android.hardware.bluetooth.audio</name>
+  L41 <name>IBluetoothAudioProvidersFactory</name>
+  L44 <fqname>@2.0::IBluetoothAudioProvidersFactory/default</fqname>
+  L46 <hal format="hidl">
+  L47 <name>android.hardware.camera.provider</name>
+  L51 <name>ICameraProvider</name>
+  L54 <fqname>@2.4::ICameraProvider/legacy/0</fqname>
+  L56 <hal format="hidl">
+  L57 <name>android.hardware.configstore</name>
+  L61 <name>ISurfaceFlingerConfigs</name>
+  L64 <fqname>@1.1::ISurfaceFlingerConfigs/default</fqname>
+  L66 <hal format="hidl">
+  L67 <name>android.hardware.drm</name>
+  L71 <name>ICryptoFactory</name>
+  L75 <name>IDrmFactory</name>
+  L78 <fqname>@1.0::ICryptoFactory/default</fqname>
+  L79 <fqname>@1.0::IDrmFactory/default</fqname>
+  L80 <fqname>@1.2::ICryptoFactory/widevine</fqname>
+  L81 <fqname>@1.2::IDrmFactory/widevine</fqname>
+  L82 <fqname>@1.3::ICryptoFactory/clearkey</fqname>
+  L83 <fqname>@1.3::IDrmFactory/clearkey</fqname>
+  L85 <hal format="hidl">
+  L86 <name>android.hardware.gatekeeper</name>
+  L90 <name>IGatekeeper</name>
+  L93 <fqname>@1.0::IGatekeeper/default</fqname>
+  L95 <hal format="hidl">
+  L96 <name>android.hardware.graphics.allocator</name>
+  L100 <name>IAllocator</name>
+  L103 <fqname>@2.0::IAllocator/default</fqname>
+  L105 <hal format="hidl">
+  L106 <name>android.hardware.graphics.composer</name>
+  L110 <name>IComposer</name>
+  L113 <fqname>@2.1::IComposer/default</fqname>
+  L115 <hal format="hidl">
+  L116 <name>android.hardware.graphics.mapper</name>
+  L120 <name>IMapper</name>
+  L123 <fqname>@2.1::IMapper/default</fqname>
+  L125 <hal format="hidl">
+  L126 <name>android.hardware.keymaster</name>
+  L130 <name>IKeymasterDevice</name>
+  L133 <fqname>@3.0::IKeymasterDevice/default</fqname>
+  L135 <hal format="hidl">
+  L136 <name>android.hardware.media.omx</name>
+  L140 <name>IOmx</name>
+  L144 <name>IOmxStore</name>
+  L147 <fqname>@1.0::IOmx/default</fqname>
+  L148 <fqname>@1.0::IOmxStore/default</fqname>
+  L150 <hal format="hidl">
+  L151 <name>android.hardware.memtrack</name>
+  L155 <name>IMemtrack</name>
+  L158 <fqname>@1.0::IMemtrack/default</fqname>
+  L160 <hal format="hidl">
+  L161 <name>android.hardware.nfc</name>
+  L165 <name>INfc</name>
+  L168 <fqname>@1.2::INfc/default</fqname>
+  L170 <hal format="hidl">
+  L171 <name>android.hardware.radio</name>
+  L173 <fqname>@1.2::ISap/slot1</fqname>
+  L174 <fqname>@1.2::ISap/slot2</fqname>
+  L175 <fqname>@1.4::IRadio/slot1</fqname>
+  L176 <fqname>@1.4::IRadio/slot2</fqname>
+  L178 <hal format="hidl">
+  L179 <name>android.hardware.radio.config</name>
+  L183 <name>IRadioConfig</name>
+  L186 <fqname>@1.2::IRadioConfig/default</fqname>
+  L188 <hal format="hidl">
+  L189 <name>android.hardware.renderscript</name>
+  L193 <hal format="hidl">
+  L194 <name>android.hardware.secure_element</name>
+  L198 <name>ISecureElement</name>
+  L202 <fqname>@1.2::ISecureElement/SIM1</fqname>
+  L203 <fqname>@1.2::ISecureElement/SIM2</fqname>
+  L205 <hal format="hidl">
+  L206 <name>android.hardware.sensors</name>
+  L210 <name>ISensors</name>
+  L213 <fqname>@1.0::ISensors/default</fqname>
+  L215 <hal format="hidl">
+  L216 <name>android.hardware.tetheroffload.config</name>
+  L220 <name>IOffloadConfig</name>
+  L223 <fqname>@1.0::IOffloadConfig/default</fqname>
+  L225 <hal format="hidl">
+  L226 <name>android.hardware.tetheroffload.control</name>
+  L230 <name>IOffloadControl</name>
+  L233 <fqname>@1.0::IOffloadControl/default</fqname>
+  L235 <hal format="hidl">
+  L236 <name>com.qualcomm.qti.ant</name>
+  L240 <name>IAntHci</name>
+  L243 <fqname>@1.0::IAntHci/default</fqname>
+  L245 <hal format="hidl">
+  L246 <name>com.qualcomm.qti.dpm.api</name>
+  L250 <name>IdpmQmi</name>
+  L253 <fqname>@1.0::IdpmQmi/dpmQmiService</fqname>
+  L255 <hal format="hidl">
+  L256 <name>com.qualcomm.qti.imscmservice</name>
+  L260 <name>IImsCmService</name>
+  L263 <fqname>@2.2::IImsCmService/qti.ims.connectionmanagerservice</fqname>
+  L265 <hal format="hidl">
+  L266 <name>com.qualcomm.qti.uceservice</name>
+  L270 <name>IUceService</name>
+  L273 <fqname>@2.3::IUceService/com.qualcomm.qti.uceservice</fqname>
+  L275 <hal format="hidl">
+  L276 <name>vendor.display.color</name>
+  L280 <name>IDisplayColor</name>
+  L283 <fqname>@1.0::IDisplayColor/default</fqname>
+  L285 <hal format="hidl">
+  L286 <name>vendor.display.config</name>
+  L290 <name>IDisplayConfig</name>
+  L293 <fqname>@1.9::IDisplayConfig/default</fqname>
+  L295 <hal format="hidl">
+  L296 <name>vendor.display.postproc</name>
+  L300 <name>IDisplayPostproc</name>
+  L303 <fqname>@1.0::IDisplayPostproc/default</fqname>
+  L305 <hal format="hidl">
+  L306 <name>vendor.nxp.nxpese</name>
+  L310 <name>INxpEse</name>
+  L313 <fqname>@1.0::INxpEse/default</fqname>
+  L315 <hal format="hidl">
+  L316 <name>vendor.oneplus.camera.CameraHIDL</name>
+  L320 <name>IOnePlusCameraProvider</name>
+  L323 <fqname>@1.0::IOnePlusCameraProvider/default</fqname>
+  L325 <hal format="hidl">
+  L326 <name>vendor.oneplus.fingerprint.extension</name>
+  L330 <name>IVendorFingerprintExtensions</name>
+  L333 <fqname>@1.0::IVendorFingerprintExtensions/default</fqname>
+  L335 <hal format="hidl">
+  L336 <name>vendor.oneplus.hardware.drmkey</name>
+  L340 <name>IOneplusDrmKey</name>
+  L343 <fqname>@1.0::IOneplusDrmKey/default</fqname>
+  L345 <hal format="hidl">
+  L346 <name>vendor.oneplus.hardware.ifaa</name>
+  L350 <name>IOneplusIfaa</name>
+  L353 <fqname>@2.0::IOneplusIfaa/default</fqname>
+  L355 <hal format="hidl">
+  L356 <name>vendor.qti.data.factory</name>
+  L360 <name>IFactory</name>
+  L363 <fqname>@2.2::IFactory/default</fqname>
+  L365 <hal format="hidl">
+  L366 <name>vendor.qti.esepowermanager</name>
+  L370 <name>IEsePowerManager</name>
+  L373 <fqname>@1.0::IEsePowerManager/default</fqname>
+  L375 <hal format="hidl">
+  L376 <name>vendor.qti.hardware.alarm</name>
+  L380 <name>IAlarm</name>
+  L383 <fqname>@1.0::IAlarm/default</fqname>
+  L385 <hal format="hidl">
+  L386 <name>vendor.qti.hardware.bluetooth_audio</name>
+  L390 <name>IBluetoothAudioProvidersFactory</name>
+  L393 <fqname>@2.0::IBluetoothAudioProvidersFactory/default</fqname>
+  L395 <hal format="hidl">
+  L396 <name>vendor.qti.hardware.bluetooth_sar</name>
+  L400 <name>IBluetoothSar</name>
+  L403 <fqname>@1.0::IBluetoothSar/default</fqname>
+  L405 <hal format="hidl">
+  L406 <name>vendor.qti.hardware.btconfigstore</name>
+  L410 <name>IBTConfigStore</name>
+  L413 <fqname>@1.0::IBTConfigStore/default</fqname>
+  L415 <hal format="hidl">
+  L416 <name>vendor.qti.hardware.data.connection</name>
+  L420 <name>IDataConnection</name>
+  L424 <fqname>@1.1::IDataConnection/slot1</fqname>
+  L425 <fqname>@1.1::IDataConnection/slot2</fqname>
+  L427 <hal format="hidl">
+  L428 <name>vendor.qti.hardware.data.iwlan</name>
+  L432 <name>IIWlan</name>
+  L436 <fqname>@1.0::IIWlan/slot1</fqname>
+  L437 <fqname>@1.0::IIWlan/slot2</fqname>
+  L439 <hal format="hidl">
+  L440 <name>vendor.qti.hardware.data.latency</name>
+  L444 <name>ILinkLatency</name>
+  L447 <fqname>@1.0::ILinkLatency/default</fqname>
+  L449 <hal format="hidl">
+  L450 <name>vendor.qti.hardware.factory</name>
+  L454 <name>IFactory</name>
+  L457 <fqname>@1.1::IFactory/default</fqname>
+  L459 <hal format="hidl">
+  L460 <name>vendor.qti.hardware.fm</name>
+  L464 <name>IFmHci</name>
+  L467 <fqname>@1.0::IFmHci/default</fqname>
+  L469 <hal format="hidl">
+  L470 <name>vendor.qti.hardware.qdutils_disp</name>
+  L474 <name>IQdutilsDisp</name>
+  L477 <fqname>@1.0::IQdutilsDisp/default</fqname>
+  L479 <hal format="hidl">
+  L480 <name>vendor.qti.hardware.qseecom</name>
+  L484 <name>IQSEECom</name>
+  L487 <fqname>@1.0::IQSEECom/default</fqname>
+  L489 <hal format="hidl">
+  L490 <name>vendor.qti.hardware.qteeconnector</name>
+  L494 <name>IAppConnector</name>
+  L498 <name>IGPAppConnector</name>
+  L501 <fqname>@1.0::IAppConnector/default</fqname>
+  L502 <fqname>@1.0::IGPAppConnector/default</fqname>
+  L504 <hal format="hidl">
+  L505 <name>vendor.qti.hardware.radio.am</name>
+  L509 <name>IQcRilAudio</name>
+  L513 <fqname>@1.0::IQcRilAudio/slot1</fqname>
+  L514 <fqname>@1.0::IQcRilAudio/slot2</fqname>
+  L516 <hal format="hidl">
+  L517 <name>vendor.qti.hardware.radio.ims</name>
+  L521 <name>IImsRadio</name>
+  L525 <fqname>@1.6::IImsRadio/imsradio0</fqname>
+  L526 <fqname>@1.6::IImsRadio/imsradio1</fqname>
+  L528 <hal format="hidl">
+  L529 <name>vendor.qti.hardware.radio.lpa</name>
+  L533 <name>IUimLpa</name>
+  L537 <fqname>@1.1::IUimLpa/UimLpa0</fqname>
+  L538 <fqname>@1.1::IUimLpa/UimLpa1</fqname>
+  L540 <hal format="hidl">
+  L541 <name>vendor.qti.hardware.radio.qcrilhook</name>
+  L545 <name>IQtiOemHook</name>
+  L549 <fqname>@1.0::IQtiOemHook/oemhook0</fqname>
+  L550 <fqname>@1.0::IQtiOemHook/oemhook1</fqname>
+  L552 <hal format="hidl">
+  L553 <name>vendor.qti.hardware.radio.qtiradio</name>
+  L557 <name>IQtiRadio</name>
+  L561 <fqname>@2.4::IQtiRadio/slot1</fqname>
+  L562 <fqname>@2.4::IQtiRadio/slot2</fqname>
+  L564 <hal format="hidl">
+  L565 <name>vendor.qti.hardware.radio.uim</name>
+  L569 <name>IUim</name>
+  L573 <fqname>@1.2::IUim/Uim0</fqname>
+  L574 <fqname>@1.2::IUim/Uim1</fqname>
+  L576 <hal format="hidl">
+  L577 <name>vendor.qti.hardware.radio.uim_remote_client</name>
+  L581 <name>IUimRemoteServiceClient</name>
+  L585 <fqname>@1.0::IUimRemoteServiceClient/uimRemoteClient0</fqname>
+  L586 <fqname>@1.0::IUimRemoteServiceClient/uimRemoteClient1</fqname>
+  L588 <hal format="hidl">
+  L589 <name>vendor.qti.hardware.radio.uim_remote_server</name>
+  L593 <name>IUimRemoteServiceServer</name>
+  L597 <fqname>@1.0::IUimRemoteServiceServer/uimRemoteServer0</fqname>
+  L598 <fqname>@1.0::IUimRemoteServiceServer/uimRemoteServer1</fqname>
+  L600 <hal format="hidl">
+  L601 <name>vendor.qti.hardware.sensorscalibrate</name>
+  L605 <name>ISensorsCalibrate</name>
+  L608 <fqname>@1.0::ISensorsCalibrate/default</fqname>
+  L610 <hal format="hidl">
+  L611 <name>vendor.qti.hardware.soter</name>
+  L615 <name>ISoter</name>
+  L618 <fqname>@1.0::ISoter/default</fqname>
+  L620 <hal format="hidl">
+  L621 <name>vendor.qti.hardware.tui_comm</name>
+  L625 <name>ITuiComm</name>
+  L628 <fqname>@1.0::ITuiComm/default</fqname>
+  L630 <hal format="hidl">
+  L631 <name>vendor.qti.ims.callinfo</name>
+  L635 <name>IService</name>
+  L638 <fqname>@1.0::IService/default</fqname>
+  L640 <hal format="hidl">
+  L641 <name>vendor.qti.ims.factory</name>
+  L645 <name>IImsFactory</name>
+  L648 <fqname>@1.1::IImsFactory/default</fqname>
+  L650 <hal format="hidl">
+  L651 <name>vendor.qti.imsrtpservice</name>
+  L655 <name>IRTPService</name>
+  L658 <fqname>@3.0::IRTPService/imsrtpservice</fqname>
+
+[7] GPU运行日志
+匹配日志行数=14
+  11-22 03:39:10.439 28839 16138 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+  11-22 03:39:10.439 28839 16138 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+  11-22 03:39:10.439 28839 16138 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+  11-22 03:39:10.441 28839 16138 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+  11-22 03:39:10.443 28839 16138 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+  11-22 03:39:10.444 28839 16138 D CCodecBufferChannel: [c2.android.vorbis.decoder#601] Created input block pool with allocatorID 16 => poolID 149 - OK (0)
+  11-22 03:39:10.445 28839 16138 I CCodecBufferChannel: [c2.android.vorbis.decoder#601] Created output block pool with allocatorID 16 => poolID 341 - OK
+  11-22 03:50:13.323 28839 19366 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+  11-22 03:50:13.323 28839 19366 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+  11-22 03:50:13.323 28839 19366 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+  11-22 03:50:13.330 28839 19366 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+  11-22 03:50:13.333 28839 19366 I CCodecConfig: query failed after returning 7 values (BAD_INDEX)
+  11-22 03:50:13.335 28839 19366 D CCodecBufferChannel: [c2.android.vorbis.decoder#786] Created input block pool with allocatorID 16 => poolID 150 - OK (0)
+  11-22 03:50:13.336 28839 19366 I CCodecBufferChannel: [c2.android.vorbis.decoder#786] Created output block pool with allocatorID 16 => poolID 345 - OK
+
+================================================
+审计结束：只读检查，未覆盖镜像，未刷写设备，未重复构建
+================================================
+
+[命令退出状态] 0
