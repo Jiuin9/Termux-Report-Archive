@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "sh -c \nD=\"/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510\"\necho \"===== OneUI 兼容性审计报告 =====\"\necho \"报告目录：$D\"\nif [ ! -d \"$D\" ]; then\n  echo \"[错误] 报告目录不存在\"\n  exit 2\nfi\necho \"===== 文件清单 =====\"\nls -lahR \"$D\"\nfor n in inventory.json art_boot_image.json dex_parse_errors.json REPORT.md; do\n  f=\"$D/$n\"\n  echo\n  echo \"===== $n =====\"\n  if [ -f \"$f\" ]; then\n    cat \"$f\"\n  else\n    echo \"[缺失] $f\"\n  fi\ndone\n"
+}
