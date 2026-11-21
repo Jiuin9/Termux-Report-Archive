@@ -1,0 +1,8 @@
+GPT LOG BRIDGE
+时间：2026-11-21T10:15:47.930117+08:00
+命令：printf GPT LogBridge compatibility test\n
+输出：标准输出与错误输出合并记录
+----------------------------------------
+GPT LogBridge compatibility test
+
+[命令退出状态] 0
