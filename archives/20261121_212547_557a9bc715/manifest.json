@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "task_id": "20261121_212547_557a9bc715",
+  "created_at": "2026-11-21T21:34:24+0800",
+  "repository": "Jiuin9/Termux-Report-Archive",
+  "branch": "main",
+  "source_report": "20261121_111659",
+  "files": [
+    {
+      "name": "oneui_native_hal_reports.zip",
+      "path": "archives/20261121_212547_557a9bc715/oneui_native_hal_reports.zip",
+      "size_bytes": 394076,
+      "sha256": "5d883705f09cee3eb07ab84f6a061f2b320578dae45035ceb5cd46e79b96d699",
+      "url": "https://github.com/Jiuin9/Termux-Report-Archive/blob/main/archives/20261121_212547_557a9bc715/oneui_native_hal_reports.zip"
+    }
+  ],
+  "contents": [
+    {
+      "name": "ext4_extraction.json",
+      "size_bytes": 3712,
+      "sha256": "3636b748609b835bdee425dee7d4b0c61de4d2b69b36b1018d8571d77dbaa3c6"
+    },
+    {
+      "name": "partition_images.json",
+      "size_bytes": 509,
+      "sha256": "7510c74a3a4a8641344b75e084073ebe7c7cbe4063d76597729a9199ec7f4f0e"
+    },
+    {
+      "name": "NATIVE_HAL_RESULT.json",
+      "size_bytes": 1421,
+      "sha256": "cf3587bdb18f750d4f62bafff02eb09ae8fd789a5f3d515b1f6913b1abe9075f"
+    },
+    {
+      "name": "hal_vintf_init.json",
+      "size_bytes": 426211,
+      "sha256": "7ae467cd7fe62c78d62677bec43171f0354f3438e44e406946d4014471af5a23"
+    },
+    {
+      "name": "REPORT.md",
+      "size_bytes": 654,
+      "sha256": "d01732d36249716b8a7cd41bb6e307af3926a4a1d4fe076c058dc0b17a9c8eba"
+    },
+    {
+      "name": "native_elf.json",
+      "size_bytes": 1554865,
+      "sha256": "08699546a414aa25f4aee0c87b7e60b1493a649f75f2121f48f8c5d977f68cb2"
+    },
+    {
+      "name": "native_dependencies.csv",
+      "size_bytes": 3727696,
+      "sha256": "ebe8b7390e371feb30a93a7a298ba5eea8d7e5840b977de12ca523b4d14de73b"
+    },
+    {
+      "name": "sparse_conversion.json",
+      "size_bytes": 247,
+      "sha256": "41f44dd371f46eb88268d91bd4d2761abf951e5367ec2e7ed6e2497c1ecf4c5a"
+    },
+    {
+      "name": "previous_audit/native_elf.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "name": "previous_audit/FINAL_REPORT.json",
+      "size_bytes": 26872,
+      "sha256": "6de0770bb8f7df92520f8050200f106cb0747f8522f4dc94aa92c514d0772f52"
+    },
+    {
+      "name": "previous_audit/integrity.json",
+      "size_bytes": 1285,
+      "sha256": "d159f2901e2e7126acdbfbce82a630ab44b80552ee9c035265fcd4819adce03c"
+    },
+    {
+      "name": "previous_audit/image_inventory.csv",
+      "size_bytes": 993,
+      "sha256": "27a3c4ec749e3466ef1ed7951062a06921d8e5eb7c41263857d9f682162f23c6"
+    },
+    {
+      "name": "previous_audit/native_dependencies.csv",
+      "size_bytes": 28,
+      "sha256": "f739c2876c01d490af3d4221c0614fd1d66c74c1f541cd80010da3b8e71bd769"
+    },
+    {
+      "name": "previous_audit/art_boot_images.json",
+      "size_bytes": 1537,
+      "sha256": "992713d9b7a1e7e4409676ff2e2b74ea0b8a7c45f5a9b34cad0bb678135c9131"
+    },
+    {
+      "name": "previous_audit/framework_reuse.json",
+      "size_bytes": 22116,
+      "sha256": "81f6db4daf8dff6b73a5da2b5efbbce7834c7fe9537087a7c19b708733029f22"
+    },
+    {
+      "name": "previous_audit/REPORT.md",
+      "size_bytes": 1656,
+      "sha256": "df22b9a3e320f4bd8e5ca3c747972698aebfa976cb24e3c56fde9e46b876c35b"
+    },
+    {
+      "name": "previous_audit/hal_vintf.json",
+      "size_bytes": 48,
+      "sha256": "d82963ca77989800dc78895d45f720fb5a1b18c31300c3f4a9164182e869c21c"
+    },
+    {
+      "name": "previous_audit/ext4_extraction.json",
+      "size_bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "name": "previous_audit/inventory.json",
+      "size_bytes": 15895,
+      "sha256": "646a761015db8a7612eab5047afe591f5da2138b3405ab0002a33fb30377bf00"
+    }
+  ],
+  "warnings": [],
+  "linkage": "task_id plus SHA256"
+}
