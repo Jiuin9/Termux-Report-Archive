@@ -1,0 +1,861 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：7a8ee221124645a9bd158f0afaeff104
+开始时间：2026-11-21T11:10:33.501572+08:00
+命令：sh -c 
+D="/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510"
+echo "===== OneUI 兼容性审计报告 ====="
+echo "报告目录：$D"
+if [ ! -d "$D" ]; then
+  echo "[错误] 报告目录不存在"
+  exit 2
+fi
+echo "===== 文件清单 ====="
+ls -lahR "$D"
+for n in inventory.json art_boot_image.json dex_parse_errors.json REPORT.md; do
+  f="$D/$n"
+  echo
+  echo "===== $n ====="
+  if [ -f "$f" ]; then
+    cat "$f"
+  else
+    echo "[缺失] $f"
+  fi
+done
+
+源码状态：not_detected
+源码 SHA256：be815219bdef6a03b6e98b2a97730a1f23031a3f7f854f3b4039b7fbca56b66a
+------------------------------------------------
+===== OneUI 兼容性审计报告 =====
+报告目录：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510
+===== 文件清单 =====
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510:
+total 104K
+-rw-rw----. 1 root everybody 2.0K Nov 21 11:05 REPORT.md
+-rw-rw----. 1 root everybody 1.3K Nov 21 11:05 art_boot_image.json
+-rw-rw----. 1 root everybody 4.4K Nov 21 11:05 dex_parse_errors.json
+-rw-rw----. 1 root everybody   17 Nov 21 11:05 framework_classes.csv
+-rw-rw----. 1 root everybody 5.8K Nov 21 11:05 framework_dependencies.json
+-rw-rw----. 1 root everybody   18 Nov 21 11:05 framework_methods.csv
+-rw-rw----. 1 root everybody    3 Nov 21 11:05 hal_vintf.json
+-rw-rw----. 1 root everybody  19K Nov 21 11:05 inventory.json
+-rw-rw----. 1 root everybody    3 Nov 21 11:05 native_elf.json
+-rw-rw----. 1 root everybody   43 Nov 21 11:05 native_libraries.csv
+
+===== inventory.json =====
+[
+  {
+    "path": "Audit/samsung_source_rescan_20261120_040247.txt",
+    "size": 6087,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Audit/oneui_component_file_audit_20261120_042442.txt",
+    "size": 206475,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Audit/samsung_system_recovery_20261120_040616.txt",
+    "size": 13174,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Samsung_Source/system.img.ext4",
+    "size": 3921633620,
+    "sha256": null,
+    "type": ".ext4"
+  },
+  {
+    "path": "Samsung_Source/boot.img",
+    "size": 22982928,
+    "sha256": "462877a2f80513c46c52f531a8664d8b1cee8a8a66ed6c68b956152c6abbb4a5",
+    "type": ".img"
+  },
+  {
+    "path": "Framework_Check/framework.jar",
+    "size": 2933,
+    "sha256": "19f154dc4114e43553a56b31b16d9fadc9e278257ffb9fbce2a3ebb5283811c3",
+    "type": ".jar"
+  },
+  {
+    "path": "Framework_Check/services.jar",
+    "size": 4262,
+    "sha256": "a299b3f23a70c426bf32e9b17b85b28b9caaf340a90c1534bc0860f1999b9cb6",
+    "type": ".jar"
+  },
+  {
+    "path": "Framework_Check/boot-framework.oat",
+    "size": 16581648,
+    "sha256": "2b8d765ee00a5cd88c0ec73d44f8f753c695591136a84b846c2d958e5bc3bd9a",
+    "type": ".oat"
+  },
+  {
+    "path": "Framework_Check/services.vdex",
+    "size": 23203816,
+    "sha256": "dfd5d4e2c7234f16d19fa4f4cc9de9e04549719c0d688efa49dfd1685c0ed491",
+    "type": ".vdex"
+  },
+  {
+    "path": "Framework_Check/services.odex",
+    "size": 54844736,
+    "sha256": "39a01b3e17a1f1e5bb5736e9eb18e1d8618b9815dc11676d43d2c41369316180",
+    "type": ".odex"
+  },
+  {
+    "path": "Framework_Check/boot-framework.vdex",
+    "size": 29212292,
+    "sha256": "c6c080ef1ff34fce580f5f2ead12fd3615277b6e39db25eaef564d8dd4665f30",
+    "type": ".vdex"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/boot-framework_classes3.txt",
+    "size": 176098,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/boot-framework_classes2.txt",
+    "size": 16391,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/services_classes2.txt",
+    "size": 87583,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/boot-framework_classes.txt",
+    "size": 4928,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/services_classes.txt",
+    "size": 30266,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/Service_Analysis/services_classes.txt",
+    "size": 294259,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/Service_Analysis/services_classes2.txt",
+    "size": 260254,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/Service_Analysis/SystemServer/services_classes2.txt",
+    "size": 18675,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/Service_Analysis/SystemServer/services_classes.txt",
+    "size": 39352,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/Service_Analysis/Samsung_Packages/services_classes.classes.txt",
+    "size": 30540,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/Samsung_Class_Analysis/Service_Analysis/Samsung_Packages/services_classes2.classes.txt",
+    "size": 90716,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/test_convert/services_classes.cdex",
+    "size": 14296528,
+    "sha256": "03d2feeb8b728be696ad7c2002b0e4a09d255ef95edad133431e7ecb087f321d",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/services_dex/services_classes2.cdex",
+    "size": 21278696,
+    "sha256": "088091cb210c0e7e33478a7f285ce9a471e4c1c353afbfb0d9e9e66989ddb17b",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/services_dex/services_classes.cdex",
+    "size": 13749192,
+    "sha256": "682060280c462fec1318d62b252d7134b56578861f79e2504abb2fdb35c98fe2",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/boot-framework_classes2.cdex",
+    "size": 9869224,
+    "sha256": "ac19a97e9b57bcd9435f3ba14b581478e826cbc8eed4f57466d6f98312d5f508",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/boot-framework_classes.cdex",
+    "size": 9931336,
+    "sha256": "0133e84786f18d7fa79108dfe6c6d23787b69725a1a3091842ba5acc31321bbd",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/boot-framework_classes3.cdex",
+    "size": 10406672,
+    "sha256": "fd31fabc7fab03be11c2299393190071291636204c37cdc368c3927fa55582c0",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/services_classes2.cdex",
+    "size": 9995440,
+    "sha256": "64d586df522961e73b8518d7f20c908c8e1af358e82cb5148e4db16e2a0748ae",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/.framework_index.lock",
+    "size": 0,
+    "sha256": null,
+    "type": ".lock"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes2.cdex",
+    "size": 9869224,
+    "sha256": "ac19a97e9b57bcd9435f3ba14b581478e826cbc8eed4f57466d6f98312d5f508",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Batch_20261116_080801/services_classes2.cdex",
+    "size": 9995440,
+    "sha256": "64d586df522961e73b8518d7f20c908c8e1af358e82cb5148e4db16e2a0748ae",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes3.cdex",
+    "size": 10406672,
+    "sha256": "fd31fabc7fab03be11c2299393190071291636204c37cdc368c3927fa55582c0",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes.cdex",
+    "size": 9931336,
+    "sha256": "0133e84786f18d7fa79108dfe6c6d23787b69725a1a3091842ba5acc31321bbd",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_XML_Probe/probe.log",
+    "size": 0,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_XML_Probe/services_probe.xml",
+    "size": 19807821,
+    "sha256": "6cafd028f4630aea4c990d050fda5eaadfb97ea81974ca5d024aa65735bef416",
+    "type": ".xml"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Verification/services_classes.cdex",
+    "size": 14296528,
+    "sha256": "03d2feeb8b728be696ad7c2002b0e4a09d255ef95edad133431e7ecb087f321d",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes3.dex",
+    "size": 10406672,
+    "sha256": "fd31fabc7fab03be11c2299393190071291636204c37cdc368c3927fa55582c0",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/services_classes.dex",
+    "size": 14296528,
+    "sha256": "03d2feeb8b728be696ad7c2002b0e4a09d255ef95edad133431e7ecb087f321d",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/art_dexdump.txt",
+    "size": 58320295,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes2.dex",
+    "size": 9869224,
+    "sha256": "ac19a97e9b57bcd9435f3ba14b581478e826cbc8eed4f57466d6f98312d5f508",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/services_classes_signature_fixed.dex",
+    "size": 14296528,
+    "sha256": "74b2581977a92888857534cf9de2a80bdc7edb54bfe3461d6b63ca7fbc411160",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes.dex",
+    "size": 9931336,
+    "sha256": "0133e84786f18d7fa79108dfe6c6d23787b69725a1a3091842ba5acc31321bbd",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/services_classes2.dex",
+    "size": 9995440,
+    "sha256": "64d586df522961e73b8518d7f20c908c8e1af358e82cb5148e4db16e2a0748ae",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/Batch/services_classes2.dex",
+    "size": 9995440,
+    "sha256": "64d586df522961e73b8518d7f20c908c8e1af358e82cb5148e4db16e2a0748ae",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes2.dex",
+    "size": 9869224,
+    "sha256": "ac19a97e9b57bcd9435f3ba14b581478e826cbc8eed4f57466d6f98312d5f508",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes3.dex",
+    "size": 10406672,
+    "sha256": "fd31fabc7fab03be11c2299393190071291636204c37cdc368c3927fa55582c0",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes.dex",
+    "size": 9931336,
+    "sha256": "0133e84786f18d7fa79108dfe6c6d23787b69725a1a3091842ba5acc31321bbd",
+    "type": ".dex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes.cdex",
+    "size": 9931336,
+    "sha256": "0133e84786f18d7fa79108dfe6c6d23787b69725a1a3091842ba5acc31321bbd",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes2.cdex",
+    "size": 9869224,
+    "sha256": "ac19a97e9b57bcd9435f3ba14b581478e826cbc8eed4f57466d6f98312d5f508",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes3.log",
+    "size": 130,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes2.log",
+    "size": 130,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes.cdex",
+    "size": 14296528,
+    "sha256": "03d2feeb8b728be696ad7c2002b0e4a09d255ef95edad133431e7ecb087f321d",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes2.cdex",
+    "size": 9995440,
+    "sha256": "64d586df522961e73b8518d7f20c908c8e1af358e82cb5148e4db16e2a0748ae",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes.log",
+    "size": 129,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes3.cdex",
+    "size": 10406672,
+    "sha256": "fd31fabc7fab03be11c2299393190071291636204c37cdc368c3927fa55582c0",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes.log",
+    "size": 122,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes2.log",
+    "size": 123,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/summary.json",
+    "size": 1741,
+    "sha256": null,
+    "type": ".json"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/dependency_edges.csv",
+    "size": 39618952,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/classes.csv",
+    "size": 4982787,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/duplicate_classes.csv",
+    "size": 12079,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/samsung_classes.csv",
+    "size": 876861,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/package_summary.csv",
+    "size": 41469,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/dependency_summary.json",
+    "size": 566,
+    "sha256": null,
+    "type": ".json"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/README.txt",
+    "size": 316,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/inheritance.csv",
+    "size": 4968412,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/cross_group_links.csv",
+    "size": 7859254,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/methods.csv",
+    "size": 44826466,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/fields.csv",
+    "size": 24881530,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/duplicate_class_sources.csv",
+    "size": 20458,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Analysis_20261116_211903/samsung_namespace_summary.csv",
+    "size": 188,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Analysis_20261116_211903/samsung_package_priority.csv",
+    "size": 19873,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Analysis_20261116_211903/samsung_class_priority.csv",
+    "size": 733700,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Analysis_20261116_211903/samsung_relation_summary.csv",
+    "size": 107,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Logs/services_classes.dex.log",
+    "size": 0,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Logs/boot-framework_classes.dex.log",
+    "size": 0,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Logs/services_classes2.dex.log",
+    "size": 0,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Logs/boot-framework_classes2.dex.log",
+    "size": 0,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Logs/boot-framework_classes3.dex.log",
+    "size": 0,
+    "sha256": null,
+    "type": ".log"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/global_service_entry_hints.csv",
+    "size": 409333,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/ANALYSIS_REPORT.txt",
+    "size": 7543,
+    "sha256": null,
+    "type": ".txt"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/binder_inheritance_audit.csv",
+    "size": 7172,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/focus_service_methods.csv",
+    "size": 76939,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/summary.json",
+    "size": 315,
+    "sha256": null,
+    "type": ".json"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/focus_service_dependencies.csv",
+    "size": 73925,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Service_Dependency_Analysis_20261116_213757_309092/focus_service_fields.csv",
+    "size": 77902,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Core_Service_Analysis_20261116_212019/service_candidates.csv",
+    "size": 75406,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Core_Service_Analysis_20261116_212019/non_knox_service_packages.csv",
+    "size": 3009,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/Samsung_Core_Service_Analysis_20261116_212019/non_knox_framework_classes.csv",
+    "size": 501206,
+    "sha256": null,
+    "type": ".csv"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/XML/services_classes.dex.xml",
+    "size": 19807821,
+    "sha256": "6cafd028f4630aea4c990d050fda5eaadfb97ea81974ca5d024aa65735bef416",
+    "type": ".xml"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/XML/services_classes2.dex.xml",
+    "size": 16380120,
+    "sha256": "b5b6772418647c9e2beb57f983c8ba6dea03348c2df5be744eccfa50e4e00951",
+    "type": ".xml"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/XML/boot-framework_classes.dex.xml",
+    "size": 21192954,
+    "sha256": "3b78760d331c8bae945b30481f64a81ba8286548e586d105613ffca8f8773f23",
+    "type": ".xml"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/XML/boot-framework_classes2.dex.xml",
+    "size": 21708263,
+    "sha256": "ac7ecaf536a2f7da4f938297c98413d8726b343c8deffe2ad895d8f937ec9bbd",
+    "type": ".xml"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/Framework_Index_20261116_084058/XML/boot-framework_classes3.dex.xml",
+    "size": 21373789,
+    "sha256": "e8ba5a7a9899f917bd1284080e2eec47bfeb656ba4fbe277012e5b60bab014f5",
+    "type": ".xml"
+  },
+  {
+    "path": "Framework_Check/DEX_Converted/ART_Verification_Test_20261116_082418/services_classes.cdex",
+    "size": 14296528,
+    "sha256": "03d2feeb8b728be696ad7c2002b0e4a09d255ef95edad133431e7ecb087f321d",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/framework_dex/boot-framework_classes.cdex",
+    "size": 9408072,
+    "sha256": "f98e80973a91167e8b98e640f1ebee34ee1642c875b791116e884d64215640a6",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/framework_dex/boot-framework_classes2.cdex",
+    "size": 16982944,
+    "sha256": "fc3ecea3e874e4c815be1fc59801a98c7c11c4744f4b813554c7b291bee32ba8",
+    "type": ".cdex"
+  },
+  {
+    "path": "Framework_Check/framework_dex/boot-framework_classes3.cdex",
+    "size": 24764224,
+    "sha256": "6457306405c6abef2755121b24e61769a7c5b965aaf5ede23c343cd97ce681b3",
+    "type": ".cdex"
+  }
+]
+
+===== art_boot_image.json =====
+{
+  "art_files": [
+    {
+      "path": "Framework_Check/boot-framework.oat",
+      "size": 16581648,
+      "magic": "7f454c4602010103",
+      "ascii": "ELF\u0002\u0001\u0001\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "sha256": "2b8d765ee00a5cd88c0ec73d44f8f753c695591136a84b846c2d958e5bc3bd9a"
+    },
+    {
+      "path": "Framework_Check/services.vdex",
+      "size": 23203816,
+      "magic": "7664657830313900",
+      "ascii": "vdex019\u0000002\u0000\u0002\u0000\u0000\u0000",
+      "sha256": "dfd5d4e2c7234f16d19fa4f4cc9de9e04549719c0d688efa49dfd1685c0ed491"
+    },
+    {
+      "path": "Framework_Check/services.odex",
+      "size": 54844736,
+      "magic": "7f454c4602010103",
+      "ascii": "ELF\u0002\u0001\u0001\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+      "sha256": "39a01b3e17a1f1e5bb5736e9eb18e1d8618b9815dc11676d43d2c41369316180"
+    }
+  ],
+  "boot_images": [
+    {
+      "path": "Samsung_Source/boot.img",
+      "size": 22982928,
+      "magic": "ANDROID!",
+      "header_hex": "414e44524f494421a6e3060100800000faa9570000000002000000000000f0000000e00100100000000000004c010012524c52504b3330423030344b55000000",
+      "sha256": "462877a2f80513c46c52f531a8664d8b1cee8a8a66ed6c68b956152c6abbb4a5",
+      "unpack_tool": null
+    }
+  ]
+}
+
+===== dex_parse_errors.json =====
+[
+  {
+    "source": "Framework_Check/test_convert/services_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/services_dex/services_classes2.cdex",
+    "error": "CompactDex requires decompact/ART tooling; no guessed parsing"
+  },
+  {
+    "source": "Framework_Check/services_dex/services_classes.cdex",
+    "error": "CompactDex requires decompact/ART tooling; no guessed parsing"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/boot-framework_classes2.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/boot-framework_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/boot-framework_classes3.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/services_classes2.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes2.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/services_classes2.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes3.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Batch_20261116_080801/boot-framework_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Verification/services_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes3.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/services_classes.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes2.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/services_classes_signature_fixed.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/boot-framework_classes.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/services_classes2.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/services_classes2.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes2.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes3.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/Analysis_Input/Batch/boot-framework_classes.dex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes2.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/services_classes2.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_IR_Verification_20261116_083145/boot-framework_classes3.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/DEX_Converted/ART_Verification_Test_20261116_082418/services_classes.cdex",
+    "error": "unterminated dex string"
+  },
+  {
+    "source": "Framework_Check/framework_dex/boot-framework_classes.cdex",
+    "error": "CompactDex requires decompact/ART tooling; no guessed parsing"
+  },
+  {
+    "source": "Framework_Check/framework_dex/boot-framework_classes2.cdex",
+    "error": "CompactDex requires decompact/ART tooling; no guessed parsing"
+  },
+  {
+    "source": "Framework_Check/framework_dex/boot-framework_classes3.cdex",
+    "error": "CompactDex requires decompact/ART tooling; no guessed parsing"
+  }
+]
+
+===== REPORT.md =====
+# OneUI compatibility audit
+
+- Project: `/storage/emulated/0/Dumpling_OneUI_Project`
+- Generated: 2026-11-21 11:05:51
+- Files inventoried: 99
+- DEX/CDEX files parsed: 31
+- Classes indexed: 0
+- Methods indexed: 0
+- Native libraries: 0
+- HAL/VINTF/init candidates: 0
+
+## 1. ART / Boot Image
+
+- ART/OAT/VDEX/ODEX candidates: 3
+- Boot image candidates: 1
+- Android 9 ART 056 vs Android 12 runtime compatibility is **not assumed**; compare the captured headers, ISA, boot class path and compiler metadata before reuse.
+- Boot image is inspected read-only; this script does not unpack, repack, patch, or flash it.
+
+## 2. Framework / Services
+
+- Class rows: 0
+- Method rows: 0
+- Full descriptors are retained in CSV; duplicated definitions remain visible for conflict detection.
+
+## 3. Samsung Framework dependency hints
+
+- Samsung/framework namespace class records: 31
+- Dependency edges are derived from DEX type tables (source artifact → referenced descriptor); they are static type references, not a complete runtime call graph.
+
+## 4. Native Libraries / HAL
+
+- ELF candidates: 0
+- HAL/VINTF/init candidates: 0
+- DT_NEEDED is populated only when readelf/llvm-readelf is available in the execution environment.
+- HAL compatibility requires matching Android interface versions, binder/HIDL/AIDL mode, VINTF declarations, vendor implementation and kernel support.
+
+## Limitations / next data needed
+
+- CDEX is identified but not decoded by this standard-library-only script; prior 5/5 CDEX→DEX validation is preserved and not repeated.
+- Boot image internals are not decoded without a compatible unpack tool; no tool is installed automatically.
+- This is a read-only inventory/index pass. It does not claim runtime compatibility or alter source images.
+
+## Files
+
+- `art_boot_image.json`
+- `framework_classes.csv`
+- `framework_methods.csv`
+- `framework_dependencies.json`
+- `native_elf.json` and `native_libraries.csv`
+- `hal_vintf.json`
+- `inventory.json`
+- `dex_parse_errors.json`
+
+[命令退出状态] 0
