@@ -1,0 +1,10 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：1eaab889c3b64920ae0cf362f4c07468
+开始时间：2026-11-22T10:18:19.015805+08:00
+命令：printf Termux LogBridge 自动上传测试\n
+源码状态：not_detected
+源码 SHA256：1aa27502732a71cf884ddb39561d1d11910c4956591b36e6446e519b0d97876d
+------------------------------------------------
+Termux LogBridge 自动上传测试
+
+[命令退出状态] 0
