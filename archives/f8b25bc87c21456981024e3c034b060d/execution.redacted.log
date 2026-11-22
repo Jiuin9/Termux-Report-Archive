@@ -1,0 +1,160 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：f8b25bc87c21456981024e3c034b060d
+开始时间：2026-11-22T10:31:55.931446+08:00
+命令：python3 /data/data/com.termux/files/home/.phase4_comprehensive_audit.py
+源码状态：captured
+源码 SHA256：9106d04a873d5c46dd9604bb5a181c6b656e7984716fb4c031503ce59d9df529
+------------------------------------------------
+[1/8] 检查输入文件及 ZIP 完整性
+[ZIP] 成员 6，重复路径 0，CRC：通过
+[2/8] 自动枚举并解析 ZIP 全部证据
+[3/8] 检查项目中已有历史报告及审计资料
+[4/8] 汇总 VINTF、HAL、Matrix 声明
+[5/8] 检查 INIT 服务定义及可执行文件映射
+[6/8] 交叉检查 HAL、INIT 和历史实现候选
+[7/8] 生成证据清单、问题报告及整改线索
+[8/8] 审计完成
+================================================
+审计统计
+{
+  "json_valid": 40,
+  "historical_structured_reports": 11,
+  "rc_services": 240,
+  "xml_valid": 16,
+  "hal_declaration_count": 0,
+  "init_service_count": 240,
+  "hal_candidate_path_count": 2803,
+  "zip_members": 2931,
+  "xml_invalid": 0,
+  "json_invalid": 0,
+  "manifest_files": 8,
+  "matrix_files": 6,
+  "init_services": 240,
+  "issue_count": 409
+}
+问题严重程度
+{
+  "INFO": 11,
+  "HIGH": 360,
+  "LOW": 3,
+  "MEDIUM": 35
+}
+报告文件：
+/storage/emulated/0/Dumpling_OneUI_Project/_Phase4_Comprehensive_Audit_20261122_103155/audit_report.json
+/storage/emulated/0/Dumpling_OneUI_Project/_Phase4_Comprehensive_Audit_20261122_103155/audit_report.txt
+/storage/emulated/0/Dumpling_OneUI_Project/_Phase4_Comprehensive_Audit_20261122_103155/source_inventory.json
+================================================
+报告摘要
+第四阶段全面证据审计报告
+================================================
+生成时间：2026-11-22T10:32:35.867140+08:00
+输入 ZIP：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425.zip
+模式：只读审计；未修改镜像、未挂载、未刷写
+
+统计：
+  hal_candidate_path_count: 2803
+  hal_declaration_count: 0
+  historical_structured_reports: 11
+  init_service_count: 240
+  init_services: 240
+  issue_count: 409
+  json_invalid: 0
+  json_valid: 40
+  manifest_files: 8
+  matrix_files: 6
+  rc_services: 240
+  xml_invalid: 0
+  xml_valid: 16
+  zip_members: 2931
+
+问题数量：{"INFO": 11, "HIGH": 360, "LOW": 3, "MEDIUM": 35}
+
+问题详情：
+1. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：ZIP:diagnosis.json
+   证据：{"device": "OnePlus 5T A5010", "target": "PixelExperience Plus 12.1 Android 12 API32", "target_level": 3, "mode": "READ_ONLY", "xml_total": 8}
+2. [HIGH] [HISTORICAL_LOG] 提取路径或文件缺失
+   来源：ZIP:diagnosis.txt
+   证据：L27: L81:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system/etc/vintf: File not found by ext2_lookup \n"
+L29: L87:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/product/etc/vintf: File not found by ext2_lookup \n"
+L31: L93:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system_ext/etc/vintf: File not found by ext2_lookup \n"
+L35: L111:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system/etc/init: File not found by ext2_lookup \n"
+L37: L117:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/product/etc/init: File not found by ext2_lookup \n"
+L39: L123:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system_ext/etc/init: File not found by ext2_lookup \n"
+3. [LOW] [HISTORICAL_LOG] 警告或回退记录
+   来源：ZIP:diagnosis.txt
+   证据：L498: L2714:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.radio.deprecated@1.0.so",
+4. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：ZIP:source_inventory.json
+   证据：{}
+5. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/ext4_extraction.json
+   证据：{}
+6. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/NATIVE_HAL_RESULT.json
+   证据：{"project": "/storage/emulated/0/Dumpling_OneUI_Project", "source_report": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659", "generated_at": "2026-11-21 21:34:15", "image_count": 2, "usable_ext4_count": 1, "native_elf_count": 2775, "native_dependency_count": 24718, "hal_config_count": 111, "hal_candidate_count": 1718}
+7. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/hal_vintf_init.json
+   证据：{}
+8. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/native_elf.json
+   证据：{}
+9. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/FINAL_REPORT.json
+   证据：{"project": "/storage/emulated/0/Dumpling_OneUI_Project", "generated_at": "2026-11-21 11:17:25", "inventory_count": 110, "image_count": 6, "native_count": 0, "native_dependency_count": 0, "hal_config_count": 0, "hal_candidate_count": 0}
+10. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/integrity.json
+   证据：{}
+11. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/inventory.json
+   证据：{}
+12. [HIGH] [HISTORICAL_LOG] 提取路径或文件缺失
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425/diagnosis.txt
+   证据：L27: L81:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system/etc/vintf: File not found by ext2_lookup \n"
+L29: L87:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/product/etc/vintf: File not found by ext2_lookup \n"
+L31: L93:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system_ext/etc/vintf: File not found by ext2_lookup \n"
+L35: L111:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system/etc/init: File not found by ext2_lookup \n"
+L37: L117:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/product/etc/init: File not found by ext2_lookup \n"
+L39: L123:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system_ext/etc/init: File not found by ext2_lookup \n"
+13. [LOW] [HISTORICAL_LOG] 警告或回退记录
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425/diagnosis.txt
+   证据：L498: L2714:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.radio.deprecated@1.0.so",
+14. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425/source_inventory.json
+   证据：{}
+15. [INFO] [HISTORICAL_REPORT] 发现历史结构化审计报告，已纳入交叉分析
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425/diagnosis.json
+   证据：{"device": "OnePlus 5T A5010", "target": "PixelExperience Plus 12.1 Android 12 API32", "target_level": 3, "mode": "READ_ONLY", "xml_total": 8}
+16. [LOW] [HISTORICAL_LOG] 警告或回退记录
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_Phase4_ExistingZIP_Analysis/phase4_existing_zip_analysis.txt
+   证据：L4414: "android.hardware.radio.deprecated"
+L5623: "android.hardware.radio.deprecated"
+L6100: "android.hardware.radio.deprecated"
+L7376: "android.hardware.radio.deprecated"
+L10368: "android.hardware.radio.deprecated"
+L11577: "android.hardware.radio.deprecated"
+L12054: "android.hardware.radio.deprecated"
+L14863: "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.radio.deprecated@1.0.so",
+L15379: "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.radio.deprecated@1.0.so",
+L19483: "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.radio.deprecated@1.0.so",
+17. [HIGH] [HAL_NAME_EMPTY] HAL 声明缺少 name 属性
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml
+   证据：
+18. [HIGH] [HAL_NAME_EMPTY] HAL 声明缺少 name 属性
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml
+   证据：
+19. [HIGH] [HAL_NAME_EMPTY] HAL 声明缺少 name 属性
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml
+   证据：
+20. [HIGH] [HAL_NAME_EMPTY] HAL 声明缺少 name 属性
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml
+   证据：
+21. [HIGH] [HAL_NAME_EMPTY] HAL 声明缺少 name 属性
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml
+   证据：
+22. [HIGH] [HAL_NAME_EMPTY] HAL 声明缺少 name 属性
+   来源：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml
+================================================
+[完成] 全面只读审计结束
+
+[命令退出状态] 0
