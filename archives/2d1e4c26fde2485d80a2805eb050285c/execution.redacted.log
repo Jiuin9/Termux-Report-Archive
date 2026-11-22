@@ -1,0 +1,1380 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：2d1e4c26fde2485d80a2805eb050285c
+开始时间：2026-11-22T10:27:14.560695+08:00
+命令：python3 -c import zipfile; p="/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425.zip"; z=zipfile.ZipFile(p); print(z.read("diagnosis.txt").decode("utf-8","replace"))
+源码状态：not_detected
+源码 SHA256：dc392ad9894c726c4c47e9981c022e5c89534df88dbd64ba4f1073bab663988a
+------------------------------------------------
+OneUI Native HAL 四项证据诊断
+================================================
+{
+  "VINTF": {
+    "files_found": 2,
+    "valid": 2
+  },
+  "HAL": {
+    "declared_files": 2,
+    "implementation_files": 276
+  },
+  "MATRIX": {
+    "files_found": 6,
+    "valid": 6
+  },
+  "INIT": {
+    "rc_files": 103,
+    "services": 240
+  }
+}
+
+[历史日志证据]
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/ext4_extraction.json
+L66:         "target": "/etc/vintf",
+L72:         "target": "/vendor/etc/vintf",
+L78:         "target": "/system/etc/vintf",
+L81:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system/etc/vintf: File not found by ext2_lookup \n"
+L84:         "target": "/product/etc/vintf",
+L87:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/product/etc/vintf: File not found by ext2_lookup \n"
+L90:         "target": "/system_ext/etc/vintf",
+L93:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system_ext/etc/vintf: File not found by ext2_lookup \n"
+L96:         "target": "/etc/init",
+L102:         "target": "/vendor/etc/init",
+L108:         "target": "/system/etc/init",
+L111:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system/etc/init: File not found by ext2_lookup \n"
+L114:         "target": "/product/etc/init",
+L117:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/product/etc/init: File not found by ext2_lookup \n"
+L120:         "target": "/system_ext/etc/init",
+L123:         "output": "debugfs 1.47.4 (6-Mar-2025)\n/system_ext/etc/init: File not found by ext2_lookup \n"
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/NATIVE_HAL_RESULT.json
+L3:   "source_report": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659",
+L17:   "hal_config_count": 111,
+L18:   "hal_candidate_count": 1718,
+L29:     "VINTF 声明不等于 HAL 服务能够启动。",
+L30:     "需要核对目标设备实际 HAL manifest、matrix 和 init 服务。",
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/hal_vintf_init.json
+L3:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml": {
+L7:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/manifest.xml": {
+L11:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.device.xml": {
+L15:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.1.xml": {
+L19:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.2.xml": {
+L23:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.3.xml": {
+L27:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d11/vintf/manifest.xml": {
+L31:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d11/vintf/compatibility_matrix.xml": {
+L35:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/freecess.rc": {
+L39:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/dumpstate.rc": {
+L43:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/bootstat.rc": {
+L47:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/init.rilchip.rc": {
+L51:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/tombstoned.rc": {
+L55:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/incidentd.rc": {
+L59:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/secdir.rc": {
+L63:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/uncrypt.rc": {
+L67:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/hwservicemanager.rc": {
+L71:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/perfservice.rc": {
+L75:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/servicemanager.rc": {
+L79:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/wifi-events.rc": {
+L83:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/android.hidl.allocator@1.0-service.rc": {
+L87:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/vold.rc": {
+L91:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/cameraserver.rc": {
+L95:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/surfaceflinger.rc": {
+L99:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/multiclientd.rc": {
+L103:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/init.rilcommon.rc": {
+L107:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/wificond.rc": {
+L111:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/lmkd.rc": {
+L115:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/logd.rc": {
+L119:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/mdnsd.rc": {
+L123:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/imsd.rc": {
+L127:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/mediaserver.rc": {
+L131:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/thermalservice.rc": {
+L135:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/remotedisplay.rc": {
+L139:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/netd.rc": {
+L143:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/atrace.rc": {
+L147:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/blank_screen.rc": {
+L151:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/wait_for_keymaster.rc": {
+L155:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/softsimd.rc": {
+L159:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/apexserver.qcom.rc": {
+L163:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/statsd.rc": {
+L167:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/mediametrics.rc": {
+L171:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/gatekeeperd.rc": {
+L175:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/mtpd.rc": {
+L179:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/usbd.rc": {
+L183:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/resetreason.rc": {
+L187:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/drmserver.rc": {
+L191:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/init.rilepdg.rc": {
+L195:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/bootanim.rc": {
+L199:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/mediadrmserver.rc": {
+L203:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/keystore.rc": {
+L207:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/vdc.rc": {
+L211:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/secure_storage_daemon_system.rc": {
+L215:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/installd.rc": {
+L219:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/powersnd.rc": {
+L223:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/mediaextractor.rc": {
+L227:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/bootchecker.rc": {
+L231:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/perfetto.rc": {
+L235:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/racoon.rc": {
+L239:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/audioserver.rc": {
+L243:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d15/init/storaged.rc": {
+L247:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.thermal@1.0-service.rc": {
+L251:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.keymaster@3.0-service.rc": {
+L255:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/wifi.rc": {
+L259:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/wsm-service.rc": {
+L263:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.qti.gnss@1.0-service.rc": {
+L267:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.hardware.biometrics.fingerprint@2.1-service.rc": {
+L271:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.drm@1.0-service.rc": {
+L275:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/wifi_brcm.rc": {
+L279:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.vr@1.0-service.rc": {
+L283:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.cas@1.0-service.rc": {
+L287:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.bluetooth@1.0-service.rc": {
+L291:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.security.wvkprov_server@1.0-service.rc": {
+L295:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.hardware.light@2.0-service.rc": {
+L299:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.wifi@1.0-service.rc": {
+L303:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.configstore@1.1-service.rc": {
+L307:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.audio@2.0-service.rc": {
+L311:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.usb@1.1-service.wahoo.rc": {
+L315:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.media.omx@1.0-service_qcom.rc": {
+L319:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.graphics.composer@2.1-service.rc": {
+L323:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/init.qti.fm.rc": {
+L327:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.memtrack@1.0-service.rc": {
+L331:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.hardware.radio.configsvc@1.0-service.rc": {
+L335:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/init.vendor.rilcommon.rc": {
+L339:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc": {
+L343:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.security.sem@1.0-service.rc": {
+L347:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.security.skpm@1.0-service.rc": {
+L351:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.power@1.0-service.rc": {
+L355:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hostapd.android.rc": {
+L359:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/init.vendor.rilchip.rc": {
+L363:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vndservicemanager.rc": {
+L367:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.hardware.miscpower@1.0-service.rc": {
+L371:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.qti.hardware.perf@1.0-service.rc": {
+L375:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.sensors@1.0-service.rc": {
+L379:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.drm@1.1-service.clearkey.rc": {
+L383:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.health@2.0-service.samsung.rc": {
+L387:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.trustonic.tee@1.0-service.rc": {
+L391:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.qti.hardware.qdutils_disp@1.0-service-qti.rc": {
+L395:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.trustonic.teeregistry@1.0-service.rc": {
+L399:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/nxp.android.hardware.nfc@1.1-service.rc": {
+L403:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.drm@1.1-service.widevine.rc": {
+L407:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.display.color@1.0-service.rc": {
+L411:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/vendor.samsung.hardware.vibrator@1.0-service.rc": {
+L415:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.gatekeeper@1.0-service.rc": {
+L419:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/android.hardware.graphics.allocator@2.0-service.rc": {
+L423:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hw/init.target.rc": {
+L427:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hw/init.qcom.rc": {
+L431:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hw/init.qcom.factory.rc": {
+L435:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hw/init.msm.usb.configfs.rc": {
+L439:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hw/init.carrier.rc": {
+L443:     "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d16/init/hw/init.qcom.usb.rc": {
+L448:   "hal_candidates": [
+L450:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L452:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L455:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L460:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L465:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L470:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L472:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L475:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L480:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L485:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L490:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L492:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L495:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L500:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L505:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L510:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L512:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L515:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L520:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L525:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L530:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L532:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L535:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L540:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L545:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L550:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L552:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L555:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L560:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L565:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L570:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L572:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L575:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L580:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L585:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L590:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L592:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L595:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L600:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L605:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L610:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L612:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L615:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L620:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L625:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L630:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L632:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L635:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L640:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L645:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L650:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L652:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L655:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L660:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L665:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L670:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L672:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L675:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L680:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L685:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L690:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L695:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L700:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L702:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L705:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L710:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L715:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L720:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L722:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L725:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L730:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L735:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L740:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L742:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L745:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L750:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L755:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L760:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L762:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L765:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L770:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L775:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L780:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L782:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L785:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L790:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L795:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L800:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L802:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L805:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L810:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L815:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L820:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L822:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L825:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L830:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L835:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L840:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L842:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L845:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L850:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L852:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L855:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L860:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L865:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L870:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L872:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L875:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L880:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L885:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L890:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L892:       "text": "<hal format=\"hidl\" optional=\"false\">"
+L895:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L900:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L905:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L910:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L915:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L920:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L922:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L925:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L930:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L935:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L940:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L942:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L945:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L950:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L955:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L960:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L962:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L965:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L970:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L975:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L980:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L982:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L985:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L990:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L995:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1000:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1005:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1010:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1012:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1015:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1020:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1025:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1030:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1032:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1035:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1040:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1045:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1050:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1052:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1055:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1060:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1065:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1070:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1072:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1075:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1080:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1085:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1090:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1092:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1095:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1100:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1105:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1110:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1112:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1115:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1120:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1125:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1130:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1132:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1135:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1140:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1145:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1150:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1152:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1155:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1160:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1165:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1170:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1172:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1175:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1180:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1185:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1190:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1192:       "text": "<hal format=\"hidl\" optional=\"true\">"
+L1195:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+L1200:       "file": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d10/vintf/compatibility_matrix.legacy.xml",
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/REPORT.md
+L1: # OneUI Dumpling Native / HAL 分析
+L3: - 历史报告：/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659
+L8: - VINTF/init 配置：111
+L9: - HAL 候选：1718
+L16: - VINTF 声明不等于 HAL 服务能够启动。
+L17: - 需要核对目标设备实际 HAL manifest、matrix 和 init 服务。
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/native_elf.json
+L3:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxhevcdsw.so",
+L25:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libhardware.so",
+L42:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfm-hci.so",
+L65:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsec_skpmHal.so",
+L81:     "soname": "libsec_skpmHal.so"
+L84:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.display.color@1.1.so",
+L105:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfmq.so",
+L123:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libwigig_flashaccess.so",
+L139:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.display.config@1.3.so",
+L162:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libpowermanager.so",
+L178:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_vpxdec.so",
+L196:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_opusdec.so",
+L215:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxwmad.so",
+L234:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.vpp@1.1.so",
+L254:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.data.latency@1.0.so",
+L274:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libtinyxml2.so",
+L289:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsamsungSoundbooster_plus_legacy.so",
+L308:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudioprocessing.so",
+L314:       "libaudiohal.so",
+L333:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmysound_legacy.so",
+L350:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libdrmframework.so",
+L368:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libtzcom.so",
+L385:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_hevcdec.so",
+L403:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsurfaceutil.camera.samsung.so",
+L429:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libabcfingrcagent.so",
+L443:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsdp_kekm.so",
+L462:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libInteractiveSegmentation.camera.samsung.so",
+L478:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libspictrl.so",
+L493:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsavsmeta.so",
+L518:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libRSDriver.so",
+L540:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmedia_omx.so",
+L565:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHprFace_LD_api.camera.samsung.so",
+L581:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libasyncio.so",
+L595:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libMotionPanoramaInterface.camera.samsung.so",
+L612:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.radio@1.0.so",
+L632:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsigchain.so",
+L647:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsdp_crypto.so",
+L664:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsecdepth.so",
+L681:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.samsung.hardware.camera.device@3.3.so",
+L706:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcompiler_rt.so",
+L720:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libandroid_servers.so",
+L781:       "libwifiucmkeystorehal.so",
+L820:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libradio_metadata.so",
+L836:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxqcelpe.so",
+L855:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libminijail.so",
+L870:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.audio.common-util.so",
+L887:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsysutils.so",
+L904:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.samsung.hardware.miscpower@1.0.so",
+L925:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libvndksupport.so",
+L940:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.samsung.hardware.camera.provider@2.4.so",
+L967:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.tv.cec@1.0.so",
+L987:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libkeystore_parcelables.so",
+L1010:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libtextclassifier.so",
+L1029:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libapex_utils.so",
+L1047:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/ld-android.so",
+L1056:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libvkjni.so",
+L1073:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfbcap.so",
+L1087:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libkeymaster4support.so",
+L1109:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.automotive.vehicle@2.0.so",
+L1129:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libnativehelper.so",
+L1144:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libyuv.so",
+L1159:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libopensslsmime.email.samsung.so",
+L1178:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.power@1.1.so",
+L1199:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libatomjpeg_panorama_enc.quram.so",
+L1215:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libknoxvpnfdsender.so",
+L1230:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libdmcSmartDP.so",
+L1246:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmediadrmmetrics_lite.so",
+L1270:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libQSEEComAPI.so",
+L1288:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHprFace_FD_jni.camera.samsung.so",
+L1305:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.display.config@1.4.so",
+L1329:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmldapchecker.so",
+L1344:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmidi.so",
+L1362:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfocuspeaking.so",
+L1377:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libremotedisplay_wfd.so",
+L1417:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libgyroscope.camera.samsung.so",
+L1434:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libvdis_interface.so",
+L1454:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libjpeg.so",
+L1468:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsonivox.so",
+L1483:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libart-compiler.so",
+L1504:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libtlc_direct_comm.so",
+L1525:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcommonpawrapper.so",
+L1547:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsnaace.so",
+L1563:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_xmlparser.so",
+L1580:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libspeexresampler.so",
+L1594:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libOpenMAXAL.so",
+L1611:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHpr_LocFace_mvfd_v1.0.camera.samsung.so",
+L1626:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.camera.device@3.4.so",
+L1650:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libdrm.so",
+L1664:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.audio.common@4.0.so",
+L1684:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libopenjdkjvm.so",
+L1700:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libneuralnetworks.so",
+L1726:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudioclient.so",
+L1750:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.samsung.hardware.camera.device@3.2.so",
+L1773:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libnetd_client.so",
+L1787:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSceneText.camera.samsung.so",
+L1802:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libomission_avoidance.so",
+L1821:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsecnativefeature.so",
+L1839:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsensor_reg.so",
+L1857:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsmartfitting_jni.media.samsung.so",
+L1879:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCryptoJNI.so",
+L1897:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiospdif.so",
+L1913:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libknox_km.so",
+L1931:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libdt_fd_forward.so",
+L1946:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libremotedesktop_client.knox.samsung.so",
+L1965:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libterrier.so",
+L1981:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.display.color@1.0.so",
+L2001:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmmparser_lite.so",
+L2019:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.gnss@1.2.so",
+L2042:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libunwindstack.so",
+L2060:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmedialogservice.so",
+L2080:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcamera_client.so",
+L2101:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/lib_SoundBooster_ver800.so",
+L2116:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsamsungpowersound.so",
+L2140:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHprFace_GAE_jni.camera.samsung.so",
+L2160:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libMattingCore.camera.samsung.so",
+L2173:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libarac.so",
+L2188:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstatslog.so",
+L2205:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libQmageDecoder.so",
+L2222:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmediaextractor.so",
+L2242:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.gatekeeper@1.0.so",
+L2262:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libGPTEE_system.so",
+L2279:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.trustonic.teeregistry@1.0.so",
+L2299:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libwifikeystorehal.so",
+L2320:     "soname": "libwifikeystorehal.so"
+L2323:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libInteractiveShotEngine.camera.samsung.so",
+L2345:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSribStarEffect.camera.samsung.so",
+L2360:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_vorbisdec.so",
+L2379:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libnvaccessor_fb.so",
+L2397:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_bufferqueue_helper.so",
+L2424:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsensor.so",
+L2443:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_mpeg2dec.so",
+L2461:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSamsungPkcs11Wrapper.secsmartcard.samsung.so",
+L2480:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiopolicyservice.so",
+L2508:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libnbaio.so",
+L2527:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.audio@2.0.so",
+L2549:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hidl.memory.token@1.0.so",
+L2569:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libavenhancements.so",
+L2606:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libtlc_comm.so",
+L2625:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcurl.so",
+L2642:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libwebviewchromium_plat_support.so",
+L2663:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiomanager.so",
+L2680:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsecjpegquram.so",
+L2700:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libvixl-arm.so",
+L2714:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.radio.deprecated@1.0.so",
+L2735:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/liblistensoundmodel2.so",
+L2752:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_amrnb_common.so",
+L2766:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libvkservice.so",
+L2784:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_foundation.so",
+L2802:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsrc_haze_removal_preview.so",
+L2818:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHprFace_LD_jni.camera.samsung.so",
+L2834:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsns_low_lat_stream_stub.so",
+L2850:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSDKRecognitionText.spensdk.samsung.so",
+L2865:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libion.so",
+L2880:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsecureui_svcsock_system.so",
+L2901:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.power@1.0.so",
+L2921:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsavsff.so",
+L2937:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.camera.device@3.2.so",
+L2959:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSecExternalDisplay_jni.so",
+L2985:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libRSCpuRef.so",
+L3004:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libz.so",
+L3017:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libRSCacheDir.so",
+L3033:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libappfuse.so",
+L3048:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.audio.common@2.0.so",
+L3068:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSamsungPostProcessConvertor.so",
+L3086:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmediaresourcehelper.so",
+L3107:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_aacdec.so",
+L3126:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libengmode2.so",
+L3143:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libselinux.so",
+L3161:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libhidlbase.so",
+L3179:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSEC_EGL.so",
+L3199:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.light@2.0.so",
+L3219:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libagifencoder.quram.so",
+L3235:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libMcRegistry.so",
+L3256:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libomafldrm.so",
+L3275:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libedmnativehelperservice.so",
+L3296:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxaacd.so",
+L3317:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxevrcd.so",
+L3338:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libnpt.so",
+L3352:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_mp3dec.so",
+L3370:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libskeymaster.so",
+L3394:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsecjpeginterface.camera.samsung.so",
+L3414:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.graphics.common@1.1.so",
+L3435:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libkeymaster_portable.so",
+L3449:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsqcp.so",
+L3464:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcorefx.so",
+L3470:       "libaudiohal.so",
+L3487:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libwilhelm.so",
+L3516:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libc_malloc_hooks.so",
+L3530:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.neuralnetworks@1.1.so",
+L3551:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libpackagelistparser.so",
+L3566:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libatomcore.quram.so",
+L3582:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxflacd.so",
+L3603:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_enc_common.so",
+L3617:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libTigerKeystore.so",
+L3640:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfive.so",
+L3654:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSaitRelightingInterface2.so",
+L3669:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomxqcelpd.so",
+L3688:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libandroid_net.so",
+L3703:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHprFace_FD_api.camera.samsung.so",
+L3719:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libwifiucmkeystorehal.so",
+L3739:     "soname": "libwifiucmkeystorehal.so"
+L3742:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libquramimagecodec.so",
+L3756:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libjnigraphics.so",
+L3771:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libnetdutils.so",
+L3788:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libknox_filemanager.so",
+L3807:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libEventDetector.camera.samsung.so",
+L3824:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libext2_blkid.so",
+L3839:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.graphics.allocator@2.0.so",
+L3861:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_gsmdec.so",
+L3879:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/com.qualcomm.qti.ant@1.0.so",
+L3900:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libactivation-jni.so",
+L3917:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libpuresoftkeymasterdevice.so",
+L3936:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmdfpp_req.so",
+L3952:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libapex_jni.media.samsung.so",
+L3977:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libkeystore_aidl.so",
+L4001:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsimba.so",
+L4027:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libhifills_interface.so",
+L4045:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.bluetooth@1.0.so",
+L4065:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfidoauthnr_v2.so",
+L4083:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hidl.token@1.0.so",
+L4103:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libImageSequenceStabilizer.camera.samsung.so",
+L4118:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libschedulerservicehidl.so",
+L4139:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsensor1.so",
+L4158:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.broadcastradio@1.1.so",
+L4179:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFileMux.so",
+L4198:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.keymaster@3.0.so",
+L4218:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_rawdec.so",
+L4236:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.graphics.composer@2.1.so",
+L4257:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcodecsolution.so",
+L4276:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libSRZoom_v3.camera.samsung.so",
+L4293:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.vr@1.0.so",
+L4313:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libbufferhubqueue.so",
+L4335:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.samsung.hardware.camera.device@1.0.so",
+L4359:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsoundpool.so",
+L4383:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libkeymaster_messages.so",
+L4396:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.bluetooth.a2dp@1.0.so",
+L4416:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libpiex.so",
+L4430:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libandroid_runtime.so",
+L4493:       "libvintf.so",
+L4507:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsecure_storage.so",
+L4522:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hidl.token@1.0-utils.so",
+L4541:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/liblz4.so",
+L4555:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFacePreProcessing.camera.samsung.so",
+L4570:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/liblocSDK6c.so",
+L4586:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.sensors@1.0.so",
+L4606:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libknox_encryption.so",
+L4626:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libexifa.camera.samsung.so",
+L4641:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libext2_uuid.so",
+L4655:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libHpr_TaskFaceClustering_hierarchical_v1.0.camera.samsung.so",
+L4672:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libtlc_tz_iccc.so",
+L4691:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.gnss@2.1.so",
+L4716:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.vibrator@1.2.so",
+L4738:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaplayer.so",
+L4776:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so",
+L4795:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libprotobuf-cpp-full-rtti.so",
+L4811:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsoundextractor.so",
+L4836:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfactoryutil.so",
+L4854:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsemcamera_jni.camera.samsung.so",
+L4877:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/lib_DNSe_EP_ver216c.so",
+L4892:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libpersona.so",
+L4909:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libGLESv1_CM.so",
+L4926:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiohal.so",
+L4936:       "libaudiohal@2.0.so",
+L4937:       "libaudiohal@4.0.so",
+L4944:     "soname": "libaudiohal.so"
+L4947:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libfloatingfeature.so",
+L4962:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libucmnativecrypto.so",
+L4983:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libft2.so",
+L4999:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/liblocSDK7.so",
+L5015:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.keymaster@4.0.so",
+L5036:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_flacdec.so",
+L5056:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsomx263dsw.so",
+L5077:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiotracer.so",
+L5094:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libMLDAP.so",
+L5113:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/liblocSDK_2_5OEM.so",
+L5128:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsdp_sdk.so",
+L5146:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libesecomm_adapter.so",
+L5162:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.camera.device@1.0.so",
+L5184:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsoftkeymasterdevice.so",
+L5204:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmemory.filter.pinguo.so",
+L5225:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.samsung.hardware.biometrics.fingerprint@2.1.so",
+L5246:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiopolicymanagerdefault.so",
+L5275:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libmdf.so",
+L5292:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsAMRWB.so",
+L5305:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libGLESv3.so",
+L5322:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsec_semTlc.so",
+L5331:       "libsec_semHal.so",
+L5341:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsurfaceflinger.so",
+L5387:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libdl.so",
+L5398:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libaudiohal@4.0.so",
+L5404:       "libaudiohal_deathhandler.so",
+L5431:     "soname": "libaudiohal@4.0.so"
+L5434:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libwebviewchromium_loader.so",
+L5450:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_amrnbenc.so",
+L5469:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libstagefright_soft_aacenc.so",
+L5487:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libblas.so",
+L5501:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/system.vendor.samsung.frameworks.ucm.wifi@1.0.so",
+L5521:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/android.hardware.tetheroffload.config@1.0.so",
+L5541:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libhifills.so",
+L5558:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libevent.so",
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/FINAL_REPORT.json
+L899:   "hal_config_count": 0,
+L900:   "hal_candidate_count": 0,
+L905:     "HAL 名称和 VINTF 声明需要与目标设备实际 HAL 服务逐项比对。",
+L909:     "未发现可识别的 ext4 镜像",
+L911:     "没有读取到 VINTF/init 配置"
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/integrity.json
+L26:   "hal_vintf.json": {
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/REPORT.md
+L32: ## HAL / VINTF / init
+L35: - HAL 候选记录：0
+L39: - 未发现可识别的 ext4 镜像
+L41: - 没有读取到 VINTF/init 配置
+L48: - HAL 名称和 VINTF 声明需要与目标设备实际 HAL 服务逐项比对。
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/hal_vintf.json
+L3:   "hal_candidates": []
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/previous_audit/inventory.json
+L3:     "path": "_OneUI_Final_Compatibility/.audit.lock",
+L8:     "path": "_OneUI_Compatibility_Audit/20261121_110510/framework_dependencies.json",
+L13:     "path": "_OneUI_Compatibility_Audit/20261121_110510/art_boot_image.json",
+L18:     "path": "_OneUI_Compatibility_Audit/20261121_110510/REPORT.md",
+L23:     "path": "_OneUI_Compatibility_Audit/20261121_110510/native_libraries.csv",
+L28:     "path": "_OneUI_Compatibility_Audit/20261121_110510/framework_methods.csv",
+L33:     "path": "_OneUI_Compatibility_Audit/20261121_110510/inventory.json",
+L38:     "path": "_OneUI_Compatibility_Audit/20261121_110510/native_elf.json",
+L43:     "path": "_OneUI_Compatibility_Audit/20261121_110510/hal_vintf.json",
+L48:     "path": "_OneUI_Compatibility_Audit/20261121_110510/framework_classes.csv",
+L53:     "path": "_OneUI_Compatibility_Audit/20261121_110510/dex_parse_errors.json",
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/FINAL_REPORT.json
+L899:   "hal_config_count": 0,
+L900:   "hal_candidate_count": 0,
+L905:     "HAL 名称和 VINTF 声明需要与目标设备实际 HAL 服务逐项比对。",
+L909:     "未发现可识别的 ext4 镜像",
+L911:     "没有读取到 VINTF/init 配置"
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/integrity.json
+L26:   "hal_vintf.json": {
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/REPORT.md
+L32: ## HAL / VINTF / init
+L35: - HAL 候选记录：0
+L39: - 未发现可识别的 ext4 镜像
+L41: - 没有读取到 VINTF/init 配置
+L48: - HAL 名称和 VINTF 声明需要与目标设备实际 HAL 服务逐项比对。
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/inventory.json
+L3:     "path": "_OneUI_Final_Compatibility/.audit.lock",
+L8:     "path": "_OneUI_Compatibility_Audit/20261121_110510/framework_dependencies.json",
+L13:     "path": "_OneUI_Compatibility_Audit/20261121_110510/art_boot_image.json",
+L18:     "path": "_OneUI_Compatibility_Audit/20261121_110510/REPORT.md",
+L23:     "path": "_OneUI_Compatibility_Audit/20261121_110510/native_libraries.csv",
+L28:     "path": "_OneUI_Compatibility_Audit/20261121_110510/framework_methods.csv",
+L33:     "path": "_OneUI_Compatibility_Audit/20261121_110510/inventory.json",
+L38:     "path": "_OneUI_Compatibility_Audit/20261121_110510/native_elf.json",
+L43:     "path": "_OneUI_Compatibility_Audit/20261121_110510/hal_vintf.json",
+L48:     "path": "_OneUI_Compatibility_Audit/20261121_110510/framework_classes.csv",
+L53:     "path": "_OneUI_Compatibility_Audit/20261121_110510/dex_parse_errors.json",
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/hal_vintf.json
+L3:   "hal_candidates": []
+/data/data/com.termux/files/home/storage/shared/Dumpling_ROM_Work/PE12_Base/system_root.txt
+L17:      24  120750 (7)      0   2000      16  1-Jan-2009 08:00 init
+L18:      25  100750 (1)      0   2000     463  1-Jan-2009 08:00 init.environ.rc
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/REPORT.md
+L1: # OneUI compatibility audit
+L10: - HAL/VINTF/init candidates: 0
+L16: - Android 9 ART 056 vs Android 12 runtime compatibility is **not assumed**; compare the captured headers, ISA, boot class path and compiler metadata before reuse.
+L23: - Full descriptors are retained in CSV; duplicated definitions remain visible for conflict detection.
+L30: ## 4. Native Libraries / HAL
+L33: - HAL/VINTF/init candidates: 0
+L35: - HAL compatibility requires matching Android interface versions, binder/HIDL/AIDL mode, VINTF declarations, vendor implementation and kernel support.
+L41: - This is a read-only inventory/index pass. It does not claim runtime compatibility or alter source images.
+L50: - `hal_vintf.json`
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425/environment.txt
+L4: AUDIT=/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547
+L5: COMPAT=/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659
+/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Evidence_Diagnosis/20261122_062425/source_inventory.json
+L3:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/art_boot_images.json",
+L8:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/FINAL_REPORT.json",
+L13:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/integrity.json",
+L18:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/native_elf.json",
+L23:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/framework_reuse.json",
+L28:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/REPORT.md",
+L33:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/ext4_extraction.json",
+L38:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/inventory.json",
+L43:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/hal_vintf.json",
+L48:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/framework_dependencies.json",
+L53:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/art_boot_image.json",
+L58:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/REPORT.md",
+L63:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/inventory.json",
+L68:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/native_elf.json",
+L73:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/hal_vintf.json",
+L78:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Compatibility_Audit/20261121_110510/dex_parse_errors.json",
+L83:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/ext4_extraction.json",
+L88:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/partition_images.json",
+L93:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/NATIVE_HAL_RESULT.json",
+L98:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/hal_vintf_init.json",
+L103:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/REPORT.md",
+L108:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/native_elf.json",
+L113:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/sparse_conversion.json",
+L118:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libknox_remotedesktopclient.knox.samsung.so",
+L123:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.wifi.hostapd@1.0.so",
+L128:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.secure_element@1.0.so",
+L133:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdumputils.so",
+L138:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.neuralnetworks@1.0.so",
+L143:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libc_malloc_debug.so",
+L148:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.external.secure_storage@2.0.so",
+L153:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsnamrnb.so",
+L158:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.audio.common-util.so",
+L163:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hidl.memory.token@1.0.so",
+L168:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libterrier.so",
+L173:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdlp_sdk.so",
+L178:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libandroid_servers.so",
+L183:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libopensslsmime.email.samsung.so",
+L188:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libcamera_metadata.so",
+L193:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/librtp.so",
+L198:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.bluetooth@1.0.so",
+L203:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.hardware.camera.device@1.0.so",
+L208:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libBeauty_v3.camera.samsung.so",
+L213:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdumpstateutil.so",
+L218:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libwigig_pciaccess.so",
+L223:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libevs_armv8.so",
+L228:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsechelper_engine.secsmartcard.samsung.so",
+L233:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libomission_avoidance.so",
+L238:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.vibrator@1.0.so",
+L243:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libBarcode.camera.samsung.so",
+L248:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsqlite.so",
+L253:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.hardware.tui_comm@1.0.so",
+L258:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liblocationservice_jni.so",
+L263:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxwmad.so",
+L268:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsamsung_videoengine_9_0.so",
+L273:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsdsprpc_system.so",
+L278:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libaudiospdif.so",
+L283:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmemtrack.so",
+L288:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libc.so",
+L293:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libnativebridge.so",
+L298:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libedmnativehelperservice.so",
+L303:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.media@1.0.so",
+L308:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libssl.so",
+L313:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhypermotion_core.so",
+L318:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdk_native_client.so",
+L323:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsns_low_lat_stream_stub.so",
+L328:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libiprouteutil.so",
+L333:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.trustonic.tee@1.0.so",
+L338:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmldapchecker.so",
+L343:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libfmq.so",
+L348:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxsr263d.so",
+L353:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libnativecfms.so",
+L358:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libAnalogClockEncoder.aod.samsung.so",
+L363:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.camera.device@3.3.so",
+L368:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.configstore@1.0.so",
+L373:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libHprFace_FD_jni.camera.samsung.so",
+L378:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.cas@1.0.so",
+L383:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libtlc_proxy_comm.so",
+L388:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomx263dsw.so",
+L393:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhypermotion_interface.so",
+L398:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libblas.so",
+L403:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libgen_def_cert.so",
+L408:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.security.proca@1.0.so",
+L413:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libwigig_flashaccess.so",
+L418:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libtextclassifier.so",
+L423:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libvndksupport.so",
+L428:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.wifi@1.0.so",
+L433:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libOpenMAXAL.so",
+L438:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libHprFace_LD_api.camera.samsung.so",
+L443:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdt_fd_forward.so",
+L448:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libnl.so",
+L453:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libfactoryutil.so",
+L458:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libstagefright_amrnb_common.so",
+L463:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libInteractivePanoramaUtil.so",
+L468:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libaudioprocessing.so",
+L473:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libGLESv1_CM.so",
+L478:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/lib_SoundAlive_SRC384_ver320.so",
+L483:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libpiex.so",
+L488:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libvideofittinghelper.so",
+L493:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSoundAlive_SRC192_ver205a.so",
+L498:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libstagefright_bufferqueue_helper.so",
+L503:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libwebviewchromium_plat_support.so",
+L508:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libandroid_net.so",
+L513:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libimg_utils.so",
+L518:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxvc1dsw.so",
+L523:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libabcfingrcagent.so",
+L528:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsnamrwb.so",
+L533:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liblzma.so",
+L538:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.exthealth@1.0.so",
+L543:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libnative-lib.so",
+L548:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.gnss@1.1.so",
+L553:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libutilscallstack.so",
+L558:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liblegacyeffects.so",
+L563:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liblocSDK6c.so",
+L568:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsecureui_svcsock_system.so",
+L573:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.gatekeeper@1.0.so",
+L578:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libengmode.so",
+L583:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libIDDQD_core.so",
+L588:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.nxp.nxpnfc@1.0.so",
+L593:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libjavacrypto.so",
+L598:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libvulkan.so",
+L603:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsavsff.so",
+L608:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libthermalcallback.so",
+L613:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.security.sem@1.0.so",
+L618:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsec_ode_keystorage_fde.so",
+L623:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsensor_reg.so",
+L628:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/lib_DNSe_EP_ver216c.so",
+L633:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libRScpp.so",
+L638:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhwbinder.so",
+L643:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libcharon.so",
+L648:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libvesframework.videoeditor.samsung.so",
+L653:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liblog.so",
+L658:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libvdis_interface.so",
+L663:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libMLDAP.so",
+L668:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libinputflinger.so",
+L673:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libeffectsconfig.so",
+L678:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libext2_misc.so",
+L683:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libuibc.so",
+L688:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libgatekeeper.so",
+L693:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.gnss@1.0.so",
+L698:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsaiv_HprFace_cmh_support_jni.camera.samsung.so",
+L703:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.audio.common@4.0-util.so",
+L708:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmdf.so",
+L713:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libext2_quota.so",
+L718:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libldacBT_enc.so",
+L723:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libjavacore.so",
+L728:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.display.color@1.2.so",
+L733:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsemmediaplayer_jni.so",
+L738:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.vr@1.0.so",
+L743:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libtextclassifier_hash.so",
+L748:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libschedulerservicehidl.so",
+L753:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsaiv_HprFace_api.camera.samsung.so",
+L758:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libfidoauthnr_v2.so",
+L763:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsfextdsf.so",
+L768:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsmartfocus_interface.so",
+L773:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libOpenSLES.so",
+L778:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libpcrecpp.so",
+L783:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libperfsdk.performance.samsung.so",
+L788:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libprotobuf-cpp-full-rtti.so",
+L793:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libopenjdkjvm.so",
+L798:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.display.color@1.0.so",
+L803:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.camera.device@1.0.so",
+L808:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsavscmn.so",
+L813:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.soundtrigger@2.1.so",
+L818:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libexpat.so",
+L823:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libepm.so",
+L828:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.vibrator@1.2.so",
+L833:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdl.so",
+L838:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxadpcmd.so",
+L843:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libservices.so",
+L848:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.gnss@2.1.so",
+L853:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSecureUILib_system.so",
+L858:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxhevcdsw.so",
+L863:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libimagefilter.so",
+L868:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.broadcastradio@1.0.so",
+L873:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libaudiopolicyenginedefault.so",
+L878:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.media.omx@1.0.so",
+L883:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libcryptfs_hw.so",
+L888:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libGLESv2.so",
+L893:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libcutils.so",
+L898:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libadbconnection.so",
+L903:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSRTP.so",
+L908:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSegmentationCore.camera.samsung.so",
+L913:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so",
+L918:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libbase.so",
+L923:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhwui.so",
+L928:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libharfbuzz_ng.so",
+L933:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libstdc++.so",
+L938:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libbt-iopdb_mod.so",
+L943:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.display.config@1.1.so",
+L948:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liberis_strongswan.so",
+L953:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libstagefright_omx.so",
+L958:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.usb@1.1.so",
+L963:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libRSDriver.so",
+L968:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsmartfitting_interface.so",
+L973:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFacePreProcessing_jni.camera.samsung.so",
+L978:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdumpstateaidl.so",
+L983:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsecimaging.camera.samsung.so",
+L988:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmmosal.so",
+L993:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsavsmeta.so",
+L998:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libaplayer.so",
+L1003:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxnaace.so",
+L1008:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmmrtpencoder.so",
+L1013:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libaccauthentication_jni.so",
+L1018:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsevrc.so",
+L1023:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libqti-iopd-client_system.so",
+L1028:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsec_semTlc.so",
+L1033:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsecril-client.so",
+L1038:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libext2_blkid.so",
+L1043:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmtp.so",
+L1048:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSTE.so",
+L1053:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libImageScreener.camera.samsung.so",
+L1058:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxwmv8d.so",
+L1063:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libucmnativecrypto.so",
+L1068:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libatparser.so",
+L1073:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.health@1.0.so",
+L1078:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libziparchive.so",
+L1083:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libprofileparamstorage.so",
+L1088:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libexif.so",
+L1093:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libbufferhubqueue.so",
+L1098:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdrmframework_jni.so",
+L1103:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libext2_uuid.so",
+L1108:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libbt-iopdb.so",
+L1113:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.wifi@1.1.so",
+L1118:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsimba.so",
+L1123:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libunwind.so",
+L1128:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSEF.quram.so",
+L1133:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsensor1.so",
+L1138:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libnetdutils.so",
+L1143:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.hardware.iop@2.0.so",
+L1148:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libbz.so",
+L1153:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libwsmd_functions.so",
+L1158:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.health@2.0.so",
+L1163:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libTeeServiceJni.so",
+L1168:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.vibrator@1.1.so",
+L1173:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libfilterfw.so",
+L1178:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsec_ode_keystorage_fbe.so",
+L1183:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFileMux.so",
+L1188:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhal.wsm.samsung.so",
+L1193:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libget_icd.so",
+L1198:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsurfaceflinger.so",
+L1203:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libpa.so",
+L1208:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsec_ode_keystorage.so",
+L1213:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.radio.sechook@1.0.so",
+L1218:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libwigig_utils.so",
+L1223:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmdfpp_req.so",
+L1228:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libfilterpack_imageproc.so",
+L1233:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomxevrce.so",
+L1238:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.wifi.supplicant@1.0.so",
+L1243:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libxml2.so",
+L1248:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libBDoeminfo_baidusearch.so",
+L1253:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.display.config@1.0.so",
+L1258:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsoundextractor.so",
+L1263:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libete.so",
+L1268:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/liblocSDK7.so",
+L1273:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libunwindstack.so",
+L1278:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsuspend.so",
+L1283:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libwifikeystorehal.so",
+L1288:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.system.wifi.keystore@1.0.so",
+L1293:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.radio@1.0.so",
+L1298:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.wifi.supplicant@1.0.so",
+L1303:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libnetdaidl.so",
+L1308:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsensor.so",
+L1313:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libyuv.so",
+L1318:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libIrisSensorListener.so",
+L1323:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.configstore@1.1.so",
+L1328:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libkeystore_parcelables.so",
+L1333:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseams_binder.so",
+L1338:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libapex_utils.so",
+L1343:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libtlc_tz_esecomm.so",
+L1348:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libHprFace_utils_jni.camera.samsung.so",
+L1353:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.tetheroffload.config@1.0.so",
+L1358:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsomx264dsw.so",
+L1363:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdejagging_core.so",
+L1368:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsqcp.so",
+L1373:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libTigerCa.so",
+L1378:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libkeyutils.so",
+L1383:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libpdfium.so",
+L1388:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libdefcontainer_jni.so",
+L1393:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libQmageDecoder.so",
+L1398:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.hardware.perf@1.0.so",
+L1403:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhidcommand_jni.so",
+L1408:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libcrypto_utils.so",
+L1413:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsoundpool.so",
+L1418:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsparse.so",
+L1423:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libArcSoft3DStickerEngine.arcsoft.so",
+L1428:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libhifills_interface.so",
+L1433:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libapex_client.so",
+L1438:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libknox_keyutils.so",
+L1443:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libext2_e2p.so",
+L1448:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsecjpeginterface.camera.samsung.so",
+L1453:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libtombstoned_client.so",
+L1458:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libmultirecord.so",
+L1463:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.samsung.hardware.radio.secbridge@1.0.so",
+L1468:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libSamsungAPVoiceEngine.so",
+L1473:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libstagefright_http_support.so",
+L1478:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFFTEm.so",
+L1483:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsccore.so",
+L1488:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libtmdisplay.mirrorlink.samsung.so",
+L1493:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/android.hardware.graphics.mapper@2.0.so",
+L1498:     "path": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libprotobuf-cpp-lite.so",
+/storage/emulated/0/Dumpling_OneUI_Project/Audit/samsung_source_rescan_20261120_040247.txt
+L11: [未找到] /data/local/tmp/system_img_ro/build.prop
+/storage/emulated/0/Dumpling_OneUI_Project/Audit/oneui_component_file_audit_20261120_042442.txt
+L163:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L177:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L190:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L203:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L216:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L229:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L242:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L255:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L268:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L281:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L294:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L307:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L320:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L344:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L517: 文件：/data/local/tmp/system_img_ro/framework/arm/boot-framework-oahl-backward-compatibility.art
+L523: 文件：/data/local/tmp/system_img_ro/framework/arm/boot-framework-oahl-backward-compatibility.oat
+L949: 文件：/data/local/tmp/system_img_ro/framework/arm64/boot-framework-oahl-backward-compatibility.art
+L955: 文件：/data/local/tmp/system_img_ro/framework/arm64/boot-framework-oahl-backward-compatibility.oat
+L1221:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1235:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1324: 文件：/data/local/tmp/system_img_ro/framework/boot-framework-oahl-backward-compatibility.vdex
+L1464:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1477:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1490:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1504:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1517:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1530:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1543:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1556:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1569:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1582:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1595:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1608:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1621:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1634:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1648:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1661:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1675:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1689:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1703:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1717:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1731:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1745:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1759:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1773:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1787:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1801:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1814:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1827:        71  2011-03-15 02:08   META-INF/MANIFEST.MF
+L1842:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1855:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1868:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1893:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1918:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1931:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1945:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1958:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1972:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L1985:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2023:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2028: 文件：/data/local/tmp/system_img_ro/framework/framework-oahl-backward-compatibility.jar
+L2033: Archive:  /data/local/tmp/system_img_ro/framework/framework-oahl-backward-compatibility.jar
+L2036:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2074:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2092:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2105:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2118:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2131:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2144:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2157:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2170:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2183:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2196:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2209:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2223:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2236:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2249:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2262:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2275:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2288:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2301:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2314:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2327:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2340:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L2353:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4112:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4126:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4139:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4152:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4165:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4178:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4191:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4204:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4218:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4232:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4245:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4258:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4279:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4292:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4305:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4318:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4331:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4344:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4357:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4370:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4383:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4396:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4409:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4422:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4435:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4448:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4466:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4479:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4492:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4506:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4519:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4532:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4545:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4558:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4571:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4584:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4597:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4610:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4624:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4637:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4650:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4663:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4676:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4689:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4702:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4715:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4729:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4742:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4756:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4769:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4782:        45  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4795:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4808:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+L4821:        61  2008-01-01 00:00   META-INF/MANIFEST.MF
+/storage/emulated/0/Dumpling_OneUI_Project/Audit/samsung_system_recovery_20261120_040616.txt
+L160: #initialize QCA1530 detection
+L236: vendor.audio_hal.period_size=192
+L273: ro.sf.init.lcd_density=640
+L287: ro.config.dha_empty_init=24
+L290: ro.cfg.dha_empty_init=30
+L372: ========== VINTF 文件 ==========
+L373: /data/local/tmp/system_img_ro/compatibility_matrix.xml
+L374: /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.3.xml
+L375: /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.device.xml
+L376: /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.1.xml
+L377: /data/local/tmp/system_img_ro/etc/vintf/manifest.xml
+L378: /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.legacy.xml
+L379: /data/local/tmp/system_img_ro/etc/vintf/compatibility_matrix.2.xml
+L380: /data/local/tmp/system_img_ro/vendor/etc/vintf/compatibility_matrix.xml
+L381: /data/local/tmp/system_img_ro/vendor/etc/vintf/manifest.xml
+L397: ========== VINTF 目录 ==========
+L401: -rw-r--r--  1 root root  70K 2008-12-31 23:00 compatibility_matrix.1.xml
+L402: -rw-r--r--  1 root root  72K 2008-12-31 23:00 compatibility_matrix.2.xml
+L403: -rw-r--r--  1 root root  87K 2008-12-31 23:00 compatibility_matrix.3.xml
+L404: -rw-r--r--  1 root root  18K 2008-12-31 23:00 compatibility_matrix.device.xml
+L405: -rw-r--r--  1 root root  70K 2008-12-31 23:00 compatibility_matrix.legacy.xml
+L406: -rw-r--r--  1 root root 4.4K 2008-12-31 23:00 manifest.xml
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/boot-framework_classes3.txt
+L661: Lcom/samsung/android/contextaware/aggregator/lpp/algorithm/Matrix;
+L662: Lcom/samsung/android/contextaware/aggregator/lpp/algorithm/MatrixLUDecomposition;
+L663: Lcom/samsung/android/contextaware/aggregator/lpp/algorithm/MatrixQRDecomposition;
+L664: Lcom/samsung/android/contextaware/aggregator/lpp/algorithm/MatrixSingularValueDecomposition;
+L873: Lcom/samsung/android/contextaware/dataprovider/sensorhubprovider/builtin/HallSensorRunner;
+L1309: Lcom/samsung/android/globalactions/presentation/strategies/InitializationStrategy;
+L1600: Lcom/samsung/android/graphics/spr/document/attribute/SprAttributeMatrix;
+L1609: Lcom/samsung/android/graphics/spr/document/attribute/impl/SprMatrix;
+L1718: Lcom/samsung/android/hardware/context/SemContextHallSensor$1;
+L1719: Lcom/samsung/android/hardware/context/SemContextHallSensor;
+L1720: Lcom/samsung/android/hardware/context/SemContextHallSensorAttribute$1;
+L1721: Lcom/samsung/android/hardware/context/SemContextHallSensorAttribute;
+L2058: Lcom/samsung/android/media/SemMediaPlayer$OnInitCompleteListener;
+L2217: Lcom/samsung/android/os/SemAffinityControl;
+L2438: Lcom/samsung/android/service/ifaaservice/IfaaCmdDefinition;
+L2447: Lcom/samsung/android/service/ifaaservice/SkpmDefinition$EncodingType;
+L2448: Lcom/samsung/android/service/ifaaservice/SkpmDefinition$KeyInjectionType;
+L2449: Lcom/samsung/android/service/ifaaservice/SkpmDefinition$KeyType;
+L2450: Lcom/samsung/android/service/ifaaservice/SkpmDefinition$SkpmClientError;
+L2451: Lcom/samsung/android/service/ifaaservice/SkpmDefinition;
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/services_classes2.txt
+L274: Lcom/samsung/android/globalactions/presentation/strategies/InitializationStrategy;
+L1175: Lcom/samsung/android/os/SemAffinityControl;
+L1197: Lcom/samsung/android/rlc/receiver/InitalizeReceiver;
+L1211: Lcom/samsung/android/rlc/receiver/handler/InitializeHandler;
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/services_classes.txt
+L481: Lcom/samsung/android/service/ifaaservice/IfaaCmdDefinition;
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/Service_Analysis/services_classes.txt
+L102:  LEVEL_COLOR_MATRIX_NIGHT_DISPLAY
+L210:  startRemove: no fingerprint HAL!
+L211:  stopRemoval: no fingerprint HAL!
+L302: !init_GnssLocationPrivider_samsung
+L358: "Cannot initiate queryDisplayStatus
+L469: "semStopClient: no fingerprint HAL!
+L551: #setGestureMode: no fingerprint HAL!
+L555: #startEnumerate: no fingerprint HAL!
+L556: #startPreEnroll: no fingerprint HAL!
+L557: #stopEnrollment: no fingerprint HAL!
+L597: $SystemAudioAutoInitiationAction.java
+L642: $semRemoveFinger: no fingerprint HAL!
+L644: $semStartRequest: no fingerprint HAL!
+L649: $startPostEnroll: no fingerprint HAL!
+L650: $stopEnumeration: no fingerprint HAL!
+L722: %getEnrolledFingerprints : waiting HAL
+L723: %hasEnrolledFingerprints : waiting HAL
+L757: &Illegal semantic path in non-manifest 
+L758: &Initiated connection to Wifi display: 
+L828: &init process display: final displayId=
+L854: 'Finished initialising KNOX_CUSTOM table
+L908: 'init process display: primaryDisplayId=
+L917: 'semStartEnumerate : no fingerprint HAL!
+L923: 'stopAuthentication: no fingerprint HAL!
+L962: (UpdateClient: start: no fingerprint HAL!
+L1096: )semInitSensorInfo(getVersion) FP_FINISH (
+L1103: )start authentication: no fingerprint HAL!
+L1179: *semDeliveryTouchEvent: no fingerprint HAL!
+L1403: ,semInitSensorInfo(getSensorInfo) FP_FINISH (
+L1449: -Non-audio sessions not supported with HAL 2.x
+L1450: -SamsungKeyProvisioningManager init. is failed
+L1451: -The display transformation matrix must be 4x4
+L1481: -initializeExternalDisplayStatus(), mDisplays=
+L1566: /Failed to initiate connection to Wifi display: 
+L1568: /GnssLocationPrivider_samsung is not initialized
+L1661: 0Lcom/android/server/desktopmode/BootInitBlocker;
+L1816: 1edm.intent.extra.knox_license.activaton_initiator
+L1842: 2Lcom/android/server/desktopmode/BootInitBlocker$1;
+L1843: 2Lcom/android/server/desktopmode/BootInitBlocker$2;
+L1954: 2init process display: mKeepProcessAlive=true, app=
+L2169: 4com.samsung.intent.action.SUPPORT_INITIATE_MIRRORING
+L2425: 6init process display: set packageProcessId, displayId=
+L2640: 9Lcom/android/server/hdmi/SystemAudioAutoInitiationAction;
+L2705: :Cannot change system audio mode in auto initiation action.
+L2708: :Initializing input manager, mUseDevInputEventForAudioJack=
+L2817: ;Lcom/android/server/hdmi/SystemAudioAutoInitiationAction$1;
+L2831: ;Lcom/samsung/android/service/ifaaservice/IfaaCmdDefinition;
+L2926: <com.samsung.android.Manifest.permission.SEM_SET_DEVICE_BLOCK
+L3030: >Lcom/android/server/enterprise/content/EnterpriseMatrixCursor;
+L3678: ELcom/android/server/display/ColorDisplayService$ColorMatrixEvaluator;
+L3720: EnterpriseMatrixCursor.java
+L3774: FTimeout waiting for default display to be initialized. DefaultDisplay=
+L3787: Failed to open Fingerprint HAL!
+L3788: Failed to open fingerprint HAL
+L3807: Fingerprint HAL id: 
+L3863: Gcom.samsung.android.knox.intent.extra.KNOX_LICENSE_ACTIVATION_INITIATOR
+L3971: Initialise KNOX_CUSTOM table...
+L4823: XLcom/android/server/desktopmode/-$$Lambda$BootInitBlocker$2$DYSuiz13FyrpDSJQvcOD9XpDhjE;
+L5439: enroll: no fingerprint HAL!
+L5455: fingerprint HAL died
+L5472: fingerprintd_openhal_error
+L5572: getInitialDisplayDensity
+L5573: getInitialDisplayProperties
+L5709: initProcessDisplayIdLocked
+L5710: initializeExternalDisplayStatus
+L5892: kLcom/android/server/fingerprint/-$$Lambda$FingerprintService$SemGestureManager$hALcno5ElqjCK6skzDYpLbl95To;
+L5993: lambda$semInitSensorInfo$6
+L5994: lambda$semInitSensorInfo$7
+L6221: mInitialBuiltInDisplayId
+L6452: nightDisplayMatrix
+L6845: semInitSensorInfo
+L6846: semInitSensorInfo 
+L6847: semInitSensorInfo: HAL is null
+L6848: semInitSensorInfo: Sensor Info 
+L6849: semInitSensorInfo: Version 
+L7279: xIgnoring remote display provider service because it did not require the BIND_REMOTE_DISPLAY permission in its manifest: 
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/Service_Analysis/services_classes2.txt
+L157:  setInitialDisplaySize initWidth=
+L192: !KNOX_INITIALISE_SYSTEM_UI_MESSAGE
+L287: "com.samsung.android.rmm.initialize
+L321: #Display has not been initialialized
+L436: $setInitialDefaultDisplaySize: width=
+L555: &notifyInitialDisplaySizeForAspectRatio
+L608: 'com.samsung.android.permission.RMM_INIT
+L818: *initialDisplayResolution is unknown, size=
+L850: +Lcom/samsung/android/os/SemAffinityControl;
+L885: +updateTouchableAreaForInitialDisplayChanged
+L897: , mInitialDisplayHeight=
+L898: , mInitialDisplayWidth=
+L960: ,initializing KNOX_CUSTOM with default values
+L964: ,mDecoupleHalAutoSuspendModeFromDisplayConfig
+L965: ,mDecoupleHalInteractiveModeFromDisplayConfig
+L970: ,setInitialDisplaySize: MobileKeyboardHeight=
+L1018: -clearForcedDisplaySizeDensity :: initial , w=
+L1046: -readForcedDisplayPropertiesLocked init size: 
+L1133: /  mDecoupleHalAutoSuspendModeFromDisplayConfig=
+L1134: /  mDecoupleHalInteractiveModeFromDisplayConfig=
+L1237: /updateForcedDisplaySizeForInitialDisplayChanged
+L1638: 4Lcom/samsung/android/rlc/receiver/InitalizeReceiver;
+L1773: 5com.samsung.knox.securefolder:string/sf_half_app_name
+L2437: <Lcom/samsung/android/rlc/receiver/handler/InitializeHandler;
+L2547: =updateForcedDisplaySizeForInitialDisplayChanged: newBaseSize=
+L2971: BsetHalInteractiveModeLocked returned because display is forced off
+L2974: BupdateForcedDisplaySizeDensity ((float)initMaxSize / initMinSize)=
+L3349: Gcom.samsung.android.knox.intent.extra.KNOX_LICENSE_ACTIVATION_INITIATOR
+L3465: Init AFC_DISPLAY_ON_TIME EFS
+L3909: RLcom/samsung/android/globalactions/presentation/strategies/InitializationStrategy;
+L4522: dLjava/util/List<Lcom/samsung/android/globalactions/presentation/strategies/InitializationStrategy;>;
+L4729: getForcedInitialDisplayDensity
+L4733: getInitialDisplayDensity
+L4734: getInitialDisplayProperties
+L4735: getInitialDisplayResolution
+L4736: getInitialDisplaySize
+L4824: initAudioEncodingNames
+L4825: initAudioSubclassNames
+L4826: initCameraManager
+L4827: initSentDisplayOnTimeIntent
+L4828: initialDisplayChanged
+L4829: initialDisplayHeight
+L4830: initialDisplayResolution
+L4831: initialDisplayWidth
+L4832: initializeDisplayBaseInfo
+L4833: initializeDisplayBaseInfo: d
+L4834: initializeKnoxWallpaper
+L4912: isKnoxInfinityWallpaper
+L5160: mInitialDisplayCutout
+L5161: mInitialDisplayDensity
+L5162: mInitialDisplayHeight
+L5163: mInitialDisplayWidth
+L5308: newInitialDisplayHeight
+L5309: newInitialDisplayWidth
+L5356: onInitialDisplaySize
+L5582: setInitDisplaySize
+L5583: setInitialDefaultDisplaySize
+L5584: setInitialDisplaySize
+L5585: setInitialDisplaySize: #
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/Service_Analysis/SystemServer/services_classes.txt
+L214: Lcom/android/server/desktopmode/-$$Lambda$BootInitBlocker$2$DYSuiz13FyrpDSJQvcOD9XpDhjE;
+L271: Lcom/android/server/desktopmode/BootInitBlocker$1;
+L272: Lcom/android/server/desktopmode/BootInitBlocker$2;
+L273: Lcom/android/server/desktopmode/BootInitBlocker;
+L404: Lcom/android/server/enterprise/content/EnterpriseMatrixCursor;
+L462: Lcom/android/server/fingerprint/-$$Lambda$FingerprintService$SemGestureManager$hALcno5ElqjCK6skzDYpLbl95To;
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/Service_Analysis/Samsung_Packages/services_classes.classes.txt
+L482: Lcom/samsung/android/service/ifaaservice/IfaaCmdDefinition;
+/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/Samsung_Class_Analysis/Service_Analysis/Samsung_Packages/services_classes2.classes.txt
+L276: Lcom/samsung/android/globalactions/presentation/strategies/InitializationStrategy;
+L1178: Lcom/samsung/android/os/SemAffinityControl;
+L1200: Lcom/samsung/android/rlc/receiver/InitalizeReceiver;
+L1214: Lcom/samsung/android/rlc/receiver/handler/InitializeHandler;
+
+[命令退出状态] 0
