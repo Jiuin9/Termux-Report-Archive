@@ -1,0 +1,56 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：8f8ab68d710942a682d04b4ba27afe54
+开始时间：2026-11-25T02:54:03.653736+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_targeted_component_query.py
+源码状态：captured
+源码 SHA256：188ea16d489fec27c327238653771e44e34bd37aee06f159d09d8b684036fa36
+------------------------------------------------
+[任务] 15项原生依赖定向查询
+[模式] 只查询固定原生库目录，不递归扫描整个镜像
+[安全] 不挂载、不修改、不刷写镜像
+
+[镜像] PE12_SYSTEM
+[命中] PE12_SYSTEM | com.quicinc.cne.api@1.0.so | AArch64 | /system_ext/lib64/com.quicinc.cne.api@1.0.so
+[命中] PE12_SYSTEM | com.quicinc.cne.api@1.1.so | AArch64 | /system_ext/lib64/com.quicinc.cne.api@1.1.so
+[命中] PE12_SYSTEM | vendor.qti.latency@2.0.so | AArch64 | /system_ext/lib64/vendor.qti.latency@2.0.so
+[命中] PE12_SYSTEM | vendor.qti.hardware.qteeconnector@1.0.so | ARM | /product/lib/vendor.qti.hardware.qteeconnector@1.0.so
+[命中] PE12_SYSTEM | vendor.qti.hardware.qteeconnector@1.0.so | AArch64 | /product/lib64/vendor.qti.hardware.qteeconnector@1.0.so
+[结果] PE12_SYSTEM：查询目录 10，目录记录 1119，命中 5，异常 4
+
+[镜像] PE12_VENDOR
+[命中] PE12_VENDOR | libQTEEConnector_vendor.so | ARM | /lib/libQTEEConnector_vendor.so
+[命中] PE12_VENDOR | libslimclient.so | ARM | /lib/libslimclient.so
+[命中] PE12_VENDOR | vendor.qti.hardware.qteeconnector@1.0.so | ARM | /lib/vendor.qti.hardware.qteeconnector@1.0.so
+[命中] PE12_VENDOR | libQTEEConnector_vendor.so | AArch64 | /lib64/libQTEEConnector_vendor.so
+[命中] PE12_VENDOR | libcne.so | AArch64 | /lib64/libcne.so
+[命中] PE12_VENDOR | libcneoplookup.so | AArch64 | /lib64/libcneoplookup.so
+[命中] PE12_VENDOR | libslimclient.so | AArch64 | /lib64/libslimclient.so
+[命中] PE12_VENDOR | vendor.qti.hardware.qteeconnector@1.0.so | AArch64 | /lib64/vendor.qti.hardware.qteeconnector@1.0.so
+[命中] PE12_VENDOR | vendor.qti.latency@2.0.so | AArch64 | /lib64/vendor.qti.latency@2.0.so
+[结果] PE12_VENDOR：查询目录 6，目录记录 997，命中 9，异常 4
+
+[镜像] H2OS_VENDOR
+[命中] H2OS_VENDOR | libQTEEConnector_vendor.so | ARM | /lib/libQTEEConnector_vendor.so
+[命中] H2OS_VENDOR | libcne.so | ARM | /lib/libcne.so
+[命中] H2OS_VENDOR | libcneoplookup.so | ARM | /lib/libcneoplookup.so
+[命中] H2OS_VENDOR | libqcbor.so | ARM | /lib/libqcbor.so
+[命中] H2OS_VENDOR | libslimclient.so | ARM | /lib/libslimclient.so
+[命中] H2OS_VENDOR | vendor.qti.hardware.qteeconnector@1.0.so | ARM | /lib/vendor.qti.hardware.qteeconnector@1.0.so
+[命中] H2OS_VENDOR | vendor.qti.latency@2.0.so | ARM | /lib/vendor.qti.latency@2.0.so
+[命中] H2OS_VENDOR | libQTEEConnector_vendor.so | AArch64 | /lib64/libQTEEConnector_vendor.so
+[命中] H2OS_VENDOR | libcne.so | AArch64 | /lib64/libcne.so
+[命中] H2OS_VENDOR | libcneoplookup.so | AArch64 | /lib64/libcneoplookup.so
+[命中] H2OS_VENDOR | libqcbor.so | AArch64 | /lib64/libqcbor.so
+[命中] H2OS_VENDOR | libslimclient.so | AArch64 | /lib64/libslimclient.so
+[命中] H2OS_VENDOR | vendor.qti.latency@2.0.so | AArch64 | /lib64/vendor.qti.latency@2.0.so
+[命中] H2OS_VENDOR | vendor.qti.hardware.qteeconnector@1.0.so | AArch64 | /lib64/vendor.qti.hardware.qteeconnector@1.0.so
+[结果] H2OS_VENDOR：查询目录 6，目录记录 1230，命中 14，异常 4
+
+========== 定向查询汇总 ==========
+[目标] 15
+[命中种类] 9
+[命中文件] 28
+[结果目录] /data/data/com.termux/files/home/ONEUI_TARGETED_QUERY_20261125_025403
+[安全] 原始镜像未修改
+
+[命令退出状态] 0
