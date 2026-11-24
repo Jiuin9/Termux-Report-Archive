@@ -1,0 +1,317 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：8dcb69d74ecb4040bdf59b44fda06bda
+开始时间：2026-11-25T02:17:58.686187+08:00
+命令：cat /data/data/com.termux/files/home/oneui_dependency_detail_inspect_20261125_021757.log
+源码状态：not_detected
+源码 SHA256：649f09d7cff2d4952f21bdfaaa9c8247955b2c6bfab09e14574db5cda4776588
+------------------------------------------------
+[检查] 输入文件
+[存在] /data/data/com.termux/files/home/ONEUI_FULL_IMAGE_SEARCH_20261125_021351/full_image_matches.csv
+[SHA256] ea36fdbdec33a5aea481309b467d1f3810c2bbab2a4ebbcffa959071783642b8
+[存在] /data/data/com.termux/files/home/ONEUI_FULL_IMAGE_SEARCH_20261125_021351/full_image_search.json
+[SHA256] 89a3df8afadf641bfd854fbf7f5e5b55701750cdffa80de41dc9d06e1c3456ed
+
+[1/5] 读取 CSV
+[CSV字段] ['image', 'dependency', 'matched_paths', 'path_count']
+[CSV记录] 410
+
+[2/5] 读取 JSON
+[JSON结构]
+$ [object] keys=created_at,source_csv,target_dependency_count,images
+$.created_at [str] '2026-11-25T02:14:41.506355'
+$.source_csv [str] '/data/data/com.termux/files/home/ONEUI_DEPENDENCY_AUDIT_20261125_020603/dependency_mapping.csv'
+$.target_dependency_count [int] 386
+$.images [object] keys=Samsung,PE12_system,PE12_vendor,H2OS_vendor
+$.images.Samsung [object] keys=image_path,directories,files,matched_dependency_count,matched_dependencies,unmatched_dependencies,matches,errors,elapsed_seconds
+$.images.Samsung.image_path [str] '/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/converted_0.img'
+$.images.Samsung.directories [int] 708
+$.images.Samsung.files [int] 6344
+$.images.Samsung.matched_dependency_count [int] 371
+$.images.Samsung.matched_dependencies [array] count=371
+$.images.Samsung.matched_dependencies[0] [str] 'android.frameworks.vr.composer@1.0.so'
+$.images.Samsung.unmatched_dependencies [array] count=15
+$.images.Samsung.unmatched_dependencies[0] [str] 'com.quicinc.cne.api@1.0.so'
+$.images.Samsung.matches [object] keys=libart.so,android.frameworks.vr.composer@1.0.so,android.hardware.audio.common@2.0-util.so,android.hardware.audio.effect@2.0.so,android.hardware.audio@2.0.so,android.hardware.automotive.vehicle@2.0.so,android.hardware.neuralnetworks@1.0.so,android.hardware.neuralnetworks@1.1.so,android.hardware.soundtrigger@2.0-core.so,android.hardware.soundtrigger@2.0.so,android.hardware.soundtrigger@2.1.so,android.hardware.tv.cec@1.0.so,android.hidl.base@1.0.so,libArcSoft3DStickerEngine.arcsoft.so,libArcSoftFaceAlignment.arcsoft.so,libBeauty_v1.camera.samsung.so,libBeauty_v3.camera.samsung.so,libBlurDetection.camera.samsung.so,libEventDetector.camera.samsung.so,libFacePreProcessing.camera.samsung.so,libFacePreProcessing_jni.camera.samsung.so,libFidoCrypto_system.so,libFood.camera.samsung.so,libFrucSSMLib.so,libGpuKidsMode.so,libHprFace_FD_api.camera.samsung.so,libHprFace_GAE_api.camera.samsung.so,libHprFace_LD_api.camera.samsung.so,libHprFace_utils_api.camera.samsung.so,libHprFace_utils_jni.camera.samsung.so,libHpr_LocFace_mvfd_v1.0.camera.samsung.so,libHpr_LocLandmark_sdm_v1.0.camera.samsung.so,libHpr_RecFace_dl_v1.0.camera.samsung.so,libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so,libHpr_TaskFaceClustering_hierarchical_v1.0.camera.samsung.so,libIDDQD_core.so,libInteractiveShotEngine.camera.samsung.so,libMLDAP.so,libMP4Writer.camera.samsung.so,libMattingCore.camera.samsung.so,libMcRegistry.so,libMotionPanoramaInterface.camera.samsung.so,libPano3DEngineJNI.camera.samsung.so,libQREngine.camera.samsung.so,libQmageDecoder.so,libSEC_EGL.so,libSEF.quram.so,libSRZoom_v3.camera.samsung.so,libSaitRelightingInterface2.so,libSamsungPostProcessConvertor.so,libSecEDSVendorBase.so,libSecExternalDisplayinterface.so,libSecureUILib_system.so,libSegmentationCore.camera.samsung.so,libSelfMotionPanoramaInterface.camera.samsung.so,libSisoCameraDistortionEffects.so,libSoundAlive_VSP_ver315b_arm.so,libStDrvInt_system.so,libTeeClient.so,libTigerCa.so,lib_DNSe_EP_ver216c.so,lib_SamsungRec_06006.so,lib_SamsungVAD_v01009.so,lib_SoundAlive_AlbumArt_ver105.so,lib_SoundAlive_SRC384_ver320.so,lib_SoundAlive_play_plus_ver200.so,lib_SoundBooster_ver800.so,lib_apmnative.so,lib_soundaliveresampler.so,libapex_client.so,libapex_cmn.so,libapex_intf.so,libapex_utils.so,libaplayer.so,libaplayer_utils.so,libarac.so,libart-compiler.so,libart-dexlayout.so,libatomcore.quram.so,libatomjpeg_panorama_enc.quram.so,libaudiohal@2.0.so,libaudiopolicymanager.so,libaudioroute.so,libaudiotracer.so,libblurdetection.so,libc++_shared.so,libcamerahardwareinterface.so,libcodecsolution.so,libcorefx.so,libcurl.so,libdejagging_core.so,libdexfile.so,libdk_native_client.so,libdlp_sdk.so,libdmcFaceEngine.so,libedmnativehelper.so,libems_client.so,libexifa.camera.samsung.so,libfactoryutil.so,libfbcap.so,libfive.so,libfloatingfeature.so,libfm-hci.so,libfocuspeaking.so,libgen_def_cert.so,libgnustl_shared.so,libgyroscope.camera.samsung.so,libhdcp2.so,libheifcapture.so,libhiddensound.so,libhifills.so,libhwuibridge.so,libhypermotion_core.so,libicui18n.so,libicuuc.so,libimagecodec.quram.so,libimageextractor.so,libimagefilter.so,libjavacore.so,libjpega.camera.samsung.so,libjpegsq.media.samsung.so,libkeystore_aidl.so,libkeystore_binder.so,libkeystore_parcelables.so,libknox_encryption.so,libknox_filemanager.so,libknox_remotedesktopclient.knox.samsung.so,liblegacyeffects.so,libmdf.so,libmdfpp_req.so,libmedia_player2_util.so,libmediacapture.so,libmediaextractor.so,libmetricslogger.so,libmidi.so,libmmparser_lite.so,libmtp_samsung.so,libmultirecord.so,libnative-lib.so,libnativebridge.so,libnativecfms.so,libnativehelper.so,libnativeloader.so,libomafldrm.so,libopenjdkjvm.so,libpac.so,libpadm.so,libpalmMobileDetectorFull.camera.samsung.so,libperflog.so,libpersona.so,libpixelflinger.so,libpredeflicker_native.so,libprofileparamstorage.so,libqti-perfd-client_system.so,libqti-util_system.so,libquramimagecodec.so,librecordalive.so,libremotedesktop_client.knox.samsung.so,libremotedesktopservice.so,libremotedisplay.so,libremotedisplay_wfd.so,libsaiv_HprFace_api.camera.samsung.so,libsamsungVoipResampler.so,libsamsungearcare.so,libsamsungvad.so,libsavsac.so,libsavscmn.so,libsavsff.so,libsavsvc.so,libsccore.so,libsd2p.so,libsdp_crypto.so,libsdp_kekm.so,libsdp_sdk.so,libseams_binder.so,libsec_semHal.so,libsec_semTlc.so,libsec_skpmHal.so,libsec_skpmTlc.so,libsecaudiocoreutils.so,libsecaudioinfo.so,libseccameracore.so,libsecdepth.so,libsecimaging.camera.samsung.so,libsecjpeginterface.camera.samsung.so,libsecnativefeature.so,libsecpkcs11_engine.secsmartcard.samsung.so,libsecril-client.so,libsecuibc.so,libsecure_storage.so,libsecureui_svcsock_system.so,libsemcamera_jni.camera.samsung.so,libsensorlistener.so,libserviceutility.so,libsevrc.so,libsfextcp.so,libsigchain.so,libsimba.so,libskeymaster.so,libsmartfitting_interface.so,libsmartfocusengine.so,libsmsd.so,libsnaace.so,libsnamrnb.so,libsnamrwb.so,libsomxcmn.so,libsomxcore.so,libsoundextractor.so,libsoundspeed.so,libsoundtrigger.so,libspictrl.so,libsqcp.so,libsrc_haze_removal_capture.so,libsrc_haze_removal_preview.so,libsrib_SelfieCapture.so,libsrib_od.so,libsrib_outfocus.so,libsrib_selfieoutfocus.so,libsribwas.camera.samsung.so,libstagefright_mlb_cache.so,libsthmb.so,libsupershot.so,libsurfaceflinger.so,libsuspend.so,libsxqk.so,libtextclassifier_hash.so,libtflite.so,libtlc_arcounter.so,libtlc_comm.so,libtlc_direct_comm.so,libtlc_proxy_comm.so,libtlc_spay.so,libtlc_tima_atn.so,libtlc_tima_pkm.so,libtlc_tz_ccm.so,libtlc_tz_esecomm.so,libtlc_tz_iccc.so,libtlc_tz_keystore.so,libucmscp.so,libucsengine.system.so,libunwind.so,libvdis_core.so,libviewSmoothingNative.camera.samsung.so,libvixl-arm.so,libvixl-arm64.so,libvkservice.so,libwifiucmkeystorehal.so,libwigig_pciaccess.so,libwigig_utils.so,system.vendor.samsung.frameworks.ucm.wifi@1.0.so,vendor.qti.gnss@1.0.so,vendor.qti.gnss@1.1.so,vendor.qti.gnss@1.2.so,vendor.qti.gnss@2.0.so,vendor.qti.hardware.iop@2.0.so,vendor.qti.hardware.perf@1.0.so,vendor.qti.hardware.qdutils_disp@1.0.so,vendor.samsung.hardware.camera.device@1.0.so,vendor.samsung.hardware.camera.device@3.2.so,vendor.samsung.hardware.camera.device@3.3.so,vendor.samsung.hardware.camera.device@3.4.so,vendor.samsung.hardware.camera.provider@2.4.so,vendor.samsung.hardware.gnss@1.0.so,vendor.samsung.hardware.light@2.0.so,vendor.samsung.hardware.miscpower@1.0.so,vendor.samsung.hardware.radio.channel@1.0.so,vendor.samsung.hardware.radio.secbridge@1.0.so,vendor.samsung.hardware.radio.sechook@1.0.so,vendor.samsung.hardware.radio@1.2.so,vendor.samsung.hardware.vibrator@1.0.so,vendor.samsung.security.proca@1.0.so,vendor.samsung.security.sem@1.0.so,vendor.samsung.security.skpm@1.0.so,vendor.trustonic.teeregistry@1.0.so,android.hardware.thermal@1.1.so,libAudioFWInterface.so,libAudioTranscoder.so,libFaceService.so,libIrisService.so,libIrisTlc.so,libPSI.so,libSRTP.so,libSTE.so,libSamsungAPVoiceEngine.so,libSoundAlive_SRC192_ver205a.so,libSoundAlive_VSP_ver316a_ARMCpp_64bit.so,libaresdns.so,libbluetooth-binder.so,libbt-iopdb.so,libbt-iopdb_mod.so,libcurl2.so,liberis_strongswan.so,libevs_armv8.so,libmediarelayengine.so,libpcrecpp.so,libresampler_ims.so,librtp.so,librtppayload.so,libsamsung_videoengine_9_0.so,libsec_ode_integirty.so,libsec_ode_keymanager.so,libsec_ode_keymaster.so,libsec_ode_keystorage.so,libsec_ode_keystorage_fbe.so,libsec_ode_keystorage_fde.so,libsec_ode_pbkdf.so,libsec_wvkprov_serverHal.so,libsecfr_engine.so,libsfextcmn.so,libstrongswan.so,libsveservice.so,libsxqk_skia.so,libthermalservice.so,libvad.so,libvesframework.videoeditor.samsung.so,libvesgraphicframework.videoeditor.samsung.so,vendor.nxp.nxpnfc@1.1.so,vendor.samsung.hardware.bluetooth@1.0.so,vendor.samsung.security.wvkprov_server@1.0.so,vendor.trustonic.tee@1.0.so,libDRPlugin.so,libHMT.so,libOmxBlackBar.so,libOpenCv.camera.samsung.so,lib_SoundAlive_3DPosition_ver202.so,libaudio_log_utils.so,libaudio_soundtrigger.so,libbauthserver.so,libbauthtzcommon.so,libdrplugin_client.so,libegis_fp_normal_sensor_test.so,libevent_observer.so,libflp.so,libgeofence.so,libgf_in_system_lib.so,libgui_vendor.so,libhdcpsrm.so,libloc_externalDr.so,libloc_externalDrcore.so,libmm-color-convertor.so,libperfgluelayer.so,libqfp_sensortest.so,libqti-perfd-client.so,libqti-util.so,libremosaic_daemon.so,librs_adreno.so,libskeymaster3device.so,libsnap_caffe.so,libsnap_compute.so,libsnap_vndk.so,libsomp.camera.samsung.so,libstagefright_bufferqueue_helper_vendor.so,libstagefright_omx_vendor.so,libsubsystem_control.so,libsynaFpSensorTestNwd.so,libtinycompress_vendor.so,libulp2.so,libuniapi.so,libuniplugin.so,libvideoutils.so,libvpphvx.so,libvpplibrary.so,libwebrtc_audio_preprocessing.so,libxcv.camera.samsung.so,vendor.samsung.camera.device@1.0-impl.so,vendor.samsung.camera.device@3.2-impl.so,vendor.samsung.camera.device@3.3-impl.so,vendor.samsung.camera.device@3.4-impl.so,libkeymaster_helper.so,libkeymaster_mdfpp.so,vendor.samsung.frameworks.ucm.wifi@1.0.so
+$.images.Samsung.matches.libart.so [array] count=4
+$.images.Samsung.matches.libart.so[0] [str] '/fake-libs/libart.so'
+$.images.Samsung.matches.android.frameworks.vr.composer@1.0.so [array] count=2
+$.images.Samsung.matches.android.frameworks.vr.composer@1.0.so[0] [str] '/lib/android.frameworks.vr.composer@1.0.so'
+$.images.Samsung.matches.android.hardware.audio.common@2.0-util.so [array] count=2
+$.images.Samsung.matches.android.hardware.audio.common@2.0-util.so[0] [str] '/lib/android.hardware.audio.common@2.0-util.so'
+$.images.Samsung.matches.android.hardware.audio.effect@2.0.so [array] count=2
+$.images.Samsung.matches.android.hardware.audio.effect@2.0.so[0] [str] '/lib/android.hardware.audio.effect@2.0.so'
+$.images.Samsung.matches.android.hardware.audio@2.0.so [array] count=2
+$.images.Samsung.matches.android.hardware.audio@2.0.so[0] [str] '/lib/android.hardware.audio@2.0.so'
+$.images.Samsung.matches.android.hardware.automotive.vehicle@2.0.so [array] count=2
+$.images.Samsung.matches.android.hardware.automotive.vehicle@2.0.so[0] [str] '/lib/android.hardware.automotive.vehicle@2.0.so'
+$.images.Samsung.matches.android.hardware.neuralnetworks@1.0.so [array] count=2
+$.images.Samsung.matches.android.hardware.neuralnetworks@1.0.so[0] [str] '/lib/android.hardware.neuralnetworks@1.0.so'
+$.images.Samsung.matches.android.hardware.neuralnetworks@1.1.so [array] count=2
+$.images.Samsung.matches.android.hardware.neuralnetworks@1.1.so[0] [str] '/lib/android.hardware.neuralnetworks@1.1.so'
+$.images.Samsung.matches.android.hardware.soundtrigger@2.0-core.so [array] count=1
+$.images.Samsung.matches.android.hardware.soundtrigger@2.0-core.so[0] [str] '/lib/android.hardware.soundtrigger@2.0-core.so'
+$.images.Samsung.matches.android.hardware.soundtrigger@2.0.so [array] count=2
+$.images.Samsung.matches.android.hardware.soundtrigger@2.0.so[0] [str] '/lib/android.hardware.soundtrigger@2.0.so'
+$.images.Samsung.matches.android.hardware.soundtrigger@2.1.so [array] count=2
+$.images.Samsung.matches.android.hardware.soundtrigger@2.1.so[0] [str] '/lib/android.hardware.soundtrigger@2.1.so'
+$.images.Samsung.matches.android.hardware.tv.cec@1.0.so [array] count=2
+$.images.Samsung.matches.android.hardware.tv.cec@1.0.so[0] [str] '/lib/android.hardware.tv.cec@1.0.so'
+$.images.Samsung.matches.android.hidl.base@1.0.so [array] count=4
+$.images.Samsung.matches.android.hidl.base@1.0.so[0] [str] '/lib/android.hidl.base@1.0.so'
+$.images.Samsung.matches.libArcSoft3DStickerEngine.arcsoft.so [array] count=2
+$.images.Samsung.matches.libArcSoft3DStickerEngine.arcsoft.so[0] [str] '/lib/libArcSoft3DStickerEngine.arcsoft.so'
+$.images.Samsung.matches.libArcSoftFaceAlignment.arcsoft.so [array] count=2
+$.images.Samsung.matches.libArcSoftFaceAlignment.arcsoft.so[0] [str] '/lib/libArcSoftFaceAlignment.arcsoft.so'
+$.images.Samsung.matches.libBeauty_v1.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libBeauty_v1.camera.samsung.so[0] [str] '/lib/libBeauty_v1.camera.samsung.so'
+$.images.Samsung.matches.libBeauty_v3.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libBeauty_v3.camera.samsung.so[0] [str] '/lib/libBeauty_v3.camera.samsung.so'
+$.images.Samsung.matches.libBlurDetection.camera.samsung.so [array] count=1
+$.images.Samsung.matches.libBlurDetection.camera.samsung.so[0] [str] '/lib/libBlurDetection.camera.samsung.so'
+$.images.Samsung.matches.libEventDetector.camera.samsung.so [array] count=1
+$.images.Samsung.matches.libEventDetector.camera.samsung.so[0] [str] '/lib/libEventDetector.camera.samsung.so'
+$.images.Samsung.matches.libFacePreProcessing.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libFacePreProcessing.camera.samsung.so[0] [str] '/lib/libFacePreProcessing.camera.samsung.so'
+$.images.Samsung.matches.libFacePreProcessing_jni.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libFacePreProcessing_jni.camera.samsung.so[0] [str] '/lib/libFacePreProcessing_jni.camera.samsung.so'
+$.images.Samsung.matches.libFidoCrypto_system.so [array] count=2
+$.images.Samsung.matches.libFidoCrypto_system.so[0] [str] '/lib/libFidoCrypto_system.so'
+$.images.Samsung.matches.libFood.camera.samsung.so [array] count=1
+$.images.Samsung.matches.libFood.camera.samsung.so[0] [str] '/lib/libFood.camera.samsung.so'
+$.images.Samsung.matches.libFrucSSMLib.so [array] count=2
+$.images.Samsung.matches.libFrucSSMLib.so[0] [str] '/lib/libFrucSSMLib.so'
+$.images.Samsung.matches.libGpuKidsMode.so [array] count=1
+$.images.Samsung.matches.libGpuKidsMode.so[0] [str] '/lib/libGpuKidsMode.so'
+$.images.Samsung.matches.libHprFace_FD_api.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHprFace_FD_api.camera.samsung.so[0] [str] '/lib/libHprFace_FD_api.camera.samsung.so'
+$.images.Samsung.matches.libHprFace_GAE_api.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHprFace_GAE_api.camera.samsung.so[0] [str] '/lib/libHprFace_GAE_api.camera.samsung.so'
+$.images.Samsung.matches.libHprFace_LD_api.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHprFace_LD_api.camera.samsung.so[0] [str] '/lib/libHprFace_LD_api.camera.samsung.so'
+$.images.Samsung.matches.libHprFace_utils_api.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHprFace_utils_api.camera.samsung.so[0] [str] '/lib/libHprFace_utils_api.camera.samsung.so'
+$.images.Samsung.matches.libHprFace_utils_jni.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHprFace_utils_jni.camera.samsung.so[0] [str] '/lib/libHprFace_utils_jni.camera.samsung.so'
+$.images.Samsung.matches.libHpr_LocFace_mvfd_v1.0.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHpr_LocFace_mvfd_v1.0.camera.samsung.so[0] [str] '/lib/libHpr_LocFace_mvfd_v1.0.camera.samsung.so'
+$.images.Samsung.matches.libHpr_LocLandmark_sdm_v1.0.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHpr_LocLandmark_sdm_v1.0.camera.samsung.so[0] [str] '/lib/libHpr_LocLandmark_sdm_v1.0.camera.samsung.so'
+$.images.Samsung.matches.libHpr_RecFace_dl_v1.0.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHpr_RecFace_dl_v1.0.camera.samsung.so[0] [str] '/lib/libHpr_RecFace_dl_v1.0.camera.samsung.so'
+$.images.Samsung.matches.libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so[0] [str] '/lib/libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so'
+$.images.Samsung.matches.libHpr_TaskFaceClustering_hierarchical_v1.0.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libHpr_TaskFaceClustering_hierarchical_v1.0.camera.samsung.so[0] [str] '/lib/libHpr_TaskFaceClustering_hierarchical_v1.0.camera.samsung.so'
+$.images.Samsung.matches.libIDDQD_core.so [array] count=2
+$.images.Samsung.matches.libIDDQD_core.so[0] [str] '/lib/libIDDQD_core.so'
+$.images.Samsung.matches.libInteractiveShotEngine.camera.samsung.so [array] count=1
+$.images.Samsung.matches.libInteractiveShotEngine.camera.samsung.so[0] [str] '/lib/libInteractiveShotEngine.camera.samsung.so'
+$.images.Samsung.matches.libMLDAP.so [array] count=2
+$.images.Samsung.matches.libMLDAP.so[0] [str] '/lib/libMLDAP.so'
+$.images.Samsung.matches.libMP4Writer.camera.samsung.so [array] count=1
+$.images.Samsung.matches.libMP4Writer.camera.samsung.so[0] [str] '/lib/libMP4Writer.camera.samsung.so'
+$.images.Samsung.matches.libMattingCore.camera.samsung.so [array] count=2
+$.images.Samsung.matches.libMattingCore.camera.samsung.so[0] [str] '/lib/libMattingCore.camera.samsung.so'
+$.images.Samsung.matches.libMcRegistry.so [array] count=2
+$.images.Samsung.matches.libMcRegistry.so[0] [str] '/lib/libMcRegistry.so'
+$.images.Samsung.matches.libMotionPanoramaInterface.camera.samsung.so [array] count=1
+$.images.Samsung.matches.libMotionPanoramaInterface.camera.samsung.so[0] [str] '/lib/libMotionPanoramaInterface.camera.samsung.so'
+$.images.Samsung.matches.libPano3DEngineJNI.camera.samsung.so [array] count=1
+
+[3/5] 分析字段及镜像标识
+[发现字段] ['H2OS_vendor', 'PE12_system', 'PE12_vendor', 'Samsung', 'android.frameworks.vr.composer@1.0.so', 'android.hardware.audio.common@2.0-util.so', 'android.hardware.audio.effect@2.0.so', 'android.hardware.audio@2.0.so', 'android.hardware.automotive.vehicle@2.0.so', 'android.hardware.neuralnetworks@1.0.so', 'android.hardware.neuralnetworks@1.1.so', 'android.hardware.soundtrigger@2.0-core.so', 'android.hardware.soundtrigger@2.0.so', 'android.hardware.soundtrigger@2.1.so', 'android.hardware.thermal@1.1.so', 'android.hardware.tv.cec@1.0.so', 'android.hidl.base@1.0.so', 'com.quicinc.cne.api@1.0.so', 'com.quicinc.cne.api@1.1.so', 'created_at', 'dependency', 'directories', 'elapsed_seconds', 'errors', 'files', 'image', 'image_path', 'images', 'libArcSoft3DStickerEngine.arcsoft.so', 'libArcSoftFaceAlignment.arcsoft.so', 'libAudioFWInterface.so', 'libAudioTranscoder.so', 'libBeauty_v1.camera.samsung.so', 'libBeauty_v3.camera.samsung.so', 'libBlurDetection.camera.samsung.so', 'libDRPlugin.so', 'libEventDetector.camera.samsung.so', 'libFacePreProcessing.camera.samsung.so', 'libFacePreProcessing_jni.camera.samsung.so', 'libFaceService.so', 'libFidoCrypto_system.so', 'libFood.camera.samsung.so', 'libFrucSSMLib.so', 'libGpuKidsMode.so', 'libHMT.so', 'libHprFace_FD_api.camera.samsung.so', 'libHprFace_GAE_api.camera.samsung.so', 'libHprFace_LD_api.camera.samsung.so', 'libHprFace_utils_api.camera.samsung.so', 'libHprFace_utils_jni.camera.samsung.so', 'libHpr_LocFace_mvfd_v1.0.camera.samsung.so', 'libHpr_LocLandmark_sdm_v1.0.camera.samsung.so', 'libHpr_RecFace_dl_v1.0.camera.samsung.so', 'libHpr_RecGAE_cvFeature_v1.0.camera.samsung.so', 'libHpr_TaskFaceClustering_hierarchical_v1.0.camera.samsung.so', 'libIDDQD_core.so', 'libInteractiveShotEngine.camera.samsung.so', 'libIrisService.so', 'libIrisTlc.so', 'libMLDAP.so', 'libMP4Writer.camera.samsung.so', 'libMattingCore.camera.samsung.so', 'libMcRegistry.so', 'libMotionPanoramaInterface.camera.samsung.so', 'libOmxBlackBar.so', 'libOpenCv.camera.samsung.so', 'libPSI.so', 'libPano3DEngineJNI.camera.samsung.so', 'libQREngine.camera.samsung.so', 'libQTEEConnector_vendor.so', 'libQmageDecoder.so', 'libSEC_EGL.so', 'libSEF.quram.so', 'libSRTP.so', 'libSRZoom_v3.camera.samsung.so', 'libSTE.so', 'libSaitRelightingInterface2.so', 'libSamsungAPVoiceEngine.so', 'libSamsungPostProcessConvertor.so', 'libSecEDSVendorBase.so', 'libSecExternalDisplayinterface.so', 'libSecureUILib_system.so', 'libSegmentationCore.camera.samsung.so', 'libSelfMotionPanoramaInterface.camera.samsung.so', 'libSisoCameraDistortionEffects.so', 'libSoundAlive_SRC192_ver205a.so', 'libSoundAlive_VSP_ver315b_arm.so', 'libSoundAlive_VSP_ver316a_ARMCpp_64bit.so', 'libStDrvInt_system.so', 'libTeeClient.so', 'libTigerCa.so', 'lib_DNSe_EP_ver216c.so', 'lib_SamsungRec_06006.so', 'lib_SamsungVAD_v01009.so', 'lib_SoundAlive_3DPosition_ver202.so', 'lib_SoundAlive_AlbumArt_ver105.so', 'lib_SoundAlive_SRC384_ver320.so', 'lib_SoundAlive_play_plus_ver200.so', 'lib_SoundBooster_ver800.so', 'lib_apmnative.so', 'lib_soundaliveresampler.so', 'libapex_client.so', 'libapex_cmn.so', 'libapex_intf.so', 'libapex_utils.so', 'libaplayer.so', 'libaplayer_utils.so', 'libarac.so', 'libaresdns.so', 'libart-compiler.so', 'libart-dexlayout.so', 'libart.so', 'libatomcore.quram.so', 'libatomjpeg_panorama_enc.quram.so', 'libaudio_log_utils.so', 'libaudio_soundtrigger.so', 'libaudiohal@2.0.so', 'libaudiopolicymanager.so', 'libaudioroute.so', 'libaudiotracer.so', 'libbauthserver.so', 'libbauthtzcommon.so', 'libbluetooth-binder.so', 'libblurdetection.so', 'libbt-iopdb.so', 'libbt-iopdb_mod.so', 'libc++_shared.so', 'libcamerahardwareinterface.so', 'libcne.so', 'libcneoplookup.so', 'libcodecsolution.so', 'libcorefx.so', 'libcurl.so', 'libcurl2.so', 'libdejagging_core.so', 'libdexfile.so', 'libdk_native_client.so', 'libdlp_sdk.so', 'libdmcFaceEngine.so', 'libdrplugin_client.so', 'libedmnativehelper.so', 'libegis_fp_normal_sensor_test.so', 'libems_client.so', 'liberis_strongswan.so', 'libevent_observer.so', 'libevs_armv8.so', 'libexifa.camera.samsung.so', 'libfactoryutil.so', 'libfbcap.so', 'libfive.so', 'libfloatingfeature.so', 'libflp.so', 'libfm-hci.so', 'libfocuspeaking.so', 'libgen_def_cert.so', 'libgeofence.so', 'libgf_in_system_lib.so', 'libgnustl_shared.so', 'libgui_vendor.so', 'libgyroscope.camera.samsung.so', 'libhdcp2.so', 'libhdcpsrm.so', 'libheifcapture.so', 'libhiddensound.so', 'libhifills.so', 'libhwuibridge.so', 'libhypermotion_core.so', 'libicui18n.so', 'libicuuc.so', 'libimagecodec.quram.so', 'libimageextractor.so', 'libimagefilter.so', 'libjavacore.so', 'libjpega.camera.samsung.so', 'libjpegsq.media.samsung.so', 'libkeymaster_helper.so', 'libkeymaster_mdfpp.so', 'libkeystore_aidl.so', 'libkeystore_binder.so', 'libkeystore_parcelables.so', 'libknox_encryption.so', 'libknox_filemanager.so', 'libknox_remotedesktopclient.knox.samsung.so', 'liblegacyeffects.so', 'libloc_externalDr.so', 'libloc_externalDrcore.so', 'libmdf.so', 'libmdfpp_req.so', 'libmedia_player2_util.so', 'libmediacapture.so', 'libmediaextractor.so', 'libmediarelayengine.so', 'libmetricslogger.so', 'libmidi.so', 'libmm-color-convertor.so', 'libmmparser_lite.so', 'libmtp_samsung.so', 'libmultirecord.so', 'libnative-lib.so', 'libnativebridge.so', 'libnativecfms.so', 'libnativehelper.so', 'libnativeloader.so', 'libomafldrm.so', 'libopenjdkjvm.so', 'libpac.so', 'libpadm.so', 'libpalmMobileDetectorFull.camera.samsung.so', 'libpcrecpp.so', 'libperfgluelayer.so', 'libperflog.so', 'libpersona.so', 'libpixelflinger.so', 'libpredeflicker_native.so', 'libprofileparamstorage.so', 'libqcbor.so', 'libqfp_sensortest.so', 'libqti-perfd-client.so', 'libqti-perfd-client_system.so', 'libqti-util.so', 'libqti-util_system.so', 'libquramimagecodec.so', 'librecordalive.so', 'libremosaic_daemon.so', 'libremotedesktop_client.knox.samsung.so', 'libremotedesktopservice.so', 'libremotedisplay.so', 'libremotedisplay_wfd.so', 'libresampler_ims.so', 'librs_adreno.so', 'librtp.so', 'librtppayload.so', 'libsaiv_HprFace_api.camera.samsung.so', 'libsamsungVoipResampler.so', 'libsamsung_videoengine_9_0.so', 'libsamsungearcare.so', 'libsamsungvad.so', 'libsavsac.so', 'libsavscmn.so', 'libsavsff.so', 'libsavsvc.so', 'libsccore.so', 'libsd2p.so', 'libsdp_crypto.so', 'libsdp_kekm.so', 'libsdp_sdk.so', 'libseams_binder.so', 'libsec_ode_integirty.so', 'libsec_ode_keymanager.so', 'libsec_ode_keymaster.so', 'libsec_ode_keystorage.so', 'libsec_ode_keystorage_fbe.so', 'libsec_ode_keystorage_fde.so', 'libsec_ode_pbkdf.so', 'libsec_semHal.so', 'libsec_semTlc.so', 'libsec_skpmHal.so', 'libsec_skpmTlc.so', 'libsec_wvkprov_serverHal.so', 'libsecaudiocoreutils.so', 'libsecaudioinfo.so', 'libseccameracore.so', 'libsecdepth.so', 'libsecfr_engine.so', 'libsecimaging.camera.samsung.so', 'libsecjpeginterface.camera.samsung.so', 'libsecnativefeature.so', 'libsecpkcs11_engine.secsmartcard.samsung.so', 'libsecril-client.so', 'libsecuibc.so', 'libsecure_storage.so', 'libsecureui_svcsock_system.so', 'libsemcamera_jni.camera.samsung.so', 'libsensorlistener.so', 'libserviceutility.so', 'libsevrc.so', 'libsfextcmn.so', 'libsfextcp.so', 'libsigchain.so', 'libsimba.so', 'libskeymaster.so', 'libskeymaster3device.so', 'libslimclient.so', 'libsmartfitting_interface.so', 'libsmartfocusengine.so', 'libsmsd.so', 'libsnaace.so', 'libsnamrnb.so', 'libsnamrwb.so', 'libsnap_caffe.so', 'libsnap_compute.so', 'libsnap_vndk.so', 'libsomp.camera.samsung.so', 'libsomxcmn.so', 'libsomxcore.so', 'libsoundextractor.so', 'libsoundspeed.so', 'libsoundtrigger.so', 'libspictrl.so', 'libsqcp.so', 'libsrc_haze_removal_capture.so', 'libsrc_haze_removal_preview.so', 'libsrib_SelfieCapture.so', 'libsrib_od.so', 'libsrib_outfocus.so', 'libsrib_selfieoutfocus.so', 'libsribwas.camera.samsung.so', 'libstagefright_bufferqueue_helper_vendor.so', 'libstagefright_mlb_cache.so', 'libstagefright_omx_vendor.so', 'libsthmb.so', 'libstrongswan.so', 'libsubsystem_control.so', 'libsupershot.so', 'libsurfaceflinger.so', 'libsuspend.so', 'libsveservice.so', 'libsxqk.so', 'libsxqk_skia.so', 'libsynaFpSensorTestNwd.so', 'libtextclassifier_hash.so', 'libtflite.so', 'libthermalservice.so', 'libtinycompress_vendor.so', 'libtlc_arcounter.so', 'libtlc_comm.so', 'libtlc_direct_comm.so', 'libtlc_proxy_comm.so', 'libtlc_spay.so', 'libtlc_tima_atn.so', 'libtlc_tima_pkm.so', 'libtlc_tz_ccm.so', 'libtlc_tz_esecomm.so', 'libtlc_tz_iccc.so', 'libtlc_tz_keystore.so', 'libucmscp.so', 'libucsengine.system.so', 'libulp2.so', 'libuniapi.so', 'libuniplugin.so', 'libunwind.so', 'libvad.so', 'libvdis_core.so', 'libvesframework.videoeditor.samsung.so', 'libvesgraphicframework.videoeditor.samsung.so', 'libvideoutils.so', 'libviewSmoothingNative.camera.samsung.so', 'libvixl-arm.so', 'libvixl-arm64.so', 'libvkservice.so', 'libvpphvx.so', 'libvpplibrary.so', 'libwebrtc_audio_preprocessing.so', 'libwifiucmkeystorehal.so', 'libwigig_pciaccess.so', 'libwigig_utils.so', 'libxcv.camera.samsung.so', 'matched_dependencies', 'matched_dependency_count', 'matched_paths', 'matches', 'path_count', 'source_csv', 'system.vendor.samsung.frameworks.ucm.wifi@1.0.so', 'target_dependency_count', 'unmatched_dependencies', 'vendor.nxp.nxpnfc@1.1.so', 'vendor.qti.gnss@1.0.so', 'vendor.qti.gnss@1.1.so', 'vendor.qti.gnss@1.2.so', 'vendor.qti.gnss@2.0.so', 'vendor.qti.hardware.iop@2.0.so', 'vendor.qti.hardware.perf@1.0.so', 'vendor.qti.hardware.qdutils_disp@1.0.so', 'vendor.qti.hardware.qteeconnector@1.0.so', 'vendor.qti.latency@2.0.so', 'vendor.samsung.camera.device@1.0-impl.so', 'vendor.samsung.camera.device@3.2-impl.so', 'vendor.samsung.camera.device@3.3-impl.so', 'vendor.samsung.camera.device@3.4-impl.so', 'vendor.samsung.frameworks.ucm.wifi@1.0.so', 'vendor.samsung.hardware.bluetooth@1.0.so', 'vendor.samsung.hardware.camera.device@1.0.so', 'vendor.samsung.hardware.camera.device@3.2.so', 'vendor.samsung.hardware.camera.device@3.3.so', 'vendor.samsung.hardware.camera.device@3.4.so', 'vendor.samsung.hardware.camera.provider@2.4.so', 'vendor.samsung.hardware.gnss@1.0.so', 'vendor.samsung.hardware.light@2.0.so', 'vendor.samsung.hardware.miscpower@1.0.so', 'vendor.samsung.hardware.radio.channel@1.0.so', 'vendor.samsung.hardware.radio.secbridge@1.0.so', 'vendor.samsung.hardware.radio.sechook@1.0.so', 'vendor.samsung.hardware.radio@1.2.so', 'vendor.samsung.hardware.vibrator@1.0.so', 'vendor.samsung.security.proca@1.0.so', 'vendor.samsung.security.sem@1.0.so', 'vendor.samsung.security.skpm@1.0.so', 'vendor.samsung.security.wvkprov_server@1.0.so', 'vendor.trustonic.tee@1.0.so', 'vendor.trustonic.teeregistry@1.0.so']
+
+[4/5] 生成完整 CSV 数据副本
+
+========== CSV字段和值示例 ==========
+
+[记录] 1
+  image = Samsung
+  dependency = android.frameworks.vr.composer@1.0.so
+  matched_paths = /lib/android.frameworks.vr.composer@1.0.so;/lib64/android.frameworks.vr.composer@1.0.so
+  path_count = 2
+
+[记录] 2
+  image = Samsung
+  dependency = android.hardware.audio.common@2.0-util.so
+  matched_paths = /lib/android.hardware.audio.common@2.0-util.so;/lib64/android.hardware.audio.common@2.0-util.so
+  path_count = 2
+
+[记录] 3
+  image = Samsung
+  dependency = android.hardware.audio.effect@2.0.so
+  matched_paths = /lib/android.hardware.audio.effect@2.0.so;/lib64/android.hardware.audio.effect@2.0.so
+  path_count = 2
+
+[记录] 4
+  image = Samsung
+  dependency = android.hardware.audio@2.0.so
+  matched_paths = /lib/android.hardware.audio@2.0.so;/lib64/android.hardware.audio@2.0.so
+  path_count = 2
+
+[记录] 5
+  image = Samsung
+  dependency = android.hardware.automotive.vehicle@2.0.so
+  matched_paths = /lib/android.hardware.automotive.vehicle@2.0.so;/lib64/android.hardware.automotive.vehicle@2.0.so
+  path_count = 2
+
+[记录] 6
+  image = Samsung
+  dependency = android.hardware.neuralnetworks@1.0.so
+  matched_paths = /lib/android.hardware.neuralnetworks@1.0.so;/lib64/android.hardware.neuralnetworks@1.0.so
+  path_count = 2
+
+[记录] 7
+  image = Samsung
+  dependency = android.hardware.neuralnetworks@1.1.so
+  matched_paths = /lib/android.hardware.neuralnetworks@1.1.so;/lib64/android.hardware.neuralnetworks@1.1.so
+  path_count = 2
+
+[记录] 8
+  image = Samsung
+  dependency = android.hardware.soundtrigger@2.0-core.so
+  matched_paths = /lib/android.hardware.soundtrigger@2.0-core.so
+  path_count = 1
+
+[记录] 9
+  image = Samsung
+  dependency = android.hardware.soundtrigger@2.0.so
+  matched_paths = /lib/android.hardware.soundtrigger@2.0.so;/lib64/android.hardware.soundtrigger@2.0.so
+  path_count = 2
+
+[记录] 10
+  image = Samsung
+  dependency = android.hardware.soundtrigger@2.1.so
+  matched_paths = /lib/android.hardware.soundtrigger@2.1.so;/lib64/android.hardware.soundtrigger@2.1.so
+  path_count = 2
+
+[记录] 11
+  image = Samsung
+  dependency = android.hardware.thermal@1.1.so
+  matched_paths = /lib64/android.hardware.thermal@1.1.so
+  path_count = 1
+
+[记录] 12
+  image = Samsung
+  dependency = android.hardware.tv.cec@1.0.so
+  matched_paths = /lib/android.hardware.tv.cec@1.0.so;/lib64/android.hardware.tv.cec@1.0.so
+  path_count = 2
+
+[记录] 13
+  image = Samsung
+  dependency = android.hidl.base@1.0.so
+  matched_paths = /lib/android.hidl.base@1.0.so;/lib64/android.hidl.base@1.0.so;/lib/vndk-sp-28/android.hidl.base@1.0.so;/lib64/vndk-sp-28/android.hidl.base@1.0.so
+  path_count = 4
+
+[记录] 14
+  image = Samsung
+  dependency = libArcSoft3DStickerEngine.arcsoft.so
+  matched_paths = /lib/libArcSoft3DStickerEngine.arcsoft.so;/lib64/libArcSoft3DStickerEngine.arcsoft.so
+  path_count = 2
+
+[记录] 15
+  image = Samsung
+  dependency = libArcSoftFaceAlignment.arcsoft.so
+  matched_paths = /lib/libArcSoftFaceAlignment.arcsoft.so;/lib64/libArcSoftFaceAlignment.arcsoft.so
+  path_count = 2
+
+[记录] 16
+  image = Samsung
+  dependency = libAudioFWInterface.so
+  matched_paths = /lib64/libAudioFWInterface.so
+  path_count = 1
+
+[记录] 17
+  image = Samsung
+  dependency = libAudioTranscoder.so
+  matched_paths = /lib64/libAudioTranscoder.so
+  path_count = 1
+
+[记录] 18
+  image = Samsung
+  dependency = libBeauty_v1.camera.samsung.so
+  matched_paths = /lib/libBeauty_v1.camera.samsung.so;/lib64/libBeauty_v1.camera.samsung.so
+  path_count = 2
+
+[记录] 19
+  image = Samsung
+  dependency = libBeauty_v3.camera.samsung.so
+  matched_paths = /lib/libBeauty_v3.camera.samsung.so;/lib64/libBeauty_v3.camera.samsung.so
+  path_count = 2
+
+[记录] 20
+  image = Samsung
+  dependency = libBlurDetection.camera.samsung.so
+  matched_paths = /lib/libBlurDetection.camera.samsung.so
+  path_count = 1
+
+[记录] 21
+  image = Samsung
+  dependency = libDRPlugin.so
+  matched_paths = /vendor/lib/libDRPlugin.so;/vendor/lib64/libDRPlugin.so
+  path_count = 2
+
+[记录] 22
+  image = Samsung
+  dependency = libEventDetector.camera.samsung.so
+  matched_paths = /lib/libEventDetector.camera.samsung.so
+  path_count = 1
+
+[记录] 23
+  image = Samsung
+  dependency = libFacePreProcessing.camera.samsung.so
+  matched_paths = /lib/libFacePreProcessing.camera.samsung.so;/lib64/libFacePreProcessing.camera.samsung.so
+  path_count = 2
+
+[记录] 24
+  image = Samsung
+  dependency = libFacePreProcessing_jni.camera.samsung.so
+  matched_paths = /lib/libFacePreProcessing_jni.camera.samsung.so;/lib64/libFacePreProcessing_jni.camera.samsung.so
+  path_count = 2
+
+[记录] 25
+  image = Samsung
+  dependency = libFaceService.so
+  matched_paths = /lib64/libFaceService.so
+  path_count = 1
+
+[记录] 26
+  image = Samsung
+  dependency = libFidoCrypto_system.so
+  matched_paths = /lib/libFidoCrypto_system.so;/lib64/libFidoCrypto_system.so
+  path_count = 2
+
+[记录] 27
+  image = Samsung
+  dependency = libFood.camera.samsung.so
+  matched_paths = /lib/libFood.camera.samsung.so
+  path_count = 1
+
+[记录] 28
+  image = Samsung
+  dependency = libFrucSSMLib.so
+  matched_paths = /lib/libFrucSSMLib.so;/lib64/libFrucSSMLib.so
+  path_count = 2
+
+[记录] 29
+  image = Samsung
+  dependency = libGpuKidsMode.so
+  matched_paths = /lib/libGpuKidsMode.so
+  path_count = 1
+
+[记录] 30
+  image = Samsung
+  dependency = libHMT.so
+  matched_paths = /vendor/lib/libHMT.so
+  path_count = 1
+
+[5/5] 生成下一阶段输入清单
+
+========== 检查结果 ==========
+[CSV记录] 410
+[Samsung相关记录] 371
+[Samsung未找到候选记录] 0
+[输出目录] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_DETAIL_20261125_021758
+[完成] 原始文件只读，未修改
+
+[命令退出状态] 0
