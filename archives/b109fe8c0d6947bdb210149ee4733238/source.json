@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "cat /data/data/com.termux/files/home/oneui_hal_compare_20261125_020227.log"
+}
