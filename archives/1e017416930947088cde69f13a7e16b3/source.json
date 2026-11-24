@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nfrom pathlib import Path\np=Path.home()/\"ONEUI_ELF_COMPATIBILITY_FIXED_20261125_030211\"\nfiles=[\"ELF_COMPATIBILITY.json\",\"ELF_COMPATIBILITY.csv\",\"ELF_COMPATIBILITY_REPORT.txt\"]\nfor name in files:\n    f=p/name\n    if not f.is_file():\n        raise SystemExit(\"[失败] 缺少报告文件: \"+str(f))\n    print(\"\\n\"+\"=\"*60)\n    print(\"[报告文件] \"+name)\n    print(\"=\"*60)\n    print(f.read_text(encoding=\"utf-8\"))\nprint(\"\\n[完成] 三份报告正文已输出，等待归档\")\n"
+}
