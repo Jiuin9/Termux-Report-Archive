@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "task_id": "fe60128613164fc9baf8e0aa25767d58",
+  "started_at": "2026-11-25T03:16:07.523601+08:00",
+  "ended_at": "2026-11-25T03:16:20.730603+08:00",
+  "duration_seconds": 13.212,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_elf_deep_audit_final.py",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/python3",
+    "/data/data/com.termux/files/home/oneui_elf_deep_audit_final.py"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "captured",
+    "path": "/data/data/com.termux/files/home/oneui_elf_deep_audit_final.py",
+    "archive_name": "source.py",
+    "sha256": "813e26ca3cf98ed41a4729571cf7ac95b705f2df4b4d332ce27b131307b28985",
+    "size_bytes": 18501,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 21347135488
+    }
+  },
+  "log": {
+    "local_raw_sha256": "8807f47d2d223917aeef2bec6eb3ddc3868fc75e7da97a8b01aaede7c2ff3a8b",
+    "uploaded_redacted_sha256": "8807f47d2d223917aeef2bec6eb3ddc3868fc75e7da97a8b01aaede7c2ff3a8b",
+    "raw_size_bytes": 1799,
+    "redacted_size_bytes": 1799
+  }
+}
