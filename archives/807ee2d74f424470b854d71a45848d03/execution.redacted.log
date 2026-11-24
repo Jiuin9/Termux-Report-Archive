@@ -1,0 +1,42 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：807ee2d74f424470b854d71a45848d03
+开始时间：2026-11-25T03:52:03.994417+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_rom_unified.py
+源码状态：captured
+源码 SHA256：e8b6fbcb9b8768e7d2080d3dd8c81b07c249d0036dd6f8cd1fe14d81531c81e8
+------------------------------------------------
+================================================
+[1;92m执行[0m
+================================================
+[任务] One UI ROM 一次性工程诊断与源码定位
+[设备] OnePlus 5T / dumpling
+[安全] 只读；不挂载、不修改、不刷写原始镜像
+[扫描] SAMSUNG: /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0
+[扫描] PE12_OTA: /storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL
+[扫描] PE12_REBUILT: /data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445
+[扫描] PE12_WORK: /data/data/com.termux/files/home/PE12_ROM_REBUILD
+[扫描] H2OS_VENDOR: /data/data/com.termux/files/home/h2os_vendor.ulos18
+[扫描] TERMUX_HOME: /data/data/com.termux/files/home
+[扫描] ONEUI_PROJECT: /storage/emulated/0/Dumpling_OneUI_Project
+[源码] 定位设备树及内核源码标记
+[GitHub] 检查 Jiuin9/OnePlus5T Source_v1
+[结果] 设备配置: 0
+[结果] 内核线索: 3
+[结果] VINTF: 8
+[结果] INIT: 103
+[结果] 属性文件: 0
+[结果] 分区/FSTAB: 2
+[GitHub] gh_api_failed
+[输出] /data/data/com.termux/files/home/ONEUI_ROM_UNIFIED_20261125_035204
+[文件] ONEUI_ROM_UNIFIED_REPORT.json
+[文件] ONEUI_ROM_UNIFIED_REPORT.txt
+[安全] 原始资料未修改
+================================================
+[判断] TERMUX_HOME 达到文件扫描上限 12000
+[判断] 本次指定目录内尚未发现明确设备树构建入口
+[判断] 发现内核相关文件线索 3 项，需核实源码完整性
+[判断] GitHub 源码树未能通过 API 完整读取，需检查访问结果
+[判断] 当前 Termux 缺少完整 Android ROM 构建工具链
+================================================
+
+[命令退出状态] 0
