@@ -1,0 +1,36 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：99c4eeed66d5407f967eba06ba514752
+开始时间：2026-11-25T02:21:08.521171+08:00
+命令：cat /data/data/com.termux/files/home/oneui_missing_dependency_consumers_20261125_022104.log
+源码状态：not_detected
+源码 SHA256：010c4307d983b778ad6d9e514ef1418ff412ad3c1c4f2ab7bb1fd082180ec11f
+------------------------------------------------
+[源文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/native_dependencies.csv
+[文件大小] 3727696
+[CSV字段] ['library', 'needed', 'architecture']
+[总记录] 24718
+[引用者] com.quicinc.cne.api@1.0.so: 2
+[引用者] com.quicinc.cne.api@1.1.so: 2
+[引用者] com.quicinc.cne.server@2.0.so: 2
+[引用者] com.quicinc.cne.server@2.1.so: 2
+[引用者] com.quicinc.cne.server@2.2.so: 2
+[引用者] libQTEEConnector_system.so: 4
+[引用者] libQTEEConnector_vendor.so: 2
+[引用者] libcne.so: 2
+[引用者] libcneoplookup.so: 2
+[引用者] libcrypto_boring.so: 1
+[引用者] libgcc.so: 6
+[引用者] libqcbor.so: 2
+[引用者] libslimclient.so: 2
+[引用者] vendor.qti.hardware.qteeconnector@1.0.so: 6
+[引用者] vendor.qti.latency@2.0.so: 2
+
+========== 分析汇总 ==========
+[有引用记录的依赖] 15
+[无引用记录的依赖] 0
+[文本报告] /data/data/com.termux/files/home/ONEUI_MISSING_CONSUMERS_20261125_022105/CONSUMER_REPORT.txt
+[完整数据] /data/data/com.termux/files/home/ONEUI_MISSING_CONSUMERS_20261125_022105/CONSUMERS.json
+[输出目录] /data/data/com.termux/files/home/ONEUI_MISSING_CONSUMERS_20261125_022105
+[安全] 只读分析，原始文件未修改
+
+[命令退出状态] 0
