@@ -1,0 +1,46 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：5649da57d21d4a1ba25df0a362aa31a1
+开始时间：2026-11-25T02:26:57.314463+08:00
+命令：cat /data/data/com.termux/files/home/oneui_15_dependency_deep_audit.log
+源码状态：not_detected
+源码 SHA256：3b35407e799cf41e5655e70f5d607c0b8408990de5933b2f8b0d1b9cd61d314e
+------------------------------------------------
+================================================
+[任务] Samsung 15 项缺失依赖 ELF 深度审计
+[模式] 只读；不挂载、不修改、不刷写
+================================================
+[输出] /data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655
+[工具] /data/data/com.termux/files/usr/bin/readelf
+[1/6] 消费者记录：39
+[ELF 1/19] libFidoCrypto_system.so
+[ELF 2/19] libsec_sem.so
+[ELF 3/19] libseccam.so
+[ELF 4/19] libsmcinvokecred.so
+[ELF 5/19] libsns_low_lat_stream_skel.so
+[ELF 6/19] libFidoCrypto_system.so
+[ELF 7/19] libseccam.so
+[ELF 8/19] libsmcinvokecred.so
+[ELF 9/19] libFidoCrypto_vendor.so
+[ELF 10/19] lib_drplugin_server.so
+[ELF 11/19] libwms.so
+[ELF 12/19] libapps_mem_heap.so
+[ELF 13/19] libfastcvadsp_skel.so
+[ELF 14/19] libsns_low_lat_stream_skel.so
+[ELF 15/19] libvpp_frc.so
+[ELF 16/19] libvpp_svc_skel.so
+[ELF 17/19] libFidoCrypto_vendor.so
+[ELF 18/19] lib_drplugin_server.so
+[ELF 19/19] libwms.so
+
+========== 审计汇总 ==========
+[依赖项目] 15
+[引用者文件] 19
+[ELF 找到] 19
+[ELF 缺失] 0
+[矩阵关联] 15
+[报告] /data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/DEEP_AUDIT_REPORT.txt
+[完整数据] /data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/DEEP_AUDIT.json
+[输出目录] /data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655
+[安全] 只读分析完成
+
+[命令退出状态] 0
