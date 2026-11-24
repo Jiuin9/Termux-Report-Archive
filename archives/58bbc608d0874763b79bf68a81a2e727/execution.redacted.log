@@ -1,0 +1,48 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：58bbc608d0874763b79bf68a81a2e727
+开始时间：2026-11-25T03:40:23.098701+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_rom_phase1.py
+源码状态：captured
+源码 SHA256：fb669d13485dde5b31aa31ebbe6f50b7bda3ac35c618419df209dd9a7a71fc49
+------------------------------------------------
+================================================
+[1;92m执行[0m
+================================================
+[任务] OnePlus 5T One UI ROM 工程第一阶段基线
+[安全] 只读；不挂载、不刷写、不修改原始镜像
+[1/5] 检查已知工程输入
+[目录] OneUI_Project: 存在
+[目录] Samsung_Extract: 存在
+[目录] Samsung_Source: 存在
+[目录] PE12_OTA: 存在
+[目录] PE12_Rebuilt: 存在
+[目录] PE12_Rebuild_Work: 存在
+[目录] PE12_Base: 不存在
+[目录] H2OS_Vendor: 存在
+[目录] OnePlus5T_Source: 不存在
+[2/5] 检查构建工具（不安装、不修改环境）
+[工具] repo: 未找到
+[工具] git: /data/data/com.termux/files/usr/bin/git
+[工具] make: /data/data/com.termux/files/usr/bin/make
+[工具] ninja: 未找到
+[工具] clang: /data/data/com.termux/files/usr/bin/clang
+[工具] clang++: /data/data/com.termux/files/usr/bin/clang++
+[工具] java: 未找到
+[工具] javac: 未找到
+[工具] mka: 未找到
+[工具] adb: /data/data/com.termux/files/usr/bin/adb
+[工具] fastboot: /data/data/com.termux/files/usr/bin/fastboot
+[工具] lunch: 未找到
+[工具] readelf: /data/data/com.termux/files/usr/bin/readelf
+[工具] llvm-readelf: /data/data/com.termux/files/usr/bin/llvm-readelf
+[3/5] 汇总设备树和 Android 构建配置
+[4/5] 判断当前工程阶段
+[5/5] 保存报告
+[完成] 工程基线报告已生成
+[输出] /data/data/com.termux/files/home/ONEUI_ROM_PHASE1_20261125_034023
+[文件] ROM_ENGINEERING_BASELINE.json
+[文件] ROM_ENGINEERING_BASELINE.txt
+[安全] 原始资料未修改
+================================================
+
+[命令退出状态] 0
