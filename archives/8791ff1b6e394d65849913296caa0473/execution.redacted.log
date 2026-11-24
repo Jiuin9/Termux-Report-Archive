@@ -1,0 +1,43 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：8791ff1b6e394d65849913296caa0473
+开始时间：2026-11-25T02:44:09.728372+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_component_match.py
+源码状态：captured
+源码 SHA256：05650703fc2eb0de72897a3d77de401105f40f16b6d9bb9b1005692989fc0b79
+------------------------------------------------
+[任务] One UI 跨 ROM 组件匹配与 ABI/符号验证
+[策略] 以真实消费者为基准；不做全镜像文件提取
+[安全] 所有源镜像只读；候选仅复制到独立工作目录
+[消费者] 已从原始 CSV 读取 39 条引用记录
+[定向提取] PE12_SYSTEM
+[提取结果] PE12_SYSTEM: 0 个候选文件
+[定向提取] PE12_VENDOR
+[提取结果] PE12_VENDOR: 0 个候选文件
+[定向提取] H2OS_VENDOR
+[提取结果] H2OS_VENDOR: 0 个候选文件
+[匹配] com.quicinc.cne.api@1.0.so: NO_CANDIDATE | 候选 0
+[匹配] com.quicinc.cne.api@1.1.so: NO_CANDIDATE | 候选 0
+[匹配] com.quicinc.cne.server@2.0.so: NO_CANDIDATE | 候选 0
+[匹配] com.quicinc.cne.server@2.1.so: NO_CANDIDATE | 候选 0
+[匹配] com.quicinc.cne.server@2.2.so: NO_CANDIDATE | 候选 0
+[匹配] libQTEEConnector_system.so: NO_CANDIDATE | 候选 0
+[匹配] libQTEEConnector_vendor.so: NO_CANDIDATE | 候选 0
+[匹配] libcne.so: NO_CANDIDATE | 候选 0
+[匹配] libcneoplookup.so: NO_CANDIDATE | 候选 0
+[匹配] libcrypto_boring.so: ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION | 候选 18
+[匹配] libgcc.so: NO_CANDIDATE | 候选 0
+[匹配] libqcbor.so: NO_CANDIDATE | 候选 0
+[匹配] libslimclient.so: NO_CANDIDATE | 候选 0
+[匹配] vendor.qti.hardware.qteeconnector@1.0.so: ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION | 候选 68
+[匹配] vendor.qti.latency@2.0.so: ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION | 候选 68
+========== 匹配结果 ==========
+[目标] 15
+[消费者 ELF] 20
+[候选暂存] 9
+[JSON] /data/data/com.termux/files/home/ONEUI_COMPONENT_MATCH_20261125_024410/COMPONENT_MATCH.json
+[CSV] /data/data/com.termux/files/home/ONEUI_COMPONENT_MATCH_20261125_024410/COMPONENT_MATCH.csv
+[报告] /data/data/com.termux/files/home/ONEUI_COMPONENT_MATCH_20261125_024410/COMPONENT_MATCH_REPORT.txt
+[目录] /data/data/com.termux/files/home/ONEUI_COMPONENT_MATCH_20261125_024410
+[安全] 未修改原始镜像；未安装任何候选库
+
+[命令退出状态] 0
