@@ -1,0 +1,11 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：dfb12905fa0f422ab80e1e1cc7fb4a23
+开始时间：2026-11-25T03:02:50.778622+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 -c from pathlib import Path; import json; p=Path.home()/"ONEUI_ELF_COMPATIBILITY_FIXED_20261125_030211"; d=json.loads((p/"ELF_COMPATIBILITY.json").read_text()); print("[检查] 依赖:",len(d["dependencies"]),"比较:",len(d["comparisons"]),"消费者:",d["consumer_elf_parsed"]); print("[文件]",p)
+源码状态：not_detected
+源码 SHA256：a1493e6e7c37655e1fc515ee0865ef151f4d846403b67266cde08cce77372eea
+------------------------------------------------
+[检查] 依赖: 15 比较: 80 消费者: 19
+[文件] /data/data/com.termux/files/home/ONEUI_ELF_COMPATIBILITY_FIXED_20261125_030211
+
+[命令退出状态] 0
