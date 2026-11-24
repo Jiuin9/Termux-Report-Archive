@@ -1,0 +1,27 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：3541bb632db04543a2ee7f52bac6fb01
+开始时间：2026-11-25T03:34:18.845289+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_crypto_version_audit.py
+源码状态：captured
+源码 SHA256：c892bfddcff0866cff4b993610760c3cf2474cece592dcb3d1e98e3536e75a46
+------------------------------------------------
+================================================
+[1;92m执行[0m
+================================================
+[安全] 只读 ELF 版本审计，不修改任何组件
+[1/4] 检查消费者对目标 SONAME 的版本需求
+[消费者] libcrypto_boring.so 版本需求：0
+[2/4] 检查三个候选库的版本定义
+[3/4] 生成版本兼容性判定
+[4/4] 审计完成
+[消费者] 版本需求：0
+[REJECT_ARCHITECTURE] SONAME=libcrypto.so 匹配版本=0 缺失版本=0
+[REJECT_ARCHITECTURE] SONAME=libcrypto.so 匹配版本=0 缺失版本=0
+[REJECT_ARCHITECTURE] SONAME=libcrypto.so 匹配版本=0 缺失版本=0
+[输出] /data/data/com.termux/files/home/ONEUI_CRYPTO_VERSION_AUDIT_20261125_033419
+[文件] CRYPTO_VERSION_AUDIT.json
+[文件] CRYPTO_VERSION_RESULT.txt
+[安全] 未修改原始文件
+================================================
+
+[命令退出状态] 0
