@@ -1,0 +1,37 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：a0cac0b7f0774ac7a2d08f799b13de6a
+开始时间：2026-11-25T02:14:41.938222+08:00
+命令：cat /data/data/com.termux/files/home/oneui_full_image_dependency_search_20261125_021351.log
+源码状态：not_detected
+源码 SHA256：65fefa0ded7a666186050e7544d7317705ce2e49ad0b53778ed4f4076e4f956b
+------------------------------------------------
+[任务] OneUI 全镜像依赖目录搜索
+[目标依赖] 386
+[输出] /data/data/com.termux/files/home/ONEUI_FULL_IMAGE_SEARCH_20261125_021351
+[安全] 只读 debugfs；不挂载、不修改镜像
+
+[扫描] Samsung
+[完成] Samsung: 目录=708 文件=6344 匹配依赖=371 错误=0 耗时=24.82s
+
+[扫描] PE12_system
+[完成] PE12_system: 目录=610 文件=3441 匹配依赖=4 错误=0 耗时=17.08s
+
+[扫描] PE12_vendor
+[完成] PE12_vendor: 目录=80 文件=1731 匹配依赖=6 错误=0 耗时=2.28s
+
+[扫描] H2OS_vendor
+[完成] H2OS_vendor: 目录=196 文件=2337 匹配依赖=29 错误=0 耗时=5.54s
+
+========== 全镜像搜索汇总 ==========
+[Samsung] 找到=371/386 错误=0
+[PE12_system] 找到=4/386 错误=0
+[PE12_vendor] 找到=6/386 错误=0
+[H2OS_vendor] 找到=29/386 错误=0
+
+[报告] /data/data/com.termux/files/home/ONEUI_FULL_IMAGE_SEARCH_20261125_021351/REPORT.md
+[CSV] /data/data/com.termux/files/home/ONEUI_FULL_IMAGE_SEARCH_20261125_021351/full_image_matches.csv
+[JSON] /data/data/com.termux/files/home/ONEUI_FULL_IMAGE_SEARCH_20261125_021351/full_image_search.json
+[保护] 原始镜像及已有资料未修改
+================================================
+
+[命令退出状态] 0
