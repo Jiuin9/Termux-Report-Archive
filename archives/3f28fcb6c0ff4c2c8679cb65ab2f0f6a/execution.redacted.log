@@ -1,0 +1,40 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：3f28fcb6c0ff4c2c8679cb65ab2f0f6a
+开始时间：2026-11-25T03:42:21.109932+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_rom_phase2.py
+源码状态：captured
+源码 SHA256：642115154d921e4343519aea3c08c95bc2707177bd3f288c10f0195f20651b77
+------------------------------------------------
+================================================
+[1;92m执行[0m
+================================================
+[任务] One UI 第二阶段：分区、设备配置与组件映射
+[安全] 只读；不挂载、不修改、不刷写原始镜像
+[1/5] 扫描已有工程资料
+[扫描] SAMSUNG: /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0
+[扫描] PE12_OTA: /storage/emulated/0/Download/QuarkDownloads/PixelExperience_Plus_dumpling-12.1-20221112-1603-OFFICIAL
+[扫描] PE12_REBUILT: /data/data/com.termux/files/home/PE12_Rebuilt_20261122_013445
+[扫描] PE12_WORK: /data/data/com.termux/files/home/PE12_ROM_REBUILD
+[扫描] H2OS_VENDOR: /data/data/com.termux/files/home/h2os_vendor.ulos18
+[2/5] 提取分区和镜像信息
+[3/5] 定位设备配置、VINTF 和启动脚本
+[4/5] 标记仍缺少的工程输入
+[5/5] 生成映射报告
+[结果] SAMSUNG: 111 项
+[结果] PE12_OTA: 8 项
+[结果] PE12_REBUILT: 3 项
+[结果] PE12_WORK: 4 项
+[结果] H2OS_VENDOR: 5 项
+[镜像] 候选: 5
+[分区] 候选: 33
+[设备配置] 0
+[VINTF] 8
+[启动配置] 103
+[属性文件] 0
+[输出] /data/data/com.termux/files/home/ONEUI_ROM_PHASE2_20261125_034221
+[文件] ROM_COMPONENT_MAPPING.json
+[文件] ROM_COMPONENT_MAPPING.txt
+[安全] 原始资料未修改
+================================================
+
+[命令退出状态] 0
