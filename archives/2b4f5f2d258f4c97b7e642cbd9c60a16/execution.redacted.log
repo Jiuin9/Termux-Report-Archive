@@ -1,0 +1,42 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：2b4f5f2d258f4c97b7e642cbd9c60a16
+开始时间：2026-11-25T03:21:25.966550+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_find_missing_providers.py
+源码状态：captured
+源码 SHA256：eb71215388135b4e0b7a2ab1370ded3a91302e256cab810b5815fa4b3e5b9338
+------------------------------------------------
+================================================
+[1;92m执行[0m
+================================================
+[安全] 只读搜索 Samsung 提取目录，不修改任何文件
+[目标] 缺失依赖：6
+  - com.quicinc.cne.server@2.0.so
+  - com.quicinc.cne.server@2.1.so
+  - com.quicinc.cne.server@2.2.so
+  - libQTEEConnector_system.so
+  - libcrypto_boring.so
+  - libgcc.so
+[1/4] 按真实文件名搜索 Samsung 原始提取目录
+[扫描] 文件数：2897
+[文件名匹配] com.quicinc.cne.server@2.0.so：0
+[文件名匹配] com.quicinc.cne.server@2.1.so：0
+[文件名匹配] com.quicinc.cne.server@2.2.so：0
+[文件名匹配] libQTEEConnector_system.so：0
+[文件名匹配] libcrypto_boring.so：0
+[文件名匹配] libgcc.so：0
+[2/4] 验证候选 ELF、SONAME 和 Machine
+[3/4] 生成缺失依赖提供库清单
+[4/4] 搜索完成
+[NOT_FOUND_BY_FILENAME] com.quicinc.cne.server@2.0.so：文件=0 ELF=0 SONAME=0
+[NOT_FOUND_BY_FILENAME] com.quicinc.cne.server@2.1.so：文件=0 ELF=0 SONAME=0
+[NOT_FOUND_BY_FILENAME] com.quicinc.cne.server@2.2.so：文件=0 ELF=0 SONAME=0
+[NOT_FOUND_BY_FILENAME] libQTEEConnector_system.so：文件=0 ELF=0 SONAME=0
+[NOT_FOUND_BY_FILENAME] libcrypto_boring.so：文件=0 ELF=0 SONAME=0
+[NOT_FOUND_BY_FILENAME] libgcc.so：文件=0 ELF=0 SONAME=0
+[输出] /data/data/com.termux/files/home/ONEUI_MISSING_PROVIDER_SEARCH_20261125_032127
+[文件] MISSING_PROVIDER_DISCOVERY.json
+[文件] MISSING_PROVIDER_RESULT.txt
+[安全] Samsung 原始提取文件未修改
+================================================
+
+[命令退出状态] 0
