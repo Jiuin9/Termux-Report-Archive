@@ -1,0 +1,39 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：676f5a5651514739af83af09fade8dbf
+开始时间：2026-11-25T02:06:05.749611+08:00
+命令：cat /data/data/com.termux/files/home/oneui_dependency_audit_20261125_020603.log
+源码状态：not_detected
+源码 SHA256：6689f3d05206f0a11853df09e27825b6e232729e493aebbecfe4ea54f76a3f9c
+------------------------------------------------
+[任务] OneUI 原生 ELF 依赖精确目录扫描
+[安全] 只读 debugfs；不挂载、不修改镜像
+[输出] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_AUDIT_20261125_020603
+[依赖来源] native_dependencies.csv
+[唯一依赖数] 791
+
+[扫描] Samsung: /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/converted_0.img
+[完成] Samsung: 目录 31，不同 SO 名称 1679，文件 2777
+
+[扫描] PE12_system: /data/data/com.termux/files/home/pe12_unified_runs/20261125_010510_417686/system.img
+[完成] PE12_system: 目录 14，不同 SO 名称 733，文件 1117
+
+[扫描] PE12_vendor: /data/data/com.termux/files/home/pe12_unified_runs/20261125_011624_565459/vendor.img
+[完成] PE12_vendor: 目录 18，不同 SO 名称 793，文件 1118
+
+[扫描] H2OS_vendor: /data/data/com.termux/files/home/h2os_vendor.ulos18/vendor.img
+[完成] H2OS_vendor: 目录 21，不同 SO 名称 888，文件 1420
+
+========== 依赖匹配汇总 ==========
+[Samsung] 匹配=776 未找到=15 匹配率=98.1% SO文件=2777
+[PE12_system] 匹配=258 未找到=533 匹配率=32.62% SO文件=1117
+[PE12_vendor] 匹配=204 未找到=587 匹配率=25.79% SO文件=1118
+[H2OS_vendor] 匹配=182 未找到=609 匹配率=23.01% SO文件=1420
+
+[输出文件]
+/data/data/com.termux/files/home/ONEUI_DEPENDENCY_AUDIT_20261125_020603/dependency_mapping.csv
+/data/data/com.termux/files/home/ONEUI_DEPENDENCY_AUDIT_20261125_020603/dependency_mapping.json
+/data/data/com.termux/files/home/ONEUI_DEPENDENCY_AUDIT_20261125_020603/REPORT.md
+[完成] 依赖扫描和报告生成结束
+[保护] 原始镜像及已有资料未修改
+
+[命令退出状态] 0
