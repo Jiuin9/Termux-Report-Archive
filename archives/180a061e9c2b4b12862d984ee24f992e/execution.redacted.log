@@ -1,0 +1,42 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：180a061e9c2b4b12862d984ee24f992e
+开始时间：2026-11-25T02:19:56.041920+08:00
+命令：cat /data/data/com.termux/files/home/oneui_dependency_matrix_20261125_021955.log
+源码状态：not_detected
+源码 SHA256：9f974df3aceef800e3bb94a4bd519b6c8504d6dd946a4faecb894604ea9b9008
+------------------------------------------------
+[目标依赖] 386
+[Samsung已匹配] 371
+[Samsung未匹配] 15
+
+========== 依赖矩阵统计 ==========
+[Samsung] 找到=371 未找到=15
+[PE12_system] 找到=4 未找到=382
+[PE12_vendor] 找到=6 未找到=380
+[H2OS_vendor] 找到=29 未找到=357
+
+========== Samsung未匹配依赖 ==========
+01. com.quicinc.cne.api@1.0.so
+02. com.quicinc.cne.api@1.1.so
+03. com.quicinc.cne.server@2.0.so
+04. com.quicinc.cne.server@2.1.so
+05. com.quicinc.cne.server@2.2.so
+06. libQTEEConnector_system.so
+07. libQTEEConnector_vendor.so
+08. libcne.so
+09. libcneoplookup.so
+10. libcrypto_boring.so
+11. libgcc.so
+12. libqcbor.so
+13. libslimclient.so
+14. vendor.qti.hardware.qteeconnector@1.0.so
+15. vendor.qti.latency@2.0.so
+
+[矩阵] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_MATRIX_20261125_021955/DEPENDENCY_MATRIX.csv
+[缺失清单] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_MATRIX_20261125_021955/SAMSUNG_UNMATCHED_15.txt
+[ELF依赖字段] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_MATRIX_20261125_021955/NATIVE_DEPENDENCY_SCHEMA.txt
+[汇总] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_MATRIX_20261125_021955/SUMMARY.json
+[输出目录] /data/data/com.termux/files/home/ONEUI_DEPENDENCY_MATRIX_20261125_021955
+[安全] 只读分析，未修改原始文件
+
+[命令退出状态] 0
