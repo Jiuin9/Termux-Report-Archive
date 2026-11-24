@@ -1,0 +1,27 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：954436227d1a4440a4e1800987b5640d
+开始时间：2026-11-25T02:50:00.935642+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_exact_component_locator.py
+源码状态：captured
+源码 SHA256：e56d54a0e5f958993209d319f121b7f6b5afad6670ae69bbf39a73e3f1d58917
+------------------------------------------------
+[任务] 15项缺失依赖精确定位
+[安全] 不挂载、不修改、不刷写任何镜像
+[Samsung] 精确命中 0
+[索引] PE12_SYSTEM
+[完成] PE12_SYSTEM：目录记录 35，精确命中 0
+[索引] PE12_VENDOR
+[完成] PE12_VENDOR：目录记录 23，精确命中 0
+[索引] H2OS_VENDOR
+[完成] H2OS_VENDOR：目录记录 22，精确命中 0
+========== 精确定位汇总 ==========
+[目标] 15
+[命中种类] 0
+[命中文件] 0
+[JSON] /data/data/com.termux/files/home/ONEUI_EXACT_COMPONENTS_20261125_025001/EXACT_COMPONENTS.json
+[CSV] /data/data/com.termux/files/home/ONEUI_EXACT_COMPONENTS_20261125_025001/EXACT_COMPONENTS.csv
+[报告] /data/data/com.termux/files/home/ONEUI_EXACT_COMPONENTS_20261125_025001/EXACT_COMPONENTS_REPORT.txt
+[目录] /data/data/com.termux/files/home/ONEUI_EXACT_COMPONENTS_20261125_025001
+[安全] 原始镜像未修改
+
+[命令退出状态] 0
