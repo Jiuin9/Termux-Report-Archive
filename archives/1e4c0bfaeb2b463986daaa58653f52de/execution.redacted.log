@@ -1,0 +1,38 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：1e4c0bfaeb2b463986daaa58653f52de
+开始时间：2026-11-25T03:23:28.653322+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/oneui_missing_soname_scan.py
+源码状态：captured
+源码 SHA256：2e073dc3e56359a07c5ad406ad0d3ccbcb5fb2afb0848295e63c5bc67a17cf48
+------------------------------------------------
+================================================
+[1;92m执行[0m
+================================================
+[安全] 只读扫描 ELF DT_SONAME，不修改原始文件
+[目标] 6项缺失依赖
+[1/5] 收集全部文件
+[文件] 总数：2897
+[2/5] 扫描 ELF 文件及 DT_SONAME
+[进度] 文件检查 500/2897；ELF=496
+[进度] 文件检查 1000/2897；ELF=992
+[进度] 文件检查 1500/2897；ELF=1492
+[进度] 文件检查 2500/2897；ELF=2379
+[3/5] 对匹配库提取导出符号
+[4/5] 汇总精确 SONAME 和近似别名
+[5/5] 扫描完成
+[统计] ELF 文件：2775
+[统计] 匹配库文件：3
+[NOT_PRESENT_IN_SCANNED_SAMSUNG_TREE] com.quicinc.cne.server@2.0.so：精确=0 别名=0
+[NOT_PRESENT_IN_SCANNED_SAMSUNG_TREE] com.quicinc.cne.server@2.1.so：精确=0 别名=0
+[NOT_PRESENT_IN_SCANNED_SAMSUNG_TREE] com.quicinc.cne.server@2.2.so：精确=0 别名=0
+[NOT_PRESENT_IN_SCANNED_SAMSUNG_TREE] libQTEEConnector_system.so：精确=0 别名=0
+[POSSIBLE_ALIAS_FOUND] libcrypto_boring.so：精确=0 别名=3
+[NOT_PRESENT_IN_SCANNED_SAMSUNG_TREE] libgcc.so：精确=0 别名=0
+[输出] /data/data/com.termux/files/home/ONEUI_SONAME_SCAN_20261125_033039
+[文件] SONAME_SCAN.json
+[文件] SONAME_SCAN.csv
+[文件] SONAME_SCAN_RESULT.txt
+[安全] 原始 Samsung 文件未修改
+================================================
+
+[命令退出状态] 0
