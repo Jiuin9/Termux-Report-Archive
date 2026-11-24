@@ -1,0 +1,31 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：a038de80b49f43f89a54d2772b1efc5f
+开始时间：2026-11-25T02:35:46.622914+08:00
+命令：cat /data/data/com.termux/files/home/oneui_elf_symbol_compat_audit.log
+源码状态：not_detected
+源码 SHA256：be33c7d53aee35d7089899f172e0713598dd6de06003835fcd5d306e5ea50629
+------------------------------------------------
+================================================
+[任务] PE12 / H2OS / Samsung ELF 符号兼容性审计
+[安全] 原始镜像只读；不挂载、不修改、不刷写
+================================================
+[1/5] 提取 Samsung 引用者未定义符号
+[2/5] 定位 PE12 / H2OS / Samsung 候选库
+[3/5] 检查候选库架构、SONAME、DT_NEEDED 和导出符号
+[4/5] 比对未定义符号与候选库导出符号
+[5/5] 输出完整报告
+
+========== 审计汇总 ==========
+{
+  "target_dependencies": 15,
+  "consumer_elf_count": 19,
+  "candidate_elf_count": 23,
+  "symbol_comparison_count": 156
+}
+[JSON] /data/data/com.termux/files/home/ONEUI_ELF_SYMBOL_COMPAT_20261125_023527/ELF_SYMBOL_COMPAT.json
+[CSV] /data/data/com.termux/files/home/ONEUI_ELF_SYMBOL_COMPAT_20261125_023527/ELF_SYMBOL_COMPAT.csv
+[报告] /data/data/com.termux/files/home/ONEUI_ELF_SYMBOL_COMPAT_20261125_023527/ELF_SYMBOL_COMPAT_REPORT.txt
+[目录] /data/data/com.termux/files/home/ONEUI_ELF_SYMBOL_COMPAT_20261125_023527
+[安全] 原始镜像未修改
+
+[命令退出状态] 0
