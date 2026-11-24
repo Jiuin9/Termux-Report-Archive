@@ -1,0 +1,59 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：196a8019ec1c4c5ebb7112f4f0c1d1c1
+开始时间：2026-11-25T02:47:13.249884+08:00
+命令：cat /data/data/com.termux/files/home/ONEUI_COMPONENT_MATCH_20261125_024410/COMPONENT_MATCH_REPORT.txt /data/data/com.termux/files/home/ONEUI_COMPONENT_MATCH_20261125_024410/COMPONENT_MATCH.csv
+源码状态：not_detected
+源码 SHA256：55e4d1c0897987347acedaec1f524abd02c1e221e54aa1d14a6a3bf122d8b0cd
+------------------------------------------------
+ONE UI COMPONENT MATCH REPORT
+目标依赖：15
+消费者 ELF 已解析：20
+候选暂存副本：9
+
+各依赖处理结果：
+com.quicinc.cne.api@1.0.so | NO_CANDIDATE | candidates=0
+com.quicinc.cne.api@1.1.so | NO_CANDIDATE | candidates=0
+com.quicinc.cne.server@2.0.so | NO_CANDIDATE | candidates=0
+com.quicinc.cne.server@2.1.so | NO_CANDIDATE | candidates=0
+com.quicinc.cne.server@2.2.so | NO_CANDIDATE | candidates=0
+libQTEEConnector_system.so | NO_CANDIDATE | candidates=0
+libQTEEConnector_vendor.so | NO_CANDIDATE | candidates=0
+libcne.so | NO_CANDIDATE | candidates=0
+libcneoplookup.so | NO_CANDIDATE | candidates=0
+libcrypto_boring.so | ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION | candidates=18
+  -> Samsung | ARM | coverage=24.64% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcrypto.so
+  -> Samsung | AArch64 | coverage=24.64% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libcrypto.so
+  -> Samsung | AArch64 | coverage=24.64% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libcrypto.so
+libgcc.so | NO_CANDIDATE | candidates=0
+libqcbor.so | NO_CANDIDATE | candidates=0
+libslimclient.so | NO_CANDIDATE | candidates=0
+vendor.qti.hardware.qteeconnector@1.0.so | ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION | candidates=68
+  -> Samsung | ARM | coverage=0.0% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.vpp@1.1.so
+  -> Samsung | AArch64 | coverage=0.0% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.hardware.vpp@1.1.so
+  -> Samsung | ARM | coverage=0.0% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.data.latency@1.0.so
+vendor.qti.latency@2.0.so | ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION | candidates=68
+  -> Samsung | ARM | coverage=0.0% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.vpp@1.1.so
+  -> Samsung | AArch64 | coverage=0.0% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/vendor.qti.hardware.vpp@1.1.so
+  -> Samsung | ARM | coverage=0.0% | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.data.latency@1.0.so
+
+重要说明：符号覆盖率是候选排序指标，不等同于完整链接兼容。
+候选库尚未安装或注入 ROM；仍需验证符号版本、DT_NEEDED、VINTF、SELinux 和运行时行为。
+原始镜像未修改。
+dependency,status,consumer_count,consumer_elf_resolved,candidate_count,best_source,best_path,machine,symbol_coverage_percent
+com.quicinc.cne.api@1.0.so,NO_CANDIDATE,2,2,0,,,,
+com.quicinc.cne.api@1.1.so,NO_CANDIDATE,2,2,0,,,,
+com.quicinc.cne.server@2.0.so,NO_CANDIDATE,2,2,0,,,,
+com.quicinc.cne.server@2.1.so,NO_CANDIDATE,2,2,0,,,,
+com.quicinc.cne.server@2.2.so,NO_CANDIDATE,2,2,0,,,,
+libQTEEConnector_system.so,NO_CANDIDATE,4,4,0,,,,
+libQTEEConnector_vendor.so,NO_CANDIDATE,2,2,0,,,,
+libcne.so,NO_CANDIDATE,2,2,0,,,,
+libcneoplookup.so,NO_CANDIDATE,2,2,0,,,,
+libcrypto_boring.so,ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION,1,2,18,Samsung,/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libcrypto.so,ARM,24.64
+libgcc.so,NO_CANDIDATE,6,6,0,,,,
+libqcbor.so,NO_CANDIDATE,2,2,0,,,,
+libslimclient.so,NO_CANDIDATE,2,2,0,,,,
+vendor.qti.hardware.qteeconnector@1.0.so,ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION,6,6,68,Samsung,/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.vpp@1.1.so,ARM,0.0
+vendor.qti.latency@2.0.so,ALTERNATIVE_CANDIDATE_REQUIRES_SOURCE_AND_LINK_VALIDATION,2,2,68,Samsung,/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/vendor.qti.hardware.vpp@1.1.so,ARM,0.0
+
+[命令退出状态] 0
