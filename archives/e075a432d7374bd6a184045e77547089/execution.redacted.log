@@ -1,0 +1,2862 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：e075a432d7374bd6a184045e77547089
+开始时间：2026-11-25T02:30:34.329221+08:00
+命令：cat /data/data/com.termux/files/home/ONEUI_ELF_AUDIT_FEEDBACK_20261125.log
+源码状态：not_detected
+源码 SHA256：a075673341d35e7cddd776f0594b8d51ca015d8b24570db5795d405fe20c4b21
+------------------------------------------------
+================================================
+OneUI 15项缺失依赖 ELF 深度审计反馈
+================================================
+
+========== 原始审计报告 ==========
+Samsung 15 项缺失依赖 ELF 深度审计
+========================================================================
+时间：20261125_022655
+消费者记录：39
+唯一引用者文件：19
+成功找到引用者文件：19
+未找到引用者文件：0
+依赖矩阵关联记录：15
+
+一、15 项依赖及引用者
+========================================================================
+
+[依赖] com.quicinc.cne.api@1.0.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] com.quicinc.cne.api@1.1.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] com.quicinc.cne.server@2.0.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] com.quicinc.cne.server@2.1.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] com.quicinc.cne.server@2.2.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] libQTEEConnector_system.so
+[引用记录] 4
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libseccam.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFidoCrypto_system.so
+
+[依赖] libQTEEConnector_vendor.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libFidoCrypto_vendor.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libFidoCrypto_vendor.so
+
+[依赖] libcne.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] libcneoplookup.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+[依赖] libcrypto_boring.so
+[引用记录] 1
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsec_sem.so
+
+[依赖] libgcc.so
+[引用记录] 6
+  164 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
+  164 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_svc_skel.so
+  164 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libfastcvadsp_skel.so
+  164 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libapps_mem_heap.so
+  164 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
+  164 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_frc.so
+
+[依赖] libqcbor.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsmcinvokecred.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsmcinvokecred.so
+
+[依赖] libslimclient.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/lib_drplugin_server.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/lib_drplugin_server.so
+
+[依赖] vendor.qti.hardware.qteeconnector@1.0.so
+[引用记录] 6
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libseccam.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFidoCrypto_system.so
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libFidoCrypto_vendor.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libFidoCrypto_vendor.so
+
+[依赖] vendor.qti.latency@2.0.so
+[引用记录] 2
+  ARM | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+  AArch64 | /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+
+二、引用者 ELF 信息
+========================================================================
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：libFidoCrypto_system.so
+DT_NEEDED：libQTEEConnector_system.so, libc++.so, libc.so, libdl.so, libhidlbase.so, liblog.so, libm.so, libutils.so, vendor.qti.hardware.qteeconnector@1.0.so
+未定义符号数量：29
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsec_sem.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：libsec_sem.so
+DT_NEEDED：ld-android.so, libbacktrace.so, libbase.so, libc++.so, libc.so, libcrypto_boring.so, libcutils.so, libdk_native_client.so, libdl.so, libhardware_legacy.so, libhidlbase.so, libhidltransport.so, libhwbinder.so, liblog.so, libm.so, libsec_semHal.so, libsec_semTlc.so, libsecril-client.so, libspictrl.so, libunwind.so, libutils.so, libvndksupport.so, vendor.samsung.security.sem@1.0.so
+未定义符号数量：68
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libseccam.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：libseccam.so
+DT_NEEDED：android.hidl.allocator@1.0.so, android.hidl.base@1.0.so, android.hidl.memory@1.0.so, libQTEEConnector_system.so, libandroid.so, libbase.so, libbinder.so, libc++.so, libc.so, libdl.so, libgui.so, libhidlbase.so, libhidltransport.so, libhwbinder.so, liblog.so, libm.so, libui.so, libutils.so, vendor.qti.hardware.qteeconnector@1.0.so
+未定义符号数量：69
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsmcinvokecred.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：libsmcinvokecred.so
+DT_NEEDED：libbinder.so, libc++.so, libc.so, libdl.so, liblog.so, libm.so, libqcbor.so, libutils.so
+未定义符号数量：33
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
+存在：True
+架构：Qualcomm Hexagon
+ELF class：ELF32
+SONAME：libsns_low_lat_stream_skel.so
+DT_NEEDED：libc.so, libgcc.so
+未定义符号数量：16
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFidoCrypto_system.so
+存在：True
+架构：AArch64
+ELF class：ELF64
+SONAME：libFidoCrypto_system.so
+DT_NEEDED：libQTEEConnector_system.so, libc++.so, libc.so, libdl.so, libhidlbase.so, liblog.so, libm.so, libutils.so, vendor.qti.hardware.qteeconnector@1.0.so
+未定义符号数量：21
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so
+存在：True
+架构：AArch64
+ELF class：ELF64
+SONAME：libseccam.so
+DT_NEEDED：android.hidl.allocator@1.0.so, android.hidl.base@1.0.so, android.hidl.memory@1.0.so, libQTEEConnector_system.so, libandroid.so, libbase.so, libbinder.so, libc++.so, libc.so, libdl.so, libgui.so, libhidlbase.so, libhidltransport.so, libhwbinder.so, liblog.so, libm.so, libui.so, libutils.so, vendor.qti.hardware.qteeconnector@1.0.so
+未定义符号数量：60
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsmcinvokecred.so
+存在：True
+架构：AArch64
+ELF class：ELF64
+SONAME：libsmcinvokecred.so
+DT_NEEDED：libbinder.so, libc++.so, libc.so, libdl.so, liblog.so, libm.so, libqcbor.so, libutils.so
+未定义符号数量：25
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libFidoCrypto_vendor.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：libFidoCrypto_vendor.so
+DT_NEEDED：libQSEEComAPI.so, libQTEEConnector_vendor.so, libc++.so, libc.so, libdl.so, libhidlbase.so, liblog.so, libm.so, libutils.so, vendor.qti.hardware.qteeconnector@1.0.so
+未定义符号数量：42
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/lib_drplugin_server.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：lib_drplugin_server.so
+DT_NEEDED：libc++.so, libc.so, libcutils.so, libdiag.so, libdl.so, libgps.utils.so, liblbs_core.so, libloc_core.so, libloc_externalDr.so, liblog.so, libm.so, libslimclient.so, libutils.so, libz.so
+未定义符号数量：95
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so
+存在：True
+架构：ARM
+ELF class：ELF32
+SONAME：libwms.so
+DT_NEEDED：com.quicinc.cne.api@1.0.so, com.quicinc.cne.api@1.1.so, com.quicinc.cne.server@2.0.so, com.quicinc.cne.server@2.1.so, com.quicinc.cne.server@2.2.so, libandroid_net.so, libc++.so, libc.so, libcne.so, libcneoplookup.so, libdl.so, liblog.so, libm.so, libqmi_cci.so, libqmiservices.so, vendor.qti.hardware.data.latency@1.0.so, vendor.qti.latency@2.0.so
+未定义符号数量：73
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libapps_mem_heap.so
+存在：True
+架构：Qualcomm Hexagon
+ELF class：ELF32
+SONAME：libapps_mem_heap.so
+DT_NEEDED：libc.so, libgcc.so
+未定义符号数量：24
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libfastcvadsp_skel.so
+存在：True
+架构：Qualcomm Hexagon
+ELF class：ELF32
+SONAME：libfastcvadsp_skel.so
+DT_NEEDED：libc.so, libfastcvadsp.so, libgcc.so
+未定义符号数量：514
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
+存在：True
+架构：Qualcomm Hexagon
+ELF class：ELF32
+SONAME：libsns_low_lat_stream_skel.so
+DT_NEEDED：libc.so, libgcc.so
+未定义符号数量：16
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_frc.so
+存在：True
+架构：Qualcomm Hexagon
+ELF class：ELF32
+SONAME：libvpp_frc.so
+DT_NEEDED：libc.so, libgcc.so
+未定义符号数量：28
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_svc_skel.so
+存在：True
+架构：Qualcomm Hexagon
+ELF class：ELF32
+SONAME：libvpp_svc_skel.so
+DT_NEEDED：libc.so, libgcc.so
+未定义符号数量：57
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libFidoCrypto_vendor.so
+存在：True
+架构：AArch64
+ELF class：ELF64
+SONAME：libFidoCrypto_vendor.so
+DT_NEEDED：libQSEEComAPI.so, libQTEEConnector_vendor.so, libc++.so, libc.so, libdl.so, libhidlbase.so, liblog.so, libm.so, libutils.so, vendor.qti.hardware.qteeconnector@1.0.so
+未定义符号数量：34
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/lib_drplugin_server.so
+存在：True
+架构：AArch64
+ELF class：ELF64
+SONAME：lib_drplugin_server.so
+DT_NEEDED：libc++.so, libc.so, libcutils.so, libdiag.so, libdl.so, libgps.utils.so, liblbs_core.so, libloc_core.so, libloc_externalDr.so, liblog.so, libm.so, libslimclient.so, libutils.so, libz.so
+未定义符号数量：86
+readelf：ok
+
+[文件] /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so
+存在：True
+架构：AArch64
+ELF class：ELF64
+SONAME：libwms.so
+DT_NEEDED：com.quicinc.cne.api@1.0.so, com.quicinc.cne.api@1.1.so, com.quicinc.cne.server@2.0.so, com.quicinc.cne.server@2.1.so, com.quicinc.cne.server@2.2.so, libandroid_net.so, libc++.so, libc.so, libcne.so, libcneoplookup.so, libdl.so, liblog.so, libm.so, libqmi_cci.so, libqmiservices.so, vendor.qti.hardware.data.latency@1.0.so, vendor.qti.latency@2.0.so
+未定义符号数量：64
+readelf：ok
+
+三、分区映射线索
+========================================================================
+[]
+
+四、依赖矩阵关联
+========================================================================
+[
+  {
+    "dependency": "com.quicinc.cne.api@1.0.so",
+    "row": {
+      "dependency": "com.quicinc.cne.api@1.0.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "YES",
+      "PE12_system_paths": "/system/system_ext/lib64/com.quicinc.cne.api@1.0.so",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "com.quicinc.cne.api@1.1.so",
+    "row": {
+      "dependency": "com.quicinc.cne.api@1.1.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "YES",
+      "PE12_system_paths": "/system/system_ext/lib64/com.quicinc.cne.api@1.1.so",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "com.quicinc.cne.server@2.0.so",
+    "row": {
+      "dependency": "com.quicinc.cne.server@2.0.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "com.quicinc.cne.server@2.1.so",
+    "row": {
+      "dependency": "com.quicinc.cne.server@2.1.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "com.quicinc.cne.server@2.2.so",
+    "row": {
+      "dependency": "com.quicinc.cne.server@2.2.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "libQTEEConnector_system.so",
+    "row": {
+      "dependency": "libQTEEConnector_system.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "libQTEEConnector_vendor.so",
+    "row": {
+      "dependency": "libQTEEConnector_vendor.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "YES",
+      "PE12_vendor_paths": "/lib/libQTEEConnector_vendor.so;/lib64/libQTEEConnector_vendor.so",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/libQTEEConnector_vendor.so;/lib64/libQTEEConnector_vendor.so"
+    }
+  },
+  {
+    "dependency": "libcne.so",
+    "row": {
+      "dependency": "libcne.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "YES",
+      "PE12_vendor_paths": "/lib64/libcne.so",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/libcne.so;/lib64/libcne.so"
+    }
+  },
+  {
+    "dependency": "libcneoplookup.so",
+    "row": {
+      "dependency": "libcneoplookup.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "YES",
+      "PE12_vendor_paths": "/lib64/libcneoplookup.so",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/libcneoplookup.so;/lib64/libcneoplookup.so"
+    }
+  },
+  {
+    "dependency": "libcrypto_boring.so",
+    "row": {
+      "dependency": "libcrypto_boring.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "libgcc.so",
+    "row": {
+      "dependency": "libgcc.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "NO",
+      "H2OS_vendor_paths": ""
+    }
+  },
+  {
+    "dependency": "libqcbor.so",
+    "row": {
+      "dependency": "libqcbor.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "NO",
+      "PE12_vendor_paths": "",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/libqcbor.so;/lib64/libqcbor.so"
+    }
+  },
+  {
+    "dependency": "libslimclient.so",
+    "row": {
+      "dependency": "libslimclient.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "NO",
+      "PE12_system_paths": "",
+      "PE12_vendor_found": "YES",
+      "PE12_vendor_paths": "/lib/libslimclient.so;/lib64/libslimclient.so",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/libslimclient.so;/lib64/libslimclient.so"
+    }
+  },
+  {
+    "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+    "row": {
+      "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "YES",
+      "PE12_system_paths": "/system/product/lib/vendor.qti.hardware.qteeconnector@1.0.so;/system/product/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+      "PE12_vendor_found": "YES",
+      "PE12_vendor_paths": "/lib/vendor.qti.hardware.qteeconnector@1.0.so;/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/vendor.qti.hardware.qteeconnector@1.0.so;/lib64/vendor.qti.hardware.qteeconnector@1.0.so"
+    }
+  },
+  {
+    "dependency": "vendor.qti.latency@2.0.so",
+    "row": {
+      "dependency": "vendor.qti.latency@2.0.so",
+      "Samsung_found": "NO",
+      "Samsung_paths": "",
+      "PE12_system_found": "YES",
+      "PE12_system_paths": "/system/system_ext/lib64/vendor.qti.latency@2.0.so",
+      "PE12_vendor_found": "YES",
+      "PE12_vendor_paths": "/lib64/vendor.qti.latency@2.0.so",
+      "H2OS_vendor_found": "YES",
+      "H2OS_vendor_paths": "/lib/vendor.qti.latency@2.0.so;/lib64/vendor.qti.latency@2.0.so"
+    }
+  }
+]
+
+说明：库名匹配不代表 ABI、符号或运行时兼容。
+本报告没有修改、挂载或刷写任何镜像。
+========== ELF详细分析数据 ==========
+{
+  "timestamp": "20261125_022655",
+  "read_only": true,
+  "readelf_tool": "/data/data/com.termux/files/usr/bin/readelf",
+  "source_files": {
+    "consumer_json": "/data/data/com.termux/files/home/ONEUI_MISSING_CONSUMERS_20261125_022105/CONSUMERS.json",
+    "dependency_csv": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/native_dependencies.csv",
+    "partition_json": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/partition_images.json",
+    "native_elf_json": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/native_elf.json",
+    "dependency_matrix": "/data/data/com.termux/files/home/ONEUI_DEPENDENCY_MATRIX_20261125_021955/DEPENDENCY_MATRIX.csv"
+  },
+  "statistics": {
+    "target_dependencies": 15,
+    "consumer_records": 39,
+    "unique_consumer_files": 19,
+    "elf_files_found": 19,
+    "elf_files_missing": 0,
+    "matrix_rows_matching": 15
+  },
+  "dependencies": [
+    {
+      "dependency": "com.quicinc.cne.api@1.0.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "com.quicinc.cne.api@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "com.quicinc.cne.api@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "com.quicinc.cne.api@1.1.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "com.quicinc.cne.api@1.1.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "com.quicinc.cne.api@1.1.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "com.quicinc.cne.server@2.0.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "com.quicinc.cne.server@2.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "com.quicinc.cne.server@2.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "com.quicinc.cne.server@2.1.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "com.quicinc.cne.server@2.1.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "com.quicinc.cne.server@2.1.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "com.quicinc.cne.server@2.2.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "com.quicinc.cne.server@2.2.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "com.quicinc.cne.server@2.2.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "libQTEEConnector_system.so",
+      "consumer_count": 4,
+      "consumers": [
+        {
+          "dependency": "libQTEEConnector_system.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libQTEEConnector_system.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libseccam.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libQTEEConnector_system.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so",
+          "architecture": "AArch64"
+        },
+        {
+          "dependency": "libQTEEConnector_system.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFidoCrypto_system.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "libQTEEConnector_vendor.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "libQTEEConnector_vendor.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libFidoCrypto_vendor.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libQTEEConnector_vendor.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libFidoCrypto_vendor.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "libcne.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "libcne.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libcne.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "libcneoplookup.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "libcneoplookup.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libcneoplookup.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "libcrypto_boring.so",
+      "consumer_count": 1,
+      "consumers": [
+        {
+          "dependency": "libcrypto_boring.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsec_sem.so",
+          "architecture": "ARM"
+        }
+      ]
+    },
+    {
+      "dependency": "libgcc.so",
+      "consumer_count": 6,
+      "consumers": [
+        {
+          "dependency": "libgcc.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
+          "architecture": "164"
+        },
+        {
+          "dependency": "libgcc.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_svc_skel.so",
+          "architecture": "164"
+        },
+        {
+          "dependency": "libgcc.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libfastcvadsp_skel.so",
+          "architecture": "164"
+        },
+        {
+          "dependency": "libgcc.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libapps_mem_heap.so",
+          "architecture": "164"
+        },
+        {
+          "dependency": "libgcc.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
+          "architecture": "164"
+        },
+        {
+          "dependency": "libgcc.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_frc.so",
+          "architecture": "164"
+        }
+      ]
+    },
+    {
+      "dependency": "libqcbor.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "libqcbor.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsmcinvokecred.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libqcbor.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsmcinvokecred.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "libslimclient.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "libslimclient.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/lib_drplugin_server.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "libslimclient.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/lib_drplugin_server.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "consumer_count": 6,
+      "consumers": [
+        {
+          "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libseccam.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so",
+          "architecture": "AArch64"
+        },
+        {
+          "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFidoCrypto_system.so",
+          "architecture": "AArch64"
+        },
+        {
+          "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libFidoCrypto_vendor.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libFidoCrypto_vendor.so",
+          "architecture": "AArch64"
+        }
+      ]
+    },
+    {
+      "dependency": "vendor.qti.latency@2.0.so",
+      "consumer_count": 2,
+      "consumers": [
+        {
+          "dependency": "vendor.qti.latency@2.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+          "architecture": "ARM"
+        },
+        {
+          "dependency": "vendor.qti.latency@2.0.so",
+          "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+          "architecture": "AArch64"
+        }
+      ]
+    }
+  ],
+  "consumer_elf_analysis": [
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libFidoCrypto_system.so",
+      "exists": true,
+      "size": 33056,
+      "sha256": "9de1e9c30659f8a6fb4e5bdae64c129d6dacc9291b2bf2da6951a6f37d604e06",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "libFidoCrypto_system.so",
+      "needed": [
+        "libQTEEConnector_system.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libm.so",
+        "libutils.so",
+        "vendor.qti.hardware.qteeconnector@1.0.so"
+      ],
+      "undefined_symbols": [
+        "_ZN4QTEE19QTEEConnectorClient11sendCommandEPKvjPvj",
+        "_ZN4QTEE19QTEEConnectorClient4loadEv",
+        "_ZN4QTEE19QTEEConnectorClient6unloadEv",
+        "_ZN4QTEE19QTEEConnectorClientC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_j",
+        "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_",
+        "_ZdlPv",
+        "_Znwj",
+        "__aeabi_memclr@LIBC_N",
+        "__aeabi_memcpy4@LIBC_N",
+        "__aeabi_memcpy@LIBC_N",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__register_atfork@LIBC",
+        "__sF@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "dl_iterate_phdr@LIBC",
+        "dladdr@LIBC",
+        "fflush@LIBC",
+        "fprintf@LIBC",
+        "free@LIBC",
+        "malloc@LIBC",
+        "strlen@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/001_libFidoCrypto_system.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsec_sem.so",
+      "exists": true,
+      "size": 76144,
+      "sha256": "7dce4bfe8a1440e37a3c5edaf590409a4b80a1960094b39a8038d72ea84da1f1",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "libsec_sem.so",
+      "needed": [
+        "ld-android.so",
+        "libbacktrace.so",
+        "libbase.so",
+        "libc++.so",
+        "libc.so",
+        "libcrypto_boring.so",
+        "libcutils.so",
+        "libdk_native_client.so",
+        "libdl.so",
+        "libhardware_legacy.so",
+        "libhidlbase.so",
+        "libhidltransport.so",
+        "libhwbinder.so",
+        "liblog.so",
+        "libm.so",
+        "libsec_semHal.so",
+        "libsec_semTlc.so",
+        "libsecril-client.so",
+        "libspictrl.so",
+        "libunwind.so",
+        "libutils.so",
+        "libvndksupport.so",
+        "vendor.samsung.security.sem@1.0.so"
+      ],
+      "undefined_symbols": [
+        "BIO_ctrl",
+        "BIO_free",
+        "BIO_new",
+        "BIO_s_file",
+        "X509_LOOKUP_ctrl",
+        "X509_LOOKUP_file",
+        "X509_STORE_CTX_free",
+        "X509_STORE_CTX_init",
+        "X509_STORE_CTX_new",
+        "X509_STORE_add_lookup",
+        "X509_STORE_free",
+        "X509_STORE_new",
+        "X509_verify_cert",
+        "__aeabi_memclr8@LIBC_N",
+        "__aeabi_memclr@LIBC_N",
+        "__aeabi_memcpy4@LIBC_N",
+        "__aeabi_memcpy8@LIBC_N",
+        "__aeabi_memcpy@LIBC_N",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_begin_cleanup",
+        "__cxa_call_unexpected",
+        "__cxa_finalize@LIBC",
+        "__cxa_type_match",
+        "__gnu_Unwind_Find_exidx@LIBC_N",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "_closeSecureSpiTa",
+        "_openSecureSpiTa",
+        "abort@LIBC",
+        "close@LIBC",
+        "createServiceKeySession",
+        "d2i_X509_bio",
+        "free@LIBC",
+        "fstat@LIBC",
+        "fsync@LIBC",
+        "invokeCommand",
+        "ioctl@LIBC",
+        "isExistDeviceRootKey",
+        "malloc@LIBC",
+        "memcpy@LIBC",
+        "open@LIBC",
+        "printf@LIBC",
+        "property_get",
+        "read@LIBC",
+        "releaseServiceKeySession",
+        "remove@LIBC",
+        "secEseAPDUTransmit",
+        "secEseSPI_atr",
+        "secEseSPI_close",
+        "secEseSPI_open",
+        "secEseSPI_transceive",
+        "sem_hidl_accessFile",
+        "sem_hidl_getFileSize",
+        "sem_hidl_readFile",
+        "sem_hidl_removeFile",
+        "sem_hidl_writeFile",
+        "sk_free",
+        "sk_new_null",
+        "sk_push",
+        "snprintf@LIBC",
+        "strcat@LIBC",
+        "strdup@LIBC",
+        "strlen@LIBC",
+        "strncmp@LIBC",
+        "strncpy@LIBC",
+        "strstr@LIBC",
+        "write@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/002_libsec_sem.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libseccam.so",
+      "exists": true,
+      "size": 53644,
+      "sha256": "6d959a2dd824ac8ef443e840902d5a1ae093db6905a61bb1e3509e4af15fa94a",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "libseccam.so",
+      "needed": [
+        "android.hidl.allocator@1.0.so",
+        "android.hidl.base@1.0.so",
+        "android.hidl.memory@1.0.so",
+        "libQTEEConnector_system.so",
+        "libandroid.so",
+        "libbase.so",
+        "libbinder.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libgui.so",
+        "libhidlbase.so",
+        "libhidltransport.so",
+        "libhwbinder.so",
+        "liblog.so",
+        "libm.so",
+        "libui.so",
+        "libutils.so",
+        "vendor.qti.hardware.qteeconnector@1.0.so"
+      ],
+      "undefined_symbols": [
+        "ANativeWindow_release",
+        "_ZN4QTEE19QTEEConnectorClient11sendCommandEPKvjPvj",
+        "_ZN4QTEE19QTEEConnectorClient19sendModifiedCommandEPKvjPvjPK19QSEECom_ion_fd_info",
+        "_ZN4QTEE19QTEEConnectorClient4loadEv",
+        "_ZN4QTEE19QTEEConnectorClient6unloadEv",
+        "_ZN4QTEE19QTEEConnectorClientC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_j",
+        "_ZN7android10BufferItemC1Ev",
+        "_ZN7android10BufferItemD1Ev",
+        "_ZN7android11BufferQueue17createBufferQueueEPNS_2spINS_22IGraphicBufferProducerEEEPNS1_INS_22IGraphicBufferConsumerEEEb",
+        "_ZN7android11BufferQueue21ProxyConsumerListenerC1ERKNS_2wpINS_16ConsumerListenerEEE",
+        "_ZN7android14sp_report_raceEv",
+        "_ZN7android16ConsumerListenerD0Ev",
+        "_ZN7android16ConsumerListenerD1Ev",
+        "_ZN7android16ConsumerListenerD2Ev",
+        "_ZN7android5Fence11waitForeverEPKc",
+        "_ZN7android7RefBase10onFirstRefEv",
+        "_ZN7android7RefBase12weakref_type7decWeakEPKv",
+        "_ZN7android7RefBase13onLastWeakRefEPKv",
+        "_ZN7android7RefBase15onLastStrongRefEPKv",
+        "_ZN7android7RefBase20extendObjectLifetimeEi",
+        "_ZN7android7RefBase20onIncStrongAttemptedEjPKv",
+        "_ZN7android7RefBaseC2Ev",
+        "_ZN7android7RefBaseD2Ev",
+        "_ZN7android7String8C1EPKc",
+        "_ZN7android7String8D1Ev",
+        "_ZN7android7SurfaceC1ERKNS_2spINS_22IGraphicBufferProducerEEEb",
+        "_ZNK7android13GraphicBuffer15getNativeBufferEv",
+        "_ZNK7android7RefBase10createWeakEPKv",
+        "_ZNK7android7RefBase14getStrongCountEv",
+        "_ZNK7android7RefBase9decStrongEPKv",
+        "_ZNK7android7RefBase9incStrongEPKv",
+        "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEPKc",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev",
+        "_ZNSt3__15mutex4lockEv",
+        "_ZNSt3__15mutex6unlockEv",
+        "_ZNSt3__15mutexD1Ev",
+        "_ZSt7nothrow",
+        "_ZTv0_n12_N7android16ConsumerListenerD0Ev",
+        "_ZTv0_n12_N7android16ConsumerListenerD1Ev",
+        "_ZdlPv",
+        "_ZnajRKSt9nothrow_t",
+        "_Znwj",
+        "__aeabi_memclr4@LIBC_N",
+        "__aeabi_memclr@LIBC_N",
+        "__aeabi_memcpy@LIBC_N",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__cxa_pure_virtual",
+        "__open_2@LIBC",
+        "__register_atfork@LIBC",
+        "__sF@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "clock_gettime@LIBC",
+        "close@LIBC",
+        "dl_iterate_phdr@LIBC",
+        "dladdr@LIBC",
+        "fflush@LIBC",
+        "fprintf@LIBC",
+        "ioctl@LIBC",
+        "mmap@LIBC",
+        "munmap@LIBC",
+        "strerror@LIBC",
+        "strlen@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/003_libseccam.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/libsmcinvokecred.so",
+      "exists": true,
+      "size": 20052,
+      "sha256": "05b43aa3d32a489f2a8cfa99803bba540692b8a790880bb64bf424bcc76c15a3",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "libsmcinvokecred.so",
+      "needed": [
+        "libbinder.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libqcbor.so",
+        "libutils.so"
+      ],
+      "undefined_symbols": [
+        "_Z16QCBOREncode_InitP19_QCBOREncodeContextPvj",
+        "_Z19QCBOREncode_Finish2P19_QCBOREncodeContextP13__EncodedCBOR",
+        "_Z21QCBOREncode_AddText_3P19_QCBOREncodeContextPKcxy12__UsefulBufC",
+        "_Z21QCBOREncode_OpenMap_3P19_QCBOREncodeContextPKcyy",
+        "_Z22QCBOREncode_AddBytes_3P19_QCBOREncodeContextPKcxy12__UsefulBufC",
+        "_Z22QCBOREncode_AddInt64_3P19_QCBOREncodeContextPKcxyx",
+        "_Z22QCBOREncode_CloseArrayP19_QCBOREncodeContext",
+        "_Z23QCBOREncode_OpenArray_3P19_QCBOREncodeContextPKcyy",
+        "__aeabi_memclr8@LIBC_N",
+        "__aeabi_memclr@LIBC_N",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__errno@LIBC",
+        "__register_atfork@LIBC",
+        "__sF@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "close@LIBC",
+        "connect@LIBC",
+        "dl_iterate_phdr@LIBC",
+        "dladdr@LIBC",
+        "fflush@LIBC",
+        "fprintf@LIBC",
+        "free@LIBC",
+        "malloc@LIBC",
+        "read@LIBC",
+        "signal@LIBC",
+        "socket@LIBC",
+        "strerror@LIBC",
+        "write@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/004_libsmcinvokecred.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d0/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
+      "exists": true,
+      "size": 29532,
+      "sha256": "a36e76f071731cc1a89481a3e3c0e777486c3e7b36dcfa3bbe6066eb4bea03cc",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "Qualcomm Hexagon",
+      "soname": "libsns_low_lat_stream_skel.so",
+      "needed": [
+        "libc.so",
+        "libgcc.so"
+      ],
+      "undefined_symbols": [
+        "HAP_debug",
+        "HAP_debug_v2",
+        "HAP_pls_add_lookup",
+        "__register_frame_info_bases",
+        "adsp_pls_add_lookup",
+        "printf",
+        "puts",
+        "qurt_futex_wait",
+        "qurt_futex_wake",
+        "remote_handle_close",
+        "remote_handle_invoke",
+        "remote_handle_open",
+        "sns_low_lat_disable",
+        "sns_low_lat_enable",
+        "sns_low_lat_poll",
+        "vsnprintf"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/005_libsns_low_lat_stream_skel.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libFidoCrypto_system.so",
+      "exists": true,
+      "size": 68760,
+      "sha256": "fa0a67e8f02259399b3e1c1aef7c79b65e5e14bd362c5bdca803effb47c9dc8b",
+      "readelf_status": "ok",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "soname": "libFidoCrypto_system.so",
+      "needed": [
+        "libQTEEConnector_system.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libm.so",
+        "libutils.so",
+        "vendor.qti.hardware.qteeconnector@1.0.so"
+      ],
+      "undefined_symbols": [
+        "_ZN4QTEE19QTEEConnectorClient11sendCommandEPKvjPvj",
+        "_ZN4QTEE19QTEEConnectorClient4loadEv",
+        "_ZN4QTEE19QTEEConnectorClient6unloadEv",
+        "_ZN4QTEE19QTEEConnectorClientC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_j",
+        "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_",
+        "_ZdlPv",
+        "_Znwm",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "abort@LIBC",
+        "free@LIBC",
+        "malloc@LIBC",
+        "memcpy@LIBC",
+        "memset@LIBC",
+        "strlen@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/006_libFidoCrypto_system.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libseccam.so",
+      "exists": true,
+      "size": 68664,
+      "sha256": "1f27d7de934bfce63b273769cf78168945e53d82d355990f530bdc060b8f4070",
+      "readelf_status": "ok",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "soname": "libseccam.so",
+      "needed": [
+        "android.hidl.allocator@1.0.so",
+        "android.hidl.base@1.0.so",
+        "android.hidl.memory@1.0.so",
+        "libQTEEConnector_system.so",
+        "libandroid.so",
+        "libbase.so",
+        "libbinder.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libgui.so",
+        "libhidlbase.so",
+        "libhidltransport.so",
+        "libhwbinder.so",
+        "liblog.so",
+        "libm.so",
+        "libui.so",
+        "libutils.so",
+        "vendor.qti.hardware.qteeconnector@1.0.so"
+      ],
+      "undefined_symbols": [
+        "ANativeWindow_release",
+        "_ZN4QTEE19QTEEConnectorClient11sendCommandEPKvjPvj",
+        "_ZN4QTEE19QTEEConnectorClient19sendModifiedCommandEPKvjPvjPK19QSEECom_ion_fd_info",
+        "_ZN4QTEE19QTEEConnectorClient4loadEv",
+        "_ZN4QTEE19QTEEConnectorClient6unloadEv",
+        "_ZN4QTEE19QTEEConnectorClientC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_j",
+        "_ZN7android10BufferItemC1Ev",
+        "_ZN7android10BufferItemD1Ev",
+        "_ZN7android11BufferQueue17createBufferQueueEPNS_2spINS_22IGraphicBufferProducerEEEPNS1_INS_22IGraphicBufferConsumerEEEb",
+        "_ZN7android11BufferQueue21ProxyConsumerListenerC1ERKNS_2wpINS_16ConsumerListenerEEE",
+        "_ZN7android14sp_report_raceEv",
+        "_ZN7android16ConsumerListenerD0Ev",
+        "_ZN7android16ConsumerListenerD1Ev",
+        "_ZN7android16ConsumerListenerD2Ev",
+        "_ZN7android5Fence11waitForeverEPKc",
+        "_ZN7android7RefBase10onFirstRefEv",
+        "_ZN7android7RefBase12weakref_type7decWeakEPKv",
+        "_ZN7android7RefBase13onLastWeakRefEPKv",
+        "_ZN7android7RefBase15onLastStrongRefEPKv",
+        "_ZN7android7RefBase20extendObjectLifetimeEi",
+        "_ZN7android7RefBase20onIncStrongAttemptedEjPKv",
+        "_ZN7android7RefBaseC2Ev",
+        "_ZN7android7RefBaseD2Ev",
+        "_ZN7android7String8C1EPKc",
+        "_ZN7android7String8D1Ev",
+        "_ZN7android7SurfaceC1ERKNS_2spINS_22IGraphicBufferProducerEEEb",
+        "_ZNK7android13GraphicBuffer15getNativeBufferEv",
+        "_ZNK7android7RefBase10createWeakEPKv",
+        "_ZNK7android7RefBase14getStrongCountEv",
+        "_ZNK7android7RefBase9decStrongEPKv",
+        "_ZNK7android7RefBase9incStrongEPKv",
+        "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEPKc",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev",
+        "_ZNSt3__15mutex4lockEv",
+        "_ZNSt3__15mutex6unlockEv",
+        "_ZNSt3__15mutexD1Ev",
+        "_ZSt7nothrow",
+        "_ZTv0_n24_N7android16ConsumerListenerD0Ev",
+        "_ZTv0_n24_N7android16ConsumerListenerD1Ev",
+        "_ZdlPv",
+        "_ZnamRKSt9nothrow_t",
+        "_Znwm",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__cxa_pure_virtual",
+        "__open_2@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "clock_gettime@LIBC",
+        "close@LIBC",
+        "ioctl@LIBC",
+        "memcpy@LIBC",
+        "memset@LIBC",
+        "mmap@LIBC",
+        "munmap@LIBC",
+        "strerror@LIBC",
+        "strlen@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/007_libseccam.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d1/lib64/libsmcinvokecred.so",
+      "exists": true,
+      "size": 68216,
+      "sha256": "022c2b02ebef220f31c71e546ff8bf113772c25c567cf3111a5d44f5e96af18b",
+      "readelf_status": "ok",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "soname": "libsmcinvokecred.so",
+      "needed": [
+        "libbinder.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libqcbor.so",
+        "libutils.so"
+      ],
+      "undefined_symbols": [
+        "_Z16QCBOREncode_InitP19_QCBOREncodeContextPvm",
+        "_Z19QCBOREncode_Finish2P19_QCBOREncodeContextP13__EncodedCBOR",
+        "_Z21QCBOREncode_AddText_3P19_QCBOREncodeContextPKclm12__UsefulBufC",
+        "_Z21QCBOREncode_OpenMap_3P19_QCBOREncodeContextPKcmm",
+        "_Z22QCBOREncode_AddBytes_3P19_QCBOREncodeContextPKclm12__UsefulBufC",
+        "_Z22QCBOREncode_AddInt64_3P19_QCBOREncodeContextPKclml",
+        "_Z22QCBOREncode_CloseArrayP19_QCBOREncodeContext",
+        "_Z23QCBOREncode_OpenArray_3P19_QCBOREncodeContextPKcmm",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__errno@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "close@LIBC",
+        "connect@LIBC",
+        "free@LIBC",
+        "malloc@LIBC",
+        "memset@LIBC",
+        "read@LIBC",
+        "signal@LIBC",
+        "socket@LIBC",
+        "strerror@LIBC",
+        "write@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/008_libsmcinvokecred.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libFidoCrypto_vendor.so",
+      "exists": true,
+      "size": 40988,
+      "sha256": "38034e464f20d99f2efcaa0b7f1f81d707d47a8cc947ac2cb2f21b89a2ffa490",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "libFidoCrypto_vendor.so",
+      "needed": [
+        "libQSEEComAPI.so",
+        "libQTEEConnector_vendor.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libm.so",
+        "libutils.so",
+        "vendor.qti.hardware.qteeconnector@1.0.so"
+      ],
+      "undefined_symbols": [
+        "QSEECom_get_app_info",
+        "QSEECom_send_cmd",
+        "QSEECom_send_modified_cmd",
+        "QSEECom_set_bandwidth",
+        "QSEECom_shutdown_app",
+        "QSEECom_start_app",
+        "_ZN4QTEE19QTEEConnectorClient11sendCommandEPKvjPvj",
+        "_ZN4QTEE19QTEEConnectorClient4loadEv",
+        "_ZN4QTEE19QTEEConnectorClient6unloadEv",
+        "_ZN4QTEE19QTEEConnectorClientC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_j",
+        "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_",
+        "_ZdlPv",
+        "_Znwj",
+        "__aeabi_memclr@LIBC_N",
+        "__aeabi_memcpy4@LIBC_N",
+        "__aeabi_memcpy@LIBC_N",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__errno@LIBC",
+        "__open_2@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "close@LIBC",
+        "dl_iterate_phdr@LIBC",
+        "dladdr@LIBC",
+        "fflush@LIBC",
+        "fprintf@LIBC",
+        "free@LIBC",
+        "ioctl@LIBC",
+        "malloc@LIBC",
+        "mmap@LIBC",
+        "munmap@LIBC",
+        "stderr@LIBC",
+        "strerror@LIBC",
+        "strlen@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/009_libFidoCrypto_vendor.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/lib_drplugin_server.so",
+      "exists": true,
+      "size": 78124,
+      "sha256": "5c88a6865f6e2dbaa3c6e119522dde41e1e383ac9669cec3f94711a91e421381",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "lib_drplugin_server.so",
+      "needed": [
+        "libc++.so",
+        "libc.so",
+        "libcutils.so",
+        "libdiag.so",
+        "libdl.so",
+        "libgps.utils.so",
+        "liblbs_core.so",
+        "libloc_core.so",
+        "libloc_externalDr.so",
+        "liblog.so",
+        "libm.so",
+        "libslimclient.so",
+        "libutils.so",
+        "libz.so"
+      ],
+      "undefined_symbols": [
+        "Diag_LSM_DeInit",
+        "Diag_LSM_Init",
+        "LOC_PATH_APDR_CONF",
+        "LOC_PATH_GPS_CONF",
+        "_Z11dr_shutdownv",
+        "_Z14dr_stopSessionv",
+        "_Z15dr_deleteSvDatat",
+        "_Z15dr_startSessionv",
+        "_Z17dr_injectSvStatusRK18GnssSvNotification",
+        "_Z18dr_setPositionModejjjjj",
+        "_Z19dr_injectSensorData16slimServiceEnumTRK21slimSensorDataStructT",
+        "_Z20dr_injectGpsPositionR14LocGpsLocationR19GpsLocationExtended15loc_sess_statusj",
+        "_Z21dr_injectSvPolynomialR16GnssSvPolynomial",
+        "_Z22dr_injectPedometerData16slimServiceEnumTRK24slimPedometerDataStructT",
+        "_Z22dr_injectSvMeasurementR20GnssSvMeasurementSet",
+        "_Z26dr_injectVehicleMotionData16slimServiceEnumTRK28slimVehicleMotionDataStructT",
+        "_Z26dr_injectVehicleSensorData16slimServiceEnumTRK28slimVehicleSensorDataStructT",
+        "_Z28dr_injectVehicleOdometryData16slimServiceEnumTRK30slimVehicleOdometryDataStructT",
+        "_Z7dr_initP14dr_callbacks_t",
+        "_ZN4slim10ClientBase15enablePedometerERK33slimEnablePedometerRequestStructTPv",
+        "_ZN4slim10ClientBase16enableSensorDataERK34slimEnableSensorDataRequestStructTPv",
+        "_ZN4slim10ClientBase17enableVehicleDataERK35slimEnableVehicleDataRequestStructTPv",
+        "_ZN4slim10ClientBase4openEb",
+        "_ZN4slim10ClientBaseC2Ev",
+        "_ZN4slim10ClientBaseD2Ev",
+        "_ZNK4slim10ClientBase15getServiceStateE16slimServiceEnumT",
+        "_ZNK4slim10ClientBase26isServiceStateInTransitionE16slimServiceEnumT",
+        "_ZdaPv",
+        "_ZdlPv",
+        "_Znaj",
+        "_Znwj",
+        "__aeabi_memclr8@LIBC_N",
+        "__aeabi_memclr@LIBC_N",
+        "__aeabi_memcpy4@LIBC_N",
+        "__aeabi_memcpy8@LIBC_N",
+        "__aeabi_memcpy@LIBC_N",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__cxa_guard_acquire",
+        "__cxa_guard_release",
+        "__errno@LIBC",
+        "__fread_chk@LIBC_N",
+        "__fwrite_chk@LIBC_N",
+        "__memset_chk@LIBC",
+        "__recvfrom_chk@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__strlen_chk@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "accept@LIBC",
+        "access@LIBC",
+        "bind@LIBC",
+        "chmod@LIBC",
+        "clearerr@LIBC",
+        "clock_gettime@LIBC",
+        "close@LIBC",
+        "crc32",
+        "creat@LIBC",
+        "dl_iterate_phdr@LIBC",
+        "dladdr@LIBC",
+        "fclose@LIBC",
+        "feof@LIBC",
+        "fflush@LIBC",
+        "fileno@LIBC",
+        "fopen@LIBC",
+        "fprintf@LIBC",
+        "fseek@LIBC",
+        "fstat@LIBC",
+        "ftell@LIBC",
+        "fwrite@LIBC",
+        "getpid@LIBC",
+        "getsockopt@LIBC",
+        "listen@LIBC",
+        "loc_logger",
+        "loc_read_conf",
+        "loc_read_conf_r",
+        "msg_sprintf",
+        "pthread_create@LIBC",
+        "pthread_exit@LIBC",
+        "pthread_mutex_destroy@LIBC",
+        "pthread_mutex_init@LIBC",
+        "pthread_mutex_lock@LIBC",
+        "pthread_mutex_unlock@LIBC",
+        "rewind@LIBC",
+        "sendto@LIBC",
+        "socket@LIBC",
+        "sqrt@LIBC",
+        "stderr@LIBC",
+        "strcasecmp@LIBC",
+        "strerror@LIBC",
+        "strlcpy@LIBC",
+        "unlink@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/010_lib_drplugin_server.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/libwms.so",
+      "exists": true,
+      "size": 136372,
+      "sha256": "b9704c9226ab2031a551f2f8db38745aafd0cfb732c4d2a37a46509890c0b013",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "ARM",
+      "soname": "libwms.so",
+      "needed": [
+        "com.quicinc.cne.api@1.0.so",
+        "com.quicinc.cne.api@1.1.so",
+        "com.quicinc.cne.server@2.0.so",
+        "com.quicinc.cne.server@2.1.so",
+        "com.quicinc.cne.server@2.2.so",
+        "libandroid_net.so",
+        "libc++.so",
+        "libc.so",
+        "libcne.so",
+        "libcneoplookup.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libqmi_cci.so",
+        "libqmiservices.so",
+        "vendor.qti.hardware.data.latency@1.0.so",
+        "vendor.qti.latency@2.0.so"
+      ],
+      "undefined_symbols": [
+        "_ZN14OperatorLookup14lookupOperatorERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper13scanResultCmdE",
+        "_ZN20CneSupplicantWrapper13signalPollCmdE",
+        "_ZN20CneSupplicantWrapper19connectToSupplicantE16supplicantType_t",
+        "_ZN20CneSupplicantWrapper22registerForScanReadyCbEPFvPvS0_ES0_",
+        "_ZN20CneSupplicantWrapper22setBssidFileterForScanENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper23sendCommandToSupplicantENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper23sendCommandToSupplicantENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPcPj",
+        "_ZN20CneSupplicantWrapper23sendCommandToSupplicantENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPcPj16supplicantType_t",
+        "_ZN20CneSupplicantWrapper24disconnectFromSupplicantE16supplicantType_t",
+        "_ZN20CneSupplicantWrapper25setFrequencyFilterForScanENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper7scanCmdE",
+        "_ZN20CneSupplicantWrapper9statusCmdE",
+        "_ZN6CneCde11getInstanceEv",
+        "_ZN6CneCde14getCasInstanceEv",
+        "_ZN6CneMsg17cne_log_class_ptrE",
+        "_ZN8CneTimer16addTimedCallbackExPFiPvES0_",
+        "_ZN8CneTimer19removeTimedCallbackEi",
+        "_ZN8CneUtils18getWlanChipsetTypeEv",
+        "_ZN8CneUtils8forkExecEPKcPK15_CneForkExecOpt",
+        "_ZN9CneCdeCas27registerForWifiNotificationER11CasClientCbPKcR19_CQEClientOverridesRKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEEPFvPvSF_ESF_",
+        "_ZN9CneCdeCas31deregisterForNoninternetServiceERK11CasClientCbPKvRKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE19_CQEClientOverridesPv",
+        "_ZN9CneCdeCas32deregisterForWlanNetConfigChangeERK11CasClientCb",
+        "_ZN9CneCdeCas38registerForWifiStateChangeNotificationEPFvbPvES0_",
+        "_ZN9CneQmiDsd20sendWqeProfileStatusER46dsd_set_wqe_profile_quality_status_req_msg_v01",
+        "_ZN9CneQmiDsd22sendNotifyDataSettingsER36dsd_notify_data_settings_req_msg_v01",
+        "_ZN9CneQmiDsd23sendWifiAvailableStatusER30dsd_wlan_available_req_msg_v01",
+        "_ZN9CneQmiDsd25sendWifiMeasurementReportER32dsd_wifi_meas_report_req_msg_v01",
+        "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEPKc",
+        "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKc",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcj",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEj",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_",
+        "_ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_",
+        "_ZdlPv",
+        "_Znwj",
+        "__aeabi_memclr8@LIBC_N",
+        "__aeabi_memclr@LIBC_N",
+        "__aeabi_memcpy4@LIBC_N",
+        "__aeabi_memcpy8@LIBC_N",
+        "__aeabi_memcpy@LIBC_N",
+        "__aeabi_memmove@LIBC_N",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__memcpy_chk@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__stack_chk_guard@LIBC",
+        "__strlcpy_chk@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "atoi@LIBC",
+        "dl_iterate_phdr@LIBC",
+        "dladdr@LIBC",
+        "fflush@LIBC",
+        "fprintf@LIBC",
+        "free@LIBC",
+        "inet_ntoa@LIBC",
+        "inet_ntop@LIBC",
+        "inet_pton@LIBC",
+        "malloc@LIBC",
+        "memcmp@LIBC",
+        "sscanf@LIBC",
+        "stderr@LIBC",
+        "strcmp@LIBC",
+        "strlcpy@LIBC",
+        "strlen@LIBC",
+        "strtok_r@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/011_libwms.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libapps_mem_heap.so",
+      "exists": true,
+      "size": 54320,
+      "sha256": "e7a1e9570e77f39ad2b2fbfb604cf7aab937b64080907452ac2da93fc33ea873",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "Qualcomm Hexagon",
+      "soname": "libapps_mem_heap.so",
+      "needed": [
+        "libc.so",
+        "libgcc.so"
+      ],
+      "undefined_symbols": [
+        "HAP_debug",
+        "HAP_debug_v2",
+        "HAP_pls_add_lookup",
+        "_Assert",
+        "__register_frame_info_bases",
+        "__wrap_calloc",
+        "__wrap_free",
+        "__wrap_realloc",
+        "adsp_addref_mmap",
+        "adsp_pls_add_lookup",
+        "adsp_release_mmap",
+        "memcpy",
+        "memmove",
+        "memscpy",
+        "memset",
+        "memsmove",
+        "qurt_mutex_destroy",
+        "qurt_mutex_init",
+        "qurt_mutex_lock",
+        "qurt_mutex_unlock",
+        "remote_handle_close",
+        "remote_handle_invoke",
+        "remote_handle_open",
+        "vsnprintf"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/012_libapps_mem_heap.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libfastcvadsp_skel.so",
+      "exists": true,
+      "size": 550156,
+      "sha256": "009fd2e28d784c6d8aa28514a6bc429eb0fbeddc55dd797bee6bcb9550b7ccaa",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "Qualcomm Hexagon",
+      "soname": "libfastcvadsp_skel.so",
+      "needed": [
+        "libc.so",
+        "libfastcvadsp.so",
+        "libgcc.so"
+      ],
+      "undefined_symbols": [
+        "HAP_debug",
+        "HAP_debug_runtime",
+        "HAP_debug_v2",
+        "HAP_perf_get_pcycles",
+        "HAP_perf_get_time_us",
+        "__hexagon_udivdi3",
+        "__register_frame_info_bases",
+        "__wrap_free",
+        "__wrap_malloc",
+        "dspCV_deinitQ6",
+        "dspCV_initQ6",
+        "fcv2PlaneWarpPerspectiveu8",
+        "fcv3ChannelTransformAffineClippedBCu8",
+        "fcv3ChannelWarpPerspectiveu8",
+        "fcv3ChannelWarpPerspectiveu8_v2",
+        "fcvAbsDiffVc3f32",
+        "fcvAbsDiffVc3s32",
+        "fcvAbsDiffVc3u8",
+        "fcvAbsDiffVc4f32",
+        "fcvAbsDiffVc4s32",
+        "fcvAbsDiffVc4u8",
+        "fcvAbsDiffVf32",
+        "fcvAbsDiffVs32",
+        "fcvAbsDiffVu8",
+        "fcvAbsDifff32",
+        "fcvAbsDiffs32",
+        "fcvAbsDiffu8",
+        "fcvAdaptiveThresholdGaussian11x11u8",
+        "fcvAdaptiveThresholdGaussian3x3u8",
+        "fcvAdaptiveThresholdGaussian5x5u8",
+        "fcvAdaptiveThresholdMean11x11u8",
+        "fcvAdaptiveThresholdMean3x3u8",
+        "fcvAdaptiveThresholdMean5x5u8",
+        "fcvAddScalarf32",
+        "fcvAddScalars16",
+        "fcvAddSquaredu8u16",
+        "fcvAddWeightedu8",
+        "fcvAddf32",
+        "fcvAdds16",
+        "fcvAdds16_v2",
+        "fcvAddu16u8u16",
+        "fcvAddu8",
+        "fcvAddu8u16",
+        "fcvAverages32",
+        "fcvAverageu8",
+        "fcvBilateralFilter5x5u8",
+        "fcvBilateralFilter5x5u8_v2",
+        "fcvBilateralFilter7x7u8",
+        "fcvBilateralFilter7x7u8_v2",
+        "fcvBilateralFilter9x9u8",
+        "fcvBilateralFilter9x9u8_v2",
+        "fcvBilateralFilterRecursiveu8",
+        "fcvBitCount32x1u8",
+        "fcvBitCount32x4u8",
+        "fcvBitCount64x1u8",
+        "fcvBitCount64x4u8",
+        "fcvBitCountu32",
+        "fcvBitCountu8",
+        "fcvBitwiseAndu8",
+        "fcvBitwiseNotu8",
+        "fcvBitwiseOrs32",
+        "fcvBitwiseOru8",
+        "fcvBitwiseXoru8",
+        "fcvBlockDotProductf32",
+        "fcvBlockDotProductu8",
+        "fcvBoundingRectangle",
+        "fcvBoxFilter11x11u8",
+        "fcvBoxFilter3x3u8",
+        "fcvBoxFilter3x3u8_v2",
+        "fcvBoxFilter5x5u8",
+        "fcvBoxFilterNxNf32",
+        "fcvChannelCombine2Planesu8",
+        "fcvChannelCombine3Planesu8",
+        "fcvChannelCombine4Planesu8",
+        "fcvChannelExtractu8",
+        "fcvClusterEuclideanNormed36f32",
+        "fcvClusterEuclideanNormedf32",
+        "fcvClusterEuclideanf32",
+        "fcvClusterEuclideanu8",
+        "fcvColorCbCrSwapu8",
+        "fcvColorRGB565ToBGR565u8",
+        "fcvColorRGB565ToBGR888u8",
+        "fcvColorRGB565ToBGRA8888u8",
+        "fcvColorRGB565ToRGB888u8",
+        "fcvColorRGB565ToRGBA8888u8",
+        "fcvColorRGB565ToYCbCr420Planaru8",
+        "fcvColorRGB565ToYCbCr420PseudoPlanaru8",
+        "fcvColorRGB565ToYCbCr422Planaru8",
+        "fcvColorRGB565ToYCbCr422PseudoPlanaru8",
+        "fcvColorRGB565ToYCbCr444Planaru8",
+        "fcvColorRGB565ToYCbCr444PseudoPlanaru8",
+        "fcvColorRGB888ToBGR565u8",
+        "fcvColorRGB888ToBGR888u8",
+        "fcvColorRGB888ToBGRA8888u8",
+        "fcvColorRGB888ToGrayu8",
+        "fcvColorRGB888ToHSV888u8",
+        "fcvColorRGB888ToRGB565u8",
+        "fcvColorRGB888ToRGBA8888u8",
+        "fcvColorRGB888ToYCbCr420Planaru8",
+        "fcvColorRGB888ToYCbCr420PseudoPlanaru8",
+        "fcvColorRGB888ToYCbCr422Planaru8",
+        "fcvColorRGB888ToYCbCr422PseudoPlanaru8",
+        "fcvColorRGB888ToYCbCr444Planaru8",
+        "fcvColorRGB888ToYCbCr444PseudoPlanaru8",
+        "fcvColorRGB888toYCrCbu8_v2",
+        "fcvColorRGBA8888ToBGR565u8",
+        "fcvColorRGBA8888ToBGR888u8",
+        "fcvColorRGBA8888ToBGRA8888u8",
+        "fcvColorRGBA8888ToLABu8",
+        "fcvColorRGBA8888ToRGB565u8",
+        "fcvColorRGBA8888ToRGB888u8",
+        "fcvColorRGBA8888ToYCbCr420Planaru8",
+        "fcvColorRGBA8888ToYCbCr420PseudoPlanaru8",
+        "fcvColorRGBA8888ToYCbCr422Planaru8",
+        "fcvColorRGBA8888ToYCbCr422PseudoPlanaru8",
+        "fcvColorRGBA8888ToYCbCr444Planaru8",
+        "fcvColorRGBA8888ToYCbCr444PseudoPlanaru8",
+        "fcvColorYCbCr420PlanarToRGB565u8",
+        "fcvColorYCbCr420PlanarToRGB888u8",
+        "fcvColorYCbCr420PlanarToRGBA8888u8",
+        "fcvColorYCbCr420PlanarToYCbCr420PseudoPlanaru8",
+        "fcvColorYCbCr420PlanarToYCbCr422Planaru8",
+        "fcvColorYCbCr420PlanarToYCbCr422PseudoPlanaru8",
+        "fcvColorYCbCr420PlanarToYCbCr444Planaru8",
+        "fcvColorYCbCr420PlanarToYCbCr444PseudoPlanaru8",
+        "fcvColorYCbCr420PseudoPlanarToRGB565u8",
+        "fcvColorYCbCr420PseudoPlanarToRGB888u8",
+        "fcvColorYCbCr420PseudoPlanarToRGBA8888u8",
+        "fcvColorYCbCr420PseudoPlanarToYCbCr420Planaru8",
+        "fcvColorYCbCr420PseudoPlanarToYCbCr422Planaru8",
+        "fcvColorYCbCr420PseudoPlanarToYCbCr422PseudoPlanaru8",
+        "fcvColorYCbCr420PseudoPlanarToYCbCr444Planaru8",
+        "fcvColorYCbCr420PseudoPlanarToYCbCr444PseudoPlanaru8",
+        "fcvColorYCbCr422PlanarToRGB565u8",
+        "fcvColorYCbCr422PlanarToRGB888u8",
+        "fcvColorYCbCr422PlanarToRGBA8888u8",
+        "fcvColorYCbCr422PlanarToYCbCr420Planaru8",
+        "fcvColorYCbCr422PlanarToYCbCr420PseudoPlanaru8",
+        "fcvColorYCbCr422PlanarToYCbCr422PseudoPlanaru8",
+        "fcvColorYCbCr422PlanarToYCbCr444Planaru8",
+        "fcvColorYCbCr422PlanarToYCbCr444PseudoPlanaru8",
+        "fcvColorYCbCr422PseudoPlanarToRGB565u8",
+        "fcvColorYCbCr422PseudoPlanarToRGB888u8",
+        "fcvColorYCbCr422PseudoPlanarToRGBA8888u8",
+        "fcvColorYCbCr422PseudoPlanarToYCbCr420Planaru8",
+        "fcvColorYCbCr422PseudoPlanarToYCbCr420PseudoPlanaru8",
+        "fcvColorYCbCr422PseudoPlanarToYCbCr422Planaru8",
+        "fcvColorYCbCr422PseudoPlanarToYCbCr444Planaru8",
+        "fcvColorYCbCr422PseudoPlanarToYCbCr444PseudoPlanaru8",
+        "fcvColorYCbCr444PlanarToRGB565u8",
+        "fcvColorYCbCr444PlanarToRGB888u8",
+        "fcvColorYCbCr444PlanarToRGBA8888u8",
+        "fcvColorYCbCr444PlanarToYCbCr420Planaru8",
+        "fcvColorYCbCr444PlanarToYCbCr420PseudoPlanaru8",
+        "fcvColorYCbCr444PlanarToYCbCr422Planaru8",
+        "fcvColorYCbCr444PlanarToYCbCr422PseudoPlanaru8",
+        "fcvColorYCbCr444PlanarToYCbCr444PseudoPlanaru8",
+        "fcvColorYCbCr444PseudoPlanarToRGB565u8",
+        "fcvColorYCbCr444PseudoPlanarToRGB888u8",
+        "fcvColorYCbCr444PseudoPlanarToRGBA8888u8",
+        "fcvColorYCbCr444PseudoPlanarToYCbCr420Planaru8",
+        "fcvColorYCbCr444PseudoPlanarToYCbCr420PseudoPlanaru8",
+        "fcvColorYCbCr444PseudoPlanarToYCbCr422Planaru8",
+        "fcvColorYCbCr444PseudoPlanarToYCbCr422PseudoPlanaru8",
+        "fcvColorYCbCr444PseudoPlanarToYCbCr444Planaru8",
+        "fcvColorYCrCb420PseudoPlanarToRGB8888u8",
+        "fcvColorYCrCbH1V1toRGB888u8",
+        "fcvColorYCrCbH1V2toRGB888u8",
+        "fcvColorYCrCbH2V1toRGB888u8",
+        "fcvColorYCrCbH2V2toRGB888u8",
+        "fcvColorYUV420toRGB565u8",
+        "fcvConAdaTrackf32",
+        "fcvConAdaTracks32",
+        "fcvConAdaTracku8",
+        "fcvConvValids16",
+        "fcvConvertDepthImageToPointCloudf32",
+        "fcvConvertDepths16u8",
+        "fcvConvertDepthu8s16",
+        "fcvCopyRotated17x17u8",
+        "fcvCornerFast10InMaskScoreu8",
+        "fcvCornerFast10InMasku8",
+        "fcvCornerFast10Scoreu8",
+        "fcvCornerFast10u8",
+        "fcvCornerFast9InMaskScoreu8",
+        "fcvCornerFast9InMaskScoreu8_v2",
+        "fcvCornerFast9InMasku8",
+        "fcvCornerFast9Scoreu8",
+        "fcvCornerFast9Scoreu8_v2",
+        "fcvCornerFast9u8",
+        "fcvCornerHarrisAdaptiveu8",
+        "fcvCornerHarrisInMasku8",
+        "fcvCornerHarrisScoreu8",
+        "fcvCornerHarrisu8",
+        "fcvCornerRefineSubPixu8",
+        "fcvCrossProduct3x1f32",
+        "fcvDCTu8",
+        "fcvDWT53TabTransposes16",
+        "fcvDWT53Tabs16",
+        "fcvDWTHaarTransposeu8",
+        "fcvDWTHaaru8",
+        "fcvDeinterleaveu8",
+        "fcvDepthFusion8x8x8xNs16",
+        "fcvDescriptor17x17u8To36s8",
+        "fcvDescriptorSampledMeanAndVar36f32",
+        "fcvDotProduct11x12u8",
+        "fcvDotProduct128x1s8",
+        "fcvDotProduct128x1u8",
+        "fcvDotProduct128x4s8",
+        "fcvDotProduct128x4u8",
+        "fcvDotProduct36x1s8",
+        "fcvDotProduct36x1u8",
+        "fcvDotProduct36x4s8",
+        "fcvDotProduct36x4u8",
+        "fcvDotProduct64x1s8",
+        "fcvDotProduct64x1u8",
+        "fcvDotProduct64x4s8",
+        "fcvDotProduct64x4u8",
+        "fcvDotProduct8x8u8",
+        "fcvDotProductNorm128x4s8",
+        "fcvDotProductNorm128x4u8",
+        "fcvDotProductNorm36x4s8",
+        "fcvDotProductNorm36x4u8",
+        "fcvDotProductNorm64x4s8",
+        "fcvDotProductNorm64x4u8",
+        "fcvDotProductf32",
+        "fcvDotProducts8",
+        "fcvDotProductu8",
+        "fcvDrawContourInterleavedu8",
+        "fcvDrawContourPlanaru8",
+        "fcvDrawContouru8",
+        "fcvEdgeWeightings16",
+        "fcvElementMultiplyf32",
+        "fcvElementMultiplys16",
+        "fcvElementMultiplyu8",
+        "fcvElementMultiplyu8s16",
+        "fcvElementMultiplyu8u16",
+        "fcvExtractHOGu16",
+        "fcvFFTu8",
+        "fcvFillConvexPolyu8",
+        "fcvFilterCanny3x3u8_v2",
+        "fcvFilterCanny3x3u8_v3",
+        "fcvFilterCannyu8",
+        "fcvFilterConvSepMxNs16",
+        "fcvFilterConvolveMxNu8",
+        "fcvFilterConvolveMxNu8s16",
+        "fcvFilterCorr3x3s8_v2",
+        "fcvFilterCorrNxNu8",
+        "fcvFilterCorrNxNu8f32",
+        "fcvFilterCorrNxNu8s16",
+        "fcvFilterCorrSep11x11s16_v2",
+        "fcvFilterCorrSep13x13s16_v2",
+        "fcvFilterCorrSep15x15s16_v2",
+        "fcvFilterCorrSep17x17s16_v2",
+        "fcvFilterCorrSep9x9s16_v2",
+        "fcvFilterCorrSepMxNu8",
+        "fcvFilterCorrSepNxNs16",
+        "fcvFilterDilate3x3u8_v2",
+        "fcvFilterDilate3x3u8_v3",
+        "fcvFilterDilateNxNu8",
+        "fcvFilterErode3x3u8_v2",
+        "fcvFilterErode3x3u8_v3",
+        "fcvFilterErodeNxNu8",
+        "fcvFilterGaussian11x11u8_v2",
+        "fcvFilterGaussian3x3u8_v2",
+        "fcvFilterGaussian3x3u8_v3",
+        "fcvFilterGaussian5x5s16_v2",
+        "fcvFilterGaussian5x5s32_v2",
+        "fcvFilterGaussian5x5u8_v2",
+        "fcvFilterMedian3x3u8_v2",
+        "fcvFilterMedian3x3u8_v3",
+        "fcvFilterMedianMxNs16",
+        "fcvFilterSobel3x3u8_v2",
+        "fcvFilterSobel3x3u8s16",
+        "fcvFilterSobel5x5u8s16",
+        "fcvFilterSobel7x7u8s16",
+        "fcvFilterThresholdOtsuu8",
+        "fcvFilterThresholdRangeu8",
+        "fcvFilterThresholdRangeu8_v2",
+        "fcvFilterThresholdu8_v2",
+        "fcvFilterThresholdu8_v3",
+        "fcvFindContoursCcompu8",
+        "fcvFindContoursExternalu8",
+        "fcvFindContoursListu8",
+        "fcvFindContoursTreeu8",
+        "fcvFindConvexHull",
+        "fcvFindForegroundIntegrateImageYCbCr420u32",
+        "fcvFindMultipleMaximau8",
+        "fcvFlipRGB888u8",
+        "fcvFlipu16",
+        "fcvFlipu8",
+        "fcvFloodfillMergedu8",
+        "fcvFloodfillSimpleu8",
+        "fcvGLBPu8",
+        "fcvGeom3PointPoseEstimatef32",
+        "fcvGeomAffineEvaluatef32",
+        "fcvGeomAffineFitf32",
+        "fcvGeomDistortPoint2x1f32",
+        "fcvGeomDistortPoint2xNf32",
+        "fcvGeomHomographyEvaluatef32",
+        "fcvGeomHomographyEvaluatef32_v2",
+        "fcvGeomHomographyFitf32",
+        "fcvGeomHomographyFitf32_v2",
+        "fcvGeomHomographyRobustFitf32",
+        "fcvGeomHomographyRobustFitf32_v2",
+        "fcvGeomPoseEvaluateErrorf32",
+        "fcvGeomPoseEvaluatef32",
+        "fcvGeomPoseOptimizeGNf32",
+        "fcvGeomPoseRefineGNf32",
+        "fcvGeomPoseUpdatef32",
+        "fcvGeomProjectPoint3x1f32",
+        "fcvGeomProjectPoint3xNf32",
+        "fcvGeomUndistortPoint2x1f32",
+        "fcvGeomUndistortPoint2xNf32",
+        "fcvGetPerspectiveTransformf32",
+        "fcvGetVersion",
+        "fcvGoodFeatureToTracku8",
+        "fcvHOGDeInit",
+        "fcvHOGInit",
+        "fcvHammingDistance32x1u8",
+        "fcvHammingDistance32x1u8a4",
+        "fcvHammingDistance32x4u8a4",
+        "fcvHammingDistance64x1u8",
+        "fcvHammingDistance64x1u8a4",
+        "fcvHammingDistance64x4u8",
+        "fcvHammingDistance64x4u8a4",
+        "fcvHammingDistanceu8",
+        "fcvHoughCircleu8",
+        "fcvHoughLineu8",
+        "fcvICPJacobianErrorSE3f32",
+        "fcvIDCTs16",
+        "fcvIDWT53TabTransposes16",
+        "fcvIDWT53Tabs16",
+        "fcvIDWTHaarTransposes16",
+        "fcvIDWTHaars16",
+        "fcvIFFTf32",
+        "fcvImageDetectEdgePixelsu8",
+        "fcvImageDetectLineSegmentsu8",
+        "fcvImageDifff32",
+        "fcvImageDiffs16",
+        "fcvImageDiffu8_v2",
+        "fcvImageDiffu8f32",
+        "fcvImageDiffu8s8",
+        "fcvImageGradientInterleavedf32_v2",
+        "fcvImageGradientInterleaveds16_v2",
+        "fcvImageGradientPlanarf32_v2",
+        "fcvImageGradientPlanars16_v2",
+        "fcvImageGradientScharrInterleaveds16",
+        "fcvImageGradientSobelInterleavedf32_v2",
+        "fcvImageGradientSobelInterleaveds16_v2",
+        "fcvImageGradientSobelInterleaveds16_v3",
+        "fcvImageGradientSobelPlanarf32_v2",
+        "fcvImageGradientSobelPlanarf32f32_v2",
+        "fcvImageGradientSobelPlanars16_v2",
+        "fcvImageGradientSobelPlanars16_v3",
+        "fcvImageGradientSobelPlanars8_v2",
+        "fcvImageHistogramEqualizeu8",
+        "fcvImageIntensityHistogram",
+        "fcvImageIntensityStats",
+        "fcvImageIntensityStats_v2",
+        "fcvImageMomentsf32",
+        "fcvImageMomentss32",
+        "fcvImageMomentsu8",
+        "fcvImageSegmentationRegionGrow",
+        "fcvImageSegmentationSeedRegionGrows16",
+        "fcvImageSpatialHistogramu8",
+        "fcvImageSpatialHistogramu8_v2",
+        "fcvIntegrateImageLine64u8",
+        "fcvIntegrateImageLineu8",
+        "fcvIntegrateImageYCbCr420PseudoPlanaru8",
+        "fcvIntegrateImageu8_v2",
+        "fcvIntegrateImageu8u64",
+        "fcvIntegratePatch12x12u8_v2",
+        "fcvIntegratePatch18x18u8_v2",
+        "fcvIntegratePatchu8_v2",
+        "fcvIntegratePatchu8_v3",
+        "fcvInterleaveu8",
+        "fcvInvertAffineTransformf32",
+        "fcvJacobianSE2f32",
+        "fcvKDTreeCreate36s8f32",
+        "fcvKDTreeDestroy36s8f32",
+        "fcvKDTreeQuery36s8f32",
+        "fcvKMeansTreeSearch36x10s8",
+        "fcvLinearSearch8x36s8",
+        "fcvLinearSearchPrepare8x36s8",
+        "fcvLocalHarrisMaxu8",
+        "fcvMagnitudes16",
+        "fcvMatrixMultiplyf32",
+        "fcvMatrixMultiplys8s32",
+        "fcvMeanShiftf32",
+        "fcvMeanShifts32",
+        "fcvMeanShiftu8",
+        "fcvMinMaxLocf32",
+        "fcvMinMaxLocf32_v2",
+        "fcvMinMaxLocs16",
+        "fcvMinMaxLocs16_v2",
+        "fcvMinMaxLocs32",
+        "fcvMinMaxLocs32_v2",
+        "fcvMinMaxLocu16",
+        "fcvMinMaxLocu16_v2",
+        "fcvMinMaxLocu32",
+        "fcvMinMaxLocu32_v2",
+        "fcvMinMaxLocu8",
+        "fcvMinMaxLocu8_v2",
+        "fcvMserExtNN8u8",
+        "fcvMserExtu8",
+        "fcvMserExtu8_v2",
+        "fcvMserExtu8_v3",
+        "fcvMserInit",
+        "fcvMserNN8Init",
+        "fcvMserNN8u8",
+        "fcvMserRelease",
+        "fcvMserSplitExtu8",
+        "fcvMseru8",
+        "fcvMseru8_v2",
+        "fcvMultiplyScalarf32",
+        "fcvMultiplyScalars16",
+        "fcvNCCPatchOnCircle8x8u8_v2",
+        "fcvNCCPatchOnSquare8x8u8_v2",
+        "fcvNCCPatchesOnRectu8",
+        "fcvNormalizeLocalBoxf32",
+        "fcvNormalizeLocalBoxu8",
+        "fcvPhases16",
+        "fcvPointPolygonTest",
+        "fcvPyramidCreatef32",
+        "fcvPyramidCreatef32_v2",
+        "fcvPyramidCreateu8",
+        "fcvPyramidCreateu8_v2",
+        "fcvPyramidCreateu8_v3",
+        "fcvPyramidSobelGradientCreatef32",
+        "fcvPyramidSobelGradientCreatei16",
+        "fcvPyramidSobelGradientCreatei8",
+        "fcvRegisterDepthImagef32",
+        "fcvRemapRGBA8888BLu8",
+        "fcvRemapRGBA8888NNu8",
+        "fcvRemapu8",
+        "fcvRemapu8_v2",
+        "fcvRotateImageInterleavedu8",
+        "fcvRotateImageu8",
+        "fcvSVDf32",
+        "fcvSVMPredict2Classf32",
+        "fcvScaleDown3To2u8",
+        "fcvScaleDownBLu8",
+        "fcvScaleDownBy2Gaussian3x3u8",
+        "fcvScaleDownBy2Gaussian5x5u8",
+        "fcvScaleDownBy2Gaussian5x5u8_v2",
+        "fcvScaleDownBy2u8_v2",
+        "fcvScaleDownBy4u8_v2",
+        "fcvScaleDownMNInterleaveu8",
+        "fcvScaleDownMNu8",
+        "fcvScaleDownNNu8",
+        "fcvScaleDownu8_v2",
+        "fcvScaleUpBy2Gaussian5x5u8_v2",
+        "fcvScaleUpPolyInterleaveu8",
+        "fcvScaleUpPolyu8",
+        "fcvScaleu8",
+        "fcvScaleu8_v2",
+        "fcvSetElementsc3f32",
+        "fcvSetElementsc3s32",
+        "fcvSetElementsc3u8",
+        "fcvSetElementsc4f32",
+        "fcvSetElementsc4s32",
+        "fcvSetElementsc4u8",
+        "fcvSetElementsf32",
+        "fcvSetElementss32",
+        "fcvSetElementsu8",
+        "fcvShowleak",
+        "fcvSolveCholeskyf32",
+        "fcvSolveLDLf32",
+        "fcvSolveLUf32",
+        "fcvSolvef32",
+        "fcvSort8Scoresf32",
+        "fcvSubtracts16",
+        "fcvSubtractu8",
+        "fcvSubtractu8s16",
+        "fcvSumOfAbsoluteDiffs8x8u8_v2",
+        "fcvSumOfSquaredDiffs36x4s8",
+        "fcvSumOfSquaredDiffs36xNs8",
+        "fcvSumOfSquaredDiffsf32",
+        "fcvSumOfSquaredDiffss8",
+        "fcvSumOfSquaredDiffsu8",
+        "fcvTableLookupu8",
+        "fcvTiltedIntegralu8s32",
+        "fcvTrackBMOpticalFlow16x16u8",
+        "fcvTrackLKOpticalFlowf32",
+        "fcvTrackLKOpticalFlowu8",
+        "fcvTrackLKOpticalFlowu8_v2",
+        "fcvTrackLKOpticalFlowu8_v3",
+        "fcvTransformAffine8x8u8_v2",
+        "fcvTransformAffineClippedu8",
+        "fcvTransformAffineClippedu8_v2",
+        "fcvTransformAffineClippedu8_v3",
+        "fcvTransformAffineu8_v2",
+        "fcvTransposeRGB888u8",
+        "fcvTransposef32",
+        "fcvTransposeu16",
+        "fcvTransposeu8",
+        "fcvUndistortDisparityConvertDepthf32",
+        "fcvUpdateMotionHistoryu8s32",
+        "fcvUpsample2DInterleavedu8",
+        "fcvUpsample2Du8",
+        "fcvUpsampleHorizontalInterleavedu8",
+        "fcvUpsampleHorizontalu8",
+        "fcvUpsampleVerticalInterleavedu8",
+        "fcvUpsampleVerticalu8",
+        "fcvVecNormalize36s8f32",
+        "fcvWarpPerspectiveu8",
+        "fcvWarpPerspectiveu8_v2",
+        "fcvWarpPerspectiveu8_v3",
+        "fcvWarpPerspectiveu8_v4",
+        "fcv_err_printf",
+        "memcpy",
+        "memmove",
+        "npa_query_by_name",
+        "vsnprintf"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/013_libfastcvadsp_skel.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
+      "exists": true,
+      "size": 29532,
+      "sha256": "a36e76f071731cc1a89481a3e3c0e777486c3e7b36dcfa3bbe6066eb4bea03cc",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "Qualcomm Hexagon",
+      "soname": "libsns_low_lat_stream_skel.so",
+      "needed": [
+        "libc.so",
+        "libgcc.so"
+      ],
+      "undefined_symbols": [
+        "HAP_debug",
+        "HAP_debug_v2",
+        "HAP_pls_add_lookup",
+        "__register_frame_info_bases",
+        "adsp_pls_add_lookup",
+        "printf",
+        "puts",
+        "qurt_futex_wait",
+        "qurt_futex_wake",
+        "remote_handle_close",
+        "remote_handle_invoke",
+        "remote_handle_open",
+        "sns_low_lat_disable",
+        "sns_low_lat_enable",
+        "sns_low_lat_poll",
+        "vsnprintf"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/014_libsns_low_lat_stream_skel.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_frc.so",
+      "exists": true,
+      "size": 102764,
+      "sha256": "233a8e243030e87e3ce9026ad5c50aa2ef5983f9a4435aa7ff864ca3c47caa05",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "Qualcomm Hexagon",
+      "soname": "libvpp_frc.so",
+      "needed": [
+        "libc.so",
+        "libgcc.so"
+      ],
+      "undefined_symbols": [
+        "HAP_debug",
+        "HAP_debug_v2",
+        "_Assert",
+        "__cxa_finalize",
+        "__hexagon_divsf3",
+        "__hexagon_divsi3",
+        "__hexagon_udivsi3",
+        "__register_frame_info_bases",
+        "__wrap_free",
+        "__wrap_malloc",
+        "__wrap_memalign",
+        "memcpy",
+        "memset",
+        "qurt_barrier_destroy",
+        "qurt_barrier_init",
+        "qurt_barrier_wait",
+        "qurt_hvx_try_lock",
+        "qurt_hvx_unlock",
+        "qurt_sem_add",
+        "qurt_sem_down",
+        "qurt_sem_init_val",
+        "qurt_thread_create",
+        "qurt_thread_get_id",
+        "qurt_thread_get_priority",
+        "qurt_thread_stop",
+        "strlcpy",
+        "strlen",
+        "vsnprintf"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/015_libvpp_frc.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d4/lib/rfsa/adsp/libvpp_svc_skel.so",
+      "exists": true,
+      "size": 335940,
+      "sha256": "125ba74922c7e6051ea835157be930e484d793f0bec81634ce0edf4f9ae16047",
+      "readelf_status": "ok",
+      "elf_class": "ELF32",
+      "machine": "Qualcomm Hexagon",
+      "soname": "libvpp_svc_skel.so",
+      "needed": [
+        "libc.so",
+        "libgcc.so"
+      ],
+      "undefined_symbols": [
+        "HAP_debug",
+        "HAP_debug_v2",
+        "HAP_power_get",
+        "HAP_power_request",
+        "HAP_power_set",
+        "__cxa_finalize",
+        "__hexagon_adddf3",
+        "__hexagon_divdf3",
+        "__hexagon_divsf3",
+        "__hexagon_divsi3",
+        "__hexagon_memcpy_likely_aligned_min32bytes_mult8bytes",
+        "__hexagon_muldf3",
+        "__hexagon_subdf3",
+        "__hexagon_umodsi3",
+        "__register_frame_info_bases",
+        "__wrap_free",
+        "__wrap_malloc",
+        "__wrap_memalign",
+        "cosf",
+        "dlclose",
+        "dlerror",
+        "dlopen",
+        "dlsym",
+        "exit",
+        "fastrpc_migrate_cpz",
+        "floor",
+        "floorf",
+        "frexpf",
+        "ldexp",
+        "memcpy",
+        "memmove",
+        "memset",
+        "qurt_barrier_destroy",
+        "qurt_barrier_init",
+        "qurt_barrier_wait",
+        "qurt_hvx_cancel_reserve",
+        "qurt_hvx_try_lock",
+        "qurt_hvx_unlock",
+        "qurt_mutex_destroy",
+        "qurt_mutex_init",
+        "qurt_mutex_lock",
+        "qurt_mutex_unlock",
+        "qurt_sem_add",
+        "qurt_sem_down",
+        "qurt_sem_init_val",
+        "qurt_sysclock_get_hw_ticks",
+        "qurt_thread_create",
+        "qurt_thread_get_id",
+        "qurt_thread_get_priority",
+        "qurt_thread_join",
+        "qurt_thread_stop",
+        "qurt_timer_timetick_to_us",
+        "sinf",
+        "strlcpy",
+        "strlen",
+        "tan",
+        "vsnprintf"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/016_libvpp_svc_skel.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libFidoCrypto_vendor.so",
+      "exists": true,
+      "size": 68752,
+      "sha256": "a7798c1170acedc553460b14f0d13c6f6da3ebe06e1b0dfa4c8394aefafcf1b7",
+      "readelf_status": "ok",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "soname": "libFidoCrypto_vendor.so",
+      "needed": [
+        "libQSEEComAPI.so",
+        "libQTEEConnector_vendor.so",
+        "libc++.so",
+        "libc.so",
+        "libdl.so",
+        "libhidlbase.so",
+        "liblog.so",
+        "libm.so",
+        "libutils.so",
+        "vendor.qti.hardware.qteeconnector@1.0.so"
+      ],
+      "undefined_symbols": [
+        "QSEECom_get_app_info",
+        "QSEECom_send_cmd",
+        "QSEECom_send_modified_cmd",
+        "QSEECom_set_bandwidth",
+        "QSEECom_shutdown_app",
+        "QSEECom_start_app",
+        "_ZN4QTEE19QTEEConnectorClient11sendCommandEPKvjPvj",
+        "_ZN4QTEE19QTEEConnectorClient4loadEv",
+        "_ZN4QTEE19QTEEConnectorClient6unloadEv",
+        "_ZN4QTEE19QTEEConnectorClientC1ERKNSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEES9_j",
+        "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_",
+        "_ZdlPv",
+        "_Znwm",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__errno@LIBC",
+        "__open_2@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "abort@LIBC",
+        "close@LIBC",
+        "free@LIBC",
+        "ioctl@LIBC",
+        "malloc@LIBC",
+        "memcpy@LIBC",
+        "memset@LIBC",
+        "mmap@LIBC",
+        "munmap@LIBC",
+        "strerror@LIBC",
+        "strlen@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/017_libFidoCrypto_vendor.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/lib_drplugin_server.so",
+      "exists": true,
+      "size": 134048,
+      "sha256": "ba4220c415d3f0031e857ea07e009298458e5ef837fb77580205a98afbe2e9b9",
+      "readelf_status": "ok",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "soname": "lib_drplugin_server.so",
+      "needed": [
+        "libc++.so",
+        "libc.so",
+        "libcutils.so",
+        "libdiag.so",
+        "libdl.so",
+        "libgps.utils.so",
+        "liblbs_core.so",
+        "libloc_core.so",
+        "libloc_externalDr.so",
+        "liblog.so",
+        "libm.so",
+        "libslimclient.so",
+        "libutils.so",
+        "libz.so"
+      ],
+      "undefined_symbols": [
+        "Diag_LSM_DeInit",
+        "Diag_LSM_Init",
+        "LOC_PATH_APDR_CONF",
+        "LOC_PATH_GPS_CONF",
+        "_Z11dr_shutdownv",
+        "_Z14dr_stopSessionv",
+        "_Z15dr_deleteSvDatat",
+        "_Z15dr_startSessionv",
+        "_Z17dr_injectSvStatusRK18GnssSvNotification",
+        "_Z18dr_setPositionModejjjjj",
+        "_Z19dr_injectSensorData16slimServiceEnumTRK21slimSensorDataStructT",
+        "_Z20dr_injectGpsPositionR14LocGpsLocationR19GpsLocationExtended15loc_sess_statusj",
+        "_Z21dr_injectSvPolynomialR16GnssSvPolynomial",
+        "_Z22dr_injectPedometerData16slimServiceEnumTRK24slimPedometerDataStructT",
+        "_Z22dr_injectSvMeasurementR20GnssSvMeasurementSet",
+        "_Z26dr_injectVehicleMotionData16slimServiceEnumTRK28slimVehicleMotionDataStructT",
+        "_Z26dr_injectVehicleSensorData16slimServiceEnumTRK28slimVehicleSensorDataStructT",
+        "_Z28dr_injectVehicleOdometryData16slimServiceEnumTRK30slimVehicleOdometryDataStructT",
+        "_Z7dr_initP14dr_callbacks_t",
+        "_ZN4slim10ClientBase15enablePedometerERK33slimEnablePedometerRequestStructTPv",
+        "_ZN4slim10ClientBase16enableSensorDataERK34slimEnableSensorDataRequestStructTPv",
+        "_ZN4slim10ClientBase17enableVehicleDataERK35slimEnableVehicleDataRequestStructTPv",
+        "_ZN4slim10ClientBase4openEb",
+        "_ZN4slim10ClientBaseC2Ev",
+        "_ZN4slim10ClientBaseD2Ev",
+        "_ZNK4slim10ClientBase15getServiceStateE16slimServiceEnumT",
+        "_ZNK4slim10ClientBase26isServiceStateInTransitionE16slimServiceEnumT",
+        "_ZdaPv",
+        "_ZdlPv",
+        "_Znam",
+        "_Znwm",
+        "__android_log_print",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__cxa_guard_acquire",
+        "__cxa_guard_release",
+        "__errno@LIBC",
+        "__fread_chk@LIBC_N",
+        "__fwrite_chk@LIBC_N",
+        "__memset_chk@LIBC",
+        "__recvfrom_chk@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__strlen_chk@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "accept@LIBC",
+        "access@LIBC",
+        "bind@LIBC",
+        "chmod@LIBC",
+        "clearerr@LIBC",
+        "clock_gettime@LIBC",
+        "close@LIBC",
+        "crc32",
+        "creat@LIBC",
+        "fclose@LIBC",
+        "feof@LIBC",
+        "fflush@LIBC",
+        "fileno@LIBC",
+        "fopen@LIBC",
+        "fseek@LIBC",
+        "fstat@LIBC",
+        "ftell@LIBC",
+        "fwrite@LIBC",
+        "getpid@LIBC",
+        "getsockopt@LIBC",
+        "listen@LIBC",
+        "loc_logger",
+        "loc_read_conf",
+        "loc_read_conf_r",
+        "memcpy@LIBC",
+        "memset@LIBC",
+        "msg_sprintf",
+        "pthread_create@LIBC",
+        "pthread_exit@LIBC",
+        "pthread_mutex_destroy@LIBC",
+        "pthread_mutex_init@LIBC",
+        "pthread_mutex_lock@LIBC",
+        "pthread_mutex_unlock@LIBC",
+        "rewind@LIBC",
+        "sendto@LIBC",
+        "socket@LIBC",
+        "sqrt@LIBC",
+        "strcasecmp@LIBC",
+        "strerror@LIBC",
+        "strlcpy@LIBC",
+        "unlink@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/018_lib_drplugin_server.so.txt"
+    },
+    {
+      "library": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/work/extract_0/d5/lib64/libwms.so",
+      "exists": true,
+      "size": 134584,
+      "sha256": "7cc35da62424b9070c4bc4af151031a22dfb4a4adf06d0f42608857459317b62",
+      "readelf_status": "ok",
+      "elf_class": "ELF64",
+      "machine": "AArch64",
+      "soname": "libwms.so",
+      "needed": [
+        "com.quicinc.cne.api@1.0.so",
+        "com.quicinc.cne.api@1.1.so",
+        "com.quicinc.cne.server@2.0.so",
+        "com.quicinc.cne.server@2.1.so",
+        "com.quicinc.cne.server@2.2.so",
+        "libandroid_net.so",
+        "libc++.so",
+        "libc.so",
+        "libcne.so",
+        "libcneoplookup.so",
+        "libdl.so",
+        "liblog.so",
+        "libm.so",
+        "libqmi_cci.so",
+        "libqmiservices.so",
+        "vendor.qti.hardware.data.latency@1.0.so",
+        "vendor.qti.latency@2.0.so"
+      ],
+      "undefined_symbols": [
+        "_ZN14OperatorLookup14lookupOperatorERKNSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper13scanResultCmdE",
+        "_ZN20CneSupplicantWrapper13signalPollCmdE",
+        "_ZN20CneSupplicantWrapper19connectToSupplicantE16supplicantType_t",
+        "_ZN20CneSupplicantWrapper22registerForScanReadyCbEPFvPvS0_ES0_",
+        "_ZN20CneSupplicantWrapper22setBssidFileterForScanENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper23sendCommandToSupplicantENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper23sendCommandToSupplicantENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPcPm",
+        "_ZN20CneSupplicantWrapper23sendCommandToSupplicantENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEEPcPm16supplicantType_t",
+        "_ZN20CneSupplicantWrapper24disconnectFromSupplicantE16supplicantType_t",
+        "_ZN20CneSupplicantWrapper25setFrequencyFilterForScanENSt3__112basic_stringIcNS0_11char_traitsIcEENS0_9allocatorIcEEEE",
+        "_ZN20CneSupplicantWrapper7scanCmdE",
+        "_ZN20CneSupplicantWrapper9statusCmdE",
+        "_ZN6CneCde11getInstanceEv",
+        "_ZN6CneCde14getCasInstanceEv",
+        "_ZN6CneMsg17cne_log_class_ptrE",
+        "_ZN8CneTimer16addTimedCallbackElPFiPvES0_",
+        "_ZN8CneTimer19removeTimedCallbackEi",
+        "_ZN8CneUtils18getWlanChipsetTypeEv",
+        "_ZN8CneUtils8forkExecEPKcPK15_CneForkExecOpt",
+        "_ZN9CneCdeCas27registerForWifiNotificationER11CasClientCbPKcR19_CQEClientOverridesRKNSt3__112basic_stringIcNS6_11char_traitsIcEENS6_9allocatorIcEEEEPFvPvSF_ESF_",
+        "_ZN9CneCdeCas31deregisterForNoninternetServiceERK11CasClientCbPKvRKNSt3__112basic_stringIcNS5_11char_traitsIcEENS5_9allocatorIcEEEE19_CQEClientOverridesPv",
+        "_ZN9CneCdeCas32deregisterForWlanNetConfigChangeERK11CasClientCb",
+        "_ZN9CneCdeCas38registerForWifiStateChangeNotificationEPFvbPvES0_",
+        "_ZN9CneQmiDsd20sendWqeProfileStatusER46dsd_set_wqe_profile_quality_status_req_msg_v01",
+        "_ZN9CneQmiDsd22sendNotifyDataSettingsER36dsd_notify_data_settings_req_msg_v01",
+        "_ZN9CneQmiDsd23sendWifiAvailableStatusER30dsd_wlan_available_req_msg_v01",
+        "_ZN9CneQmiDsd25sendWifiMeasurementReportER32dsd_wifi_meas_report_req_msg_v01",
+        "_ZNKSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7compareEPKc",
+        "_ZNKSt3__120__vector_base_commonILb1EE20__throw_length_errorEv",
+        "_ZNKSt3__121__basic_string_commonILb1EE20__throw_length_errorEv",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKc",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6appendEPKcm",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE6assignEPKc",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEE7reserveEm",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEC1ERKS5_",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEED2Ev",
+        "_ZNSt3__112basic_stringIcNS_11char_traitsIcEENS_9allocatorIcEEEaSERKS5_",
+        "_ZNSt3__1plIcNS_11char_traitsIcEENS_9allocatorIcEEEENS_12basic_stringIT_T0_T1_EEPKS6_RKS9_",
+        "_ZdlPv",
+        "_Znwm",
+        "__cxa_atexit@LIBC",
+        "__cxa_finalize@LIBC",
+        "__memcpy_chk@LIBC",
+        "__register_atfork@LIBC",
+        "__stack_chk_fail@LIBC",
+        "__strlcpy_chk@LIBC",
+        "__vsnprintf_chk@LIBC",
+        "abort@LIBC",
+        "atoi@LIBC",
+        "free@LIBC",
+        "inet_ntoa@LIBC",
+        "inet_ntop@LIBC",
+        "inet_pton@LIBC",
+        "malloc@LIBC",
+        "memcmp@LIBC",
+        "memcpy@LIBC",
+        "memmove@LIBC",
+        "memset@LIBC",
+        "sscanf@LIBC",
+        "strcmp@LIBC",
+        "strlcpy@LIBC",
+        "strlen@LIBC",
+        "strtok_r@LIBC"
+      ],
+      "detail_file": "/data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/elf_details/019_libwms.so.txt"
+    }
+  ],
+  "matrix_matches": [
+    {
+      "dependency": "com.quicinc.cne.api@1.0.so",
+      "row": {
+        "dependency": "com.quicinc.cne.api@1.0.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "YES",
+        "PE12_system_paths": "/system/system_ext/lib64/com.quicinc.cne.api@1.0.so",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "com.quicinc.cne.api@1.1.so",
+      "row": {
+        "dependency": "com.quicinc.cne.api@1.1.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "YES",
+        "PE12_system_paths": "/system/system_ext/lib64/com.quicinc.cne.api@1.1.so",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "com.quicinc.cne.server@2.0.so",
+      "row": {
+        "dependency": "com.quicinc.cne.server@2.0.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "com.quicinc.cne.server@2.1.so",
+      "row": {
+        "dependency": "com.quicinc.cne.server@2.1.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "com.quicinc.cne.server@2.2.so",
+      "row": {
+        "dependency": "com.quicinc.cne.server@2.2.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "libQTEEConnector_system.so",
+      "row": {
+        "dependency": "libQTEEConnector_system.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "libQTEEConnector_vendor.so",
+      "row": {
+        "dependency": "libQTEEConnector_vendor.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "YES",
+        "PE12_vendor_paths": "/lib/libQTEEConnector_vendor.so;/lib64/libQTEEConnector_vendor.so",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/libQTEEConnector_vendor.so;/lib64/libQTEEConnector_vendor.so"
+      }
+    },
+    {
+      "dependency": "libcne.so",
+      "row": {
+        "dependency": "libcne.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "YES",
+        "PE12_vendor_paths": "/lib64/libcne.so",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/libcne.so;/lib64/libcne.so"
+      }
+    },
+    {
+      "dependency": "libcneoplookup.so",
+      "row": {
+        "dependency": "libcneoplookup.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "YES",
+        "PE12_vendor_paths": "/lib64/libcneoplookup.so",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/libcneoplookup.so;/lib64/libcneoplookup.so"
+      }
+    },
+    {
+      "dependency": "libcrypto_boring.so",
+      "row": {
+        "dependency": "libcrypto_boring.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "libgcc.so",
+      "row": {
+        "dependency": "libgcc.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "NO",
+        "H2OS_vendor_paths": ""
+      }
+    },
+    {
+      "dependency": "libqcbor.so",
+      "row": {
+        "dependency": "libqcbor.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "NO",
+        "PE12_vendor_paths": "",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/libqcbor.so;/lib64/libqcbor.so"
+      }
+    },
+    {
+      "dependency": "libslimclient.so",
+      "row": {
+        "dependency": "libslimclient.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "NO",
+        "PE12_system_paths": "",
+        "PE12_vendor_found": "YES",
+        "PE12_vendor_paths": "/lib/libslimclient.so;/lib64/libslimclient.so",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/libslimclient.so;/lib64/libslimclient.so"
+      }
+    },
+    {
+      "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+      "row": {
+        "dependency": "vendor.qti.hardware.qteeconnector@1.0.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "YES",
+        "PE12_system_paths": "/system/product/lib/vendor.qti.hardware.qteeconnector@1.0.so;/system/product/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+        "PE12_vendor_found": "YES",
+        "PE12_vendor_paths": "/lib/vendor.qti.hardware.qteeconnector@1.0.so;/lib64/vendor.qti.hardware.qteeconnector@1.0.so",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/vendor.qti.hardware.qteeconnector@1.0.so;/lib64/vendor.qti.hardware.qteeconnector@1.0.so"
+      }
+    },
+    {
+      "dependency": "vendor.qti.latency@2.0.so",
+      "row": {
+        "dependency": "vendor.qti.latency@2.0.so",
+        "Samsung_found": "NO",
+        "Samsung_paths": "",
+        "PE12_system_found": "YES",
+        "PE12_system_paths": "/system/system_ext/lib64/vendor.qti.latency@2.0.so",
+        "PE12_vendor_found": "YES",
+        "PE12_vendor_paths": "/lib64/vendor.qti.latency@2.0.so",
+        "H2OS_vendor_found": "YES",
+        "H2OS_vendor_paths": "/lib/vendor.qti.latency@2.0.so;/lib64/vendor.qti.latency@2.0.so"
+      }
+    }
+  ],
+  "partition_mapping_hints": []
+}
+
+========== 文件SHA256 ==========
+912bb98dd0f6b46ac8755e15f598c8e0cb2f5ae9958728e2f202d7a74f654912  /data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/DEEP_AUDIT.json
+edeab0a2d2258a4e1f9a158fadfb64ada3e3ff550bd5dd4cf90efe02f945d8e5  /data/data/com.termux/files/home/ONEUI_15_DEPENDENCY_DEEP_AUDIT_20261125_022655/DEEP_AUDIT_REPORT.txt
+================================================
+
+[命令退出状态] 0
