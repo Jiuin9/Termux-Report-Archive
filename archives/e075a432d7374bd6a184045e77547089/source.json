@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "cat /data/data/com.termux/files/home/ONEUI_ELF_AUDIT_FEEDBACK_20261125.log"
+}
