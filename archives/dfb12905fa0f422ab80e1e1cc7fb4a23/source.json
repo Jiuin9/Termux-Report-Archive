@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c from pathlib import Path; import json; p=Path.home()/\"ONEUI_ELF_COMPATIBILITY_FIXED_20261125_030211\"; d=json.loads((p/\"ELF_COMPATIBILITY.json\").read_text()); print(\"[检查] 依赖:\",len(d[\"dependencies\"]),\"比较:\",len(d[\"comparisons\"]),\"消费者:\",d[\"consumer_elf_parsed\"]); print(\"[文件]\",p)"
+}
