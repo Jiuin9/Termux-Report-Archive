@@ -1,0 +1,16 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：3c4bd4bfedcd4e37bdcb7ae676d3c7d6
+开始时间：2026-11-25T13:27:11.189283+08:00
+命令：cat /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/sparse_conversion.json
+源码状态：not_detected
+源码 SHA256：6e2973207ebfee71b241e2282146c411c719724cd524d6678d6dde824344da40
+------------------------------------------------
+[
+  {
+    "image": "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source/system.img.ext4",
+    "status": "converted",
+    "output_size": 4561305600,
+    "output_sha256": "6723c18c3c5f44bbb49526c7f9c9637d939dd497f41abc118621a149232966d8"
+  }
+]
+[命令退出状态] 0
