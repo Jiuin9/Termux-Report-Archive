@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "cat /data/data/com.termux/files/home/ONEUI_VINTF_COMPARE_20261125_092448/vintf_hal_summary.txt"
+}
