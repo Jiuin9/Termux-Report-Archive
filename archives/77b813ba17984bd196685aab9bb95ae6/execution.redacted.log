@@ -1,0 +1,42 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：77b813ba17984bd196685aab9bb95ae6
+开始时间：2026-11-25T13:26:35.019407+08:00
+命令：cat /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/NATIVE_HAL_RESULT.json
+源码状态：not_detected
+源码 SHA256：4a7c71fbc07eb95f6c481992dfa3b1a5bc8b7bef69c07e7ca3b12c194acd330f
+------------------------------------------------
+{
+  "project": "/storage/emulated/0/Dumpling_OneUI_Project",
+  "source_report": "/storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659",
+  "generated_at": "2026-11-21 21:34:15",
+  "image_count": 2,
+  "usable_ext4_count": 1,
+  "sparse_conversions": [
+    {
+      "image": "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source/system.img.ext4",
+      "status": "converted",
+      "output_size": 4561305600,
+      "output_sha256": "6723c18c3c5f44bbb49526c7f9c9637d939dd497f41abc118621a149232966d8"
+    }
+  ],
+  "native_elf_count": 2775,
+  "native_dependency_count": 24718,
+  "hal_config_count": 111,
+  "hal_candidate_count": 1718,
+  "tools": {
+    "debugfs": "/data/data/com.termux/files/usr/bin/debugfs",
+    "simg2img": "/data/data/com.termux/files/usr/bin/simg2img",
+    "readelf": "/data/data/com.termux/files/usr/bin/readelf",
+    "llvm-readelf": "/data/data/com.termux/files/usr/bin/llvm-readelf",
+    "readelf_selected": "/data/data/com.termux/files/usr/bin/readelf"
+  },
+  "warnings": [],
+  "limitations": [
+    "DT_NEEDED 静态依赖仍需与目标 PE12 Vendor 库逐项比对。",
+    "VINTF 声明不等于 HAL 服务能够启动。",
+    "需要核对目标设备实际 HAL manifest、matrix 和 init 服务。",
+    "本任务不刷写、不修改镜像，也不声称已完成真机启动验证。",
+    "已有 Framework/DEX 索引直接复用，不重复转换。"
+  ]
+}
+[命令退出状态] 0
