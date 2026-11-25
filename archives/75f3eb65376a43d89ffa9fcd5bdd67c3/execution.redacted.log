@@ -1,0 +1,921 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：75f3eb65376a43d89ffa9fcd5bdd67c3
+开始时间：2026-11-25T13:26:16.735718+08:00
+命令：cat /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Compatibility/20261121_111659/FINAL_REPORT.json
+源码状态：not_detected
+源码 SHA256：9649e8f4de93ed8aaec4e6d141430bd71bf1add3af4e1456a4f914466bc0eb50
+------------------------------------------------
+{
+  "project": "/storage/emulated/0/Dumpling_OneUI_Project",
+  "generated_at": "2026-11-21 11:17:25",
+  "environment": {
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "platform": "android",
+    "tools": {
+      "debugfs": "/data/data/com.termux/files/usr/bin/debugfs",
+      "e2fsck": "/data/data/com.termux/files/usr/bin/e2fsck",
+      "dumpe2fs": "/data/data/com.termux/files/usr/bin/dumpe2fs",
+      "readelf": "/data/data/com.termux/files/usr/bin/readelf",
+      "llvm-readelf": "/data/data/com.termux/files/usr/bin/llvm-readelf",
+      "file": "/data/data/com.termux/files/usr/bin/file"
+    }
+  },
+  "inventory_count": 110,
+  "framework": {
+    "index": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058",
+    "status": "reused_existing_index",
+    "counts": {
+      "classes.csv": {
+        "records": 27172,
+        "columns": [
+          "source_group",
+          "dex_file",
+          "package",
+          "class_name",
+          "superclass",
+          "interfaces",
+          "interface",
+          "abstract",
+          "static",
+          "final",
+          "visibility"
+        ],
+        "samples": [
+          {
+            "source_group": "services",
+            "dex_file": "services_classes.dex",
+            "package": "android.app.enterprise",
+            "class_name": "android.app.enterprise.IApplicationPermissionControlPolicy",
+            "superclass": "java.lang.Object",
+            "interfaces": "android.os.IInterface",
+            "interface": "true",
+            "abstract": "true",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          },
+          {
+            "source_group": "services",
+            "dex_file": "services_classes.dex",
+            "package": "android.app.enterprise",
+            "class_name": "android.app.enterprise.IDataFadePolicy",
+            "superclass": "java.lang.Object",
+            "interfaces": "android.os.IInterface",
+            "interface": "true",
+            "abstract": "true",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          },
+          {
+            "source_group": "services",
+            "dex_file": "services_classes.dex",
+            "package": "android.app.enterprise",
+            "class_name": "android.app.enterprise.IDatafadeWipeCallback",
+            "superclass": "java.lang.Object",
+            "interfaces": "android.os.IInterface",
+            "interface": "true",
+            "abstract": "true",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          }
+        ]
+      },
+      "methods.csv": {
+        "records": 248777,
+        "columns": [
+          "source_group",
+          "dex_file",
+          "class_name",
+          "kind",
+          "name",
+          "return_type",
+          "parameters",
+          "parameter_count",
+          "abstract",
+          "native",
+          "synchronized",
+          "static",
+          "final",
+          "visibility"
+        ],
+        "samples": [
+          {
+            "source_group": "services",
+            "dex_file": "services_classes.dex",
+            "class_name": "android.app.enterprise.IApplicationPermissionControlPolicy",
+            "kind": "method",
+            "name": "addPackagesToPermissionBlackList",
+            "return_type": "boolean",
+            "parameters": "com.samsung.android.knox.ContextInfo;java.lang.String;java.util.List",
+            "parameter_count": "3",
+            "abstract": "true",
+            "native": "false",
+            "synchronized": "false",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          },
+          {
+            "source_group": "services",
+            "dex_file": "services_classes.dex",
+            "class_name": "android.app.enterprise.IApplicationPermissionControlPolicy",
+            "kind": "method",
+            "name": "addPackagesToPermissionWhiteList",
+            "return_type": "boolean",
+            "parameters": "com.samsung.android.knox.ContextInfo;java.lang.String;java.util.List",
+            "parameter_count": "3",
+            "abstract": "true",
+            "native": "false",
+            "synchronized": "false",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          },
+          {
+            "source_group": "services",
+            "dex_file": "services_classes.dex",
+            "class_name": "android.app.enterprise.IApplicationPermissionControlPolicy",
+            "kind": "method",
+            "name": "clearPackagesFromPermissionBlackList",
+            "return_type": "boolean",
+            "parameters": "com.samsung.android.knox.ContextInfo",
+            "parameter_count": "1",
+            "abstract": "true",
+            "native": "false",
+            "synchronized": "false",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          }
+        ]
+      },
+      "dependency_edges.csv": {
+        "records": 212986,
+        "columns": [
+          "source_group",
+          "source_dex",
+          "source_class",
+          "relation",
+          "member",
+          "target_group",
+          "target_dex",
+          "target_class"
+        ],
+        "samples": [
+          {
+            "source_group": "services",
+            "source_dex": "services_classes.dex",
+            "source_class": "android.app.enterprise.IApplicationPermissionControlPolicy",
+            "relation": "implements",
+            "member": "",
+            "target_group": "framework",
+            "target_dex": "boot-framework_classes2.dex",
+            "target_class": "android.os.IInterface"
+          },
+          {
+            "source_group": "services",
+            "source_dex": "services_classes.dex",
+            "source_class": "android.app.enterprise.IDataFadePolicy",
+            "relation": "implements",
+            "member": "",
+            "target_group": "framework",
+            "target_dex": "boot-framework_classes2.dex",
+            "target_class": "android.os.IInterface"
+          },
+          {
+            "source_group": "services",
+            "source_dex": "services_classes.dex",
+            "source_class": "android.app.enterprise.IDatafadeWipeCallback",
+            "relation": "implements",
+            "member": "",
+            "target_group": "framework",
+            "target_dex": "boot-framework_classes2.dex",
+            "target_class": "android.os.IInterface"
+          }
+        ]
+      },
+      "samsung_classes.csv": {
+        "records": 4131,
+        "columns": [
+          "source_group",
+          "dex_file",
+          "package",
+          "class_name",
+          "superclass",
+          "interfaces",
+          "interface",
+          "abstract",
+          "static",
+          "final",
+          "visibility"
+        ],
+        "samples": [
+          {
+            "source_group": "services",
+            "dex_file": "services_classes2.dex",
+            "package": "com.android.server.samsungnotes",
+            "class_name": "com.android.server.samsungnotes.SamsungNotesService$1",
+            "superclass": "java.lang.Object",
+            "interfaces": "",
+            "interface": "false",
+            "abstract": "false",
+            "static": "false",
+            "final": "false",
+            "visibility": "package"
+          },
+          {
+            "source_group": "services",
+            "dex_file": "services_classes2.dex",
+            "package": "com.android.server.samsungnotes",
+            "class_name": "com.android.server.samsungnotes.SamsungNotesService$UpdateReceiver",
+            "superclass": "android.content.BroadcastReceiver",
+            "interfaces": "",
+            "interface": "false",
+            "abstract": "false",
+            "static": "false",
+            "final": "false",
+            "visibility": "package"
+          },
+          {
+            "source_group": "services",
+            "dex_file": "services_classes2.dex",
+            "package": "com.android.server.samsungnotes",
+            "class_name": "com.android.server.samsungnotes.SamsungNotesService",
+            "superclass": "android.os.Binder",
+            "interfaces": "",
+            "interface": "false",
+            "abstract": "false",
+            "static": "false",
+            "final": "false",
+            "visibility": "public"
+          }
+        ]
+      },
+      "package_summary.csv": {
+        "records": 920,
+        "columns": [
+          "source_group",
+          "package",
+          "class_count"
+        ],
+        "samples": [
+          {
+            "source_group": "framework",
+            "package": "android",
+            "class_count": "28"
+          },
+          {
+            "source_group": "framework",
+            "package": "android.accessibilityservice",
+            "class_count": "42"
+          },
+          {
+            "source_group": "framework",
+            "package": "android.accounts",
+            "class_count": "89"
+          }
+        ]
+      }
+    },
+    "samsung_namespaces": {
+      "samsung": 3958,
+      "sec": 138
+    },
+    "duplicate_classes": [
+      {
+        "class": "android.hardware.contexthub.V1_0.AsyncEventType",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.ContextHub",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.ContextHubMsg",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.HostEndPoint",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.HubAppInfo",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.HubMemoryFlag",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.HubMemoryType",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.MemRange",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.NanoAppBinary",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.NanoAppFlags",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.PhysicalSensor",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.Result",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.SensorType",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.TransactionResult",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.GadgetFunction",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.Status",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.Effect",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.EffectStrength",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.IVibrator$performCallback",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.Status",
+        "count": 2
+      },
+      {
+        "class": "android.hidl.base.V1_0.DebugInfo$Architecture",
+        "count": 2
+      },
+      {
+        "class": "android.hidl.base.V1_0.DebugInfo",
+        "count": 2
+      },
+      {
+        "class": "android.hidl.base.V1_0.IBase",
+        "count": 2
+      },
+      {
+        "class": "android.net.INetd",
+        "count": 2
+      },
+      {
+        "class": "android.os.IInstalld",
+        "count": 2
+      },
+      {
+        "class": "android.os.IStoraged",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVold",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVoldListener",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVoldTaskListener",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$1",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$2",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$EventQueue",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$KeyInfo",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$KeyInput",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$ScrollInput",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$TouchInput",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$TouchPointer",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$UIBCMode",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.IContexthub",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.IContexthubCallback",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.IUsbGadget",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.IUsbGadgetCallback",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.IVibrator$Stub$1",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.IVibrator",
+        "count": 2
+      },
+      {
+        "class": "android.hidl.base.V1_0.IBase$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.hidl.base.V1_0.IBase$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.net.INetd$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.net.INetd$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.os.IInstalld$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.os.IInstalld$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.os.IStoraged$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.os.IStoraged$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVold$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVold$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVoldListener$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVoldListener$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVoldTaskListener$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.os.IVoldTaskListener$Stub",
+        "count": 2
+      },
+      {
+        "class": "com.android.server.display.WFDUibcManager$EventDispatcher",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.IContexthub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.IContexthub$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.IContexthubCallback$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.contexthub.V1_0.IContexthubCallback$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.IUsbGadget$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.IUsbGadget$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.IUsbGadgetCallback$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.usb.gadget.V1_0.IUsbGadgetCallback$Stub",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.IVibrator$Proxy",
+        "count": 2
+      },
+      {
+        "class": "android.hardware.vibrator.V1_0.IVibrator$Stub",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.iccc.IIntegrityControlCheckCenter",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.iccc.IntegrityControlCheckCenter",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.AppIdentity$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.AppIdentity",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.ContextInfo$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.ContextInfo",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.ccm.SemClientCertificateManager",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.AccessorIdentity$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.AccessorIdentity",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CCMProfile$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CCMProfile$AccessControlMethod",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CCMProfile",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CSRProfile$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CSRProfile$CSRFormat",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CSRProfile$KeyAlgorithm",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CSRProfile$ProfileType",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CSRProfile",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CertificateProfile$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.CertificateProfile",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.IClientCertificateManager",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxAliases",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxCSR",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyGenParameterSpec$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyGenParameterSpec$Builder",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyGenParameterSpec",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyInfo",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyProtection$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyProtection$Builder",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxKeyProtection",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.KnoxSecurityUtils",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.TUIProperty$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.TUIProperty",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.net.vpn.serviceprovider.GenericVpnContext",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpCreationParam$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpCreationParam",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpDomain",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineConstants$Flags",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineConstants$Intent",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineConstants$State",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineConstants$Type",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineConstants",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineInfo$1",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.sdp.core.SdpEngineInfo",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.tima.SemTimaServiceManager",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.tima.iccc.SemIntegrityControlCheckCenterServiceManager",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.security.mdf.MdfUtils",
+        "count": 2
+      },
+      {
+        "class": "com.sec.icdverification.ICDVerification",
+        "count": 2
+      },
+      {
+        "class": "com.sec.tima.keystore.util.Utility",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.iccc.IIntegrityControlCheckCenter$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.iccc.IIntegrityControlCheckCenter$Stub",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.IClientCertificateManager$Stub$Proxy",
+        "count": 2
+      },
+      {
+        "class": "com.samsung.android.knox.keystore.IClientCertificateManager$Stub",
+        "count": 2
+      }
+    ],
+    "errors": [],
+    "summary": {
+      "generated_at": "2026-11-16 08:41:47",
+      "input_directory": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Analysis_Input",
+      "output_directory": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/DEX_Converted/Framework_Index_20261116_084058",
+      "dex_count": 5,
+      "per_dex": {
+        "services_classes.dex": {
+          "classes": 5052,
+          "inheritance": 6982,
+          "methods": 43612,
+          "parameters": 70647,
+          "fields": 32779,
+          "constructors": 5975
+        },
+        "services_classes2.dex": {
+          "classes": 4233,
+          "inheritance": 6210,
+          "fields": 27224,
+          "methods": 36872,
+          "parameters": 54509,
+          "constructors": 5166
+        },
+        "boot-framework_classes.dex": {
+          "classes": 5913,
+          "inheritance": 8865,
+          "fields": 39386,
+          "constructors": 7188,
+          "parameters": 68996,
+          "methods": 46591
+        },
+        "boot-framework_classes2.dex": {
+          "classes": 6304,
+          "inheritance": 9695,
+          "fields": 41700,
+          "methods": 45846,
+          "parameters": 70052,
+          "constructors": 8029
+        },
+        "boot-framework_classes3.dex": {
+          "classes": 5670,
+          "inheritance": 8230,
+          "fields": 47288,
+          "methods": 42571,
+          "parameters": 58698,
+          "constructors": 6927
+        }
+      },
+      "totals": {
+        "classes": 27172,
+        "inheritance": 39982,
+        "methods": 215492,
+        "parameters": 322902,
+        "fields": 188377,
+        "constructors": 33285
+      },
+      "unique_class_names": 27050,
+      "duplicate_class_names": 122,
+      "notes": [
+        "数据来自 Android ART dexdump XML",
+        "重复类按完整类名统计，不代表一定存在冲突",
+        "参数顺序按 XML 原始顺序保留",
+        "这是结构索引，不是完整反编译结果"
+      ]
+    },
+    "dependency_summary": {
+      "generated_at": "2026-11-16 08:44:13",
+      "known_unique_classes": 27050,
+      "dependency_edge_records": 212986,
+      "cross_group_edge_records": 42902,
+      "samsung_namespace_classes": 4131,
+      "duplicate_class_names": 122,
+      "group_relationships": {
+        "services_to_services": 44443,
+        "services_to_framework": 42493,
+        "framework_to_services": 409,
+        "framework_to_framework": 125641
+      },
+      "analysis_scope": "继承、接口、字段类型、方法参数和返回类型引用",
+      "limitation": "不是方法体调用图，不代表真实运行时调用关系"
+    }
+  },
+  "image_count": 6,
+  "images": [
+    {
+      "path": "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source/system.img.ext4",
+      "size": 3921633620,
+      "sha256": "a352be3e5beeca59cbd27dc96041f0a76d5b394c88c2a16c23d076b0f42266db",
+      "format": "Android sparse image"
+    },
+    {
+      "path": "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source/boot.img",
+      "size": 22982928,
+      "sha256": "462877a2f80513c46c52f531a8664d8b1cee8a8a66ed6c68b956152c6abbb4a5",
+      "format": "Android boot image",
+      "magic": "ANDROID!",
+      "kernel_size": 17228710,
+      "ramdisk_size": 5745146,
+      "second_size": 0,
+      "page_size": 4096,
+      "header_version": 0
+    },
+    {
+      "path": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/boot-framework.oat",
+      "size": 16581648,
+      "sha256": "2b8d765ee00a5cd88c0ec73d44f8f753c695591136a84b846c2d958e5bc3bd9a",
+      "format": "unknown"
+    },
+    {
+      "path": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/services.vdex",
+      "size": 23203816,
+      "sha256": "dfd5d4e2c7234f16d19fa4f4cc9de9e04549719c0d688efa49dfd1685c0ed491",
+      "format": "unknown"
+    },
+    {
+      "path": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/services.odex",
+      "size": 54844736,
+      "sha256": "39a01b3e17a1f1e5bb5736e9eb18e1d8618b9815dc11676d43d2c41369316180",
+      "format": "unknown"
+    },
+    {
+      "path": "/storage/emulated/0/Dumpling_OneUI_Project/Framework_Check/boot-framework.vdex",
+      "size": 29212292,
+      "sha256": "c6c080ef1ff34fce580f5f2ead12fd3615277b6e39db25eaef564d8dd4665f30",
+      "format": "unknown"
+    }
+  ],
+  "ext4_extraction": [],
+  "native_count": 0,
+  "native_dependency_count": 0,
+  "hal_config_count": 0,
+  "hal_candidate_count": 0,
+  "limitations": [
+    "静态结构分析不能证明 Android 12 真机运行兼容。",
+    "Boot 镜像头信息不等同于完整内核兼容性验证。",
+    "Native DT_NEEDED 不等同于完整运行时 ABI 验证。",
+    "HAL 名称和 VINTF 声明需要与目标设备实际 HAL 服务逐项比对。",
+    "无法读取的镜像目录会明确记录，不会伪报为零依赖。"
+  ],
+  "warnings": [
+    "未发现可识别的 ext4 镜像",
+    "没有读取到 ELF 文件，不能判定 Native 兼容",
+    "没有读取到 VINTF/init 配置"
+  ]
+}
+[命令退出状态] 0
