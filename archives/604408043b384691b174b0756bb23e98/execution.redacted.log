@@ -1,0 +1,24 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：604408043b384691b174b0756bb23e98
+开始时间：2026-11-25T13:26:52.874589+08:00
+命令：cat /storage/emulated/0/Dumpling_OneUI_Project/_OneUI_Final_Native_HAL/20261121_212547/partition_images.json
+源码状态：not_detected
+源码 SHA256：411b6368fd15ba81cf6232516ba111ceb6e876d0dc3f11c9c1ddd6e7eeac7c34
+------------------------------------------------
+[
+  {
+    "path": "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source/system.img.ext4",
+    "format": "sparse",
+    "size": 3921633620,
+    "expanded_size": 4561305600,
+    "sha256": "a352be3e5beeca59cbd27dc96041f0a76d5b394c88c2a16c23d076b0f42266db"
+  },
+  {
+    "path": "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source/boot.img",
+    "format": "boot",
+    "size": 22982928,
+    "expanded_size": 22982928,
+    "sha256": "462877a2f80513c46c52f531a8664d8b1cee8a8a66ed6c68b956152c6abbb4a5"
+  }
+]
+[命令退出状态] 0
