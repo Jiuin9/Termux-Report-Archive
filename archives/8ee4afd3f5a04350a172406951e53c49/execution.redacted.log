@@ -1,0 +1,113 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：8ee4afd3f5a04350a172406951e53c49
+开始时间：2026-11-30T06:27:02.491826+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 -c 
+import json
+from pathlib import Path
+
+D=Path("/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129")
+
+print("================================================")
+print("\033[1;92m执行\033[0m：解析现存清理报告")
+print("================================================")
+
+for name in ("FINAL_CLEANUP_RESULT.json","onepass_fast_cleanup.json","onepass_small_cleanup.json"):
+ p=D/name
+ print("\n==========",name,"==========")
+ if not p.exists():
+  print("[不存在]")
+  continue
+ try:
+  data=json.loads(p.read_text(encoding="utf-8"))
+  if not isinstance(data,dict):
+   print("报告类型:",type(data).__name__)
+   print("记录数量:",len(data))
+   continue
+  for k,v in data.items():
+   if isinstance(v,list):
+    print(k+":",len(v),"条")
+    if k.lower() in ("errors","error","failures"):
+     for item in v[:10]: print("  ",item)
+   elif isinstance(v,dict):
+    print(k+":",json.dumps(v,ensure_ascii=False)[:1500])
+   else:
+    print(k+":",str(v)[:1500])
+  for k,v in data.items():
+   if isinstance(v,list) and any(x in k.lower() for x in ("delete","removed","clean")):
+    print("[样本]",k)
+    for item in v[:3]: print(json.dumps(item,ensure_ascii=False)[:500])
+ except Exception as e:
+  print("[解析错误]",repr(e))
+
+print("\n================================================")
+print("[完成] 只读解析；未修改任何文件")
+print("================================================")
+
+源码状态：not_detected
+源码 SHA256：81b0fa0fc74d036ea5fa34f347ed713e01e916d4775e391d9e3ba1b8d22743d4
+------------------------------------------------
+================================================
+[1;92m执行[0m：解析现存清理报告
+================================================
+
+========== FINAL_CLEANUP_RESULT.json ==========
+timestamp: 2026-11-29T23:45:18.103410+08:00
+scan_count: 122369
+text_files_scanned: 7083
+indexed_filenames: 63458
+referenced_tokens: 20508
+duplicate_groups: 17220
+deleted_count: 26686
+freed_bytes: 164453355
+freed_mib: 156.83
+deleted: 26686 条
+retained_referenced_duplicates: 16432 条
+errors: 0 条
+core_images_modified: False
+overlay_modified: False
+[样本] deleted
+{"path": "output/home_fresh_20261128/smali/android/arch/core/internal/SafeIterableMap$IteratorWithAdditions.smali", "size": 7109, "sha256": "abf7c954dcbce7cecc8b156e9c665b6b9009680a2f2b4bc37921b73a74c099a1", "reason": "Exact SHA256 duplicate; identical copy retained"}
+{"path": "output/home_fresh_dis_20261128_1/smali/android/arch/core/internal/SafeIterableMap$IteratorWithAdditions.smali", "size": 7109, "sha256": "abf7c954dcbce7cecc8b156e9c665b6b9009680a2f2b4bc37921b73a74c099a1", "reason": "Exact SHA256 duplicate; identical copy retained"}
+{"path": "reports/HOME_RESOURCE_AUDIT_20261127/decoded/smali/android/arch/core/internal/SafeIterableMap$IteratorWithAdditions.smali", "size": 7109, "sha256": "abf7c954dcbce7cecc8b156e9c665b6b9009680a2f2b4bc37921b73a74c099a1", "reason": "Exact SHA256 duplicate; identical copy retained"}
+
+========== onepass_fast_cleanup.json ==========
+timestamp: 2026-11-30T05:01:02.763153+08:00
+workspace: /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126
+scan_count: 95685
+text_files_scanned: 7084
+indexed_filenames: 63459
+referenced_tokens: 32107
+duplicate_groups: 5729
+deleted_count: 0
+freed_bytes: 0
+freed_mib: 0.0
+deleted: 0 条
+retained_referenced_duplicates: 16432 条
+errors: 0 条
+core_images_modified: False
+overlay_modified: False
+policy: No age limit for temporary/cache files. Exact duplicates only removed when an identical copy remains and no filename/path token reference was found. Unique/ambiguous assets retained.
+[样本] deleted
+
+========== onepass_small_cleanup.json ==========
+timestamp: 2026-11-29T22:29:13.635090+08:00
+workspace: /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126
+mode: single_pass_conservative_cleanup
+small_file_limit_bytes: 67108864
+temporary_file_min_age_days: 7
+scanned_small_files: 122365
+deleted_count: 0
+freed_bytes: 0
+freed_mib: 0.0
+deleted: 0 条
+retained_candidates: 0 条
+errors: 0 条
+core_images_modified: False
+overlay_modified: False
+[样本] deleted
+
+================================================
+[完成] 只读解析；未修改任何文件
+================================================
+
+[命令退出状态] 0
