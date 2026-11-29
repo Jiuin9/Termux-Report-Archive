@@ -1,0 +1,361 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：a27929f8b7b5400193f8e16bfc687823
+开始时间：2026-11-29T21:12:36.520026+08:00
+命令：bash -c 
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp"
+C="$W/_Cloud_Workspace"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：Debian 第二阶段深度清理前审计\n"
+echo "================================================"
+
+echo
+echo "[1] 大于200MiB的文件清单（前120项）"
+find "$W" -xdev -type f -size +200M \
+    -printf "%s\t%TY-%Tm-%Td %TH:%TM\t%p\n" 2>/dev/null |
+    sort -nr | head -120 |
+    awk -F "\t" '{
+        printf "%8.2f GiB | %s | %s\n",$1/1073741824,$2,$3
+    }'
+
+echo
+echo "[2] 嵌套工作区详细容量"
+for D in \
+    "$C" \
+    "$C/_Cloud_Workspace" \
+    "$C/ONEUI_BUILD_STAGE_20261126/reports" \
+    "$C/ONEUI_BUILD_STAGE_20261126/output" \
+    "$C/ONEUI_BUILD_STAGE_20261126/overlay"
+do
+    if [ -d "$D" ]; then
+        du -sh "$D"
+        find "$D" -mindepth 1 -maxdepth 1 -type d \
+            -printf "%f\n" 2>/dev/null
+    fi
+done
+
+echo
+echo "[3] 同名目录候选（只列出，不判定重复）"
+find "$C" -type d \
+    \( -name "boot_unpack*" -o \
+       -name "boot_unpacked*" -o \
+       -name "recovery_unpack*" -o \
+       -name "recovery_unpacked*" \) \
+    -print 2>/dev/null
+
+echo
+echo "[4] Jellyfin 文件和目录残留"
+find "$P" -xdev \
+    \( -iname "*jellyfin*" -o -iname "*jellyfin-server*" \) \
+    -print 2>/dev/null | head -200
+
+echo
+echo "[5] Jellyfin 软件包安装记录"
+if [ -f "$P/var/lib/dpkg/status" ]; then
+    awk 'BEGIN{RS="";FS="\n"}
+    /Package: jellyfin/ || /Package: jellyfin-server/ ||
+    /Package: jellyfin-web/ {
+        for(i=1;i<=NF;i++)
+            if($i ~ /^(Package|Status|Version):/)
+                print $i
+        print ""
+    }' "$P/var/lib/dpkg/status"
+fi
+
+echo
+echo "[6] Jellyfin 常见数据目录"
+for D in \
+    "$P/var/lib/jellyfin" \
+    "$P/var/cache/jellyfin" \
+    "$P/var/log/jellyfin" \
+    "$P/etc/jellyfin" \
+    "$P/srv/jellyfin" \
+    "$P/opt/jellyfin"
+do
+    if [ -e "$D" ]; then
+        du -sh "$D"
+        ls -ld "$D"
+    fi
+done
+
+echo
+echo "[7] 当前 Jellyfin 进程"
+ps -A 2>/dev/null | grep -i jellyfin | grep -v grep || true
+
+echo
+echo "[8] ROM 工作区关键目录存在性"
+for D in \
+    "$C/ONEUI_BUILD_STAGE_20261126" \
+    "$C/PE12_ELF_EXTRACT_20261126" \
+    "$C/PE12_APEX_PAYLOADS_20261126" \
+    "$C/SAMSUNG_CONFIG_EXTRACT_20261126" \
+    "$C/_Cloud_Workspace/PE12_DATA_VERIFY_20261128"
+do
+    if [ -d "$D" ]; then
+        printf "[存在] "
+        du -sh "$D"
+    else
+        printf "[缺失] %s\n" "$D"
+    fi
+done
+
+echo
+echo "================================================"
+echo "[完成] 第二阶段只读审计结束。"
+echo "[安全] 未删除、移动或修改任何文件。"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：c0cf572abccc03e01a5080f7cae2477f8d074d1d285e73c140e546e458a2482e
+------------------------------------------------
+================================================
+[1;92m执行[0m：Debian 第二阶段深度清理前审计
+================================================
+
+[1] 大于200MiB的文件清单（前120项）
+    4.25 GiB | 2026-11-29 04:12 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.expanded.img
+    4.25 GiB | 2026-11-27 05:46 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img
+    3.65 GiB | 2021-04-13 12:07 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.sparse.readonly.img
+    3.65 GiB | 2021-04-13 12:07 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.img.ext4
+    3.00 GiB | 2026-11-29 00:30 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BLOCKOTA_REBUILD_20261129/system.img
+    2.93 GiB | 2026-11-16 04:13 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/_Cloud_Workspace/PE12_DATA_VERIFY_20261128/system.new.dat
+    1.92 GiB | 2026-11-29 01:09 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/samsung_image_probe/system.sparse.img
+    1.36 GiB | 2026-11-28 18:58 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_OTA_FULL_PAYLOAD_20261128/system.new.dat.br
+    1.00 GiB | 2026-11-29 00:30 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BLOCKOTA_REBUILD_20261129/vendor.img
+    0.73 GiB | 2026-11-28 00:36 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_PE12_SYSTEM_FRAMEWORK_PE12_PRODUCT_FRAMEWORK_PE12_SYSTEM_EXT_FRAMEWORK_PE12_VENDOR_APP_SAMSUNG_FRAMEWORK_SAMSUNG_PRIV_APP_PE12_ART_BOOTCLASSPATH.json
+    0.70 GiB | 2026-11-27 02:56 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_SAMSUNG_PRIV_APP.json
+    0.35 GiB | 2026-11-28 18:58 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_OTA_RECONSTRUCTED_20261128/vendor_from_ota.img
+    0.35 GiB | 2026-11-16 04:13 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/_Cloud_Workspace/PE12_DATA_VERIFY_20261128/vendor.new.dat
+    0.34 GiB | 2026-11-28 01:48 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/boot_framework_dis_20261128/boot-framework.log
+    0.22 GiB | 2009-01-01 08:00 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/pe12_base/system/system/product/priv-app/Velvet/Velvet.apk
+
+[2] 嵌套工作区详细容量
+36G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace
+PE12_ELF_EXTRACT_20261126
+_mcp_smoke
+boot_unpacked
+pe12_boot_unpack_readonly
+tools
+mkbootimg_smoke
+_Cloud_Workspace
+output
+SAMSUNG_CONFIG_EXTRACT_20261126
+SELINUX_TOOL_VERIFY
+ONEUI_BUILD_STAGE_20261126
+reports
+PE12_System_Hash_Recheck_20261128
+SAMSUNG_RAMDISK_EXTRACT_20261126
+PE12_APEX_EXTRACT_20261126
+PE12_EXTENDED_EXTRACT_20261126
+recovery_unpacked
+_audit_jobs
+PE12_Recovery_Audit_20261128
+PE12_APEX_PAYLOADS_20261126
+recovery_unpack
+logs
+SAMSUNG_BOOT_UNPACK_READONLY
+boot_unpack
+3.3G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/_Cloud_Workspace
+SAMSUNG_RAMDISK_CPIO_EXTRACT_TEST_20261128
+ROM_TOOL_SMOKE_20261128
+PE12_STRUCTURAL_AUDIT_20261128
+PE12_OTA_RECHECK_20261128
+PE12_Audit_20261128
+PE12_DATA_VERIFY_20261128
+CDEX_FINAL_VERIFY_20261128
+SAMSUNG_RAMDISK_CPIO_VERIFY_20261128
+PE12_BOOT_AUDIT_20261128
+CDEX_MAP_PREFLIGHT_20261128
+CDEX_REVERIFY_20261128
+13G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports
+elf_probe
+HOME_FEATUREFLAGS_EAGER_API_GATE_20261128
+wallpaper_res_decode_20261127
+ELF_PROVIDER_READONLY_RECHECK_20261127
+PE12_VENDOR_TREE__etc_init_20261127
+PE12_VENDOR_TREE__priv-app_20261127
+PE12_RESOURCE_COMPARE_20261127
+PE12_VENDOR_DEX_DISCOVERY_20261127
+ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127
+PE12_VENDOR_TREE__lib_hw_20261127
+PE12_VENDOR_TREE__lib64_hw_20261127
+SYSTEM_ROOT_LIST_20261128
+apk_alignment_probe
+PE12_VENDOR_ROOT_READONLY_20261127
+PE12_VENDOR_TREE__app_20261127
+CORE_APK_DECODE_20261127
+RECOVERY_PROGRESS_20261128
+apk_original_probe
+PE12_BOOT_CHAIN_RECHECK_20261127
+pe12_permission_probe
+BASE_REVALIDATION_20261128
+PE12_VENDOR_TREE__dsp_20261127
+H2OS_OTA_CONTENT_RECHECK_20261127
+pe12_system_framework
+SYSTEM_IMAGE_FSCK_20261128
+pe12_product_framework
+ART_TOOLCHAIN_PROBE_20261128
+PE12_VENDOR_TREE_AUDIT_20261127
+samsung_priv_app_readonly
+samsung_image_read_probe
+backups
+WALLPAPER_COMPONENT_GATE_20261127
+PE12_VENDOR_TREE__firmware_20261127
+SAMSUNG_G9500_BOOT_CHAIN_RECHECK_20261127
+apk_signature_probe
+PE12_SYSTEM_ROOT_READONLY_20261127
+pe12_system_ext_framework
+CDEX_MAP_PREFLIGHT_AND_VALIDATOR_FIX_20261128
+HOME_RESOURCE_AUDIT_20261127
+samsung_framework_readonly
+VDEX_HEADER_20261128
+OTA_PAYLOAD_RECHECK_20261128_1823
+PE12_VENDOR_TREE__etc_vintf_20261127
+PE12_VENDOR_TREE__odm_20261127
+apk_decode_probe
+samsung_app_readonly
+CORE_APK_GATE_20261127
+EVOLUTION_OTA_CONTENT_RECHECK_20261127
+SELINUX_SMOKE_PROBE_20261127
+CDEX_SEVEN_FILE_VALIDATION_20261128
+ELF_SYMBOL_CLOSURE_20261127
+HOME_GED_FALLBACK_AUDIT_20261128
+PE12_FRAMEWORK_TREE_20261128
+SYSTEM_TREE_20261128
+PE12_VENDOR_TREE__vendor_dlkm_20261127
+HOME_DESKTOPMODE_API_CLOSURE_20261128
+SYSTEM_IMAGE_FILETYPE_20261128
+apk_metadata_probe
+10G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output
+home_badging
+PE12_VENDOR_FSCK_RO_20261128
+cdex_debug_preserve_probe_20261128_v2
+core_vdex_0
+home_resources
+home_fresh_20261128
+wallpaper_res_decoded_20261128
+cdex_debug_preserve_probe_20261128_v6
+cdex_debug_preserve_probe_20261128_v5
+apk_dex_entry_check_20261128
+feature_api_shim_roundtrip_api32
+systemui_dis_run_20261128
+cdex_map_detail_20261128
+ART_BOOTCLASSPATH_SINGLE_CLASS_ROUNDTRIP_20261128
+PE12_BLOCKOTA_REBUILD_20261129
+PE12_VDEX_BOOT_FRAMEWORK_EXTRACT_20261128
+secsettings_dis_run_20261128
+cpio_postrestart_verified_20261128
+PE12_OTA_RECONSTRUCTED_20261128
+vdex_test_0
+oneui_home_compat_candidate_v3
+boot_framework_dis_20261128
+SAMSUNG_PRIVAPP_INVENTORY_20261128
+oneui_home_compat_candidate_v4
+cdex_debug_preserve_probe_20261128_v8
+tools
+cdex_debug_preserve_probe_20261128_v4
+cdex_revalidation_20261128
+oneui_home_compat_candidate_v2
+cdex_debug_preserve_probe_20261128_v3
+PE12_FRAMEWORK_DEX_PARSE_20261128
+core_vdex_2
+systemui_dis
+wallpaper_res_qmg_extract
+pe12_system_selinux_readonly
+feature_api_shim_roundtrip
+boot_sec_edm_dis_20261128
+home_noncritical_api_shim_assembled
+PE12_FRAMEWORK_BOOTJARS_DECODE_20261128
+cdex_reverify_20261128
+BOOT_JAR_ZIP_INVENTORY_20261128
+pe12_vendor_selinux_readonly
+PE12_BOOT_FILE_PROBE_20261128
+VDEX027_SECTION_HEADERS_20261128
+feature_api_shim_candidate
+cdex_debug_preserve_probe_20261128_v7
+wallpaper_zip_inventory_20261128
+cdex_debug_preserve_final_20261128
+cdex_debug_preserve_probe_20261128
+home_manifest_patch_candidate
+ART_BOOTCLASSPATH_SINGLE_CLASS_PROBE_20261128
+qg11_probe_20261128
+donor_feature_jar_probe_20261128
+boot_sec_sdp_sdk_dis_20261128
+boot_knoxsdk_dis_20261128
+vdex_test_1
+qmg_help
+PE12_OTA_FULL_PAYLOAD_20261128
+sec_platform_library_compat_candidate
+cdex_validated_20261128
+PE12_BOOTCLASSPATH_LAYOUT_20261128
+feature_api_shim_assembled
+PE12_BOOTJAR_DECODE_20261128
+core_vdex_1
+cdex_map_probe_20261128
+qmgd_test
+home_signature_check_20261128
+PE12_BASE_FSCK_RO_20261128
+SAMSUNG_APPS_DEX_DISASSEMBLY_20261128
+pe12_boot_ramdisk_safe_extract_20261128
+toolchain_version_probe_20261128
+ART_BOOTCLASSPATH_ASSEMBLE_20261128
+PE12_BOOT_UNPACK_RO_20261128
+sec_platform_library_cdex_revalidated_20261128
+samsung_device_lib_dis_20261128
+secsettings_zip_listing
+BOOT_RAMDISK_TYPE_20261128
+secsettings_compat_candidate_20261128
+VDEX_EXTRACTOR_HELP_20261128
+VDEX_HEADER_EXACT_20261128
+home_zip_inventory_20261128
+boot_ext_dis_20261128
+feature_shim_build_probe_20261128
+SAMSUNG_SYSTEM_RAW_READONLY_20261128
+home_decode_fresh_20261128_b7c91e
+core_vdex_3
+selinux_compile_probe_20261128
+cdex_map_audit_probe_20261128
+home_fresh_dis_20261128_1
+SAMSUNG_SOURCE_IMAGE_TYPE_RECHECK_20261128
+ART_BOOTCLASSPATH_SMALI_HELP_20261128
+samsung_image_probe
+cdex_table_probe_20261128
+8.0G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay
+pe12_base
+samsung_source
+vendor
+system_ext
+product
+boot
+system
+mcp_patch
+metadata
+
+[3] 同名目录候选（只列出，不判定重复）
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/boot_unpacked
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/recovery_unpacked
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/recovery_unpack
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/boot_unpack
+
+[4] Jellyfin 文件和目录残留
+
+[5] Jellyfin 软件包安装记录
+
+[6] Jellyfin 常见数据目录
+
+[7] 当前 Jellyfin 进程
+
+[8] ROM 工作区关键目录存在性
+[存在] 31G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126
+[存在] 613M	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/PE12_ELF_EXTRACT_20261126
+[存在] 494M	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/PE12_APEX_PAYLOADS_20261126
+[存在] 62M	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/SAMSUNG_CONFIG_EXTRACT_20261126
+[存在] 3.3G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/_Cloud_Workspace/PE12_DATA_VERIFY_20261128
+
+================================================
+[完成] 第二阶段只读审计结束。
+[安全] 未删除、移动或修改任何文件。
+================================================
+
+[命令退出状态] 0
