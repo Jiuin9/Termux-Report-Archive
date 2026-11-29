@@ -1,0 +1,28 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：205faa3bd7ea43149a6f013f27d9e3ae
+开始时间：2026-11-29T22:29:14.118309+08:00
+命令：bash -c B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"; echo "================================================"; printf "\033[1;92m执行\033[0m：小文件清理报告归档\n"; echo "================================================"; test -s "$B/.cleanup_phase4_20261129/onepass_small_cleanup.json" || exit 2; cat "$B/.cleanup_phase4_20261129/onepass_small_cleanup.json"; echo "[归档] 清理报告及日志已生成"
+源码状态：not_detected
+源码 SHA256：19b3a21dadacdcd14dcdc204ffa4bc9bbfc3c589fa236a71861eb43b8ab5142b
+------------------------------------------------
+================================================
+[1;92m执行[0m：小文件清理报告归档
+================================================
+{
+  "timestamp": "2026-11-29T22:29:13.635090+08:00",
+  "workspace": "/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126",
+  "mode": "single_pass_conservative_cleanup",
+  "small_file_limit_bytes": 67108864,
+  "temporary_file_min_age_days": 7,
+  "scanned_small_files": 122365,
+  "deleted_count": 0,
+  "freed_bytes": 0,
+  "freed_mib": 0.0,
+  "deleted": [],
+  "retained_candidates": [],
+  "errors": [],
+  "core_images_modified": false,
+  "overlay_modified": false
+}[归档] 清理报告及日志已生成
+
+[命令退出状态] 0
