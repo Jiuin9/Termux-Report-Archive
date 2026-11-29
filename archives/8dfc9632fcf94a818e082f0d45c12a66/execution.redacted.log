@@ -1,0 +1,180 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：8dfc9632fcf94a818e082f0d45c12a66
+开始时间：2026-11-29T21:31:05.956414+08:00
+命令：bash -c 
+set -u
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+O="$B/output"
+R="$B/reports"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：ROM 无用探测产物专项清理\n"
+echo "================================================"
+
+# 仅针对明确命名的临时测试/探测输出
+CANDIDATES=(
+"$O/samsung_image_probe"
+"$O/vdex_test_0"
+"$O/vdex_test_1"
+"$O/toolchain_version_probe_20261128"
+"$O/VDEX_EXTRACTOR_HELP_20261128"
+"$O/DEX_MAGIC_RECHECK_20261128"
+"$O/PE12_BOOT_FILE_PROBE_20261128"
+"$O/PE12_BOOT_UNPACK_RO_20261128"
+"$O/PE12_BOOT_UNPACK_RO_20261128"
+"$O/PE12_BOOT_FILE_PROBE_20261128"
+"$O/PE12_BOOT_UNPACK_RO_20261128"
+"$O/selinux_compile_probe_20261128"
+"$O/feature_shim_build_probe_20261128"
+"$O/cdex_map_probe_20261128"
+"$O/cdex_map_audit_probe_20261128"
+"$O/cdex_table_probe_20261128"
+"$O/cdex_debug_preserve_probe_20261128"
+"$O/cdex_debug_preserve_probe_20261128_v2"
+"$O/cdex_debug_preserve_probe_20261128_v3"
+"$O/cdex_debug_preserve_probe_20261128_v4"
+"$O/cdex_debug_preserve_probe_20261128_v5"
+"$O/cdex_debug_preserve_probe_20261128_v6"
+"$O/cdex_debug_preserve_probe_20261128_v7"
+"$O/cdex_debug_preserve_probe_20261128_v8"
+"$O/qg11_probe_20261128"
+"$O/donor_feature_jar_probe_20261128"
+"$O/ART_BOOTCLASSPATH_SINGLE_CLASS_PROBE_20261128"
+"$O/VDEX_EXTRACTOR_HELP_20261128"
+"$O/PE12_BOOT_UNPACK_RO_20261128"
+"$O/PE12_BOOT_FILE_PROBE_20261128"
+"$O/boot_framework_dis_20261128"
+)
+
+TOTAL=0
+for D in "${CANDIDATES[@]}"; do
+ if [ -d "$D" ]; then
+   S=$(du -sb "$D" 2>/dev/null | awk "{print \$1}")
+   S=${S:-0}
+   echo "[删除候选] $D"
+   echo "[容量] $S bytes"
+   rm -rf -- "$D"
+   if [ ! -e "$D" ]; then
+     echo "[删除成功]"
+     TOTAL=$((TOTAL+S))
+   else
+     echo "[删除失败]"
+   fi
+ fi
+done
+
+echo
+echo "[清理] 工程内部临时文件"
+find "$B" -xdev -type f \( \
+ -iname "*.tmp" -o -iname "*.temp" -o -iname "*.swp" \
+ -o -iname "*.bak" -o -iname "*.old" \
+ \) -print -delete 2>/dev/null
+
+echo
+echo "[清理] Debian 临时目录"
+find "$P/tmp" "$P/var/tmp" -mindepth 1 -maxdepth 1 -exec rm -rf -- {} + 2>/dev/null || true
+
+echo
+echo "[容量] 当前工程"
+du -sh "$W" "$B" 2>/dev/null
+
+echo
+echo "================================================"
+echo "[完成] 本轮专项清理结束"
+echo "[回收候选累计] $TOTAL bytes"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：4e3f5b3fd896d43b1c1c8195c451d87ea2d80027b0db57afa5ff70c763836e98
+------------------------------------------------
+================================================
+[1;92m执行[0m：ROM 无用探测产物专项清理
+================================================
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/samsung_image_probe
+[容量] 2065334272 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/vdex_test_0
+[容量] 648 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/vdex_test_1
+[容量] 9296 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/toolchain_version_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/VDEX_EXTRACTOR_HELP_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BOOT_FILE_PROBE_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BOOT_UNPACK_RO_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/selinux_compile_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/feature_shim_build_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_map_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_map_audit_probe_20261128
+[容量] 9342808 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_table_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v2
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v3
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v4
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v5
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v6
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v7
+[容量] 10280948 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_probe_20261128_v8
+[容量] 10280948 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/qg11_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/donor_feature_jar_probe_20261128
+[容量] 0 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/ART_BOOTCLASSPATH_SINGLE_CLASS_PROBE_20261128
+[容量] 6692 bytes
+[删除成功]
+[删除候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/boot_framework_dis_20261128
+[容量] 419594549 bytes
+[删除成功]
+
+[清理] 工程内部临时文件
+
+[清理] Debian 临时目录
+
+[容量] 当前工程
+30G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace
+
+================================================
+[完成] 本轮专项清理结束
+[回收候选累计] 2514850161 bytes
+================================================
+
+[命令退出状态] 0
