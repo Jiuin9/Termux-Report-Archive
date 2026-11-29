@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "4d22a02911cc4cc289337c7d5be1c240",
+  "started_at": "2026-11-30T06:30:18.117708+08:00",
+  "ended_at": "2026-11-30T06:30:18.845600+08:00",
+  "duration_seconds": 0.762,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nimport json\nfrom pathlib import Path\n\nD=Path(\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129\")\n\nprint(\"================================================\")\nprint(\"\\033[1;92m执行\\033[0m：解析现存清理报告\")\nprint(\"================================================\")\n\nfor name in (\"FINAL_CLEANUP_RESULT.json\",\"onepass_fast_cleanup.json\",\"onepass_small_cleanup.json\"):\n p=D/name\n print(\"\\n==========\",name,\"==========\")\n if not p.exists():\n  print(\"[不存在]\")\n  continue\n try:\n  data=json.loads(p.read_text(encoding=\"utf-8\"))\n  if not isinstance(data,dict):\n   print(\"报告类型:\",type(data).__name__)\n   print(\"记录数量:\",len(data))\n   continue\n  for k,v in data.items():\n   if isinstance(v,list):\n    print(k+\":\",len(v),\"条\")\n    if k.lower() in (\"errors\",\"error\",\"failures\"):\n     for item in v[:10]: print(\"  \",item)\n   elif isinstance(v,dict):\n    print(k+\":\",json.dumps(v,ensure_ascii=False)[:1500])\n   else:\n    print(k+\":\",str(v)[:1500])\n  for k,v in data.items():\n   if isinstance(v,list) and any(x in k.lower() for x in (\"delete\",\"removed\",\"clean\")):\n    print(\"[样本]\",k)\n    for item in v[:3]: print(json.dumps(item,ensure_ascii=False)[:500])\n except Exception as e:\n  print(\"[解析错误]\",repr(e))\n\nprint(\"\\n================================================\")\nprint(\"[完成] 只读解析；未修改任何文件\")\nprint(\"================================================\")\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/python3",
+    "-c",
+    "\nimport json\nfrom pathlib import Path\n\nD=Path(\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129\")\n\nprint(\"================================================\")\nprint(\"\\033[1;92m执行\\033[0m：解析现存清理报告\")\nprint(\"================================================\")\n\nfor name in (\"FINAL_CLEANUP_RESULT.json\",\"onepass_fast_cleanup.json\",\"onepass_small_cleanup.json\"):\n p=D/name\n print(\"\\n==========\",name,\"==========\")\n if not p.exists():\n  print(\"[不存在]\")\n  continue\n try:\n  data=json.loads(p.read_text(encoding=\"utf-8\"))\n  if not isinstance(data,dict):\n   print(\"报告类型:\",type(data).__name__)\n   print(\"记录数量:\",len(data))\n   continue\n  for k,v in data.items():\n   if isinstance(v,list):\n    print(k+\":\",len(v),\"条\")\n    if k.lower() in (\"errors\",\"error\",\"failures\"):\n     for item in v[:10]: print(\"  \",item)\n   elif isinstance(v,dict):\n    print(k+\":\",json.dumps(v,ensure_ascii=False)[:1500])\n   else:\n    print(k+\":\",str(v)[:1500])\n  for k,v in data.items():\n   if isinstance(v,list) and any(x in k.lower() for x in (\"delete\",\"removed\",\"clean\")):\n    print(\"[样本]\",k)\n    for item in v[:3]: print(json.dumps(item,ensure_ascii=False)[:500])\n except Exception as e:\n  print(\"[解析错误]\",repr(e))\n\nprint(\"\\n================================================\")\nprint(\"[完成] 只读解析；未修改任何文件\")\nprint(\"================================================\")\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "81b0fa0fc74d036ea5fa34f347ed713e01e916d4775e391d9e3ba1b8d22743d4",
+    "size_bytes": 1818,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 18258935808
+    }
+  },
+  "log": {
+    "local_raw_sha256": "19a0f79703006302c46a2146073e91559253b247c8a94e0ae168b59348cc2e8a",
+    "uploaded_redacted_sha256": "19a0f79703006302c46a2146073e91559253b247c8a94e0ae168b59348cc2e8a",
+    "raw_size_bytes": 4722,
+    "redacted_size_bytes": 4722
+  }
+}
