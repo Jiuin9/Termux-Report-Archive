@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "9057c51555654359b0c534f4b562cf8e",
+  "started_at": "2026-11-29T21:17:07.213128+08:00",
+  "ended_at": "2026-11-29T21:17:47.199165+08:00",
+  "duration_seconds": 39.997,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nset -u\n\nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\n\nFILES=(\n\"$B/overlay/samsung_source/system.expanded.img\"\n\"$B/reports/samsung_image_read_probe/system.readonly.raw.img\"\n\"$B/reports/samsung_image_read_probe/system.sparse.readonly.img\"\n\"$B/overlay/samsung_source/system.img.ext4\"\n\"$B/output/samsung_image_probe/system.sparse.img\"\n)\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：Samsung 镜像重复性 SHA256 验证\\n\"\necho \"================================================\"\n\nfor F in \"${FILES[@]}\"; do\n    echo\n    echo \"----------------------------------------\"\n    if [ ! -f \"$F\" ]; then\n        echo \"[缺失] $F\"\n        continue\n    fi\n\n    echo \"[文件] $F\"\n    stat -c \"[大小] %s bytes\" \"$F\"\n    file \"$F\" 2>/dev/null\n    echo \"[SHA256] 开始计算...\"\n    sha256sum \"$F\" || echo \"[错误] 哈希计算失败\"\ndone\n\necho\necho \"================================================\"\necho \"[完成] 镜像哈希核查结束。\"\necho \"[安全] 全程只读，没有产生镜像副本。\"\necho \"================================================\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nset -u\n\nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\n\nFILES=(\n\"$B/overlay/samsung_source/system.expanded.img\"\n\"$B/reports/samsung_image_read_probe/system.readonly.raw.img\"\n\"$B/reports/samsung_image_read_probe/system.sparse.readonly.img\"\n\"$B/overlay/samsung_source/system.img.ext4\"\n\"$B/output/samsung_image_probe/system.sparse.img\"\n)\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：Samsung 镜像重复性 SHA256 验证\\n\"\necho \"================================================\"\n\nfor F in \"${FILES[@]}\"; do\n    echo\n    echo \"----------------------------------------\"\n    if [ ! -f \"$F\" ]; then\n        echo \"[缺失] $F\"\n        continue\n    fi\n\n    echo \"[文件] $F\"\n    stat -c \"[大小] %s bytes\" \"$F\"\n    file \"$F\" 2>/dev/null\n    echo \"[SHA256] 开始计算...\"\n    sha256sum \"$F\" || echo \"[错误] 哈希计算失败\"\ndone\n\necho\necho \"================================================\"\necho \"[完成] 镜像哈希核查结束。\"\necho \"[安全] 全程只读，没有产生镜像副本。\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "e8a2980516be17fc548c97ee4cecb99b5627674c976d6ff7324d82be67f49952",
+    "size_bytes": 1436,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 8196104192
+    }
+  },
+  "log": {
+    "local_raw_sha256": "14fbf1919bc7d923298691a7bfbed92192a94a533cd2306d8c0e63b94a584cd5",
+    "uploaded_redacted_sha256": "14fbf1919bc7d923298691a7bfbed92192a94a533cd2306d8c0e63b94a584cd5",
+    "raw_size_bytes": 6210,
+    "redacted_size_bytes": 6210
+  }
+}
