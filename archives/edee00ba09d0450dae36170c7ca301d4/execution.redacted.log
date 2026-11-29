@@ -1,0 +1,53 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：edee00ba09d0450dae36170c7ca301d4
+开始时间：2026-11-30T06:22:56.656341+08:00
+命令：/data/data/com.termux/files/usr/bin/bash -c 
+B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"
+D="$B/.cleanup_phase4_20261129"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：深度清理结束状态核验\n"
+echo "================================================"
+
+echo "[1] 深度清理脚本"
+find "$B" -maxdepth 4 -type f -name "onepass_deep_cleanup.py" -print
+
+echo
+echo "[2] 深度清理报告"
+find "$B" -maxdepth 5 -type f \( -iname "*deep*cleanup*.json" -o -iname "*deep*cleanup*.log" -o -iname "*deep*report*" \) -print
+
+echo
+echo "[3] 最近生成的文件"
+find "$D" -maxdepth 4 -type f -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n" 2>/dev/null | sort
+
+echo
+echo "[4] 深度清理报告内容"
+find "$B" -maxdepth 5 -type f \( -iname "*deep*cleanup*.json" -o -iname "*deep*cleanup*.log" \) -exec sh -c 
+源码状态：not_detected
+源码 SHA256：62ef515c69b9390d57a692cc66de362a68237bf41748a5a39fa29a90705b69e2
+------------------------------------------------
+================================================
+[1;92m执行[0m：深度清理结束状态核验
+================================================
+[1] 深度清理脚本
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_deep_cleanup.py
+
+[2] 深度清理报告
+
+[3] 最近生成的文件
+2026-11-29 22:22:04.1949978570 | 2 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/compression_manifest.json
+2026-11-29 22:22:04.1949978570 | 2288 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/large_files.json
+2026-11-29 22:24:02.6169978120 | 5892 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/phase5_lifecycle_audit.json
+2026-11-29 22:25:36.1769977760 | 1524 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/phase6_candidate_verification.json
+2026-11-29 22:28:33.3029977090 | 5855 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_small_cleanup.py
+2026-11-29 22:29:13.6349976930 | 557 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_small_cleanup.json
+2026-11-29 22:29:13.6349976930 | 585 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_small_cleanup.log
+2026-11-29 22:34:48.1379975660 | 6594 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_deep_cleanup.py
+2026-11-30 00:17:01.9279952260 | 11999038 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/FINAL_CLEANUP_RESULT.json
+2026-11-30 04:18:33.5619896980 | 5923 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_fast_cleanup.py
+2026-11-30 05:01:02.8509887250 | 3111000 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_fast_cleanup.json
+
+[4] 深度清理报告内容
+find: missing argument to `-exec'
+
+[命令退出状态] 1
