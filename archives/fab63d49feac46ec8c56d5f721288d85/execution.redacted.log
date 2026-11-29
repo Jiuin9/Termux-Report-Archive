@@ -1,0 +1,137 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：fab63d49feac46ec8c56d5f721288d85
+开始时间：2026-11-29T21:36:10.106956+08:00
+命令：bash -c 
+set -u
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+O="$B/output"
+R="$B/reports"
+V="$B/overlay"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：ROM 工程第二轮深层冗余清理\n"
+echo "================================================"
+
+echo "[1/5] 扫描目录容量"
+du -sh "$R" "$O" "$V" 2>/dev/null || true
+
+echo
+echo "[2/5] 查找明确的临时/缓存目录"
+find "$B" -xdev -type d \( \
+-iname "*cache*" -o \
+-iname "*temp*" -o \
+-iname "*tmp*" -o \
+-iname "*scratch*" -o \
+-iname "*test*" -o \
+-iname "*probe*" -o \
+-iname "*debug*" \
+\) -print 2>/dev/null
+
+echo
+echo "[3/5] 查找候选文件"
+find "$B" -xdev -type f \( \
+-iname "*.tmp" -o -iname "*.temp" -o \
+-iname "*.swp" -o -iname "*.bak" -o \
+-iname "*.old" -o -iname "*.orig" -o \
+-iname "*.cache" -o -iname "*.pyc" \
+\) -print 2>/dev/null
+
+echo
+echo "[4/5] 删除明确可重建的缓存文件"
+find "$B" -xdev -type f \( \
+-iname "*.tmp" -o -iname "*.temp" -o \
+-iname "*.swp" -o -iname "*.bak" -o \
+-iname "*.old" -o -iname "*.orig" -o \
+-iname "*.cache" -o -iname "*.pyc" \
+\) -print -delete 2>/dev/null || true
+
+echo
+echo "[5/5] 清理明确的 Python 缓存目录"
+find "$B" -xdev -type d -name "__pycache__" -prune -print -exec rm -rf -- {} + 2>/dev/null || true
+
+echo
+echo "[容量复核]"
+du -sh "$W" "$B" "$R" "$O" "$V" 2>/dev/null || true
+
+echo
+echo "================================================"
+echo "[完成] 第二轮深层清理"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：5bb56a1572a17ee0fa8772e70d4572b58aa371d75a4ffe08bbf0a234930a19f3
+------------------------------------------------
+================================================
+[1;92m执行[0m：ROM 工程第二轮深层冗余清理
+================================================
+[1/5] 扫描目录容量
+8.5G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports
+7.7G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output
+8.0G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay
+
+[2/5] 查找明确的临时/缓存目录
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/toolchain_patch/__pycache__
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/elf_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/okhttp_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/core-libart_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/core_oj_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/core_oj_probe/smali/java/time/temporal
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/bouncycastle_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/apache-xml_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127/apache-xml_probe/smali/org/apache/xalan/templates
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_alignment_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_original_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/pe12_permission_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_TOOLCHAIN_PROBE_20261128
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_priv_app_readonly/priv-app/SmartEpdgTestApp
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_priv_app_readonly/priv-app/IrisUserTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_priv_app_readonly/priv-app/DeviceTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_priv_app_readonly/priv-app/HwModuleTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_signature_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_decode_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_decode_probe/ONEUI_BUILD_STAGE_20261126/reports/apk_decode_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/ANTPlusTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/AutomationTest_FB
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/BluetoothTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/KnoxAttestationAgent
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/WlanTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/SecFactoryPhoneTest
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/SELINUX_SMOKE_PROBE_20261127
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_metadata_probe
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cpio_postrestart_verified_20261128/debug_ramdisk
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_FRAMEWORK_DEX_PARSE_20261128/framework_classes/android/debug
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_FRAMEWORK_BOOTJARS_DECODE_20261128/framework/framework/smali/android/debug
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_FRAMEWORK_BOOTJARS_DECODE_20261128/framework/framework/smali_classes3/android/service/controls/templates
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_FRAMEWORK_BOOTJARS_DECODE_20261128/framework/framework/smali_classes4/com/android/internal/logging/testing
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_FRAMEWORK_BOOTJARS_DECODE_20261128/services/services/smali_classes2/com/android/server/testharness
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_FRAMEWORK_BOOTJARS_DECODE_20261128/telephony-common/smali/com/android/internal/telephony/test
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_final_20261128
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/qmgd_test
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/SAMSUNG_APPS_DEX_DISASSEMBLY_20261128/SecSettings_original_roundtrip/com/android/setupwizardlib/template
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/SAMSUNG_APPS_DEX_DISASSEMBLY_20261128/SecSettings_classes/com/android/setupwizardlib/template
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/SAMSUNG_APPS_DEX_DISASSEMBLY_20261128/SecSettings_classes_patched_roundtrip/com/android/setupwizardlib/template
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/pe12_boot_ramdisk_safe_extract_20261128/debug_ramdisk
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/pe12_base/system/debug_ramdisk
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/pe12_base/system/cache
+
+[3/5] 查找候选文件
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/toolchain_patch/__pycache__/cdex2dex.cpython-313.pyc
+
+[4/5] 删除明确可重建的缓存文件
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/toolchain_patch/__pycache__/cdex2dex.cpython-313.pyc
+
+[5/5] 清理明确的 Python 缓存目录
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/toolchain_patch/__pycache__
+
+[容量复核]
+30G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace
+
+================================================
+[完成] 第二轮深层清理
+================================================
+
+[命令退出状态] 0
