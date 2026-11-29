@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "bfff3371fef841418ef7dba70dc20440",
+  "started_at": "2026-11-29T22:25:07.960682+08:00",
+  "ended_at": "2026-11-29T22:25:36.206722+08:00",
+  "duration_seconds": 28.254,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nset -eu\nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nA=\"$B/.cleanup_phase4_20261129\"\nO=\"$A/phase6_candidate_verification.json\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：第六阶段候选文件重复性与引用核验\\n\"\necho \"================================================\"\n\npython3 - \"$B\" \"$O\" <<'PY'\nimport os,sys,json,hashlib\nB,O=sys.argv[1:3]\ncandidates=[\n os.path.join(B,\"reports/samsung_image_read_probe/system.readonly.raw.img\"),\n os.path.join(B,\"reports/samsung_image_read_probe/original_apks/SAMSUNG_PRIV_APP_priv-app_GmsCore_GmsCore.apk\")\n]\nroots=[\n B,\n \"/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source\"\n]\ntargets={\"system.readonly.raw.img\",\"system.raw.img\",\"GmsCore.apk\"}\ndef digest(p):\n h=hashlib.sha256()\n with open(p,\"rb\") as f:\n  for b in iter(lambda:f.read(4*1024*1024),b\"\"):h.update(b)\n return h.hexdigest()\n\nfound=[]\nfor root in roots:\n if not os.path.isdir(root):\n  continue\n for d,dirs,files in os.walk(root):\n  dirs[:]=[x for x in dirs if x not in (\".git\",\"__pycache__\")]\n  for n in files:\n   if n in targets:\n    p=os.path.join(d,n)\n    try:\n     st=os.stat(p)\n     found.append({\"path\":p,\"size\":st.st_size,\"sha256\":digest(p)})\n    except Exception as e:\n     found.append({\"path\":p,\"error\":str(e)})\n\ncandidate_results=[]\nfor p in candidates:\n x={\"path\":p}\n try:\n  x[\"size\"]=os.path.getsize(p)\n  x[\"sha256\"]=digest(p)\n  x[\"same_hash_files\"]=[z[\"path\"] for z in found if z.get(\"sha256\")==x[\"sha256\"] and z[\"path\"]!=p]\n  x[\"same_name_files\"]=[z for z in found if os.path.basename(z[\"path\"])==os.path.basename(p) and z[\"path\"]!=p]\n  x[\"decision\"]=\"仅在确认替代源完整且引用关系安全后再考虑清理\"\n except Exception as e:\n  x[\"error\"]=str(e)\n candidate_results.append(x)\n\nreport={\n \"phase\":\"phase6_candidate_verification\",\n \"candidate_results\":candidate_results,\n \"discovered_files\":found,\n \"deletion_performed\":False,\n \"source_images_modified\":False\n}\nwith open(O,\"w\",encoding=\"utf-8\") as f:\n json.dump(report,f,ensure_ascii=False,indent=2)\nfor x in candidate_results:\n print(\"[候选]\",x[\"path\"])\n print(\"[SHA256]\",x.get(\"sha256\",\"失败\"))\n print(\"[同哈希文件]\",len(x.get(\"same_hash_files\",[])))\n for p in x.get(\"same_hash_files\",[]):print(\"  [重复]\",p)\n print(\"[同名文件]\",len(x.get(\"same_name_files\",[])))\nprint(\"[发现同名资产]\",len(found))\nprint(\"[删除] 未执行\")\nprint(\"[报告]\",O)\nPY\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nset -eu\nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nA=\"$B/.cleanup_phase4_20261129\"\nO=\"$A/phase6_candidate_verification.json\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：第六阶段候选文件重复性与引用核验\\n\"\necho \"================================================\"\n\npython3 - \"$B\" \"$O\" <<'PY'\nimport os,sys,json,hashlib\nB,O=sys.argv[1:3]\ncandidates=[\n os.path.join(B,\"reports/samsung_image_read_probe/system.readonly.raw.img\"),\n os.path.join(B,\"reports/samsung_image_read_probe/original_apks/SAMSUNG_PRIV_APP_priv-app_GmsCore_GmsCore.apk\")\n]\nroots=[\n B,\n \"/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source\"\n]\ntargets={\"system.readonly.raw.img\",\"system.raw.img\",\"GmsCore.apk\"}\ndef digest(p):\n h=hashlib.sha256()\n with open(p,\"rb\") as f:\n  for b in iter(lambda:f.read(4*1024*1024),b\"\"):h.update(b)\n return h.hexdigest()\n\nfound=[]\nfor root in roots:\n if not os.path.isdir(root):\n  continue\n for d,dirs,files in os.walk(root):\n  dirs[:]=[x for x in dirs if x not in (\".git\",\"__pycache__\")]\n  for n in files:\n   if n in targets:\n    p=os.path.join(d,n)\n    try:\n     st=os.stat(p)\n     found.append({\"path\":p,\"size\":st.st_size,\"sha256\":digest(p)})\n    except Exception as e:\n     found.append({\"path\":p,\"error\":str(e)})\n\ncandidate_results=[]\nfor p in candidates:\n x={\"path\":p}\n try:\n  x[\"size\"]=os.path.getsize(p)\n  x[\"sha256\"]=digest(p)\n  x[\"same_hash_files\"]=[z[\"path\"] for z in found if z.get(\"sha256\")==x[\"sha256\"] and z[\"path\"]!=p]\n  x[\"same_name_files\"]=[z for z in found if os.path.basename(z[\"path\"])==os.path.basename(p) and z[\"path\"]!=p]\n  x[\"decision\"]=\"仅在确认替代源完整且引用关系安全后再考虑清理\"\n except Exception as e:\n  x[\"error\"]=str(e)\n candidate_results.append(x)\n\nreport={\n \"phase\":\"phase6_candidate_verification\",\n \"candidate_results\":candidate_results,\n \"discovered_files\":found,\n \"deletion_performed\":False,\n \"source_images_modified\":False\n}\nwith open(O,\"w\",encoding=\"utf-8\") as f:\n json.dump(report,f,ensure_ascii=False,indent=2)\nfor x in candidate_results:\n print(\"[候选]\",x[\"path\"])\n print(\"[SHA256]\",x.get(\"sha256\",\"失败\"))\n print(\"[同哈希文件]\",len(x.get(\"same_hash_files\",[])))\n for p in x.get(\"same_hash_files\",[]):print(\"  [重复]\",p)\n print(\"[同名文件]\",len(x.get(\"same_name_files\",[])))\nprint(\"[发现同名资产]\",len(found))\nprint(\"[删除] 未执行\")\nprint(\"[报告]\",O)\nPY\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "a9657fcab61f24910ea58a021ff183922a529c272a423c2ea2601ebfd5741329",
+    "size_bytes": 2863,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 17982496768
+    }
+  },
+  "log": {
+    "local_raw_sha256": "625e6489fff2b4c2ab3a0ef9ba6187a4bf3f03983130257458d906b33798332d",
+    "uploaded_redacted_sha256": "625e6489fff2b4c2ab3a0ef9ba6187a4bf3f03983130257458d906b33798332d",
+    "raw_size_bytes": 3947,
+    "redacted_size_bytes": 3947
+  }
+}
