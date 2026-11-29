@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/bash -c \nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nD=\"$B/.cleanup_phase4_20261129\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：深度清理结束状态核验\\n\"\necho \"================================================\"\n\necho \"[1] 深度清理脚本\"\nfind \"$B\" -maxdepth 4 -type f -name \"onepass_deep_cleanup.py\" -print\n\necho\necho \"[2] 深度清理报告\"\nfind \"$B\" -maxdepth 5 -type f \\( -iname \"*deep*cleanup*.json\" -o -iname \"*deep*cleanup*.log\" -o -iname \"*deep*report*\" \\) -print\n\necho\necho \"[3] 最近生成的文件\"\nfind \"$D\" -maxdepth 4 -type f -printf \"%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\\n\" 2>/dev/null | sort\n\necho\necho \"[4] 深度清理报告内容\"\nfind \"$B\" -maxdepth 5 -type f \\( -iname \"*deep*cleanup*.json\" -o -iname \"*deep*cleanup*.log\" \\) -exec sh -c "
+}
