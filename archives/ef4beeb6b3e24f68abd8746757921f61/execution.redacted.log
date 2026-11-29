@@ -1,0 +1,131 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：ef4beeb6b3e24f68abd8746757921f61
+开始时间：2026-11-29T22:23:30.335805+08:00
+命令：bash -c 
+set -eu
+B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"
+A="$B/.cleanup_phase4_20261129"
+R="$A/large_files.json"
+O="$A/phase5_lifecycle_audit.json"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：第五阶段大型文件生命周期审计\n"
+echo "================================================"
+
+python3 - "$B" "$R" "$O" <<'PY'
+import os,sys,json,hashlib,stat,time,mimetypes
+B,R,O=sys.argv[1:4]
+
+if not os.path.isfile(R):
+    raise SystemExit("[失败] 找不到第四阶段大文件清单")
+
+items=json.load(open(R,encoding="utf-8"))
+results=[]
+
+def sha256(path):
+    h=hashlib.sha256()
+    with open(path,"rb") as f:
+        for block in iter(lambda:f.read(4*1024*1024),b""):
+            h.update(block)
+    return h.hexdigest()
+
+for i,item in enumerate(items,1):
+    p=item["path"]
+    x={"path":p,"listed_size":item.get("size")}
+    try:
+        st=os.stat(p)
+        if not stat.S_ISREG(st.st_mode):
+            x.update(status="非普通文件",mode=oct(st.st_mode))
+            results.append(x)
+            continue
+
+        size=st.st_size
+        with open(p,"rb") as f:
+            head=f.read(64)
+
+        if head.startswith(b"\x7fELF"): magic="ELF"
+        elif head.startswith(b"PK\x03\x04"): magic="ZIP/APK/JAR"
+        elif head.startswith(b"\x1f\x8b"): magic="GZIP"
+        elif head.startswith(b"hsqs"): magic="SQUASHFS"
+        elif head.startswith(b"ANDROID!"): magic="ANDROID_BOOT"
+        elif head.startswith(b"CrAU"): magic="ANDROID_OTA"
+        elif head.startswith(b"SQLite format 3"): magic="SQLITE"
+        elif head.startswith(b"\x28\xb5\x2f\xfd"): magic="ZSTD"
+        else: magic="UNKNOWN/RAW"
+
+        low=p.lower()
+        if any(k in low for k in ("cache","tmp","temp","probe","disassembl","decompile","intermediate")):
+            category="可重建候选，需核对引用"
+        elif any(k in low for k in ("readonly","samsung_source","donor","vendor","pe12","base","overlay")):
+            category="核心输入或源资产，必须保留"
+        elif any(k in low for k in ("system.img","vendor.img","boot.img","super.img","raw.img")):
+            category="ROM镜像，必须保留"
+        else:
+            category="用途待确认，暂时保留"
+
+        x.update(
+            status="可读取",
+            size_bytes=size,
+            size_gib=round(size/1024**3,3),
+            modified=time.strftime("%Y-%m-%d %H:%M:%S",time.localtime(st.st_mtime)),
+            mode=oct(stat.S_IMODE(st.st_mode)),
+            magic=magic,
+            extension=os.path.splitext(p)[1],
+            sha256=sha256(p),
+            category=category
+        )
+        print("[{}/{}] {} | {:.3f} GiB | {} | {}".format(
+            i,len(items),magic,size/1024**3,category,p))
+    except Exception as e:
+        x.update(status="审计失败",error=str(e))
+        print("[跳过] {} {}".format(p,e))
+    results.append(x)
+
+report={
+    "phase":"phase5_large_file_lifecycle_audit",
+    "workspace":B,
+    "input_count":len(items),
+    "audited_count":sum(x.get("status")=="可读取" for x in results),
+    "failed_count":sum(x.get("status")=="审计失败" for x in results),
+    "deletion_performed":False,
+    "results":results
+}
+with open(O,"w",encoding="utf-8") as f:
+    json.dump(report,f,ensure_ascii=False,indent=2)
+
+print("================================================")
+print("[大文件总数]",len(items))
+print("[成功审计]",report["audited_count"])
+print("[审计失败]",report["failed_count"])
+print("[删除操作] 未执行")
+print("[报告]",O)
+print("================================================")
+PY
+
+echo "[完成] 第五阶段审计"
+
+源码状态：not_detected
+源码 SHA256：2a5ffcfd5f071bfaa688596921ca4e1a1be6f0ce18c19e9701cb3df8cf283300
+------------------------------------------------
+================================================
+[1;92m执行[0m：第五阶段大型文件生命周期审计
+================================================
+[1/9] UNKNOWN/RAW | 4.248 GiB | 可重建候选，需核对引用 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img
+[2/9] UNKNOWN/RAW | 3.000 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BLOCKOTA_REBUILD_20261129/system.img
+[3/9] UNKNOWN/RAW | 1.359 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_OTA_FULL_PAYLOAD_20261128/system.new.dat.br
+[4/9] UNKNOWN/RAW | 1.000 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BLOCKOTA_REBUILD_20261129/vendor.img
+[5/9] UNKNOWN/RAW | 0.348 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_OTA_RECONSTRUCTED_20261128/vendor_from_ota.img
+[6/9] ZIP/APK/JAR | 0.118 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/WebViewGoogle/WebViewGoogle.apk
+[7/9] UNKNOWN/RAW | 0.112 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_OTA_FULL_PAYLOAD_20261128/vendor.new.dat.br
+[8/9] ZIP/APK/JAR | 0.079 GiB | 核心输入或源资产，必须保留 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/SBrowser_9.0/SBrowser_9.0.apk
+[9/9] ZIP/APK/JAR | 0.063 GiB | 可重建候选，需核对引用 | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/original_apks/SAMSUNG_PRIV_APP_priv-app_GmsCore_GmsCore.apk
+================================================
+[大文件总数] 9
+[成功审计] 9
+[审计失败] 0
+[删除操作] 未执行
+[报告] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/phase5_lifecycle_audit.json
+================================================
+[完成] 第五阶段审计
+
+[命令退出状态] 0
