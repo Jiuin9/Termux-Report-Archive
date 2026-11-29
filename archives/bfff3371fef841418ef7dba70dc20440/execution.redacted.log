@@ -1,0 +1,98 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：bfff3371fef841418ef7dba70dc20440
+开始时间：2026-11-29T22:25:07.960682+08:00
+命令：bash -c 
+set -eu
+B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"
+A="$B/.cleanup_phase4_20261129"
+O="$A/phase6_candidate_verification.json"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：第六阶段候选文件重复性与引用核验\n"
+echo "================================================"
+
+python3 - "$B" "$O" <<'PY'
+import os,sys,json,hashlib
+B,O=sys.argv[1:3]
+candidates=[
+ os.path.join(B,"reports/samsung_image_read_probe/system.readonly.raw.img"),
+ os.path.join(B,"reports/samsung_image_read_probe/original_apks/SAMSUNG_PRIV_APP_priv-app_GmsCore_GmsCore.apk")
+]
+roots=[
+ B,
+ "/storage/emulated/0/Dumpling_OneUI_Project/Samsung_Source"
+]
+targets={"system.readonly.raw.img","system.raw.img","GmsCore.apk"}
+def digest(p):
+ h=hashlib.sha256()
+ with open(p,"rb") as f:
+  for b in iter(lambda:f.read(4*1024*1024),b""):h.update(b)
+ return h.hexdigest()
+
+found=[]
+for root in roots:
+ if not os.path.isdir(root):
+  continue
+ for d,dirs,files in os.walk(root):
+  dirs[:]=[x for x in dirs if x not in (".git","__pycache__")]
+  for n in files:
+   if n in targets:
+    p=os.path.join(d,n)
+    try:
+     st=os.stat(p)
+     found.append({"path":p,"size":st.st_size,"sha256":digest(p)})
+    except Exception as e:
+     found.append({"path":p,"error":str(e)})
+
+candidate_results=[]
+for p in candidates:
+ x={"path":p}
+ try:
+  x["size"]=os.path.getsize(p)
+  x["sha256"]=digest(p)
+  x["same_hash_files"]=[z["path"] for z in found if z.get("sha256")==x["sha256"] and z["path"]!=p]
+  x["same_name_files"]=[z for z in found if os.path.basename(z["path"])==os.path.basename(p) and z["path"]!=p]
+  x["decision"]="仅在确认替代源完整且引用关系安全后再考虑清理"
+ except Exception as e:
+  x["error"]=str(e)
+ candidate_results.append(x)
+
+report={
+ "phase":"phase6_candidate_verification",
+ "candidate_results":candidate_results,
+ "discovered_files":found,
+ "deletion_performed":False,
+ "source_images_modified":False
+}
+with open(O,"w",encoding="utf-8") as f:
+ json.dump(report,f,ensure_ascii=False,indent=2)
+for x in candidate_results:
+ print("[候选]",x["path"])
+ print("[SHA256]",x.get("sha256","失败"))
+ print("[同哈希文件]",len(x.get("same_hash_files",[])))
+ for p in x.get("same_hash_files",[]):print("  [重复]",p)
+ print("[同名文件]",len(x.get("same_name_files",[])))
+print("[发现同名资产]",len(found))
+print("[删除] 未执行")
+print("[报告]",O)
+PY
+
+源码状态：not_detected
+源码 SHA256：a9657fcab61f24910ea58a021ff183922a529c272a423c2ea2601ebfd5741329
+------------------------------------------------
+================================================
+[1;92m执行[0m：第六阶段候选文件重复性与引用核验
+================================================
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img
+[SHA256] 6723c18c3c5f44bbb49526c7f9c9637d939dd497f41abc118621a149232966d8
+[同哈希文件] 0
+[同名文件] 0
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/original_apks/SAMSUNG_PRIV_APP_priv-app_GmsCore_GmsCore.apk
+[SHA256] b70d6904ac16b4b69568f4e65ee0f03923a82b03bb20000f354fc7fd4eae9edd
+[同哈希文件] 0
+[同名文件] 0
+[发现同名资产] 1
+[删除] 未执行
+[报告] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/phase6_candidate_verification.json
+
+[命令退出状态] 0
