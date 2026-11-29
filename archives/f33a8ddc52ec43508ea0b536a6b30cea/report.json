@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "f33a8ddc52ec43508ea0b536a6b30cea",
+  "started_at": "2026-11-29T22:16:42.936744+08:00",
+  "ended_at": "2026-11-29T22:17:03.506193+08:00",
+  "duration_seconds": 20.581,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nset -eu\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nAUD=\"$W/.cleanup_phase2_20261129\"\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：OneUI专项清理第二阶段\\n\"\necho \"================================================\"\npython3 - \"$B\" \"$AUD\" <<'PY'\nimport os,sys,hashlib,gzip,shutil\nB,A=sys.argv[1:3]\nos.makedirs(A,exist_ok=True)\nR=os.path.join(B,\"reports\")\nO=os.path.join(B,\"output\")\nprotected_names={\n\"system.img\",\"vendor.img\",\"boot.img\",\"recovery.img\",\n\"system.new.dat\",\"system.new.dat.br\",\"vendor.new.dat\",\n\"vendor.new.dat.br\",\"payload.bin\"\n}\nprotected_dirs=(\"pe12_base\",\"samsung_source\",\"PE12_Base\")\ndef protected(p):\n    n=os.path.basename(p)\n    rel=os.path.relpath(p,B)\n    if n in protected_names:return True\n    if any(x in rel.split(os.sep) for x in protected_dirs):return True\n    return False\ndef sha(p):\n    h=hashlib.sha256()\n    with open(p,\"rb\") as f:\n        for c in iter(lambda:f.read(1024*1024),b\"\"):h.update(c)\n    return h.hexdigest()\n# 清理明显的临时缓存/残留文件，限定reports/output\nremoved=0\npatterns=(\".pyc\",\".pyo\",\".tmp\",\".temp\",\".bak\",\".swp\",\".cleanup_tmp.gz\")\nfor root in (R,O):\n    for d,dirs,files in os.walk(root):\n        dirs[:]=[x for x in dirs if x not in (\"__pycache__\",)]\n        for n in files:\n            p=os.path.join(d,n)\n            if protected(p):continue\n            if n.endswith(patterns):\n                try:\n                    s=os.path.getsize(p)\n                    os.remove(p);removed+=s\n                    print(\"[删除临时]\",p)\n                except Exception as e:print(\"[失败]\",p,e)\n        for dname in list(dirs):\n            if dname==\"__pycache__\":\n                p=os.path.join(d,dname)\n                try:\n                    shutil.rmtree(p)\n                    print(\"[删除缓存目录]\",p)\n                except Exception as e:print(\"[失败]\",p,e)\n# 压缩大型历史文本：原文件验证后替换\nsaved=0\nfor root in (R,O):\n    for d,_,files in os.walk(root):\n        for n in files:\n            p=os.path.join(d,n)\n            if protected(p) or p.endswith(\".gz\"):continue\n            if os.path.splitext(n)[1].lower() not in (\".log\",\".txt\",\".json\",\".csv\",\".xml\",\".md\",\".tsv\"):continue\n            try:\n                s=os.path.getsize(p)\n                if s<16*1024*1024:continue\n                tmp=p+\".phase2_tmp.gz\"\n                with open(p,\"rb\") as src,open(tmp,\"wb\") as raw:\n                    with gzip.GzipFile(fileobj=raw,mode=\"wb\",compresslevel=6) as gz:\n                        shutil.copyfileobj(src,gz)\n                h=hashlib.sha256()\n                with gzip.open(tmp,\"rb\") as f:\n                    for c in iter(lambda:f.read(1024*1024),b\"\"):h.update(c)\n                if h.hexdigest()!=sha(p):\n                    os.remove(tmp);print(\"[验证失败保留]\",p);continue\n                ns=os.path.getsize(tmp)\n                if ns>=s:\n                    os.remove(tmp);continue\n                os.replace(tmp,p+\".gz\")\n                os.remove(p)\n                saved+=s-ns\n                print(\"[压缩]\",p)\n            except Exception as e:\n                try:\n                    if os.path.exists(tmp):os.remove(tmp)\n                except:pass\n                print(\"[压缩失败保留]\",p,e)\nprint(\"[临时清理字节]\",removed)\nprint(\"[压缩节省字节]\",saved)\nPY\necho\necho \"[容量复核]\"\ndu -sh \"$B/reports\" \"$B/output\" \"$B/overlay\"\necho \"================================================\"\necho \"[完成] 第二阶段安全清理\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nset -eu\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nAUD=\"$W/.cleanup_phase2_20261129\"\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：OneUI专项清理第二阶段\\n\"\necho \"================================================\"\npython3 - \"$B\" \"$AUD\" <<'PY'\nimport os,sys,hashlib,gzip,shutil\nB,A=sys.argv[1:3]\nos.makedirs(A,exist_ok=True)\nR=os.path.join(B,\"reports\")\nO=os.path.join(B,\"output\")\nprotected_names={\n\"system.img\",\"vendor.img\",\"boot.img\",\"recovery.img\",\n\"system.new.dat\",\"system.new.dat.br\",\"vendor.new.dat\",\n\"vendor.new.dat.br\",\"payload.bin\"\n}\nprotected_dirs=(\"pe12_base\",\"samsung_source\",\"PE12_Base\")\ndef protected(p):\n    n=os.path.basename(p)\n    rel=os.path.relpath(p,B)\n    if n in protected_names:return True\n    if any(x in rel.split(os.sep) for x in protected_dirs):return True\n    return False\ndef sha(p):\n    h=hashlib.sha256()\n    with open(p,\"rb\") as f:\n        for c in iter(lambda:f.read(1024*1024),b\"\"):h.update(c)\n    return h.hexdigest()\n# 清理明显的临时缓存/残留文件，限定reports/output\nremoved=0\npatterns=(\".pyc\",\".pyo\",\".tmp\",\".temp\",\".bak\",\".swp\",\".cleanup_tmp.gz\")\nfor root in (R,O):\n    for d,dirs,files in os.walk(root):\n        dirs[:]=[x for x in dirs if x not in (\"__pycache__\",)]\n        for n in files:\n            p=os.path.join(d,n)\n            if protected(p):continue\n            if n.endswith(patterns):\n                try:\n                    s=os.path.getsize(p)\n                    os.remove(p);removed+=s\n                    print(\"[删除临时]\",p)\n                except Exception as e:print(\"[失败]\",p,e)\n        for dname in list(dirs):\n            if dname==\"__pycache__\":\n                p=os.path.join(d,dname)\n                try:\n                    shutil.rmtree(p)\n                    print(\"[删除缓存目录]\",p)\n                except Exception as e:print(\"[失败]\",p,e)\n# 压缩大型历史文本：原文件验证后替换\nsaved=0\nfor root in (R,O):\n    for d,_,files in os.walk(root):\n        for n in files:\n            p=os.path.join(d,n)\n            if protected(p) or p.endswith(\".gz\"):continue\n            if os.path.splitext(n)[1].lower() not in (\".log\",\".txt\",\".json\",\".csv\",\".xml\",\".md\",\".tsv\"):continue\n            try:\n                s=os.path.getsize(p)\n                if s<16*1024*1024:continue\n                tmp=p+\".phase2_tmp.gz\"\n                with open(p,\"rb\") as src,open(tmp,\"wb\") as raw:\n                    with gzip.GzipFile(fileobj=raw,mode=\"wb\",compresslevel=6) as gz:\n                        shutil.copyfileobj(src,gz)\n                h=hashlib.sha256()\n                with gzip.open(tmp,\"rb\") as f:\n                    for c in iter(lambda:f.read(1024*1024),b\"\"):h.update(c)\n                if h.hexdigest()!=sha(p):\n                    os.remove(tmp);print(\"[验证失败保留]\",p);continue\n                ns=os.path.getsize(tmp)\n                if ns>=s:\n                    os.remove(tmp);continue\n                os.replace(tmp,p+\".gz\")\n                os.remove(p)\n                saved+=s-ns\n                print(\"[压缩]\",p)\n            except Exception as e:\n                try:\n                    if os.path.exists(tmp):os.remove(tmp)\n                except:pass\n                print(\"[压缩失败保留]\",p,e)\nprint(\"[临时清理字节]\",removed)\nprint(\"[压缩节省字节]\",saved)\nPY\necho\necho \"[容量复核]\"\ndu -sh \"$B/reports\" \"$B/output\" \"$B/overlay\"\necho \"================================================\"\necho \"[完成] 第二阶段安全清理\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "a03f3e9f688972fa8e291325f8bf5c6a912f1d61209481db73353c042ffab40d",
+    "size_bytes": 4025,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 17537593344
+    }
+  },
+  "log": {
+    "local_raw_sha256": "b95ebff2f3b4607eb1e8a1f74e68c2f2316a62db3d6e3cc5ac0710ef224b5c73",
+    "uploaded_redacted_sha256": "b95ebff2f3b4607eb1e8a1f74e68c2f2316a62db3d6e3cc5ac0710ef224b5c73",
+    "raw_size_bytes": 6743,
+    "redacted_size_bytes": 6743
+  }
+}
