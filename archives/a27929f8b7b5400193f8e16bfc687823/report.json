@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "a27929f8b7b5400193f8e16bfc687823",
+  "started_at": "2026-11-29T21:12:36.520026+08:00",
+  "ended_at": "2026-11-29T21:12:47.086456+08:00",
+  "duration_seconds": 10.59,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp\"\nC=\"$W/_Cloud_Workspace\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：Debian 第二阶段深度清理前审计\\n\"\necho \"================================================\"\n\necho\necho \"[1] 大于200MiB的文件清单（前120项）\"\nfind \"$W\" -xdev -type f -size +200M \\\n    -printf \"%s\\t%TY-%Tm-%Td %TH:%TM\\t%p\\n\" 2>/dev/null |\n    sort -nr | head -120 |\n    awk -F \"\\t\" '{\n        printf \"%8.2f GiB | %s | %s\\n\",$1/1073741824,$2,$3\n    }'\n\necho\necho \"[2] 嵌套工作区详细容量\"\nfor D in \\\n    \"$C\" \\\n    \"$C/_Cloud_Workspace\" \\\n    \"$C/ONEUI_BUILD_STAGE_20261126/reports\" \\\n    \"$C/ONEUI_BUILD_STAGE_20261126/output\" \\\n    \"$C/ONEUI_BUILD_STAGE_20261126/overlay\"\ndo\n    if [ -d \"$D\" ]; then\n        du -sh \"$D\"\n        find \"$D\" -mindepth 1 -maxdepth 1 -type d \\\n            -printf \"%f\\n\" 2>/dev/null\n    fi\ndone\n\necho\necho \"[3] 同名目录候选（只列出，不判定重复）\"\nfind \"$C\" -type d \\\n    \\( -name \"boot_unpack*\" -o \\\n       -name \"boot_unpacked*\" -o \\\n       -name \"recovery_unpack*\" -o \\\n       -name \"recovery_unpacked*\" \\) \\\n    -print 2>/dev/null\n\necho\necho \"[4] Jellyfin 文件和目录残留\"\nfind \"$P\" -xdev \\\n    \\( -iname \"*jellyfin*\" -o -iname \"*jellyfin-server*\" \\) \\\n    -print 2>/dev/null | head -200\n\necho\necho \"[5] Jellyfin 软件包安装记录\"\nif [ -f \"$P/var/lib/dpkg/status\" ]; then\n    awk 'BEGIN{RS=\"\";FS=\"\\n\"}\n    /Package: jellyfin/ || /Package: jellyfin-server/ ||\n    /Package: jellyfin-web/ {\n        for(i=1;i<=NF;i++)\n            if($i ~ /^(Package|Status|Version):/)\n                print $i\n        print \"\"\n    }' \"$P/var/lib/dpkg/status\"\nfi\n\necho\necho \"[6] Jellyfin 常见数据目录\"\nfor D in \\\n    \"$P/var/lib/jellyfin\" \\\n    \"$P/var/cache/jellyfin\" \\\n    \"$P/var/log/jellyfin\" \\\n    \"$P/etc/jellyfin\" \\\n    \"$P/srv/jellyfin\" \\\n    \"$P/opt/jellyfin\"\ndo\n    if [ -e \"$D\" ]; then\n        du -sh \"$D\"\n        ls -ld \"$D\"\n    fi\ndone\n\necho\necho \"[7] 当前 Jellyfin 进程\"\nps -A 2>/dev/null | grep -i jellyfin | grep -v grep || true\n\necho\necho \"[8] ROM 工作区关键目录存在性\"\nfor D in \\\n    \"$C/ONEUI_BUILD_STAGE_20261126\" \\\n    \"$C/PE12_ELF_EXTRACT_20261126\" \\\n    \"$C/PE12_APEX_PAYLOADS_20261126\" \\\n    \"$C/SAMSUNG_CONFIG_EXTRACT_20261126\" \\\n    \"$C/_Cloud_Workspace/PE12_DATA_VERIFY_20261128\"\ndo\n    if [ -d \"$D\" ]; then\n        printf \"[存在] \"\n        du -sh \"$D\"\n    else\n        printf \"[缺失] %s\\n\" \"$D\"\n    fi\ndone\n\necho\necho \"================================================\"\necho \"[完成] 第二阶段只读审计结束。\"\necho \"[安全] 未删除、移动或修改任何文件。\"\necho \"================================================\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp\"\nC=\"$W/_Cloud_Workspace\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：Debian 第二阶段深度清理前审计\\n\"\necho \"================================================\"\n\necho\necho \"[1] 大于200MiB的文件清单（前120项）\"\nfind \"$W\" -xdev -type f -size +200M \\\n    -printf \"%s\\t%TY-%Tm-%Td %TH:%TM\\t%p\\n\" 2>/dev/null |\n    sort -nr | head -120 |\n    awk -F \"\\t\" '{\n        printf \"%8.2f GiB | %s | %s\\n\",$1/1073741824,$2,$3\n    }'\n\necho\necho \"[2] 嵌套工作区详细容量\"\nfor D in \\\n    \"$C\" \\\n    \"$C/_Cloud_Workspace\" \\\n    \"$C/ONEUI_BUILD_STAGE_20261126/reports\" \\\n    \"$C/ONEUI_BUILD_STAGE_20261126/output\" \\\n    \"$C/ONEUI_BUILD_STAGE_20261126/overlay\"\ndo\n    if [ -d \"$D\" ]; then\n        du -sh \"$D\"\n        find \"$D\" -mindepth 1 -maxdepth 1 -type d \\\n            -printf \"%f\\n\" 2>/dev/null\n    fi\ndone\n\necho\necho \"[3] 同名目录候选（只列出，不判定重复）\"\nfind \"$C\" -type d \\\n    \\( -name \"boot_unpack*\" -o \\\n       -name \"boot_unpacked*\" -o \\\n       -name \"recovery_unpack*\" -o \\\n       -name \"recovery_unpacked*\" \\) \\\n    -print 2>/dev/null\n\necho\necho \"[4] Jellyfin 文件和目录残留\"\nfind \"$P\" -xdev \\\n    \\( -iname \"*jellyfin*\" -o -iname \"*jellyfin-server*\" \\) \\\n    -print 2>/dev/null | head -200\n\necho\necho \"[5] Jellyfin 软件包安装记录\"\nif [ -f \"$P/var/lib/dpkg/status\" ]; then\n    awk 'BEGIN{RS=\"\";FS=\"\\n\"}\n    /Package: jellyfin/ || /Package: jellyfin-server/ ||\n    /Package: jellyfin-web/ {\n        for(i=1;i<=NF;i++)\n            if($i ~ /^(Package|Status|Version):/)\n                print $i\n        print \"\"\n    }' \"$P/var/lib/dpkg/status\"\nfi\n\necho\necho \"[6] Jellyfin 常见数据目录\"\nfor D in \\\n    \"$P/var/lib/jellyfin\" \\\n    \"$P/var/cache/jellyfin\" \\\n    \"$P/var/log/jellyfin\" \\\n    \"$P/etc/jellyfin\" \\\n    \"$P/srv/jellyfin\" \\\n    \"$P/opt/jellyfin\"\ndo\n    if [ -e \"$D\" ]; then\n        du -sh \"$D\"\n        ls -ld \"$D\"\n    fi\ndone\n\necho\necho \"[7] 当前 Jellyfin 进程\"\nps -A 2>/dev/null | grep -i jellyfin | grep -v grep || true\n\necho\necho \"[8] ROM 工作区关键目录存在性\"\nfor D in \\\n    \"$C/ONEUI_BUILD_STAGE_20261126\" \\\n    \"$C/PE12_ELF_EXTRACT_20261126\" \\\n    \"$C/PE12_APEX_PAYLOADS_20261126\" \\\n    \"$C/SAMSUNG_CONFIG_EXTRACT_20261126\" \\\n    \"$C/_Cloud_Workspace/PE12_DATA_VERIFY_20261128\"\ndo\n    if [ -d \"$D\" ]; then\n        printf \"[存在] \"\n        du -sh \"$D\"\n    else\n        printf \"[缺失] %s\\n\" \"$D\"\n    fi\ndone\n\necho\necho \"================================================\"\necho \"[完成] 第二阶段只读审计结束。\"\necho \"[安全] 未删除、移动或修改任何文件。\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "c0cf572abccc03e01a5080f7cae2477f8d074d1d285e73c140e546e458a2482e",
+    "size_bytes": 3198,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 8196333568
+    }
+  },
+  "log": {
+    "local_raw_sha256": "7644743f658230b07774039633d726367c03b68f0e4bd58e1f73bca3574ff2f7",
+    "uploaded_redacted_sha256": "7644743f658230b07774039633d726367c03b68f0e4bd58e1f73bca3574ff2f7",
+    "raw_size_bytes": 14770,
+    "redacted_size_bytes": 14770
+  }
+}
