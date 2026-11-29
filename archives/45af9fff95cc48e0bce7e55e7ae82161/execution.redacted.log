@@ -1,0 +1,133 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：45af9fff95cc48e0bce7e55e7ae82161
+开始时间：2026-11-29T21:37:33.478459+08:00
+命令：bash -c 
+set -u
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+O="$B/output"
+R="$B/reports"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：ROM 工程第三轮探测产物清理\n"
+echo "================================================"
+
+CANDIDATES=(
+"$R/elf_probe"
+"$R/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127"
+"$R/apk_alignment_probe"
+"$R/apk_original_probe"
+"$R/pe12_permission_probe"
+"$R/ART_TOOLCHAIN_PROBE_20261128"
+"$R/apk_signature_probe"
+"$R/SELINUX_SMOKE_PROBE_20261127"
+"$R/apk_metadata_probe"
+"$R/apk_decode_probe"
+"$R"
+)
+
+# 不允许把 reports 根目录加入删除队列
+unset CANDIDATES
+CANDIDATES=(
+"$R/elf_probe"
+"$R/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127"
+"$R/apk_alignment_probe"
+"$R/apk_original_probe"
+"$R/pe12_permission_probe"
+"$R/ART_TOOLCHAIN_PROBE_20261128"
+"$R/apk_signature_probe"
+"$R/SELINUX_SMOKE_PROBE_20261127"
+"$R/apk_metadata_probe"
+"$R/apk_decode_probe"
+"$O/cdex_debug_preserve_final_20261128"
+"$O/qmgd_test"
+)
+
+TOTAL=0
+for D in "${CANDIDATES[@]}"; do
+  if [ -d "$D" ]; then
+    S=$(du -sb "$D" 2>/dev/null | awk "{print \$1}")
+    S=${S:-0}
+    echo "[候选] $D"
+    echo "[容量] $S bytes"
+    rm -rf -- "$D"
+    if [ ! -e "$D" ]; then
+      echo "[删除成功]"
+      TOTAL=$((TOTAL+S))
+    else
+      echo "[失败]"
+    fi
+  fi
+done
+
+echo
+echo "[复核] 目标目录残留"
+for D in "${CANDIDATES[@]}"; do
+  [ -e "$D" ] && echo "[残留] $D"
+done
+
+echo
+echo "[容量复核]"
+du -sh "$W" "$B" "$R" "$O" 2>/dev/null || true
+
+echo
+echo "================================================"
+echo "[回收候选累计] $TOTAL bytes"
+echo "[完成] 第三轮清理"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：755ab59bda3476c4aa0975fe9cf69d2f33b0ac1b6589bb2c730a56e438232309
+------------------------------------------------
+================================================
+[1;92m执行[0m：ROM 工程第三轮探测产物清理
+================================================
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/elf_probe
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_DEX_PARSER_ALTERNATIVE_PROBE_20261127
+[容量] 60860611 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_alignment_probe
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_original_probe
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/pe12_permission_probe
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ART_TOOLCHAIN_PROBE_20261128
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_signature_probe
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/SELINUX_SMOKE_PROBE_20261127
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_metadata_probe
+[容量] 0 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/apk_decode_probe
+[容量] 53548293 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/cdex_debug_preserve_final_20261128
+[容量] 55402496 bytes
+[删除成功]
+[候选] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/qmgd_test
+[容量] 0 bytes
+[删除成功]
+
+[复核] 目标目录残留
+
+[容量复核]
+30G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace
+
+================================================
+[回收候选累计] 169811400 bytes
+[完成] 第三轮清理
+================================================
+
+[命令退出状态] 0
