@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "73d3192d98e04523b87a485bbdf6e505",
+  "started_at": "2026-11-29T21:49:02.515445+08:00",
+  "ended_at": "2026-11-29T21:50:17.481675+08:00",
+  "duration_seconds": 74.98,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nset -eu\n\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nAUD=\"$W/.cleanup_audit_20261129\"\nmkdir -p \"$AUD\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：修复哈希审计并清理冗余资产\\n\"\necho \"================================================\"\n\n# 重新扫描并计算哈希\nfind \"$B/reports\" \"$B/output\" -xdev -type f -size +64M -printf \"%s\\t%p\\n\" > \"$AUD/candidates.tsv\"\n: > \"$AUD/hash.tsv\"\n\nwhile IFS=\"$(printf \"\\t\")\" read -r SIZE FILE; do\n  [ -f \"$FILE\" ] || continue\n  HASH=\"$(sha256sum \"$FILE\" | cut -d\" \" -f1)\"\n  printf \"%s\\t%s\\t%s\\n\" \"$HASH\" \"$SIZE\" \"$FILE\" >> \"$AUD/hash.tsv\"\ndone < \"$AUD/candidates.tsv\"\n\necho \"[重复哈希清单]\"\npython3 - \"$AUD/hash.tsv\" <<PY\nimport collections,sys\ngroups=collections.defaultdict(list)\nwith open(sys.argv[1],encoding=\"utf-8\") as f:\n    for line in f:\n        p=line.rstrip(\"\\n\").split(\"\\t\",2)\n        if len(p)==3:\n            groups[p[0]].append((p[1],p[2]))\nfor h,items in groups.items():\n    if len(items)>1:\n        print(\"SHA256:\",h)\n        for size,path in items:\n            print(size,path)\nPY\n\n# Samsung 镜像严格验证重复后才删除 reports 中副本\nS1=\"$B/reports/samsung_image_read_probe/system.readonly.raw.img\"\nS2=\"$B/overlay/samsung_source/system.expanded.img\"\n\nif [ -f \"$S1\" ] && [ -f \"$S2\" ]; then\n  H1=\"$(sha256sum \"$S1\" | cut -d\" \" -f1)\"\n  H2=\"$(sha256sum \"$S2\" | cut -d\" \" -f1)\"\n  if [ \"$H1\" = \"$H2\" ]; then\n    rm -f \"$S1\"\n    echo \"[删除] 已验证完全重复的 Samsung probe 镜像\"\n  else\n    echo \"[保留] Samsung 镜像哈希不同\"\n  fi\nfi\n\n# 同名 APK 只有跨路径且哈希一致才删除\nfor NAME in WebViewGoogle.apk GmsCore.apk; do\n  LIST=\"$AUD/${NAME}.list\"\n  find \"$B/reports\" -xdev -type f -name \"$NAME\" -print > \"$LIST\"\n  python3 - \"$LIST\" <<PY\nimport hashlib,sys,os\npaths=[x.strip() for x in open(sys.argv[1],encoding=\"utf-8\") if x.strip()]\ngroups={}\nfor p in paths:\n    if not os.path.isfile(p): continue\n    h=hashlib.sha256()\n    with open(p,\"rb\") as f:\n        for chunk in iter(lambda:f.read(1024*1024),b\"\"):\n            h.update(chunk)\n    groups.setdefault(h.hexdigest(),[]).append(p)\nfor h,items in groups.items():\n    if len(items)>1:\n        for p in items[1:]:\n            os.remove(p)\n            print(\"[删除重复]\",p)\nPY\ndone\n\necho\necho \"[清理临时反汇编产物]\"\nfor D in \\\n\"$B/output/systemui_dis_run_20261128\" \\\n\"$B/output/secsettings_dis_run_20261128\"; do\n  if [ -d \"$D\" ]; then\n    case \"$D\" in\n      \"$B/output/\"*)\n        du -sh \"$D\"\n        rm -rf \"$D\"\n        echo \"[已删除] $D\"\n        ;;\n    esac\n  fi\ndone\n\necho\necho \"[目录容量]\"\ndu -sh \"$B/reports\" \"$B/output\" \"$B/overlay\"\n\necho\necho \"[完成] 本轮处理\"\necho \"================================================\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nset -eu\n\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nAUD=\"$W/.cleanup_audit_20261129\"\nmkdir -p \"$AUD\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：修复哈希审计并清理冗余资产\\n\"\necho \"================================================\"\n\n# 重新扫描并计算哈希\nfind \"$B/reports\" \"$B/output\" -xdev -type f -size +64M -printf \"%s\\t%p\\n\" > \"$AUD/candidates.tsv\"\n: > \"$AUD/hash.tsv\"\n\nwhile IFS=\"$(printf \"\\t\")\" read -r SIZE FILE; do\n  [ -f \"$FILE\" ] || continue\n  HASH=\"$(sha256sum \"$FILE\" | cut -d\" \" -f1)\"\n  printf \"%s\\t%s\\t%s\\n\" \"$HASH\" \"$SIZE\" \"$FILE\" >> \"$AUD/hash.tsv\"\ndone < \"$AUD/candidates.tsv\"\n\necho \"[重复哈希清单]\"\npython3 - \"$AUD/hash.tsv\" <<PY\nimport collections,sys\ngroups=collections.defaultdict(list)\nwith open(sys.argv[1],encoding=\"utf-8\") as f:\n    for line in f:\n        p=line.rstrip(\"\\n\").split(\"\\t\",2)\n        if len(p)==3:\n            groups[p[0]].append((p[1],p[2]))\nfor h,items in groups.items():\n    if len(items)>1:\n        print(\"SHA256:\",h)\n        for size,path in items:\n            print(size,path)\nPY\n\n# Samsung 镜像严格验证重复后才删除 reports 中副本\nS1=\"$B/reports/samsung_image_read_probe/system.readonly.raw.img\"\nS2=\"$B/overlay/samsung_source/system.expanded.img\"\n\nif [ -f \"$S1\" ] && [ -f \"$S2\" ]; then\n  H1=\"$(sha256sum \"$S1\" | cut -d\" \" -f1)\"\n  H2=\"$(sha256sum \"$S2\" | cut -d\" \" -f1)\"\n  if [ \"$H1\" = \"$H2\" ]; then\n    rm -f \"$S1\"\n    echo \"[删除] 已验证完全重复的 Samsung probe 镜像\"\n  else\n    echo \"[保留] Samsung 镜像哈希不同\"\n  fi\nfi\n\n# 同名 APK 只有跨路径且哈希一致才删除\nfor NAME in WebViewGoogle.apk GmsCore.apk; do\n  LIST=\"$AUD/${NAME}.list\"\n  find \"$B/reports\" -xdev -type f -name \"$NAME\" -print > \"$LIST\"\n  python3 - \"$LIST\" <<PY\nimport hashlib,sys,os\npaths=[x.strip() for x in open(sys.argv[1],encoding=\"utf-8\") if x.strip()]\ngroups={}\nfor p in paths:\n    if not os.path.isfile(p): continue\n    h=hashlib.sha256()\n    with open(p,\"rb\") as f:\n        for chunk in iter(lambda:f.read(1024*1024),b\"\"):\n            h.update(chunk)\n    groups.setdefault(h.hexdigest(),[]).append(p)\nfor h,items in groups.items():\n    if len(items)>1:\n        for p in items[1:]:\n            os.remove(p)\n            print(\"[删除重复]\",p)\nPY\ndone\n\necho\necho \"[清理临时反汇编产物]\"\nfor D in \\\n\"$B/output/systemui_dis_run_20261128\" \\\n\"$B/output/secsettings_dis_run_20261128\"; do\n  if [ -d \"$D\" ]; then\n    case \"$D\" in\n      \"$B/output/\"*)\n        du -sh \"$D\"\n        rm -rf \"$D\"\n        echo \"[已删除] $D\"\n        ;;\n    esac\n  fi\ndone\n\necho\necho \"[目录容量]\"\ndu -sh \"$B/reports\" \"$B/output\" \"$B/overlay\"\n\necho\necho \"[完成] 本轮处理\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "299f91c1f684e8f65baf18d9901cad315a20f757f1da949c0d4ad7d3ebd43511",
+    "size_bytes": 3279,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 14875197440
+    }
+  },
+  "log": {
+    "local_raw_sha256": "2e9565b8a2aa9170e78ddeca33acea99e2bb334db6fffa597bd57a6f85c59c79",
+    "uploaded_redacted_sha256": "2e9565b8a2aa9170e78ddeca33acea99e2bb334db6fffa597bd57a6f85c59c79",
+    "raw_size_bytes": 5858,
+    "redacted_size_bytes": 5858
+  }
+}
