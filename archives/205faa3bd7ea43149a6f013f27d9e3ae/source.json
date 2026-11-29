@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c B=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"; echo \"================================================\"; printf \"\\033[1;92m执行\\033[0m：小文件清理报告归档\\n\"; echo \"================================================\"; test -s \"$B/.cleanup_phase4_20261129/onepass_small_cleanup.json\" || exit 2; cat \"$B/.cleanup_phase4_20261129/onepass_small_cleanup.json\"; echo \"[归档] 清理报告及日志已生成\""
+}
