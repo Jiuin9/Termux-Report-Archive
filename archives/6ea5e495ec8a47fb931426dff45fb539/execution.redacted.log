@@ -1,0 +1,97 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：6ea5e495ec8a47fb931426dff45fb539
+开始时间：2026-11-29T21:46:10.725369+08:00
+命令：bash -c 
+set -eu
+
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+AUD="$W/.cleanup_audit_20261129"
+mkdir -p "$AUD"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：One UI ROM 冗余资产核验与清理\n"
+echo "================================================"
+
+# 1. 完整记录候选项，不触碰 overlay
+find "$B/reports" "$B/output" -xdev -type f -size +64M \
+  -printf "%s\t%p\n" > "$AUD/candidates.tsv"
+
+# 2. 对候选项计算 SHA256，记录结果
+: > "$AUD/hash.tsv"
+while IFS="$(printf "\t")" read -r SIZE FILE; do
+  [ -f "$FILE" ] || continue
+  HASH="$(sha256sum "$FILE" | cut -d" " -f1)"
+  printf "%s\t%s\t%s\n" "$HASH" "$SIZE" "$FILE" >> "$AUD/hash.tsv"
+done < "$AUD/candidates.tsv"
+
+echo
+echo "[SHA256重复组]"
+awk -F"\t" 
+源码状态：not_detected
+源码 SHA256：7995648be8abb569f75b50751899713a9fdedf666eb4c2774c5bfec16b957136
+------------------------------------------------
+================================================
+[1;92m执行[0m：One UI ROM 冗余资产核验与清理
+================================================
+
+[SHA256重复组]
+Usage: awk [POSIX or GNU style options] -f progfile [--] file ...
+Usage: awk [POSIX or GNU style options] [--] 'program' file ...
+POSIX options:		GNU long options: (standard)
+	-f progfile		--file=progfile
+	-F fs			--field-separator=fs
+	-v var=val		--assign=var=val
+Short options:		GNU long options: (extensions)
+	-b			--characters-as-bytes
+	-c			--traditional
+	-C			--copyright
+	-d[file]		--dump-variables[=file]
+	-D[file]		--debug[=file]
+	-e 'program-text'	--source='program-text'
+	-E file			--exec=file
+	-g			--gen-pot
+	-h			--help
+	-i includefile		--include=includefile
+	-I			--trace
+	-k			--csv
+	-l library		--load=library
+	-L[fatal|invalid|no-ext]	--lint[=fatal|invalid|no-ext]
+	-M			--bignum
+	-N			--use-lc-numeric
+	-n			--non-decimal-data
+	-o[file]		--pretty-print[=file]
+	-O			--optimize
+	-p[file]		--profile[=file]
+	-P			--posix
+	-r			--re-interval
+	-s			--no-optimize
+	-S			--sandbox
+	-t			--lint-old
+	-V			--version
+
+To report bugs, use the `gawkbug' program.
+For full instructions, see the node `Bugs' in `gawk.info'
+which is section `Reporting Problems and Bugs' in the
+printed version.  This same information may be found at
+https://www.gnu.org/software/gawk/manual/html_node/Bugs.html.
+PLEASE do NOT try to report bugs by posting in comp.lang.awk,
+or by using a web forum such as Stack Overflow.
+
+Source code for gawk formal releases may be obtained from
+https://ftp.gnu.org/gnu/gawk/.
+
+Source code for gawk beta releases may be obtained from
+https://www.skeeve.com/gawk/.
+
+Alpha and beta releases have a version number >= 60 or that end in a letter.
+
+gawk is a pattern scanning and processing language.
+By default it reads standard input and writes standard output.
+
+Examples:
+	awk '{ sum += $1 }; END { print sum }' file
+	awk -F: '{ print $1 }' /etc/passwd
+
+[命令退出状态] 1
