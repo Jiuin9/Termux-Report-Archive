@@ -1,0 +1,89 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：9057c51555654359b0c534f4b562cf8e
+开始时间：2026-11-29T21:17:07.213128+08:00
+命令：bash -c 
+set -u
+
+B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"
+
+FILES=(
+"$B/overlay/samsung_source/system.expanded.img"
+"$B/reports/samsung_image_read_probe/system.readonly.raw.img"
+"$B/reports/samsung_image_read_probe/system.sparse.readonly.img"
+"$B/overlay/samsung_source/system.img.ext4"
+"$B/output/samsung_image_probe/system.sparse.img"
+)
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：Samsung 镜像重复性 SHA256 验证\n"
+echo "================================================"
+
+for F in "${FILES[@]}"; do
+    echo
+    echo "----------------------------------------"
+    if [ ! -f "$F" ]; then
+        echo "[缺失] $F"
+        continue
+    fi
+
+    echo "[文件] $F"
+    stat -c "[大小] %s bytes" "$F"
+    file "$F" 2>/dev/null
+    echo "[SHA256] 开始计算..."
+    sha256sum "$F" || echo "[错误] 哈希计算失败"
+done
+
+echo
+echo "================================================"
+echo "[完成] 镜像哈希核查结束。"
+echo "[安全] 全程只读，没有产生镜像副本。"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：e8a2980516be17fc548c97ee4cecb99b5627674c976d6ff7324d82be67f49952
+------------------------------------------------
+================================================
+[1;92m执行[0m：Samsung 镜像重复性 SHA256 验证
+================================================
+
+----------------------------------------
+[文件] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.expanded.img
+[大小] 4561305600 bytes
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.expanded.img: Linux rev 1.0 ext4 filesystem data, UUID=992ae690-1721-5074-84e0-1cc4a9e3d2ba, volume name "system" (extents) (large files) (huge files)
+[SHA256] 开始计算...
+2ba5f7ef6479ceace07851dd8ee00a405a165f3bc4cc7d4dc6a1a31888e86bae  /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.expanded.img
+
+----------------------------------------
+[文件] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img
+[大小] 4561305600 bytes
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img: Linux rev 1.0 ext4 filesystem data, UUID=992ae690-1721-5074-84e0-1cc4a9e3d2ba, volume name "system" (extents) (large files) (huge files)
+[SHA256] 开始计算...
+6723c18c3c5f44bbb49526c7f9c9637d939dd497f41abc118621a149232966d8  /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img
+
+----------------------------------------
+[文件] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.sparse.readonly.img
+[大小] 3921633620 bytes
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.sparse.readonly.img: Android sparse image, version: 1.0, Total of 1113600 4096-byte output blocks in 26 input chunks.
+[SHA256] 开始计算...
+a352be3e5beeca59cbd27dc96041f0a76d5b394c88c2a16c23d076b0f42266db  /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.sparse.readonly.img
+
+----------------------------------------
+[文件] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.img.ext4
+[大小] 3921633620 bytes
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.img.ext4: Android sparse image, version: 1.0, Total of 1113600 4096-byte output blocks in 26 input chunks.
+[SHA256] 开始计算...
+a352be3e5beeca59cbd27dc96041f0a76d5b394c88c2a16c23d076b0f42266db  /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.img.ext4
+
+----------------------------------------
+[文件] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/samsung_image_probe/system.sparse.img
+[大小] 2065334272 bytes
+/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/samsung_image_probe/system.sparse.img: Android sparse image, version: 1.0, Total of 1113600 4096-byte output blocks in 26 input chunks.
+[SHA256] 开始计算...
+416665a5d315e630bcf5228fa4997a8afffaa81d4aafc0bc1f4a89f2471b08a4  /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/samsung_image_probe/system.sparse.img
+
+================================================
+[完成] 镜像哈希核查结束。
+[安全] 全程只读，没有产生镜像副本。
+================================================
+
+[命令退出状态] 0
