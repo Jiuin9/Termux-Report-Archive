@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "8dfc9632fcf94a818e082f0d45c12a66",
+  "started_at": "2026-11-29T21:31:05.956414+08:00",
+  "ended_at": "2026-11-29T21:31:15.684769+08:00",
+  "duration_seconds": 9.772,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nset -u\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nO=\"$B/output\"\nR=\"$B/reports\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：ROM 无用探测产物专项清理\\n\"\necho \"================================================\"\n\n# 仅针对明确命名的临时测试/探测输出\nCANDIDATES=(\n\"$O/samsung_image_probe\"\n\"$O/vdex_test_0\"\n\"$O/vdex_test_1\"\n\"$O/toolchain_version_probe_20261128\"\n\"$O/VDEX_EXTRACTOR_HELP_20261128\"\n\"$O/DEX_MAGIC_RECHECK_20261128\"\n\"$O/PE12_BOOT_FILE_PROBE_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/PE12_BOOT_FILE_PROBE_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/selinux_compile_probe_20261128\"\n\"$O/feature_shim_build_probe_20261128\"\n\"$O/cdex_map_probe_20261128\"\n\"$O/cdex_map_audit_probe_20261128\"\n\"$O/cdex_table_probe_20261128\"\n\"$O/cdex_debug_preserve_probe_20261128\"\n\"$O/cdex_debug_preserve_probe_20261128_v2\"\n\"$O/cdex_debug_preserve_probe_20261128_v3\"\n\"$O/cdex_debug_preserve_probe_20261128_v4\"\n\"$O/cdex_debug_preserve_probe_20261128_v5\"\n\"$O/cdex_debug_preserve_probe_20261128_v6\"\n\"$O/cdex_debug_preserve_probe_20261128_v7\"\n\"$O/cdex_debug_preserve_probe_20261128_v8\"\n\"$O/qg11_probe_20261128\"\n\"$O/donor_feature_jar_probe_20261128\"\n\"$O/ART_BOOTCLASSPATH_SINGLE_CLASS_PROBE_20261128\"\n\"$O/VDEX_EXTRACTOR_HELP_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/PE12_BOOT_FILE_PROBE_20261128\"\n\"$O/boot_framework_dis_20261128\"\n)\n\nTOTAL=0\nfor D in \"${CANDIDATES[@]}\"; do\n if [ -d \"$D\" ]; then\n   S=$(du -sb \"$D\" 2>/dev/null | awk \"{print \\$1}\")\n   S=${S:-0}\n   echo \"[删除候选] $D\"\n   echo \"[容量] $S bytes\"\n   rm -rf -- \"$D\"\n   if [ ! -e \"$D\" ]; then\n     echo \"[删除成功]\"\n     TOTAL=$((TOTAL+S))\n   else\n     echo \"[删除失败]\"\n   fi\n fi\ndone\n\necho\necho \"[清理] 工程内部临时文件\"\nfind \"$B\" -xdev -type f \\( \\\n -iname \"*.tmp\" -o -iname \"*.temp\" -o -iname \"*.swp\" \\\n -o -iname \"*.bak\" -o -iname \"*.old\" \\\n \\) -print -delete 2>/dev/null\n\necho\necho \"[清理] Debian 临时目录\"\nfind \"$P/tmp\" \"$P/var/tmp\" -mindepth 1 -maxdepth 1 -exec rm -rf -- {} + 2>/dev/null || true\n\necho\necho \"[容量] 当前工程\"\ndu -sh \"$W\" \"$B\" 2>/dev/null\n\necho\necho \"================================================\"\necho \"[完成] 本轮专项清理结束\"\necho \"[回收候选累计] $TOTAL bytes\"\necho \"================================================\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nset -u\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nO=\"$B/output\"\nR=\"$B/reports\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：ROM 无用探测产物专项清理\\n\"\necho \"================================================\"\n\n# 仅针对明确命名的临时测试/探测输出\nCANDIDATES=(\n\"$O/samsung_image_probe\"\n\"$O/vdex_test_0\"\n\"$O/vdex_test_1\"\n\"$O/toolchain_version_probe_20261128\"\n\"$O/VDEX_EXTRACTOR_HELP_20261128\"\n\"$O/DEX_MAGIC_RECHECK_20261128\"\n\"$O/PE12_BOOT_FILE_PROBE_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/PE12_BOOT_FILE_PROBE_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/selinux_compile_probe_20261128\"\n\"$O/feature_shim_build_probe_20261128\"\n\"$O/cdex_map_probe_20261128\"\n\"$O/cdex_map_audit_probe_20261128\"\n\"$O/cdex_table_probe_20261128\"\n\"$O/cdex_debug_preserve_probe_20261128\"\n\"$O/cdex_debug_preserve_probe_20261128_v2\"\n\"$O/cdex_debug_preserve_probe_20261128_v3\"\n\"$O/cdex_debug_preserve_probe_20261128_v4\"\n\"$O/cdex_debug_preserve_probe_20261128_v5\"\n\"$O/cdex_debug_preserve_probe_20261128_v6\"\n\"$O/cdex_debug_preserve_probe_20261128_v7\"\n\"$O/cdex_debug_preserve_probe_20261128_v8\"\n\"$O/qg11_probe_20261128\"\n\"$O/donor_feature_jar_probe_20261128\"\n\"$O/ART_BOOTCLASSPATH_SINGLE_CLASS_PROBE_20261128\"\n\"$O/VDEX_EXTRACTOR_HELP_20261128\"\n\"$O/PE12_BOOT_UNPACK_RO_20261128\"\n\"$O/PE12_BOOT_FILE_PROBE_20261128\"\n\"$O/boot_framework_dis_20261128\"\n)\n\nTOTAL=0\nfor D in \"${CANDIDATES[@]}\"; do\n if [ -d \"$D\" ]; then\n   S=$(du -sb \"$D\" 2>/dev/null | awk \"{print \\$1}\")\n   S=${S:-0}\n   echo \"[删除候选] $D\"\n   echo \"[容量] $S bytes\"\n   rm -rf -- \"$D\"\n   if [ ! -e \"$D\" ]; then\n     echo \"[删除成功]\"\n     TOTAL=$((TOTAL+S))\n   else\n     echo \"[删除失败]\"\n   fi\n fi\ndone\n\necho\necho \"[清理] 工程内部临时文件\"\nfind \"$B\" -xdev -type f \\( \\\n -iname \"*.tmp\" -o -iname \"*.temp\" -o -iname \"*.swp\" \\\n -o -iname \"*.bak\" -o -iname \"*.old\" \\\n \\) -print -delete 2>/dev/null\n\necho\necho \"[清理] Debian 临时目录\"\nfind \"$P/tmp\" \"$P/var/tmp\" -mindepth 1 -maxdepth 1 -exec rm -rf -- {} + 2>/dev/null || true\n\necho\necho \"[容量] 当前工程\"\ndu -sh \"$W\" \"$B\" 2>/dev/null\n\necho\necho \"================================================\"\necho \"[完成] 本轮专项清理结束\"\necho \"[回收候选累计] $TOTAL bytes\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "4e3f5b3fd896d43b1c1c8195c451d87ea2d80027b0db57afa5ff70c763836e98",
+    "size_bytes": 2851,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 12116799488
+    }
+  },
+  "log": {
+    "local_raw_sha256": "344daba7d3e8b1216243fadc47443c54d69fed8738a16d5d91daf77cd9c18784",
+    "uploaded_redacted_sha256": "344daba7d3e8b1216243fadc47443c54d69fed8738a16d5d91daf77cd9c18784",
+    "raw_size_bytes": 8940,
+    "redacted_size_bytes": 8940
+  }
+}
