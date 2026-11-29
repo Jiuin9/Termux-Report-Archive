@@ -1,0 +1,13 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：0c21c4715ff14504993031add2765f91
+开始时间：2026-11-30T03:41:09.995001+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 /data/data/com.termux/files/home/move_to_OP.py
+源码状态：captured
+源码 SHA256：7c033ccd9b44775dc8b0cae0267f7f6205fe230af9f1e3553d64b8f047eafaa8
+------------------------------------------------
+================================================
+[1;92m执行[0m：移动已核对清理文件到 Download/OP
+================================================
+[停止] 候选清单不存在：/data/data/com.termux/files/home/OP_candidates.txt
+
+[命令退出状态] 2
