@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c \nset -eu\n\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nAUD=\"$W/.cleanup_audit_20261129\"\nmkdir -p \"$AUD\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：One UI ROM 冗余资产核验与清理\\n\"\necho \"================================================\"\n\n# 1. 完整记录候选项，不触碰 overlay\nfind \"$B/reports\" \"$B/output\" -xdev -type f -size +64M \\\n  -printf \"%s\\t%p\\n\" > \"$AUD/candidates.tsv\"\n\n# 2. 对候选项计算 SHA256，记录结果\n: > \"$AUD/hash.tsv\"\nwhile IFS=\"$(printf \"\\t\")\" read -r SIZE FILE; do\n  [ -f \"$FILE\" ] || continue\n  HASH=\"$(sha256sum \"$FILE\" | cut -d\" \" -f1)\"\n  printf \"%s\\t%s\\t%s\\n\" \"$HASH\" \"$SIZE\" \"$FILE\" >> \"$AUD/hash.tsv\"\ndone < \"$AUD/candidates.tsv\"\n\necho\necho \"[SHA256重复组]\"\nawk -F\"\\t\" "
+}
