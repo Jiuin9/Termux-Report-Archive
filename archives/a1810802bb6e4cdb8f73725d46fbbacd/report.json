@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "a1810802bb6e4cdb8f73725d46fbbacd",
+  "started_at": "2026-11-30T05:19:49.149417+08:00",
+  "ended_at": "2026-11-30T05:19:49.832387+08:00",
+  "duration_seconds": 0.705,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/bash -c \nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nD=\"$B/.cleanup_phase4_20261129\"\nPID=16065\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：深度清理任务持续监测\\n\"\necho \"================================================\"\n\necho \"[1] 进程状态\"\nif kill -0 \"$PID\" 2>/dev/null; then\n  ps -p \"$PID\" -o pid,ppid,etime,time,%cpu,%mem,state,args\nelse\n  echo \"[状态] PID $PID 已结束\"\nfi\n\necho\necho \"[2] 进程资源\"\ntop -b -n 1 | head -20\n\necho\necho \"[3] 清理目录最新文件\"\nif test -d \"$D\"; then\n  find \"$D\" -maxdepth 3 -type f -printf \"%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\\n\" | sort\nfi\n\necho\necho \"[4] 搜索深度清理报告及日志\"\nfind \"$B\" -maxdepth 3 -type f \\( -iname \"*deep*cleanup*.json\" -o -iname \"*deep*cleanup*.log\" -o -iname \"*progress*\" \\) -printf \"%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\\n\"\n\necho\necho \"[5] 深度清理脚本关键逻辑\"\nif test -f \"$D/onepass_deep_cleanup.py\"; then\n  grep -nE \"print\\\\(|REPORT|report|progress|deleted|unlink|remove|write_text\" \"$D/onepass_deep_cleanup.py\" | head -100\nelse\n  find \"$B\" -maxdepth 4 -type f -name \"onepass_deep_cleanup.py\" -print\nfi\n\necho\necho \"================================================\"\necho \"[监测结束] 未干预清理进程\"\necho \"================================================\"\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/bash",
+    "-c",
+    "\nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nD=\"$B/.cleanup_phase4_20261129\"\nPID=16065\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：深度清理任务持续监测\\n\"\necho \"================================================\"\n\necho \"[1] 进程状态\"\nif kill -0 \"$PID\" 2>/dev/null; then\n  ps -p \"$PID\" -o pid,ppid,etime,time,%cpu,%mem,state,args\nelse\n  echo \"[状态] PID $PID 已结束\"\nfi\n\necho\necho \"[2] 进程资源\"\ntop -b -n 1 | head -20\n\necho\necho \"[3] 清理目录最新文件\"\nif test -d \"$D\"; then\n  find \"$D\" -maxdepth 3 -type f -printf \"%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\\n\" | sort\nfi\n\necho\necho \"[4] 搜索深度清理报告及日志\"\nfind \"$B\" -maxdepth 3 -type f \\( -iname \"*deep*cleanup*.json\" -o -iname \"*deep*cleanup*.log\" -o -iname \"*progress*\" \\) -printf \"%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\\n\"\n\necho\necho \"[5] 深度清理脚本关键逻辑\"\nif test -f \"$D/onepass_deep_cleanup.py\"; then\n  grep -nE \"print\\\\(|REPORT|report|progress|deleted|unlink|remove|write_text\" \"$D/onepass_deep_cleanup.py\" | head -100\nelse\n  find \"$B\" -maxdepth 4 -type f -name \"onepass_deep_cleanup.py\" -print\nfi\n\necho\necho \"================================================\"\necho \"[监测结束] 未干预清理进程\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "8863087a061d01a50e1eefedfda7b79098fb08972948793f264cca2fa6245be0",
+    "size_bytes": 1719,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 18258948096
+    }
+  },
+  "log": {
+    "local_raw_sha256": "62ba31d5096f63e3b8b9578e98c3a48ea49f4a5945724acda489ba1ee385d163",
+    "uploaded_redacted_sha256": "62ba31d5096f63e3b8b9578e98c3a48ea49f4a5945724acda489ba1ee385d163",
+    "raw_size_bytes": 15212,
+    "redacted_size_bytes": 15212
+  }
+}
