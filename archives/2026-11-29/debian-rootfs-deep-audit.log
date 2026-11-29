@@ -1,0 +1,48 @@
+================================================
+执行：Debian RootFS 深度容量审计（本轮输出归档）
+================================================
+
+[1] RootFS 一级目录容量
+40G  .../rootfs
+36G  .../rootfs/root
+4.1G .../rootfs/usr
+110M .../rootfs/var
+11M  .../rootfs/etc
+4.9M .../rootfs/.l2s
+
+[2] Jellyfin 完整数据容量
+未发现标准 Jellyfin 数据目录（对应检查结果为空）。
+
+[3] ROM 工具实际安装位置
+检查结果为空。注意：原检查通过 chroot + /usr/bin/which 执行，未能定位工具；不能据此认定 ROM 工具未安装。
+
+[4] 已安装软件包数量
+1289
+
+[5] 大型文件（超过 500 MiB）
+3.0G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/_Cloud_Workspace/PE12_DATA_VERIFY_20261128/system.new.dat
+745M  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_PE12_SYSTEM_FRAMEWORK_PE12_PRODUCT_FRAMEWORK_PE12_SYSTEM_EXT_FRAMEWORK_PE12_VENDOR_APP_SAMSUNG_FRAMEWORK_SAMSUNG_PRIV_APP_PE12_ART_BOOTCLASSPATH.json
+4.3G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.readonly.raw.img
+3.7G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/system.sparse.readonly.img
+716M  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_SAMSUNG_PRIV_APP.json
+1.0G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BLOCKOTA_REBUILD_20261129/vendor.img
+3.0G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_BLOCKOTA_REBUILD_20261129/system.img
+1.4G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/PE12_OTA_FULL_PAYLOAD_20261128/system.new.dat.br
+2.0G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/samsung_image_probe/system.sparse.img
+4.3G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.expanded.img
+3.7G  .../root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay/samsung_source/system.img.ext4
+
+[6] Jellyfin 相关进程
+未发现运行中的 Jellyfin 进程（检查结果为空）。
+
+================================================
+审计结论
+================================================
+1. RootFS 约 40 GiB，其中 /root 约 36 GiB，/usr 约 4.1 GiB，/var 约 110 MiB。
+2. /root 占用主体是 MCP 与 _Cloud_Workspace ROM 工程工作区，不是已证实的 Jellyfin 数据。
+3. 当前输出没有发现标准 Jellyfin 数据目录或运行进程；尚不能据此认定其他非标准位置绝无残留。
+4. /usr 包含 ROM 工具和依赖，不应整体清理；1289 个已安装包也不能直接判定为无用。
+5. 所列大型镜像、DEX/API 清单均属于 One UI/PE12 工程候选资产。没有完成格式、SHA256、来源与引用关系核验前，不得删除或覆盖。
+6. 本轮仅归档审计输出；未执行删除、卸载、镜像修改或刷机操作。
+
+注意：此归档根据本轮对话中提供的终端输出整理；原始终端日志文件未直接从手机文件系统读取。
