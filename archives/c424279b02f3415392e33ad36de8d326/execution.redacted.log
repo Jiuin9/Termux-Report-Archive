@@ -1,0 +1,141 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：c424279b02f3415392e33ad36de8d326
+开始时间：2026-11-29T22:00:37.820196+08:00
+命令：bash -c 
+set -eu
+
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+AUD="$W/.cleanup_audit_20261129"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：深度去重、报告压缩与冗余清理\n"
+echo "================================================"
+
+python3 - "$B" "$AUD" <<'PY'
+import os,sys,hashlib,gzip,shutil
+B,A=sys.argv[1:3]
+os.makedirs(A,exist_ok=True)
+roots=[os.path.join(B,x) for x in ("reports","output","overlay")]
+def sha(p):
+    h=hashlib.sha256()
+    with open(p,"rb") as f:
+        for c in iter(lambda:f.read(1024*1024),b""):
+            h.update(c)
+    return h.hexdigest()
+
+# 全范围重复核验，优先 overlay，其次 output，最后 reports
+files=[]
+for root in roots:
+    for d,_,names in os.walk(root):
+        for n in names:
+            p=os.path.join(d,n)
+            if os.path.isfile(p):
+                try:
+                    s=os.path.getsize(p)
+                    if s>=32*1024*1024:
+                        files.append((s,p))
+                except OSError: pass
+
+hashes={}
+for s,p in files:
+    try: hashes.setdefault(sha(p),[]).append(p)
+    except Exception as e: print("[哈希失败保留]",p,e)
+
+deleted=0
+for h,group in hashes.items():
+    if len(group)<2: continue
+    group.sort(key=lambda p: (
+        0 if "/overlay/" in p else
+        1 if "/output/" in p else 2,
+        p
+    ))
+    keeper=group[0]
+    for p in group[1:]:
+        # 不删除overlay内文件
+        if "/overlay/" in p: continue
+        try:
+            os.remove(p)
+            deleted+=os.path.getsize(keeper)
+            print("[删除完全重复]",p)
+        except Exception as e: print("[删除失败]",p,e)
+
+# 压缩 reports/output 中大型可压缩文本，验证后替换
+compressed=0
+for root in roots[:2]:
+    for d,_,names in os.walk(root):
+        for n in names:
+            p=os.path.join(d,n)
+            if not os.path.isfile(p) or p.endswith(".gz"): continue
+            ext=os.path.splitext(n)[1].lower()
+            if ext not in (".json",".log",".txt",".csv",".xml",".md",".tsv"): continue
+            try:
+                size=os.path.getsize(p)
+                if size<32*1024*1024: continue
+                tmp=p+".cleanup_tmp.gz"
+                with open(p,"rb") as src,open(tmp,"wb") as raw:
+                    with gzip.GzipFile(fileobj=raw,mode="wb",compresslevel=6) as gz:
+                        shutil.copyfileobj(src,gz)
+                # 解压完整验证 SHA256
+                h=hashlib.sha256()
+                with gzip.open(tmp,"rb") as f:
+                    for c in iter(lambda:f.read(1024*1024),b""): h.update(c)
+                if h.hexdigest()!=sha(p):
+                    os.remove(tmp)
+                    print("[压缩验证失败保留]",p)
+                    continue
+                new=os.path.getsize(tmp)
+                if new>=size:
+                    os.remove(tmp)
+                    continue
+                os.replace(tmp,p+".gz")
+                os.remove(p)
+                compressed+=size-new
+                print("[压缩保留]",p,"->",new,"bytes")
+            except Exception as e:
+                try:
+                    if os.path.exists(tmp): os.remove(tmp)
+                except: pass
+                print("[压缩异常保留原文件]",p,e)
+
+print("[重复清理字节]",deleted)
+print("[压缩节省字节]",compressed)
+PY
+
+echo
+echo "[最终容量]"
+du -sh "$B/reports" "$B/output" "$B/overlay"
+echo
+echo "[完成] 已验证的重复项清理及文本压缩"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：d18434b356482db745aa6013c6412b6219c33c49b673f41f0521bc8f7fcceba0
+------------------------------------------------
+================================================
+[1;92m执行[0m：深度去重、报告压缩与冗余清理
+================================================
+[删除完全重复] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/PE12_FRAMEWORK_TREE_20261128/framework/framework-res.apk
+[删除完全重复] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/pe12_system_framework/framework/framework-res.apk
+[删除完全重复] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/PE12_FRAMEWORK_TREE_20261128/framework/oat/arm64/services.odex
+[删除完全重复] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/pe12_system_framework/framework/oat/arm64/services.odex
+[删除完全重复] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_priv_app_readonly/priv-app/GmsCore/GmsCore.apk
+[删除完全重复] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/original_apks/SAMSUNG_APP_app_WebViewGoogle_WebViewGoogle.apk
+[压缩保留] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_PE12_SYSTEM_FRAMEWORK_PE12_PRODUCT_FRAMEWORK_PE12_SYSTEM_EXT_FRAMEWORK_PE12_VENDOR_APP_SAMSUNG_FRAMEWORK_SAMSUNG_PRIV_APP_PE12_ART_BOOTCLASSPATH.json -> 30709389 bytes
+[压缩保留] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_SAMSUNG_APP.json -> 8226169 bytes
+[压缩保留] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_SAMSUNG_PRIV_APP.json -> 29324678 bytes
+[压缩保留] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/DEX_API_INVENTORY_20261127_PE12_VENDOR_APP_SAMSUNG_APP.json -> 8281452 bytes
+[压缩保留] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/systemui_dis/SystemUI_disassembly.log -> 14270991 bytes
+[重复清理字节] 382388175
+[压缩节省字节] 1945449414
+
+[最终容量]
+6.2G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports
+7.2G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output
+8.0G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay
+
+[完成] 已验证的重复项清理及文本压缩
+================================================
+
+[命令退出状态] 0
