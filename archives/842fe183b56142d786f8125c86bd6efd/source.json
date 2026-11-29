@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nfrom pathlib import Path\nroot=Path(\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\")\nprint(\"工程目录:\",root)\nif not root.exists():\n print(\"[不存在]\",root)\nelse:\n for p in root.rglob(\"*\"):\n  if p.is_file() and any(k in p.name.lower() for k in (\"clean\",\"cleanup\",\"duplicate\",\"delete\",\"manifest\",\"清理\")):\n   print(p)\n"
+}
