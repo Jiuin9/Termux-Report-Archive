@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/bash -c \necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：重试上传此前失败的完整归档\\n\"\necho \"================================================\"\n\n/data/data/com.termux/files/usr/bin/gpt-logbridge retry\nRC=$?\n\necho\necho \"[重试退出码] $RC\"\necho \"================================================\"\nexit $RC\n"
+}
