@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/bash -c \nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nD=\"$B/.cleanup_phase4_20261129\"\nPY=\"/data/data/com.termux/files/usr/bin/python3\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：快速清理完整日志与报告归档\\n\"\necho \"================================================\"\n\ntest -s \"$D/onepass_fast_cleanup.json\" || exit 2\ntest -s \"$D/onepass_fast_cleanup.py\" || exit 2\n\necho \"[报告] 完整清理报告\"\ncat \"$D/onepass_fast_cleanup.json\"\n\necho\necho \"[归档] 本次执行源码\"\ncat \"$D/onepass_fast_cleanup.py\"\n\necho\necho \"[校验] SHA256\"\n\"$PY\" -c \"\nimport hashlib\nfrom pathlib import Path\nfor p in [Path(\\\"$D/onepass_fast_cleanup.py\\\"),Path(\\\"$D/onepass_fast_cleanup.json\\\")]:\n h=hashlib.sha256(p.read_bytes()).hexdigest()\n print(h, p)\n\"\n\necho\necho \"[完成] 本次清理报告、执行源码及归档包装终端日志已交由 gpt-logbridge 统一归档\"\necho \"================================================\"\n"
+}
