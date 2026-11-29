@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "c991683458ba4243bcecb42528a3f3cf",
+  "started_at": "2026-11-30T04:54:47.311765+08:00",
+  "ended_at": "2026-11-30T04:55:11.444651+08:00",
+  "duration_seconds": 24.139,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/bash -c \necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：重试上传此前失败的完整归档\\n\"\necho \"================================================\"\n\n/data/data/com.termux/files/usr/bin/gpt-logbridge retry\nRC=$?\n\necho\necho \"[重试退出码] $RC\"\necho \"================================================\"\nexit $RC\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/bash",
+    "-c",
+    "\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：重试上传此前失败的完整归档\\n\"\necho \"================================================\"\n\n/data/data/com.termux/files/usr/bin/gpt-logbridge retry\nRC=$?\n\necho\necho \"[重试退出码] $RC\"\necho \"================================================\"\nexit $RC\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "4f1c2a771ea973ed6687cba199fac902dd981d2a43e1bfd3b5f37d50140c6aa4",
+    "size_bytes": 561,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 18258382848
+    }
+  },
+  "log": {
+    "local_raw_sha256": "4e918ce0ac1c59ebba4b3f1bef6c53e288a2241d619fa3c65d68c7d7211cf6ff",
+    "uploaded_redacted_sha256": "4e918ce0ac1c59ebba4b3f1bef6c53e288a2241d619fa3c65d68c7d7211cf6ff",
+    "raw_size_bytes": 1109,
+    "redacted_size_bytes": 1109
+  }
+}
