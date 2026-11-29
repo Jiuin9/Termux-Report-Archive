@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "b8b1e0e1a5e3447dbbd486e50f2d6e9c",
+  "started_at": "2026-11-30T04:51:57.483707+08:00",
+  "ended_at": "2026-11-30T04:52:02.746827+08:00",
+  "duration_seconds": 5.302,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/bash -c \necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：GitHub上传超时故障诊断\\n\"\necho \"================================================\"\n\necho \"[1] 上传器自检\"\n/data/data/com.termux/files/usr/bin/gpt-logbridge selfcheck\n\necho\necho \"[2] 上传器位置\"\ncommand -v gpt-logbridge\ncommand -v gpt-log\n\necho\necho \"[3] 配置文件\"\nC=\"$HOME/.config/gpt-logbridge/config.json\"\nif test -f \"$C\"; then\n  cat \"$C\"\nelse\n  echo \"[配置文件未找到]\"\nfi\n\necho\necho \"[4] 上传队列目录\"\nQ=\"$HOME/.local/share/gpt-logbridge/queue\"\nif test -d \"$Q\"; then\n  find \"$Q\" -maxdepth 3 -type f -print\nelse\n  echo \"[队列目录不存在]\"\nfi\n\necho\necho \"[5] 本次失败归档\"\nA=\"$HOME/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e\"\nif test -d \"$A\"; then\n  find \"$A\" -maxdepth 4 -type f -printf \"%p %s bytes\\n\"\nelse\n  echo \"[失败归档目录不存在]\"\nfi\n\necho\necho \"[6] 上传器运行参数\"\n /data/data/com.termux/files/usr/bin/gpt-logbridge run --help\n\necho\necho \"[7] 网络连通性测试\"\nif command -v curl >/dev/null 2>&1; then\n  curl -I -L --connect-timeout 10 --max-time 20 https://api.github.com/\n  echo \"[API测试退出码] $?\"\n  curl -I -L --connect-timeout 10 --max-time 20 https://github.com/\n  echo \"[GitHub测试退出码] $?\"\nfi\n\necho\necho \"================================================\"\necho \"[诊断完成] 未修改原归档、配置或队列\"\necho \"================================================\"\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/bash",
+    "-c",
+    "\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：GitHub上传超时故障诊断\\n\"\necho \"================================================\"\n\necho \"[1] 上传器自检\"\n/data/data/com.termux/files/usr/bin/gpt-logbridge selfcheck\n\necho\necho \"[2] 上传器位置\"\ncommand -v gpt-logbridge\ncommand -v gpt-log\n\necho\necho \"[3] 配置文件\"\nC=\"$HOME/.config/gpt-logbridge/config.json\"\nif test -f \"$C\"; then\n  cat \"$C\"\nelse\n  echo \"[配置文件未找到]\"\nfi\n\necho\necho \"[4] 上传队列目录\"\nQ=\"$HOME/.local/share/gpt-logbridge/queue\"\nif test -d \"$Q\"; then\n  find \"$Q\" -maxdepth 3 -type f -print\nelse\n  echo \"[队列目录不存在]\"\nfi\n\necho\necho \"[5] 本次失败归档\"\nA=\"$HOME/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e\"\nif test -d \"$A\"; then\n  find \"$A\" -maxdepth 4 -type f -printf \"%p %s bytes\\n\"\nelse\n  echo \"[失败归档目录不存在]\"\nfi\n\necho\necho \"[6] 上传器运行参数\"\n /data/data/com.termux/files/usr/bin/gpt-logbridge run --help\n\necho\necho \"[7] 网络连通性测试\"\nif command -v curl >/dev/null 2>&1; then\n  curl -I -L --connect-timeout 10 --max-time 20 https://api.github.com/\n  echo \"[API测试退出码] $?\"\n  curl -I -L --connect-timeout 10 --max-time 20 https://github.com/\n  echo \"[GitHub测试退出码] $?\"\nfi\n\necho\necho \"================================================\"\necho \"[诊断完成] 未修改原归档、配置或队列\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "c6ded4e065f3b5d9c1c2a5eb4713fafd829d7f44c71cde3067887ef15a331ab2",
+    "size_bytes": 1785,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 18258817024
+    }
+  },
+  "log": {
+    "local_raw_sha256": "c196f8e1d3b6d7d80af7fb8c3e8d5f9d0a8bf1bcfc80e548536527970371b09a",
+    "uploaded_redacted_sha256": "8a6c3b35fb99d9f48e0d90015fe0a366cef748a42abbad0fc62e63c72eb09778",
+    "raw_size_bytes": 11673,
+    "redacted_size_bytes": 11063
+  }
+}
