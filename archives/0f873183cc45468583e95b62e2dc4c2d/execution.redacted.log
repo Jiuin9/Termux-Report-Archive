@@ -1,0 +1,101 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：0f873183cc45468583e95b62e2dc4c2d
+开始时间：2026-11-29T21:39:49.456006+08:00
+命令：bash -c 
+set -u
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+R="$B/reports"
+O="$B/output"
+V="$B/overlay"
+TMP="/tmp/oneui_duplicate_audit_$$"
+mkdir -p "$TMP"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：第四轮大文件重复资产清理\n"
+echo "================================================"
+
+find "$B" -xdev -type f -size +128M -print0 > "$TMP/files"
+
+echo "[扫描] 大文件数量"
+tr -cd "\0" < "$TMP/files" | wc -c
+
+declare -A HASH_PATH
+TOTAL=0
+COUNT=0
+
+while IFS= read -r -d "" F; do
+  H=$(sha256sum "$F" 2>/dev/null | awk "{print \$1}")
+  [ -n "$H" ] || continue
+
+  if [ -n "${HASH_PATH[$H]+x}" ]; then
+    FIRST="${HASH_PATH[$H]}"
+    echo
+    echo "[重复哈希]"
+    echo "[保留] $FIRST"
+    echo "[副本] $F"
+
+    # 只允许清理 reports/output 内副本
+    case "$F" in
+      "$R"/*|"$O"/*)
+        case "$FIRST" in
+          "$V"/*)
+            SZ=$(stat -c %s "$F" 2>/dev/null || echo 0)
+            rm -f -- "$F"
+            if [ ! -e "$F" ]; then
+              TOTAL=$((TOTAL+SZ))
+              COUNT=$((COUNT+1))
+              echo "[删除成功] $SZ bytes"
+            fi
+            ;;
+          *)
+            echo "[跳过] 保留路径不属于 overlay，暂不删除"
+            ;;
+        esac
+        ;;
+      *)
+        echo "[跳过] 不删除其他区域资产"
+        ;;
+    esac
+  else
+    HASH_PATH["$H"]="$F"
+  fi
+done < "$TMP/files"
+
+echo
+echo "[大文件] 重新统计"
+du -sh "$W" "$R" "$O" "$V" 2>/dev/null
+
+echo
+echo "================================================"
+echo "[重复副本删除数量] $COUNT"
+echo "[回收容量] $TOTAL bytes"
+echo "[完成] 第四轮重复资产清理"
+echo "================================================"
+
+rm -rf "$TMP"
+
+源码状态：not_detected
+源码 SHA256：f4d4ac177d2391239f6e130eee20d768b2cc28785f425513a0536f2a6afbd156
+------------------------------------------------
+mkdir: cannot create directory ‘/tmp’: Read-only file system
+================================================
+[1;92m执行[0m：第四轮大文件重复资产清理
+================================================
+bash: line 16: /tmp/oneui_duplicate_audit_11879/files: No such file or directory
+[扫描] 大文件数量
+bash: line 19: /tmp/oneui_duplicate_audit_11879/files: No such file or directory
+0
+bash: line 61: /tmp/oneui_duplicate_audit_11879/files: No such file or directory
+
+[大文件] 重新统计
+30G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace
+
+================================================
+[重复副本删除数量] 0
+[回收容量] 0 bytes
+[完成] 第四轮重复资产清理
+================================================
+
+[命令退出状态] 0
