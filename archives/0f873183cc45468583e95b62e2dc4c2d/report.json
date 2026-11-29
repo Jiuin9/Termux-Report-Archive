@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "0f873183cc45468583e95b62e2dc4c2d",
+  "started_at": "2026-11-29T21:39:49.456006+08:00",
+  "ended_at": "2026-11-29T21:39:50.607657+08:00",
+  "duration_seconds": 1.16,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nset -u\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nR=\"$B/reports\"\nO=\"$B/output\"\nV=\"$B/overlay\"\nTMP=\"/tmp/oneui_duplicate_audit_$$\"\nmkdir -p \"$TMP\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：第四轮大文件重复资产清理\\n\"\necho \"================================================\"\n\nfind \"$B\" -xdev -type f -size +128M -print0 > \"$TMP/files\"\n\necho \"[扫描] 大文件数量\"\ntr -cd \"\\0\" < \"$TMP/files\" | wc -c\n\ndeclare -A HASH_PATH\nTOTAL=0\nCOUNT=0\n\nwhile IFS= read -r -d \"\" F; do\n  H=$(sha256sum \"$F\" 2>/dev/null | awk \"{print \\$1}\")\n  [ -n \"$H\" ] || continue\n\n  if [ -n \"${HASH_PATH[$H]+x}\" ]; then\n    FIRST=\"${HASH_PATH[$H]}\"\n    echo\n    echo \"[重复哈希]\"\n    echo \"[保留] $FIRST\"\n    echo \"[副本] $F\"\n\n    # 只允许清理 reports/output 内副本\n    case \"$F\" in\n      \"$R\"/*|\"$O\"/*)\n        case \"$FIRST\" in\n          \"$V\"/*)\n            SZ=$(stat -c %s \"$F\" 2>/dev/null || echo 0)\n            rm -f -- \"$F\"\n            if [ ! -e \"$F\" ]; then\n              TOTAL=$((TOTAL+SZ))\n              COUNT=$((COUNT+1))\n              echo \"[删除成功] $SZ bytes\"\n            fi\n            ;;\n          *)\n            echo \"[跳过] 保留路径不属于 overlay，暂不删除\"\n            ;;\n        esac\n        ;;\n      *)\n        echo \"[跳过] 不删除其他区域资产\"\n        ;;\n    esac\n  else\n    HASH_PATH[\"$H\"]=\"$F\"\n  fi\ndone < \"$TMP/files\"\n\necho\necho \"[大文件] 重新统计\"\ndu -sh \"$W\" \"$R\" \"$O\" \"$V\" 2>/dev/null\n\necho\necho \"================================================\"\necho \"[重复副本删除数量] $COUNT\"\necho \"[回收容量] $TOTAL bytes\"\necho \"[完成] 第四轮重复资产清理\"\necho \"================================================\"\n\nrm -rf \"$TMP\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nset -u\nP=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs\"\nW=\"$P/root/oneplus5t-files-mcp/_Cloud_Workspace\"\nB=\"$W/ONEUI_BUILD_STAGE_20261126\"\nR=\"$B/reports\"\nO=\"$B/output\"\nV=\"$B/overlay\"\nTMP=\"/tmp/oneui_duplicate_audit_$$\"\nmkdir -p \"$TMP\"\n\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：第四轮大文件重复资产清理\\n\"\necho \"================================================\"\n\nfind \"$B\" -xdev -type f -size +128M -print0 > \"$TMP/files\"\n\necho \"[扫描] 大文件数量\"\ntr -cd \"\\0\" < \"$TMP/files\" | wc -c\n\ndeclare -A HASH_PATH\nTOTAL=0\nCOUNT=0\n\nwhile IFS= read -r -d \"\" F; do\n  H=$(sha256sum \"$F\" 2>/dev/null | awk \"{print \\$1}\")\n  [ -n \"$H\" ] || continue\n\n  if [ -n \"${HASH_PATH[$H]+x}\" ]; then\n    FIRST=\"${HASH_PATH[$H]}\"\n    echo\n    echo \"[重复哈希]\"\n    echo \"[保留] $FIRST\"\n    echo \"[副本] $F\"\n\n    # 只允许清理 reports/output 内副本\n    case \"$F\" in\n      \"$R\"/*|\"$O\"/*)\n        case \"$FIRST\" in\n          \"$V\"/*)\n            SZ=$(stat -c %s \"$F\" 2>/dev/null || echo 0)\n            rm -f -- \"$F\"\n            if [ ! -e \"$F\" ]; then\n              TOTAL=$((TOTAL+SZ))\n              COUNT=$((COUNT+1))\n              echo \"[删除成功] $SZ bytes\"\n            fi\n            ;;\n          *)\n            echo \"[跳过] 保留路径不属于 overlay，暂不删除\"\n            ;;\n        esac\n        ;;\n      *)\n        echo \"[跳过] 不删除其他区域资产\"\n        ;;\n    esac\n  else\n    HASH_PATH[\"$H\"]=\"$F\"\n  fi\ndone < \"$TMP/files\"\n\necho\necho \"[大文件] 重新统计\"\ndu -sh \"$W\" \"$R\" \"$O\" \"$V\" 2>/dev/null\n\necho\necho \"================================================\"\necho \"[重复副本删除数量] $COUNT\"\necho \"[回收容量] $TOTAL bytes\"\necho \"[完成] 第四轮重复资产清理\"\necho \"================================================\"\n\nrm -rf \"$TMP\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "f4d4ac177d2391239f6e130eee20d768b2cc28785f425513a0536f2a6afbd156",
+    "size_bytes": 2196,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov  5 2026, 05:25:26) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 14874099712
+    }
+  },
+  "log": {
+    "local_raw_sha256": "5376a4e99c412908886179dfe2c1dc01d9427a0819b8816b10c1248e1ab571d3",
+    "uploaded_redacted_sha256": "5376a4e99c412908886179dfe2c1dc01d9427a0819b8816b10c1248e1ab571d3",
+    "raw_size_bytes": 3016,
+    "redacted_size_bytes": 3016
+  }
+}
