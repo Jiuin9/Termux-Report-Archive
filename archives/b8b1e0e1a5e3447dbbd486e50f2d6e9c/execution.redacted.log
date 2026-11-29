@@ -1,0 +1,171 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：b8b1e0e1a5e3447dbbd486e50f2d6e9c
+开始时间：2026-11-30T04:51:57.483707+08:00
+命令：/data/data/com.termux/files/usr/bin/bash -c 
+echo "================================================"
+printf "\033[1;92m执行\033[0m：GitHub上传超时故障诊断\n"
+echo "================================================"
+
+echo "[1] 上传器自检"
+/data/data/com.termux/files/usr/bin/gpt-logbridge selfcheck
+
+echo
+echo "[2] 上传器位置"
+command -v gpt-logbridge
+command -v gpt-log
+
+echo
+echo "[3] 配置文件"
+C="$HOME/.config/gpt-logbridge/config.json"
+if test -f "$C"; then
+  cat "$C"
+else
+  echo "[配置文件未找到]"
+fi
+
+echo
+echo "[4] 上传队列目录"
+Q="$HOME/.local/share/gpt-logbridge/queue"
+if test -d "$Q"; then
+  find "$Q" -maxdepth 3 -type f -print
+else
+  echo "[队列目录不存在]"
+fi
+
+echo
+echo "[5] 本次失败归档"
+A="$HOME/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e"
+if test -d "$A"; then
+  find "$A" -maxdepth 4 -type f -printf "%p %s bytes\n"
+else
+  echo "[失败归档目录不存在]"
+fi
+
+echo
+echo "[6] 上传器运行参数"
+ /data/data/com.termux/files/usr/bin/gpt-logbridge run --help
+
+echo
+echo "[7] 网络连通性测试"
+if command -v curl >/dev/null 2>&1; then
+  curl -I -L --connect-timeout 10 --max-time 20 https://api.github.com/
+  echo "[API测试退出码] $?"
+  curl -I -L --connect-timeout 10 --max-time 20 https://github.com/
+  echo "[GitHub测试退出码] $?"
+fi
+
+echo
+echo "================================================"
+echo "[诊断完成] 未修改原归档、配置或队列"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：c6ded4e065f3b5d9c1c2a5eb4713fafd829d7f44c71cde3067887ef15a331ab2
+------------------------------------------------
+================================================
+[1;92m执行[0m：GitHub上传超时故障诊断
+================================================
+[1] 上传器自检
+[通过] Python 3.10+
+[通过] Termux PREFIX
+[通过] 项目目录可写
+[通过] 日志目录可写
+[通过] 队列目录可写
+[通过] 备份目录可写
+[通过] 配置目录可写
+[通过] GitHub 凭据有效
+[通过] 目标仓库为私有仓库
+[结果] 自检通过（未上传测试日志）
+
+[2] 上传器位置
+/data/data/com.termux/files/usr/bin/gpt-logbridge
+/data/data/com.termux/files/usr/bin/gpt-log
+
+[3] 配置文件
+{
+  "version": 3,
+  "provider": "github",
+  "repo": "Jiuin9/Termux-Report-Archive",
+  "branch": "main",
+  "private": true,
+  "installed_at": "2026-11-21T10:13:01.223265+08:00"
+}
+
+[4] 上传队列目录
+/data/data/com.termux/files/home/.local/share/gpt-logbridge/queue/archive_16589c1fc59044e4af6e40a185e8002e.json
+
+[5] 本次失败归档
+/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e/execution.redacted.log 3119258 bytes
+/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e/execution.log 3119258 bytes
+/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e/report.json 4781 bytes
+/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e/manifest.json 715 bytes
+/data/data/com.termux/files/home/.local/share/gpt-logbridge/archives/16589c1fc59044e4af6e40a185e8002e/source.json 1329 bytes
+
+[6] 上传器运行参数
+usage: gpt-logbridge run [-h] [--no-upload] ...
+
+positional arguments:
+  command
+
+options:
+  -h, --help   show this help message and exit
+  --no-upload  仅记录本地日志
+
+[7] 网络连通性测试
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  0    280   0      0   0      0      0      0                              0  0    280   0      0   0      0      0      0                              0  0    280   0      0   0      0      0      0                              0
+HTTP/2 403 
+date: Sun, 29 Nov 2026 20:52:01 GMT
+server: Varnish
+strict-transport-security: max-age=31536000; includeSubdomains; preload
+x-content-type-options: nosniff
+x-frame-options: deny
+x-xss-protection: 1; mode=block
+content-security-policy: default-src 'none'; style-src 'unsafe-inline'
+access-control-allow-origin: *
+access-control-expose-headers: ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, X-RateLimit-Used, X-RateLimit-Resource, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, Deprecation, Sunset
+content-type: application/json; charset=utf-8
+referrer-policy: origin-when-cross-origin, strict-origin-when-cross-origin
+x-github-media-type: github.v3; format=json
+x-ratelimit-limit: 60
+x-ratelimit-remaining: 0
+x-ratelimit-used: 60
+x-ratelimit-resource: core
+x-ratelimit-reset: 1795987442
+content-length: 280
+x-github-request-id: B53A:326089:97954:F761C:6B0C9071
+x-github-edge-region: southeastasia
+
+[API测试退出码] 0
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0HTTP/2 200 
+date: Sun, 29 Nov 2026 20:51:59 GMT
+content-type: text/html; charset=utf-8
+vary: X-PJAX, X-PJAX-Container, Turbo-Visit, Turbo-Frame, X-Requested-With, X-GitHub-Client-Version, Accept-Language, Sec-Fetch-Site,Accept-Encoding, Accept, X-Requested-With
+content-language: en-US
+etag: W/"969f8a7e32ea58f1caf50e4d727d69e0"
+cache-control: max-age=0, private, must-revalidate
+strict-transport-security: max-age=31536000; includeSubdomains; preload
+x-frame-options: deny
+x-content-type-options: nosniff
+x-xss-protection: 0
+referrer-policy: origin-when-cross-origin, strict-origin-when-cross-origin
+content-security-policy: default-src 'none'; base-uri 'self'; child-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/; connect-src 'self' uploads.github.com www.githubstatus.com collector.github.com raw.githubusercontent.com api.github.com github-cloud.s3.amazonaws.com github-production-repository-file-5c1aeb.s3.amazonaws.com github-production-upload-manifest-file-7fdce7.s3.amazonaws.com github-production-user-asset-6210df.s3.amazonaws.com *.rel.tunnels.api.visualstudio.com wss://*.rel.tunnels.api.visualstudio.com github.githubassets.com objects-origin.githubusercontent.com copilot-proxy.githubusercontent.com proxy.individual.githubcopilot.com proxy.business.githubcopilot.com proxy.enterprise.githubcopilot.com *.actions.githubusercontent.com wss://*.actions.githubusercontent.com productionresultssa0.blob.core.windows.net productionresultssa1.blob.core.windows.net productionresultssa2.blob.core.windows.net productionresultssa3.blob.core.windows.net productionresultssa4.blob.core.windows.net productionresultssa5.blob.core.windows.net productionresultssa6.blob.core.windows.net productionresultssa7.blob.core.windows.net productionresultssa8.blob.core.windows.net productionresultssa9.blob.core.windows.net productionresultssa10.blob.core.windows.net productionresultssa11.blob.core.windows.net productionresultssa12.blob.core.windows.net productionresultssa13.blob.core.windows.net productionresultssa14.blob.core.windows.net productionresultssa15.blob.core.windows.net productionresultssa16.blob.core.windows.net productionresultssa17.blob.core.windows.net productionresultssa18.blob.core.windows.net productionresultssa19.blob.core.windows.net productionresultssa30.blob.core.windows.net productionresultssa31.blob.core.windows.net productionresultssa32.blob.core.windows.net github-production-repository-image-32fea6.s3.amazonaws.com github-production-release-asset-2e65be.s3.amazonaws.com insights.github.com wss://alive.github.com wss://alive-staging.github.com api.githubcopilot.com api.individual.githubcopilot.com api.business.githubcopilot.com api.enterprise.githubcopilot.com wss://*.wps.githubcopilot.com wss://production-copilot-host.webpubsub.azure.com wss://production-copilot-host-centralus.webpubsub.azure.com wss://production-copilot-host-centralus-02.webpubsub.azure.com wss://production-copilot-host-westus.webpubsub.azure.com wss://production-copilot-host-westus3.webpubsub.azure.com wss://production-copilot-host-eastasia.webpubsub.azure.com wss://production-copilot-host-austriaeast.webpubsub.azure.com api.github.com/cmc_internal/api/ edge.fullstory.com rs.fullstory.com; font-src github.githubassets.com; form-action 'self' github.com gist.github.com copilot-workspace.githubnext.com objects-origin.githubusercontent.com; frame-ancestors 'none'; frame-src viewscreen.githubusercontent.com notebooks.githubusercontent.com www.youtube-nocookie.com; img-src 'self' data: blob: github.githubassets.com media.githubusercontent.com camo.githubusercontent.com identicons.github.com avatars.githubusercontent.com private-avatars.githubusercontent.com github-cloud.s3.amazonaws.com objects.githubusercontent.com release-assets.githubusercontent.com secured-user-images.githubusercontent.com user-images.githubusercontent.com private-user-images.githubusercontent.com opengraph.githubassets.com repository-images.githubusercontent.com marketplace-screenshots.githubusercontent.com copilotproda  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0  0      0   0      0   0      0      0      0                              0
+ttachments.blob.core.windows.net/github-production-copilot-attachments/ github-production-user-asset-6210df.s3.amazonaws.com customer-stories-feed.github.com spotlights-feed.github.com explore-feed.github.com *.googleusercontent.com objects-origin.githubusercontent.com *.githubusercontent.com images.ctfassets.net/8aevphvgewt8/; manifest-src 'self'; media-src github.com user-images.githubusercontent.com secured-user-images.githubusercontent.com private-user-images.githubusercontent.com github-production-user-asset-6210df.s3.amazonaws.com gist.github.com github.githubassets.com assets.ctfassets.net/8aevphvgewt8/ videos.ctfassets.net/8aevphvgewt8/; script-src github.githubassets.com 'sha256-6nkh0w49y4npXaU0CPIq0z+XDtPnpaDFECgj6Y9vmx4='; style-src 'unsafe-inline' github.githubassets.com; upgrade-insecure-requests; worker-src github.githubassets.com github.com/assets-cdn/worker/ github.com/assets/ gist.github.com/assets-cdn/worker/
+server: github.com
+accept-ranges: bytes
+set-cookie: [已脱敏]
+set-cookie: [已脱敏]
+set-cookie: [已脱敏]
+x-github-request-id: 762A:77BAE:6FB90:AC9F5:6B0C9072
+x-github-edge-region: southeastasia
+
+[GitHub测试退出码] 0
+
+================================================
+[诊断完成] 未修改原归档、配置或队列
+================================================
+
+[命令退出状态] 0
