@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c \nB=\"/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126\"\nD=\"$B/.cleanup_phase4_20261129\"\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：快速清理报告归档\\n\"\necho \"================================================\"\ntest -s \"$D/onepass_fast_cleanup.json\" || exit 2\ncat \"$D/onepass_fast_cleanup.json\"\n"
+}
