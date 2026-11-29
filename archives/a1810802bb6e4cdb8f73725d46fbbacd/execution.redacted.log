@@ -1,0 +1,132 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：a1810802bb6e4cdb8f73725d46fbbacd
+开始时间：2026-11-30T05:19:49.149417+08:00
+命令：/data/data/com.termux/files/usr/bin/bash -c 
+B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"
+D="$B/.cleanup_phase4_20261129"
+PID=16065
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：深度清理任务持续监测\n"
+echo "================================================"
+
+echo "[1] 进程状态"
+if kill -0 "$PID" 2>/dev/null; then
+  ps -p "$PID" -o pid,ppid,etime,time,%cpu,%mem,state,args
+else
+  echo "[状态] PID $PID 已结束"
+fi
+
+echo
+echo "[2] 进程资源"
+top -b -n 1 | head -20
+
+echo
+echo "[3] 清理目录最新文件"
+if test -d "$D"; then
+  find "$D" -maxdepth 3 -type f -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n" | sort
+fi
+
+echo
+echo "[4] 搜索深度清理报告及日志"
+find "$B" -maxdepth 3 -type f \( -iname "*deep*cleanup*.json" -o -iname "*deep*cleanup*.log" -o -iname "*progress*" \) -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n"
+
+echo
+echo "[5] 深度清理脚本关键逻辑"
+if test -f "$D/onepass_deep_cleanup.py"; then
+  grep -nE "print\\(|REPORT|report|progress|deleted|unlink|remove|write_text" "$D/onepass_deep_cleanup.py" | head -100
+else
+  find "$B" -maxdepth 4 -type f -name "onepass_deep_cleanup.py" -print
+fi
+
+echo
+echo "================================================"
+echo "[监测结束] 未干预清理进程"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：8863087a061d01a50e1eefedfda7b79098fb08972948793f264cca2fa6245be0
+------------------------------------------------
+================================================
+[1;92m执行[0m：深度清理任务持续监测
+================================================
+[1] 进程状态
+[状态] PID 16065 已结束
+
+[2] 进程资源
+Tasks: 6 total,   1 running,   5 sleeping,   0 stopped,   0 zombie
+  Mem:  7902308K total,  7639984K used,   262324K free,  1009588K buffers
+ Swap:  3951148K total,   458644K used,  3492504K free,  3031044K cached
+800%cpu   0%user   0%nice   0%sys 800%idle   0%iow   0%irq   0%sirq   0%host
+   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 32135 u0_a190      10 -10  10G 2.4M 1.8M R  4.0   0.0   0:00.02 top -b -n 1
+ 32136 u0_a190      10 -10  10G 3.3M 2.3M S  0.0   0.0   0:00.01 head -20
+ 32134 u0_a190      10 -10  10G 2.7M 1.9M S  0.0   0.0   0:00.02 [7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27mbash -c [7m^J[27mB="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"[7m^J[27mD="$B/.cleanup_phase4_20261129"[7m^J[27mPID=16065[7m^J[27m[7m^J[27mecho "================================================"[7m^J[27mprintf "\033[1;92m执行\033[0m：深度清理任务持续监测\n"[7m^J[27mecho "================================================"[7m^J[27m[7m^J[27mecho "[1] 进程状态"[7m^J[27mif kill -0 "$PID" 2>/dev/null; then[7m^J[27m  ps -p "$PID" -o pid,ppid,etime,time,%cpu,%mem,state,args[7m^J[27melse[7m^J[27m  echo "[状态] PID $PID 已结束"[7m^J[27mfi[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[2] 进程资源"[7m^J[27mtop -b -n 1 | head -20[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[3] 清理目录最新文件"[7m^J[27mif test -d "$D"; then[7m^J[27m  find "$D" -maxdepth 3 -type f -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n" | sort[7m^J[27mfi[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[4] 搜索深度清理报告及日志"[7m^J[27mfind "$B" -maxdepth 3 -type f \( -iname "*deep*cleanup*.json" -o -iname "*deep*cleanup*.log" -o -iname "*progress*" \) -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n"[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[5] 深度清理脚本关键逻辑"[7m^J[27mif test -f "$D/onepass_deep_cleanup.py"; then[7m^J[27m  grep -nE "print\\(|REPORT|report|progress|deleted|unlink|remove|write_text" "$D/onepass_deep_cleanup.py" | head -100[7m^J[27melse[7m^J[27m  find "$B" -maxdepth 4 -type f -name "onepass_deep_cleanup.py" -print[7m^J[27mfi[7m^J[27m[7m^J[27mecho[7m^J[27mecho "================================================"[7m^J[27mecho "[监测结束] 未干预清理进程"[7m^J[27mecho "================================================"
+ 32122 u0_a190      10 -10  10G  26M 8.2M S  0.0   0.3   0:00.38 [7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27m[7m[27mpython3 /data/data/com.termux/files/usr/bin/gpt-logbridge run /data/data/com.termux/files/usr/bin/bash -c [7m^J[27mB="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"[7m^J[27mD="$B/.cleanup_phase4_20261129"[7m^J[27mPID=16065[7m^J[27m[7m^J[27mecho "================================================"[7m^J[27mprintf "\033[1;92m执行\033[0m：深度清理任务持续监测\n"[7m^J[27mecho "================================================"[7m^J[27m[7m^J[27mecho "[1] 进程状态"[7m^J[27mif kill -0 "$PID" 2>/dev/null; then[7m^J[27m  ps -p "$PID" -o pid,ppid,etime,time,%cpu,%mem,state,args[7m^J[27melse[7m^J[27m  echo "[状态] PID $PID 已结束"[7m^J[27mfi[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[2] 进程资源"[7m^J[27mtop -b -n 1 | head -20[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[3] 清理目录最新文件"[7m^J[27mif test -d "$D"; then[7m^J[27m  find "$D" -maxdepth 3 -type f -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n" | sort[7m^J[27mfi[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[4] 搜索深度清理报告及日志"[7m^J[27mfind "$B" -maxdepth 3 -type f \( -iname "*deep*cleanup*.json" -o -iname "*deep*cleanup*.log" -o -iname "*progress*" \) -printf "%TY-%Tm-%Td %TH:%TM:%TS | %s bytes | %p\n"[7m^J[27m[7m^J[27mecho[7m^J[27mecho "[5] 深度清理脚本关键逻辑"[7m^J[27mif test -f "$D/onepass_deep_cleanup.py"; then[7m^J[27m  grep -nE "print\\(|REPORT|report|progress|deleted|unlink|remove|write_text" "$D/onepass_deep_cleanup.py" | head -100[7m^J[27melse[7m^J[27m  find "$B" -maxdepth 4 -type f -name "onepass_deep_cleanup.py" -print[7m^J[27mfi[7m^J[27m[7m^J[27mecho[7m^J[27mecho "================================================"[7m^J[27mecho "[监测结束] 未干预清理进程"[7m^J[27mecho "================================================"
+ 17807 u0_a190      10 -10  10G 3.4M 2.2M S  0.0   0.0   0:00.05 bash -l
+  6856 u0_a190      20   0  14G 270M 1.6M S  0.0   3.4   0:14.80 llama-server -m /data/data/com.termux/files/home/llama-local/models/Qwen3.5-4B-Q4_K_M.gguf --host 0.0.0.0 --api-key-file /data/data/com.termux/files/home/llama-local/api_keys.txt --port 18080 -c 1024 -t 4 -ngl 0 --jinja
+
+[3] 清理目录最新文件
+2026-11-29 22:22:04.1949978570 | 2 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/compression_manifest.json
+2026-11-29 22:22:04.1949978570 | 2288 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/large_files.json
+2026-11-29 22:24:02.6169978120 | 5892 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/phase5_lifecycle_audit.json
+2026-11-29 22:25:36.1769977760 | 1524 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/phase6_candidate_verification.json
+2026-11-29 22:28:33.3029977090 | 5855 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_small_cleanup.py
+2026-11-29 22:29:13.6349976930 | 557 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_small_cleanup.json
+2026-11-29 22:29:13.6349976930 | 585 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_small_cleanup.log
+2026-11-29 22:34:48.1379975660 | 6594 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_deep_cleanup.py
+2026-11-30 00:17:01.9279952260 | 11999038 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/FINAL_CLEANUP_RESULT.json
+2026-11-30 04:18:33.5619896980 | 5923 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_fast_cleanup.py
+2026-11-30 05:01:02.8509887250 | 3111000 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/.cleanup_phase4_20261129/onepass_fast_cleanup.json
+
+[4] 搜索深度清理报告及日志
+2026-11-27 12:08:11.9789649440 | 21523 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/SIX_AUDIT_PROGRESS_20261127.md
+2026-11-26 11:05:59.5980670240 | 1856 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/PHASE5_PROGRESS_STATUS_20261126.json
+2026-11-27 08:51:31.6142115990 | 3631 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/PHONE_STORAGE_PROGRESS_TIMEZONE_AND_MCP_UPDATE_20261127.md
+2026-11-27 12:08:30.0989649370 | 7683 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/PHASE6_DEX_ELF_CLOSURE_PROGRESS_20261127.md
+2026-11-27 12:07:43.2999649550 | 3227 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/ONEUI_PHASE_PROGRESS_20261127.md
+2026-11-28 05:11:30.7509896190 | 171 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/logs/recovery_progress_manifest_20261128.json
+2026-11-27 08:50:41.3172116180 | 10524 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/plans/server_live_progress_timezone_20261127.py
+2026-11-27 09:46:20.2201317880 | 61199 bytes | /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/plans/server_root_inventory_progress_20261127.py
+
+[5] 深度清理脚本关键逻辑
+7:REPORT=D/"onepass_deep_cleanup.json"
+15:deleted=[]; errors=[]; candidates=[]; files=[]; refs={}
+28:def remove(p,reason,sha=None,size=None):
+34:        p.unlink()
+35:        deleted.append({"path":str(p.relative_to(B)),"size":size,
+41:print("================================================")
+42:print("\033[1;92m执行\033[0m：ROM工程小文件全量扫描与清理")
+43:print("================================================")
+44:print("[1/4] 扫描文件与缓存")
+58:                        remove(q,"Python bytecode cache")
+70:print("[扫描] 小于等于64MiB文件：",len(files))
+71:print("[2/4] 建立文本引用索引")
+100:        print("[引用扫描]",i+1,"/",len(text_files))
+102:print("[3/4] 删除不受保护的临时文件及精确重复副本")
+110:        remove(p,"Temporary/editor backup; no age limit")
+112:# 精确重复：只在reports/output中考虑；必须同哈希且重复路径未被文本引用
+117:    if not rel.parts or rel.parts[0] not in ("reports","output"): continue
+128:    # 优先保留reports/output中排序靠前的一个，其余逐一检查路径引用
+138:            remove(p,"Exact SHA256 duplicate; another identical copy retained",h,size)
+140:print("[4/4] 生成报告")
+147: "deleted_count":len(deleted),
+150: "deleted":deleted,
+155: "policy":"No age limit for safe temporary files; exact duplicates removed only when a matching copy remains and no text reference to the removed path/name was found. Ambiguous and unique files retained."
+157:REPORT.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
+158:print("================================================")
+159:print("[完成] 扫描文件：",len(files))
+160:print("[完成] 文本引用扫描：",len(text_files))
+161:print("[清理] 删除文件：",len(deleted))
+162:print("[释放] %.2f MiB"%(freed/1048576))
+163:print("[保留] 有引用的重复项：",len(candidates))
+164:print("[异常]",len(errors))
+165:print("[报告]",REPORT)
+166:print("[安全] 核心镜像及overlay未修改")
+167:print("================================================")
+
+================================================
+[监测结束] 未干预清理进程
+================================================
+
+[命令退出状态] 0
