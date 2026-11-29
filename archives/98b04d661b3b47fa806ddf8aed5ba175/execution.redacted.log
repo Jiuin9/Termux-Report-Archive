@@ -1,0 +1,20 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：98b04d661b3b47fa806ddf8aed5ba175
+开始时间：2026-11-29T23:36:43.777125+08:00
+命令：bash -c 
+B="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126"
+D="$B/.cleanup_phase4_20261129"
+echo "================================================"
+printf "\033[1;92m执行\033[0m：全量清理报告归档\n"
+echo "================================================"
+test -s "$D/onepass_deep_cleanup.json" || exit 2
+cat "$D/onepass_deep_cleanup.json"
+
+源码状态：not_detected
+源码 SHA256：e1c012e1e7e22671a9e485112cb6e68e1c43f70430468cfe5338524f135ab5ca
+------------------------------------------------
+================================================
+[1;92m执行[0m：全量清理报告归档
+================================================
+
+[命令退出状态] 2
