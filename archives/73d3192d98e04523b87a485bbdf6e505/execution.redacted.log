@@ -1,0 +1,134 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：73d3192d98e04523b87a485bbdf6e505
+开始时间：2026-11-29T21:49:02.515445+08:00
+命令：bash -c 
+set -eu
+
+P="/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs"
+W="$P/root/oneplus5t-files-mcp/_Cloud_Workspace"
+B="$W/ONEUI_BUILD_STAGE_20261126"
+AUD="$W/.cleanup_audit_20261129"
+mkdir -p "$AUD"
+
+echo "================================================"
+printf "\033[1;92m执行\033[0m：修复哈希审计并清理冗余资产\n"
+echo "================================================"
+
+# 重新扫描并计算哈希
+find "$B/reports" "$B/output" -xdev -type f -size +64M -printf "%s\t%p\n" > "$AUD/candidates.tsv"
+: > "$AUD/hash.tsv"
+
+while IFS="$(printf "\t")" read -r SIZE FILE; do
+  [ -f "$FILE" ] || continue
+  HASH="$(sha256sum "$FILE" | cut -d" " -f1)"
+  printf "%s\t%s\t%s\n" "$HASH" "$SIZE" "$FILE" >> "$AUD/hash.tsv"
+done < "$AUD/candidates.tsv"
+
+echo "[重复哈希清单]"
+python3 - "$AUD/hash.tsv" <<PY
+import collections,sys
+groups=collections.defaultdict(list)
+with open(sys.argv[1],encoding="utf-8") as f:
+    for line in f:
+        p=line.rstrip("\n").split("\t",2)
+        if len(p)==3:
+            groups[p[0]].append((p[1],p[2]))
+for h,items in groups.items():
+    if len(items)>1:
+        print("SHA256:",h)
+        for size,path in items:
+            print(size,path)
+PY
+
+# Samsung 镜像严格验证重复后才删除 reports 中副本
+S1="$B/reports/samsung_image_read_probe/system.readonly.raw.img"
+S2="$B/overlay/samsung_source/system.expanded.img"
+
+if [ -f "$S1" ] && [ -f "$S2" ]; then
+  H1="$(sha256sum "$S1" | cut -d" " -f1)"
+  H2="$(sha256sum "$S2" | cut -d" " -f1)"
+  if [ "$H1" = "$H2" ]; then
+    rm -f "$S1"
+    echo "[删除] 已验证完全重复的 Samsung probe 镜像"
+  else
+    echo "[保留] Samsung 镜像哈希不同"
+  fi
+fi
+
+# 同名 APK 只有跨路径且哈希一致才删除
+for NAME in WebViewGoogle.apk GmsCore.apk; do
+  LIST="$AUD/${NAME}.list"
+  find "$B/reports" -xdev -type f -name "$NAME" -print > "$LIST"
+  python3 - "$LIST" <<PY
+import hashlib,sys,os
+paths=[x.strip() for x in open(sys.argv[1],encoding="utf-8") if x.strip()]
+groups={}
+for p in paths:
+    if not os.path.isfile(p): continue
+    h=hashlib.sha256()
+    with open(p,"rb") as f:
+        for chunk in iter(lambda:f.read(1024*1024),b""):
+            h.update(chunk)
+    groups.setdefault(h.hexdigest(),[]).append(p)
+for h,items in groups.items():
+    if len(items)>1:
+        for p in items[1:]:
+            os.remove(p)
+            print("[删除重复]",p)
+PY
+done
+
+echo
+echo "[清理临时反汇编产物]"
+for D in \
+"$B/output/systemui_dis_run_20261128" \
+"$B/output/secsettings_dis_run_20261128"; do
+  if [ -d "$D" ]; then
+    case "$D" in
+      "$B/output/"*)
+        du -sh "$D"
+        rm -rf "$D"
+        echo "[已删除] $D"
+        ;;
+    esac
+  fi
+done
+
+echo
+echo "[目录容量]"
+du -sh "$B/reports" "$B/output" "$B/overlay"
+
+echo
+echo "[完成] 本轮处理"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：299f91c1f684e8f65baf18d9901cad315a20f757f1da949c0d4ad7d3ebd43511
+------------------------------------------------
+================================================
+[1;92m执行[0m：修复哈希审计并清理冗余资产
+================================================
+[重复哈希清单]
+SHA256: b70d6904ac16b4b69568f4e65ee0f03923a82b03bb20000f354fc7fd4eae9edd
+67150734 /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_priv_app_readonly/priv-app/GmsCore/GmsCore.apk
+67150734 /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/original_apks/SAMSUNG_PRIV_APP_priv-app_GmsCore_GmsCore.apk
+SHA256: a02a809ab1e0b21ac0bdf9c5f0b6a0507f713eeaa929d268d96af258d4dffa33
+126612645 /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_image_read_probe/original_apks/SAMSUNG_APP_app_WebViewGoogle_WebViewGoogle.apk
+126612645 /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports/samsung_app_readonly/app/WebViewGoogle/WebViewGoogle.apk
+[保留] Samsung 镜像哈希不同
+
+[清理临时反汇编产物]
+167M	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/systemui_dis_run_20261128
+[已删除] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/systemui_dis_run_20261128
+154M	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/secsettings_dis_run_20261128
+[已删除] /data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output/secsettings_dis_run_20261128
+
+[目录容量]
+8.3G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/reports
+7.3G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/output
+8.0G	/data/data/com.termux/files/usr/var/lib/proot-distro/containers/debian/rootfs/root/oneplus5t-files-mcp/_Cloud_Workspace/ONEUI_BUILD_STAGE_20261126/overlay
+
+[完成] 本轮处理
+================================================
+
+[命令退出状态] 0
