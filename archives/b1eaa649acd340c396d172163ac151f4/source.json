@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nimport os\np=os.path.expanduser(\"~/usbmuxd-android-fd-src/src/usb.c.fdpatch\")\ns=open(p,encoding=\"utf-8\").read().splitlines()\nfor a,b in [(250,370),(400,460),(970,1065),(1080,1125)]:\n print(\"\\n===== %d-%d =====\"%(a,b))\n for i in range(a,min(b,len(s))+1):\n  print(\"%4d %s\"%(i,s[i-1]))\n"
+}
