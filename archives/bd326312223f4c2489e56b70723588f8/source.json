@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c \nD=\"$HOME/usbmuxd_android_fd/source_fd\"\n\necho \"================================================\"\necho -e \"\\033[1;92m执行：usbmuxd FD 接管路径深度审查\\033[0m\"\necho \"================================================\"\n\ncd \"$D\" || exit 1\n\necho \"========== A. 源码版本与状态 ==========\"\ngit rev-parse HEAD\ngit status --short\nsha256sum src/usb.c src/usb.h src/main.c\n\necho \"========== B. USB 设备结构与释放 ==========\"\nsed -n \"45,155p\" src/usb.c\n\necho \"========== C. 初始化与异步回调 ==========\"\nsed -n \"430,850p\" src/usb.c\n\necho \"========== D. 设备添加与发现 ==========\"\nsed -n \"800,975p\" src/usb.c\n\necho \"========== E. libusb 事件循环 ==========\"\nsed -n \"970,1110p\" src/usb.c\n\necho \"========== F. USB 初始化与关闭 ==========\"\nsed -n \"1110,1195p\" src/usb.c\n\necho \"========== G. 主程序启动与信号 ==========\"\ngrep -nE \"getopt|long_options|daemon|privilege|drop_privileges|usb_init|usb_discover|SIGUSR2|disable-hotplug|foreground|client_init|device_init\" src/main.c\n\necho \"================================================\"\necho \"[完成] 深度审查输出结束\"\n"
+}
