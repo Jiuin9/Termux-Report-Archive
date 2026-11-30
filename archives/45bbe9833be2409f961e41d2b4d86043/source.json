@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nimport os\np=os.path.expanduser(\"~/usbmuxd-android-fd-src/src\")\nfor name in [\"usb.c\",\"usb.c.fdpatch\"]:\n f=os.path.join(p,name)\n print(\"\\n\"+\"=\"*48+\"\\n\"+name+\"\\n\"+\"=\"*48)\n if not os.path.isfile(f):\n  print(\"MISSING\")\n  continue\n s=open(f,encoding=\"utf-8\").read().splitlines()\n ranges=[(80,165),(320,380),(800,895),(1120,1285)]\n for a,b in ranges:\n  print(\"\\n--- lines %d-%d ---\"%(a,b))\n  for i in range(a,min(b,len(s))+1):\n   print(\"%4d %s\"%(i,s[i-1]))\n"
+}
