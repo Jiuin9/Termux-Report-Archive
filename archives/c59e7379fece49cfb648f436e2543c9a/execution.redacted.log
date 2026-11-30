@@ -1,0 +1,421 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：c59e7379fece49cfb648f436e2543c9a
+开始时间：2026-11-30T23:28:44.946854+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 -c 
+import os,hashlib,difflib
+p=os.path.expanduser("~/usbmuxd-android-fd-src/src")
+a=os.path.join(p,"usb.c")
+b=os.path.join(p,"usb.c.fdpatch")
+for f in (a,b):
+ print("\n===== FILE:",f,"=====")
+ if not os.path.isfile(f):
+  print("MISSING")
+  continue
+ d=open(f,"rb").read()
+ print("SIZE:",len(d))
+ print("SHA256:",hashlib.sha256(d).hexdigest())
+ print("NUL:",d.count(b"\0"))
+ s=d.decode("utf-8","replace")
+ for n,line in enumerate(s.splitlines(),1):
+  if any(x in line for x in [
+   "termux_fd_mode","hotplug_registered","termux_wrapped_handle",
+   "usb_device_add(","usb_disconnect(","device_remove(",
+   "reap_dead_devices(","usb_process(","usb_init(","usb_shutdown(",
+   "libusb_wrap_sys_device","libusb_exit","libusb_close",
+   "libusb_release_interface","usb_autodiscover(",
+   "usb_discover(","submit_vendor_specific","FOREACH"
+  ]):
+   print("%5d %s"%(n,line))
+print("\n===== DIFF =====")
+if os.path.isfile(a) and os.path.isfile(b):
+ x=open(a,encoding="utf-8",errors="replace").read().splitlines()
+ y=open(b,encoding="utf-8",errors="replace").read().splitlines()
+ print("\n".join(list(difflib.unified_diff(x,y,fromfile="original",tofile="candidate"))[:500]))
+
+源码状态：not_detected
+源码 SHA256：f68d2248fd06035a43e735f742fa147e358d352e4bfe5d7c6db3423ca99d2bce
+------------------------------------------------
+
+===== FILE: /data/data/com.termux/files/home/usbmuxd-android-fd-src/src/usb.c =====
+SIZE: 40052
+SHA256: 4d10acc9864e8c4d6802fbb5508f02af08ad60a6de58daccb927e0624d60847a
+NUL: 0
+   97 static void usb_disconnect(struct usb_device *dev)
+  105 	FOREACH(struct libusb_transfer *xfer, &dev->rx_xfers) {
+  108 	} ENDFOREACH
+  110 	FOREACH(struct libusb_transfer *xfer, &dev->tx_xfers) {
+  113 	} ENDFOREACH
+  115 	FOREACH(struct libusb_transfer *xfer, &dev->ctrl_xfers) {
+  118 	} ENDFOREACH
+  136 	libusb_release_interface(dev->handle, dev->interface);
+  137 	libusb_close(dev->handle);
+  143 static void reap_dead_devices(void) {
+  144 	FOREACH(struct usb_device *usbdev, &device_list) {
+  146 			device_remove(usbdev);
+  147 			usb_disconnect(usbdev);
+  149 	} ENDFOREACH
+  341 		usb_disconnect(usbdev);
+  360 		device_remove(usbdev);
+  361 		usb_disconnect(usbdev);
+  412 static int submit_vendor_specific(struct libusb_device_handle *handle, struct mode_context *context, libusb_transfer_cb_fn callback) 
+  433 	FOREACH(struct usb_device *usbdev, &device_list) {
+  437 	} ENDFOREACH
+  793 		if((res = submit_vendor_specific(transfer->dev_handle, context, switch_mode_cb)) != 0) {
+  808 static int usb_device_add(libusb_device* dev)
+  877 	if(submit_vendor_specific(handle, context, get_mode_cb) != 0) {
+  887 int usb_discover(void)
+  915 	FOREACH(struct usb_device *usbdev, &device_list) {
+  917 	} ENDFOREACH
+  923 		if (usb_device_add(dev) < 0) {
+  930 	reap_dead_devices();
+  991 void usb_autodiscover(int enable)
+ 1033 int usb_process(void)
+ 1045 	reap_dead_devices();
+ 1048 		res = usb_discover();
+ 1079 		reap_dead_devices();
+ 1092 			usb_device_add(device);
+ 1097 		FOREACH(struct usb_device *usbdev, &device_list) {
+ 1100 				device_remove(usbdev);
+ 1103 		} ENDFOREACH
+ 1111 int usb_init(void)
+ 1119 	res = libusb_init(NULL);
+ 1148 		res = usb_discover();
+ 1157 void usb_shutdown(void)
+ 1165 	FOREACH(struct usb_device *usbdev, &device_list) {
+ 1166 		device_remove(usbdev);
+ 1167 		usb_disconnect(usbdev);
+ 1168 	} ENDFOREACH
+ 1170 	libusb_exit(NULL);
+
+===== FILE: /data/data/com.termux/files/home/usbmuxd-android-fd-src/src/usb.c.fdpatch =====
+SIZE: 44167
+SHA256: 9c956d432516e6115997ba96ab373562e18b3db7b66a8acf72fba394a71607f7
+NUL: 0
+   90 static int termux_fd_mode = 0;
+   91 static int hotplug_registered = 0;
+   92 static libusb_device_handle *termux_wrapped_handle = NULL;
+  103 static void usb_disconnect(struct usb_device *dev)
+  111 	FOREACH(struct libusb_transfer *xfer, &dev->rx_xfers) {
+  114 	} ENDFOREACH
+  116 	FOREACH(struct libusb_transfer *xfer, &dev->tx_xfers) {
+  119 	} ENDFOREACH
+  121 	FOREACH(struct libusb_transfer *xfer, &dev->ctrl_xfers) {
+  124 	} ENDFOREACH
+  142 	libusb_release_interface(dev->handle, dev->interface);
+  143 	libusb_close(dev->handle);
+  149 static void reap_dead_devices(void) {
+  150 	FOREACH(struct usb_device *usbdev, &device_list) {
+  152 			device_remove(usbdev);
+  153 			usb_disconnect(usbdev);
+  155 	} ENDFOREACH
+  347 		usb_disconnect(usbdev);
+  366 		device_remove(usbdev);
+  367 		usb_disconnect(usbdev);
+  418 static int submit_vendor_specific(struct libusb_device_handle *handle, struct mode_context *context, libusb_transfer_cb_fn callback) 
+  439 	FOREACH(struct usb_device *usbdev, &device_list) {
+  443 	} ENDFOREACH
+  799 		if((res = submit_vendor_specific(transfer->dev_handle, context, switch_mode_cb)) != 0) {
+  814 static int usb_device_add(libusb_device* dev)
+  843 	if (termux_fd_mode && termux_wrapped_handle &&
+  844             libusb_get_device(termux_wrapped_handle) == dev) {
+  845                 handle = termux_wrapped_handle;
+  846                 termux_wrapped_handle = NULL;
+  890 	if(submit_vendor_specific(handle, context, get_mode_cb) != 0) {
+  900 int usb_discover(void)
+  928 	FOREACH(struct usb_device *usbdev, &device_list) {
+  930 	} ENDFOREACH
+  936 		if (usb_device_add(dev) < 0) {
+  943 	reap_dead_devices();
+ 1004 void usb_autodiscover(int enable)
+ 1007         if (termux_fd_mode) {
+ 1051 int usb_process(void)
+ 1063 	reap_dead_devices();
+ 1066 		res = usb_discover();
+ 1097 		reap_dead_devices();
+ 1110 			usb_device_add(device);
+ 1115 		FOREACH(struct usb_device *usbdev, &device_list) {
+ 1118 				device_remove(usbdev);
+ 1121 		} ENDFOREACH
+ 1129 int usb_init(void)
+ 1143         termux_fd_mode = 0;
+ 1144         hotplug_registered = 0;
+ 1145         termux_wrapped_handle = NULL;
+ 1155                 termux_fd_mode = 1;
+ 1158         if (termux_fd_mode) {
+ 1166                         termux_fd_mode = 0;
+ 1173         res = libusb_init(NULL);
+ 1176                 termux_fd_mode = 0;
+ 1194         if (termux_fd_mode) {
+ 1195                 res = libusb_wrap_sys_device(NULL, (intptr_t)fd_value,
+ 1196                         &termux_wrapped_handle);
+ 1200                         termux_fd_mode = 0;
+ 1201                         libusb_exit(NULL);
+ 1205                 libusb_device *dev = libusb_get_device(termux_wrapped_handle);
+ 1208                         libusb_close(termux_wrapped_handle);
+ 1209                         termux_wrapped_handle = NULL;
+ 1210                         termux_fd_mode = 0;
+ 1211                         libusb_exit(NULL);
+ 1216                 res = usb_device_add(dev);
+ 1219                 if (termux_wrapped_handle) {
+ 1220                         libusb_close(termux_wrapped_handle);
+ 1221                         termux_wrapped_handle = NULL;
+ 1242                         hotplug_registered = 1;
+ 1255                 res = usb_discover();
+ 1262 void usb_shutdown(void)
+ 1267         if (hotplug_registered) {
+ 1269                 hotplug_registered = 0;
+ 1273 	FOREACH(struct usb_device *usbdev, &device_list) {
+ 1274 		device_remove(usbdev);
+ 1275 		usb_disconnect(usbdev);
+ 1276 	} ENDFOREACH
+ 1278 	libusb_exit(NULL);
+
+===== DIFF =====
+--- original
+
++++ candidate
+
+@@ -30,6 +30,9 @@
+
+ #include <stdlib.h>
+ #include <stdint.h>
+ #include <string.h>
++#include <stdlib.h>
++#include <errno.h>
++#include <limits.h>
+ 
+ #include <libusb.h>
+ 
+@@ -84,6 +87,9 @@
+
+ static int devlist_failures;
+ static int device_polling;
+ static int device_hotplug = 1;
++static int termux_fd_mode = 0;
++static int hotplug_registered = 0;
++static libusb_device_handle *termux_wrapped_handle = NULL;
+ 
+ static int submit_ctrl_transfer(struct usb_device *usbdev, struct libusb_transfer *transfer)
+ {
+@@ -834,10 +840,17 @@
+
+ 	usbmuxd_log(LL_INFO, "Found new device with v/p %04x:%04x at %d-%d", devdesc.idVendor, devdesc.idProduct, bus, address);
+ 	// No blocking operation can follow: it may be run in the libusb hotplug callback and libusb will refuse any
+ 	// blocking call
+-	if((res = libusb_open(dev, &handle)) != 0) {
+-		usbmuxd_log(LL_WARNING, "Could not open device %d-%d: %s", bus, address, libusb_error_name(res));
+-		return -1;
+-	}
++	if (termux_fd_mode && termux_wrapped_handle &&
++            libusb_get_device(termux_wrapped_handle) == dev) {
++                handle = termux_wrapped_handle;
++                termux_wrapped_handle = NULL;
++                res = 0;
++        } else {
++                if ((res = libusb_open(dev, &handle)) != 0) {
++                        usbmuxd_log(LL_WARNING, "Could not open device %d-%d: %s", bus, address, libusb_error_name(res));
++                        return -1;
++                }
++        }
+ 
+ 	// Add the created handle to the device list, so we can close it in case of failure/disconnection
+ 	usbdev = malloc(sizeof(struct usb_device));
+@@ -991,6 +1004,11 @@
+
+ void usb_autodiscover(int enable)
+ {
+ 	usbmuxd_log(LL_DEBUG, "usb polling enable: %d", enable);
++        if (termux_fd_mode) {
++                device_polling = 0;
++                device_hotplug = 0;
++                return;
++        }
+ 	device_polling = enable;
+ 	device_hotplug = enable;
+ }
+@@ -1110,48 +1128,135 @@
+
+ 
+ int usb_init(void)
+ {
+-	int res;
+-	const struct libusb_version* libusb_version_info = libusb_get_version();
+-	usbmuxd_log(LL_NOTICE, "Using libusb %d.%d.%d", libusb_version_info->major, libusb_version_info->minor, libusb_version_info->micro);
+-
+-	devlist_failures = 0;
+-	device_polling = 1;
+-	res = libusb_init(NULL);
+-
+-	if (res != 0) {
+-		usbmuxd_log(LL_FATAL, "libusb_init failed: %s", libusb_error_name(res));
+-		return -1;
+-	}
++        int res;
++        const char *fd_env = getenv("TERMUX_USB_FD");
++        char *fd_end = NULL;
++        long fd_value = -1;
++        const struct libusb_version* libusb_version_info = libusb_get_version();
++
++        usbmuxd_log(LL_NOTICE, "Using libusb %d.%d.%d",
++                libusb_version_info->major,
++                libusb_version_info->minor,
++                libusb_version_info->micro);
++
++        devlist_failures = 0;
++        termux_fd_mode = 0;
++        hotplug_registered = 0;
++        termux_wrapped_handle = NULL;
++
++        if (fd_env && *fd_env) {
++                errno = 0;
++                fd_value = strtol(fd_env, &fd_end, 10);
++                if (errno == ERANGE || fd_end == fd_env || *fd_end != '\0' ||
++                    fd_value < 0 || fd_value > INT_MAX) {
++                        usbmuxd_log(LL_FATAL, "Invalid TERMUX_USB_FD value");
++                        return -1;
++                }
++                termux_fd_mode = 1;
++        }
++
++        if (termux_fd_mode) {
++                device_polling = 0;
++                device_hotplug = 0;
++
++                res = libusb_set_option(NULL, LIBUSB_OPTION_NO_DEVICE_DISCOVERY);
++                if (res != LIBUSB_SUCCESS) {
++                        usbmuxd_log(LL_FATAL, "Could not disable USB discovery: %s",
++                                libusb_error_name(res));
++                        termux_fd_mode = 0;
++                        return -1;
++                }
++        } else {
++                device_polling = 1;
++        }
++
++        res = libusb_init(NULL);
++        if (res != 0) {
++                usbmuxd_log(LL_FATAL, "libusb_init failed: %s", libusb_error_name(res));
++                termux_fd_mode = 0;
++                return -1;
++        }
+ 
+ #if LIBUSB_API_VERSION >= 0x01000106
+-	libusb_set_option(NULL, LIBUSB_OPTION_LOG_LEVEL, (log_level >= LL_DEBUG ? LIBUSB_LOG_LEVEL_DEBUG: (log_level >= LL_WARNING ? LIBUSB_LOG_LEVEL_WARNING: LIBUSB_LOG_LEVEL_NONE)));
++        libusb_set_option(NULL, LIBUSB_OPTION_LOG_LEVEL,
++                (log_level >= LL_DEBUG ? LIBUSB_LOG_LEVEL_DEBUG :
++                (log_level >= LL_WARNING ? LIBUSB_LOG_LEVEL_WARNING :
++                LIBUSB_LOG_LEVEL_NONE)));
+ #else
+-	libusb_set_debug(NULL, (log_level >= LL_DEBUG ? LIBUSB_LOG_LEVEL_DEBUG: (log_level >= LL_WARNING ? LIBUSB_LOG_LEVEL_WARNING: LIBUSB_LOG_LEVEL_NONE)));
++        libusb_set_debug(NULL,
++                (log_level >= LL_DEBUG ? LIBUSB_LOG_LEVEL_DEBUG :
++                (log_level >= LL_WARNING ? LIBUSB_LOG_LEVEL_WARNING :
++                LIBUSB_LOG_LEVEL_NONE)));
+ #endif
+ 
+-	collection_init(&device_list);
++        collection_init(&device_list);
++
++        if (termux_fd_mode) {
++                res = libusb_wrap_sys_device(NULL, (intptr_t)fd_value,
++                        &termux_wrapped_handle);
++                if (res != LIBUSB_SUCCESS) {
++                        usbmuxd_log(LL_FATAL, "USB FD wrapping failed: %s",
++                                libusb_error_name(res));
++                        termux_fd_mode = 0;
++                        libusb_exit(NULL);
++                        return -1;
++                }
++
++                libusb_device *dev = libusb_get_device(termux_wrapped_handle);
++                if (!dev) {
++                        usbmuxd_log(LL_FATAL, "Could not get device from USB FD");
++                        libusb_close(termux_wrapped_handle);
++                        termux_wrapped_handle = NULL;
++                        termux_fd_mode = 0;
++                        libusb_exit(NULL);
++                        return -1;
++                }
++
++                usbmuxd_log(LL_NOTICE, "Using Android USB FD %ld", fd_value);
++                res = usb_device_add(dev);
++
++                /* If usb_device_add did not consume the wrapped handle, release it. */
++                if (termux_wrapped_handle) {
++                        libusb_close(termux_wrapped_handle);
++                        termux_wrapped_handle = NULL;
++                }
++
++                if (res < 0) {
++                        usbmuxd_log(LL_FATAL, "Could not initialize device from USB FD");
++                        return -1;
++                }
++
++                return 1;
++        }
+ 
+ #ifdef HAVE_LIBUSB_HOTPLUG_API
+-	if (libusb_has_capability(LIBUSB_CAP_HAS_HOTPLUG)) {
+-		usbmuxd_log(LL_INFO, "Registering for libusb hotplug events");
+-		res = libusb_hotplug_register_callback(NULL, LIBUSB_HOTPLUG_EVENT_DEVICE_ARRIVED | LIBUSB_HOTPLUG_EVENT_DEVICE_LEFT, LIBUSB_HOTPLUG_ENUMERATE, VID_APPLE, LIBUSB_HOTPLUG_MATCH_ANY, LIBUSB_HOTPLUG_MATCH_ANY, usb_hotplug_cb, NULL, &usb_hotplug_cb_handle);
+-		if (res == LIBUSB_SUCCESS) {
+-			device_polling = 0;
+-		} else {
+-			usbmuxd_log(LL_ERROR, "ERROR: Could not register for libusb hotplug events. %s", libusb_error_name(res));
+-		}
+-	} else {
+-		usbmuxd_log(LL_ERROR, "libusb does not support hotplug events");
+-	}
++        if (libusb_has_capability(LIBUSB_CAP_HAS_HOTPLUG)) {
++                usbmuxd_log(LL_INFO, "Registering for libusb hotplug events");
++                res = libusb_hotplug_register_callback(NULL,
++                        LIBUSB_HOTPLUG_EVENT_DEVICE_ARRIVED |
++                        LIBUSB_HOTPLUG_EVENT_DEVICE_LEFT,
++                        LIBUSB_HOTPLUG_ENUMERATE, VID_APPLE,
++                        LIBUSB_HOTPLUG_MATCH_ANY, LIBUSB_HOTPLUG_MATCH_ANY,
++                        usb_hotplug_cb, NULL, &usb_hotplug_cb_handle);
++                if (res == LIBUSB_SUCCESS) {
++                        hotplug_registered = 1;
++                        device_polling = 0;
++                } else {
++                        usbmuxd_log(LL_ERROR,
++                                "ERROR: Could not register for libusb hotplug events. %s",
++                                libusb_error_name(res));
++                }
++        } else {
++                usbmuxd_log(LL_ERROR, "libusb does not support hotplug events");
++        }
+ #endif
+-	if (device_polling) {
+-		res = usb_discover();
+-		if (res >= 0) {
+-		}
+-	} else {
+-		res = collection_count(&device_list);
+-	}
+-	return res;
++
++        if (device_polling) {
++                res = usb_discover();
++        } else {
++                res = collection_count(&device_list);
++        }
++        return res;
+ }
+ 
+ void usb_shutdown(void)
+@@ -1159,7 +1264,10 @@
+
+ 	usbmuxd_log(LL_DEBUG, "usb_shutdown");
+ 
+ #ifdef HAVE_LIBUSB_HOTPLUG_API
+-	libusb_hotplug_deregister_callback(NULL, usb_hotplug_cb_handle);
++        if (hotplug_registered) {
++                libusb_hotplug_deregister_callback(NULL, usb_hotplug_cb_handle);
++                hotplug_registered = 0;
++        }
+ #endif
+ 
+ 	FOREACH(struct usb_device *usbdev, &device_list) {
+
+[命令退出状态] 0
