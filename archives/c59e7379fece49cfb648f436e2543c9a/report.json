@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "c59e7379fece49cfb648f436e2543c9a",
+  "started_at": "2026-11-30T23:28:44.946854+08:00",
+  "ended_at": "2026-11-30T23:28:45.227504+08:00",
+  "duration_seconds": 0.308,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nimport os,hashlib,difflib\np=os.path.expanduser(\"~/usbmuxd-android-fd-src/src\")\na=os.path.join(p,\"usb.c\")\nb=os.path.join(p,\"usb.c.fdpatch\")\nfor f in (a,b):\n print(\"\\n===== FILE:\",f,\"=====\")\n if not os.path.isfile(f):\n  print(\"MISSING\")\n  continue\n d=open(f,\"rb\").read()\n print(\"SIZE:\",len(d))\n print(\"SHA256:\",hashlib.sha256(d).hexdigest())\n print(\"NUL:\",d.count(b\"\\0\"))\n s=d.decode(\"utf-8\",\"replace\")\n for n,line in enumerate(s.splitlines(),1):\n  if any(x in line for x in [\n   \"termux_fd_mode\",\"hotplug_registered\",\"termux_wrapped_handle\",\n   \"usb_device_add(\",\"usb_disconnect(\",\"device_remove(\",\n   \"reap_dead_devices(\",\"usb_process(\",\"usb_init(\",\"usb_shutdown(\",\n   \"libusb_wrap_sys_device\",\"libusb_exit\",\"libusb_close\",\n   \"libusb_release_interface\",\"usb_autodiscover(\",\n   \"usb_discover(\",\"submit_vendor_specific\",\"FOREACH\"\n  ]):\n   print(\"%5d %s\"%(n,line))\nprint(\"\\n===== DIFF =====\")\nif os.path.isfile(a) and os.path.isfile(b):\n x=open(a,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n y=open(b,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"\\n\".join(list(difflib.unified_diff(x,y,fromfile=\"original\",tofile=\"candidate\"))[:500]))\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/python3",
+    "-c",
+    "\nimport os,hashlib,difflib\np=os.path.expanduser(\"~/usbmuxd-android-fd-src/src\")\na=os.path.join(p,\"usb.c\")\nb=os.path.join(p,\"usb.c.fdpatch\")\nfor f in (a,b):\n print(\"\\n===== FILE:\",f,\"=====\")\n if not os.path.isfile(f):\n  print(\"MISSING\")\n  continue\n d=open(f,\"rb\").read()\n print(\"SIZE:\",len(d))\n print(\"SHA256:\",hashlib.sha256(d).hexdigest())\n print(\"NUL:\",d.count(b\"\\0\"))\n s=d.decode(\"utf-8\",\"replace\")\n for n,line in enumerate(s.splitlines(),1):\n  if any(x in line for x in [\n   \"termux_fd_mode\",\"hotplug_registered\",\"termux_wrapped_handle\",\n   \"usb_device_add(\",\"usb_disconnect(\",\"device_remove(\",\n   \"reap_dead_devices(\",\"usb_process(\",\"usb_init(\",\"usb_shutdown(\",\n   \"libusb_wrap_sys_device\",\"libusb_exit\",\"libusb_close\",\n   \"libusb_release_interface\",\"usb_autodiscover(\",\n   \"usb_discover(\",\"submit_vendor_specific\",\"FOREACH\"\n  ]):\n   print(\"%5d %s\"%(n,line))\nprint(\"\\n===== DIFF =====\")\nif os.path.isfile(a) and os.path.isfile(b):\n x=open(a,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n y=open(b,encoding=\"utf-8\",errors=\"replace\").read().splitlines()\n print(\"\\n\".join(list(difflib.unified_diff(x,y,fromfile=\"original\",tofile=\"candidate\"))[:500]))\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "f68d2248fd06035a43e735f742fa147e358d352e4bfe5d7c6db3423ca99d2bce",
+    "size_bytes": 1462,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home/usbmuxd-android-fd-src",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 14603272192
+    }
+  },
+  "log": {
+    "local_raw_sha256": "8b8cc8eda7a42fbe2051171c1312f56a7a8ea292201ce84ef24b6d04c581c2e8",
+    "uploaded_redacted_sha256": "8b8cc8eda7a42fbe2051171c1312f56a7a8ea292201ce84ef24b6d04c581c2e8",
+    "raw_size_bytes": 16423,
+    "redacted_size_bytes": 16423
+  }
+}
