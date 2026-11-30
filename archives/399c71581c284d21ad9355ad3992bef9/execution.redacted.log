@@ -1,0 +1,382 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：399c71581c284d21ad9355ad3992bef9
+开始时间：2026-11-30T09:36:01.330497+08:00
+命令：cat /data/data/com.termux/files/home/usbmuxd_android_fd/startup_readback.txt
+源码状态：not_detected
+源码 SHA256：262806db39b29e6cf91fa972438b1a169d8a6f6fd3f82bc665cc1acbfa385259
+------------------------------------------------
+===== SOURCE FILES =====
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/client.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/client.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/conf.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/conf.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/device.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/device.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/log.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/log.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/preflight.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/preflight.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usbmuxd-proto.h
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/utils.c
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/utils.h
+===== MAIN.C =====
+/*
+ * main.c
+ *
+ * Copyright (C) 2009-2021 Nikias Bassen <nikias@gmx.li>
+ * Copyright (C) 2013-2014 Martin Szulecki <m.szulecki@libimobiledevice.org>
+ * Copyright (C) 2009 Hector Martin <hector@marcansoft.com>
+ * Copyright (C) 2009 Paul Sladen <libiphone@paul.sladen.org>
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 2 or version 3.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+ *
+ * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only
+ */
+
+#define _DEFAULT_SOURCE
+#define _BSD_SOURCE
+#define _GNU_SOURCE
+
+#ifdef HAVE_CONFIG_H
+#include <config.h>
+#endif
+
+#include <stdio.h>
+#include <errno.h>
+#include <string.h>
+#include <stdlib.h>
+#include <signal.h>
+#include <unistd.h>
+#include <sys/socket.h>
+#include <sys/un.h>
+#include <netinet/in.h>
+#include <netdb.h>
+#include <arpa/inet.h>
+#include <sys/stat.h>
+#include <sys/types.h>
+#include <sys/resource.h>
+#include <fcntl.h>
+#include <getopt.h>
+#include <pwd.h>
+#include <grp.h>
+
+#include "log.h"
+#include "usb.h"
+#include "device.h"
+#include "client.h"
+#include "conf.h"
+
+static const char *socket_path = "/var/run/usbmuxd";
+#define DEFAULT_LOCKFILE "/var/run/usbmuxd.pid"
+static const char *lockfile = DEFAULT_LOCKFILE;
+
+// Global state used in other files
+int should_exit;
+int should_discover;
+int use_logfile = 0;
+int no_preflight = 0;
+
+// Global state for main.c
+static int verbose = 0;
+static int background = 0;
+static int obsolete_foreground = 0;
+static int drop_privileges = 0;
+static const char *drop_user = NULL;
+static int opt_disable_hotplug = 0;
+static int opt_enable_exit = 0;
+static int opt_exit = 0;
+static int exit_signal = 0;
+static int daemon_pipe;
+static const char *listen_addr = NULL;
+
+static int report_to_parent = 0;
+
+static int create_socket(void)
+{
+	int listenfd;
+	const char* socket_addr = socket_path;
+	const char* tcp_port;
+	char listen_addr_str[256];
+
+	if (listen_addr) {
+		socket_addr = listen_addr;
+	}
+	tcp_port = strrchr(socket_addr, ':');
+	if (tcp_port) {
+		tcp_port++;
+		size_t nlen = tcp_port - socket_addr;
+		char* hostname = malloc(nlen);
+		struct addrinfo hints;
+		struct addrinfo *result, *rp;
+		int yes = 1;
+		int res;
+
+		strncpy(hostname, socket_addr, nlen-1);
+		hostname[nlen-1] = '\0';
+
+		memset(&hints, '\0', sizeof(struct addrinfo));
+		hints.ai_family = AF_UNSPEC;
+		hints.ai_socktype = SOCK_STREAM;
+		hints.ai_flags = AI_PASSIVE | AI_NUMERICSERV;
+		hints.ai_protocol = IPPROTO_TCP;
+
+		res = getaddrinfo(hostname, tcp_port, &hints, &result);
+		free(hostname);
+		if (res != 0) {
+			usbmuxd_log(LL_FATAL, "%s: getaddrinfo() failed: %s\n", __func__, gai_strerror(res));
+			return -1;
+		}
+
+		for (rp = result; rp != NULL; rp = rp->ai_next) {
+			listenfd = socket(rp->ai_family, rp->ai_socktype, rp->ai_protocol);
+			if (listenfd == -1) {
+				listenfd = -1;
+				continue;
+			}
+
+			if (setsockopt(listenfd, SOL_SOCKET, SO_REUSEADDR, (void*)&yes, sizeof(int)) == -1) {
+				usbmuxd_log(LL_ERROR, "%s: setsockopt(): %s", __func__, strerror(errno));
+				close(listenfd);
+				listenfd = -1;
+				continue;
+			}
+
+#ifdef SO_NOSIGPIPE
+			if (setsockopt(listenfd, SOL_SOCKET, SO_NOSIGPIPE, (void*)&yes, sizeof(int)) == -1) {
+				usbmuxd_log(LL_ERROR, "%s: setsockopt(): %s", __func__, strerror(errno));
+				close(listenfd);
+				listenfd = -1;
+				continue;
+			}
+#endif
+
+#if defined(AF_INET6) && defined(IPV6_V6ONLY)
+			if (rp->ai_family == AF_INET6) {
+				if (setsockopt(listenfd, IPPROTO_IPV6, IPV6_V6ONLY, (void*)&yes, sizeof(int)) == -1) {
+					usbmuxd_log(LL_ERROR, "%s: setsockopt() IPV6_V6ONLY: %s", __func__, strerror(errno));
+				}
+			}
+#endif
+
+			if (bind(listenfd, rp->ai_addr, rp->ai_addrlen) < 0) {
+				usbmuxd_log(LL_FATAL, "%s: bind() failed: %s", __func__, strerror(errno));
+				close(listenfd);
+				listenfd = -1;
+				continue;
+			}
+
+			const void *addrdata = NULL;
+			if (rp->ai_family == AF_INET) {
+				addrdata = &((struct sockaddr_in*)rp->ai_addr)->sin_addr;
+			}
+#ifdef AF_INET6
+			else if (rp->ai_family == AF_INET6) {
+				addrdata = &((struct sockaddr_in6*)rp->ai_addr)->sin6_addr;
+			}
+#endif
+			if (addrdata) {
+				char* endp = NULL;
+				uint16_t listen_port = 0;
+				if (rp->ai_family == AF_INET) {
+					listen_port = ntohs(((struct sockaddr_in*)rp->ai_addr)->sin_port);
+					if (inet_ntop(AF_INET, addrdata, listen_addr_str, sizeof(listen_addr_str)-6)) {
+						endp = &listen_addr_str[0] + strlen(listen_addr_str);
+					}
+				}
+#ifdef AF_INET6
+				else if (rp->ai_family == AF_INET6) {
+					listen_port = ntohs(((struct sockaddr_in6*)rp->ai_addr)->sin6_port);
+					listen_addr_str[0] = '[';
+					if (inet_ntop(AF_INET6, addrdata, listen_addr_str+1, sizeof(listen_addr_str)-8)) {
+						endp = &listen_addr_str[0] + strlen(listen_addr_str);
+					}
+					if (endp) {
+						*endp = ']';
+						endp++;
+					}
+				}
+#endif
+				if (endp) {
+					sprintf(endp, ":%u", listen_port);
+				}
+			}
+			break;
+		}
+		freeaddrinfo(result);
+		if (listenfd == -1) {
+			usbmuxd_log(LL_FATAL, "%s: Failed to create listening socket", __func__);
+			return -1;
+		}
+	} else {
+		struct sockaddr_un bind_addr;
+
+		if (strcmp(socket_addr, socket_path) != 0) {
+			struct stat fst;
+			if (stat(socket_addr, &fst) == 0) {
+				if (!S_ISSOCK(fst.st_mode)) {
+					usbmuxd_log(LL_FATAL, "FATAL: File '%s' already exists and is not a socket file. Refusing to continue.", socket_addr);
+					return -1;
+				}
+			}
+		}
+
+		if (unlink(socket_addr) == -1 && errno != ENOENT) {
+			usbmuxd_log(LL_FATAL, "%s: unlink(%s) failed: %s", __func__, socket_addr, strerror(errno));
+			return -1;
+		}
+
+		listenfd = socket(AF_UNIX, SOCK_STREAM, 0);
+		if (listenfd == -1) {
+			usbmuxd_log(LL_FATAL, "socket() failed: %s", strerror(errno));
+			return -1;
+		}
+
+		bzero(&bind_addr, sizeof(bind_addr));
+		bind_addr.sun_family = AF_UNIX;
+		strncpy(bind_addr.sun_path, socket_addr, sizeof(bind_addr.sun_path));
+		bind_addr.sun_path[sizeof(bind_addr.sun_path) - 1] = '\0';
+
+		if (bind(listenfd, (struct sockaddr*)&bind_addr, sizeof(bind_addr)) != 0) {
+			usbmuxd_log(LL_FATAL, "bind() failed: %s", strerror(errno));
+			return -1;
+		}
+		chmod(socket_addr, 0666);
+
+		snprintf(listen_addr_str, sizeof(listen_addr_str), "%s", socket_addr);
+	}
+
+	int flags = fcntl(listenfd, F_GETFL, 0);
+	if (flags < 0) {
+		usbmuxd_log(LL_FATAL, "ERROR: Could not get flags for socket");
+	} else {
+		if (fcntl(listenfd, F_SETFL, flags | O_NONBLOCK) < 0) {
+			usbmuxd_log(LL_FATAL, "ERROR: Could not set socket to non-blocking");
+		}
+	}
+
+	// Start listening
+	if (listen(listenfd, 256) != 0) {
+		usbmuxd_log(LL_FATAL, "listen() failed: %s", strerror(errno));
+		return -1;
+	}
+
+	usbmuxd_log(LL_INFO, "Listening on %s", listen_addr_str);
+
+	return listenfd;
+}
+
+static void handle_signal(int sig)
+{
+	if (sig != SIGUSR1 && sig != SIGUSR2) {
+		usbmuxd_log(LL_NOTICE,"Caught signal %d, exiting", sig);
+		should_exit = 1;
+	} else {
+		if(opt_enable_exit) {
+			if (sig == SIGUSR1) {
+				usbmuxd_log(LL_INFO, "Caught SIGUSR1, checking if we can terminate (no more devices attached)...");
+				if (device_get_count(1) > 0) {
+					// we can't quit, there are still devices attached.
+					usbmuxd_log(LL_NOTICE, "Refusing to terminate, there are still devices attached. Kill me with signal 15 (TERM) to force quit.");
+				} else {
+					// it's safe to quit
+					should_exit = 1;
+				}
+			} else if (sig == SIGUSR2) {
+				usbmuxd_log(LL_INFO, "Caught SIGUSR2, scheduling device discovery");
+				should_discover = 1;
+			}
+		} else {
+			usbmuxd_log(LL_INFO, "Caught SIGUSR1/2 but this instance was not started with \"--enable-exit\", ignoring.");
+		}
+	}
+===== USB LINUX BACKEND =====
+cat: /data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb-linux.c: No such file or directory
+===== USB INITIALIZATION LOCATIONS =====
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:71:static int obsolete_foreground = 0;
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:78:static int daemon_pipe;
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:359:					usb_discover();
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:402:static int daemonize(void)
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:409:	// already a daemon
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:418:	pid = fork();
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:420:		usbmuxd_log(LL_FATAL, "fork() failed.");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:438:	// but we need to do one more fork
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:440:	daemon_pipe = pfd[1];
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:451:	pid = fork();
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:453:		usbmuxd_log(LL_FATAL, "fork() failed (second).");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:459:		close(daemon_pipe);
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:486:	if ((res = write(daemon_pipe, &status, sizeof(int))) != sizeof(int)) {
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:493:	close(daemon_pipe);
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:510:	printf("  -b, --background\tDaemonize (double fork immediately).\n");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:545:		{"foreground", no_argument, NULL, 'f'},
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:590:			obsolete_foreground = 1;
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:707:	if (obsolete_foreground) {
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:708:		usbmuxd_log(LL_WARNING, "-f is obsolete and ignored; running in the foreground is the default (use -b to run in the background)");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:776:		if ((res = daemonize()) < 0) {
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:777:			fprintf(stderr, "usbmuxd: FATAL: Could not daemonize!\n");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:778:			usbmuxd_log(LL_FATAL, "Could not daemonize!");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:901:	if((res = usb_init()) < 0)
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/main.c:926:	usb_shutdown();
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:808:static int usb_device_add(libusb_device* dev)
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:837:	if((res = libusb_open(dev, &handle)) != 0) {
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:887:int usb_discover(void)
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:911:	usbmuxd_log(LL_SPEW, "usb_discover: scanning %d devices", cnt);
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:923:		if (usb_device_add(dev) < 0) {
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1048:		res = usb_discover();
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1050:			usbmuxd_log(LL_ERROR, "usb_discover failed: %s", libusb_error_name(res));
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1092:			usb_device_add(device);
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1111:int usb_init(void)
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1119:	res = libusb_init(NULL);
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1122:		usbmuxd_log(LL_FATAL, "libusb_init failed: %s", libusb_error_name(res));
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1148:		res = usb_discover();
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1157:void usb_shutdown(void)
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1159:	usbmuxd_log(LL_DEBUG, "usb_shutdown");
+/data/data/com.termux/files/home/usbmuxd_android_fd/source/src/usb.c:1170:	libusb_exit(NULL);
+===== BUILD SOURCE LIST =====
+AM_CPPFLAGS = \
+	-I$(top_srcdir)/include \
+	-I$(top_srcdir)
+
+AM_CFLAGS = \
+	$(GLOBAL_CFLAGS) \
+	$(libplist_CFLAGS) \
+	$(libusb_CFLAGS) \
+	$(limd_glue_CFLAGS) \
+	$(libimobiledevice_CFLAGS)
+
+AM_LDFLAGS = \
+	$(libplist_LIBS) \
+	$(libusb_LIBS) \
+	$(limd_glue_LIBS) \
+	$(libimobiledevice_LIBS) \
+	$(libpthread_LIBS)
+
+sbin_PROGRAMS = usbmuxd
+
+usbmuxd_CFLAGS = $(AM_CFLAGS)
+usbmuxd_LDFLAGS = $(AM_LDFLAGS) -no-undefined
+usbmuxd_SOURCES = \
+	client.c client.h \
+	device.c device.h \
+	preflight.c preflight.h \
+	log.c log.h \
+	usbmuxd-proto.h \
+	usb.c usb.h \
+	utils.c utils.h \
+	conf.c conf.h \
+	main.c
+
+[命令退出状态] 0
