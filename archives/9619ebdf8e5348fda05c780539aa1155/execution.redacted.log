@@ -1,0 +1,546 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：9619ebdf8e5348fda05c780539aa1155
+开始时间：2026-11-30T23:23:37.828310+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 -c 
+from pathlib import Path
+import re
+files={"原始":Path("src/usb.c").read_text(),"候选":Path("src/usb.c.fdpatch").read_text(),"主程序":Path("src/main.c").read_text()}
+def extract(s,n):
+ p=re.compile(r"\b"+re.escape(n)+r"\s*\([^;]*?\)\s*\{",re.S)
+ for m in p.finditer(s):
+  d=0
+  for i in range(m.end()-1,len(s)):
+   if s[i]=="{":d+=1
+   elif s[i]=="}":
+    d-=1
+    if d==0:return s[m.start():i+1]
+for n in ["device_remove","reap_dead_devices","usb_disconnect","usb_process"]:
+ print("\n==========",n,"==========")
+ for k in ["原始","候选"]:
+  print("\n["+k+"]\n",extract(files[k],n) or "[未定位]")
+print("\n========== main terminate路径 ==========")
+b=extract(files["主程序"],"main")
+if b:
+ lines=b.splitlines()
+ for i,l in enumerate(lines):
+  if any(x in l for x in ["usb_init()","goto terminate","usb_shutdown()"]):
+   print("\n".join(f"{j+1}: {lines[j]}" for j in range(max(0,i-5),min(len(lines),i+7))))
+   print("---")
+print("\n========== USB失败回收调用 ==========")
+for i,l in enumerate(files["候选"].splitlines(),1):
+ if re.search(r"reap_dead_devices|device_remove|usb_disconnect|collection_free|libusb_exit",l):print(f"{i}: {l.strip()}")
+
+源码状态：not_detected
+源码 SHA256：0806e6101e54f9caa40a8641f7c58a27ad8c364c2633a0a728726bb4bb4037a2
+------------------------------------------------
+
+========== device_remove ==========
+
+[原始]
+ [未定位]
+
+[候选]
+ [未定位]
+
+========== reap_dead_devices ==========
+
+[原始]
+ reap_dead_devices(void) {
+	FOREACH(struct usb_device *usbdev, &device_list) {
+		if(!usbdev->alive) {
+			device_remove(usbdev);
+			usb_disconnect(usbdev);
+		}
+	} ENDFOREACH
+}
+
+[候选]
+ reap_dead_devices(void) {
+	FOREACH(struct usb_device *usbdev, &device_list) {
+		if(!usbdev->alive) {
+			device_remove(usbdev);
+			usb_disconnect(usbdev);
+		}
+	} ENDFOREACH
+}
+
+========== usb_disconnect ==========
+
+[原始]
+ usb_disconnect(struct usb_device *dev)
+{
+	if(!dev->handle) {
+		return;
+	}
+
+	// kill the rx xfer and tx xfers and try to make sure the callbacks
+	// get called before we free the device
+	FOREACH(struct libusb_transfer *xfer, &dev->rx_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling RX xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	FOREACH(struct libusb_transfer *xfer, &dev->tx_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling TX xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	FOREACH(struct libusb_transfer *xfer, &dev->ctrl_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling control xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	// Busy-wait until all xfers are closed
+	while(collection_count(&dev->rx_xfers) || collection_count(&dev->tx_xfers) || collection_count(&dev->ctrl_xfers)) {
+		struct timeval tv;
+		int res;
+
+		tv.tv_sec = 0;
+		tv.tv_usec = 1000;
+		if((res = libusb_handle_events_timeout(NULL, &tv)) < 0) {
+			usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout for usb_disconnect failed: %s", libusb_error_name(res));
+			break;
+		}
+	}
+
+	collection_free(&dev->tx_xfers);
+	collection_free(&dev->rx_xfers);
+	collection_free(&dev->ctrl_xfers);
+	libusb_release_interface(dev->handle, dev->interface);
+	libusb_close(dev->handle);
+	dev->handle = NULL;
+	collection_remove(&device_list, dev);
+	free(dev);
+}
+
+[候选]
+ usb_disconnect(struct usb_device *dev)
+{
+	if(!dev->handle) {
+		return;
+	}
+
+	// kill the rx xfer and tx xfers and try to make sure the callbacks
+	// get called before we free the device
+	FOREACH(struct libusb_transfer *xfer, &dev->rx_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling RX xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	FOREACH(struct libusb_transfer *xfer, &dev->tx_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling TX xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	FOREACH(struct libusb_transfer *xfer, &dev->ctrl_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling control xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	// Busy-wait until all xfers are closed
+	while(collection_count(&dev->rx_xfers) || collection_count(&dev->tx_xfers) || collection_count(&dev->ctrl_xfers)) {
+		struct timeval tv;
+		int res;
+
+		tv.tv_sec = 0;
+		tv.tv_usec = 1000;
+		if((res = libusb_handle_events_timeout(NULL, &tv)) < 0) {
+			usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout for usb_disconnect failed: %s", libusb_error_name(res));
+			break;
+		}
+	}
+
+	collection_free(&dev->tx_xfers);
+	collection_free(&dev->rx_xfers);
+	collection_free(&dev->ctrl_xfers);
+	libusb_release_interface(dev->handle, dev->interface);
+	libusb_close(dev->handle);
+	dev->handle = NULL;
+	collection_remove(&device_list, dev);
+	free(dev);
+}
+
+========== usb_process ==========
+
+[原始]
+ usb_process(void)
+{
+	int res;
+	struct timeval tv;
+	tv.tv_sec = tv.tv_usec = 0;
+	res = libusb_handle_events_timeout(NULL, &tv);
+	if(res < 0) {
+		usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout failed: %s", libusb_error_name(res));
+		return res;
+	}
+
+	// reap devices marked dead due to an RX error
+	reap_dead_devices();
+
+	if(dev_poll_remain_ms() <= 0) {
+		res = usb_discover();
+		if(res < 0) {
+			usbmuxd_log(LL_ERROR, "usb_discover failed: %s", libusb_error_name(res));
+			return res;
+		}
+	}
+	return 0;
+}
+
+[候选]
+ usb_process(void)
+{
+	int res;
+	struct timeval tv;
+	tv.tv_sec = tv.tv_usec = 0;
+	res = libusb_handle_events_timeout(NULL, &tv);
+	if(res < 0) {
+		usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout failed: %s", libusb_error_name(res));
+		return res;
+	}
+
+	// reap devices marked dead due to an RX error
+	reap_dead_devices();
+
+	if(dev_poll_remain_ms() <= 0) {
+		res = usb_discover();
+		if(res < 0) {
+			usbmuxd_log(LL_ERROR, "usb_discover failed: %s", libusb_error_name(res));
+			return res;
+		}
+	}
+	return 0;
+}
+
+========== main terminate路径 ==========
+33: 
+34: 	if (lockfile) {
+35: 		res = lfd = open(lockfile, O_WRONLY|O_CREAT, 0644);
+36: 		if(res == -1) {
+37: 			usbmuxd_log(LL_FATAL, "Could not open lockfile");
+38: 			goto terminate;
+39: 		}
+40: 		lock.l_type = F_WRLCK;
+41: 		lock.l_whence = SEEK_SET;
+42: 		lock.l_start = 0;
+43: 		lock.l_len = 0;
+44: 		lock.l_pid = 0;
+---
+52: 				res = 0;
+53: 				if (kill(lock.l_pid, exit_signal) < 0) {
+54: 					usbmuxd_log(LL_FATAL, "Could not deliver signal %d to pid %d", exit_signal, lock.l_pid);
+55: 					res = -1;
+56: 				}
+57: 				goto terminate;
+58: 			} else {
+59: 				usbmuxd_log(LL_ERROR, "Could not determine pid of the other running instance!");
+60: 				res = -1;
+61: 				goto terminate;
+62: 			}
+63: 		} else {
+---
+56: 				}
+57: 				goto terminate;
+58: 			} else {
+59: 				usbmuxd_log(LL_ERROR, "Could not determine pid of the other running instance!");
+60: 				res = -1;
+61: 				goto terminate;
+62: 			}
+63: 		} else {
+64: 			if (!opt_disable_hotplug) {
+65: 				usbmuxd_log(LL_ERROR, "Another instance is already running (pid %d). exiting.", lock.l_pid);
+66: 				res = -1;
+67: 			} else {
+---
+76: 				} else {
+77: 					usbmuxd_log(LL_ERROR, "Could not determine pid of the other running instance!");
+78: 					res = -1;
+79: 				}
+80: 			}
+81: 			goto terminate;
+82: 		}
+83: 	}
+84: 	if (lockfile) {
+85: 		unlink(lockfile);
+86: 	}
+87: 
+---
+85: 		unlink(lockfile);
+86: 	}
+87: 
+88: 	if (opt_exit) {
+89: 		usbmuxd_log(LL_NOTICE, "No running instance found, none killed. Exiting.");
+90: 		goto terminate;
+91: 	}
+92: 
+93: 	if (background) {
+94: 		if ((res = daemonize()) < 0) {
+95: 			fprintf(stderr, "usbmuxd: FATAL: Could not daemonize!\n");
+96: 			usbmuxd_log(LL_FATAL, "Could not daemonize!");
+---
+92: 
+93: 	if (background) {
+94: 		if ((res = daemonize()) < 0) {
+95: 			fprintf(stderr, "usbmuxd: FATAL: Could not daemonize!\n");
+96: 			usbmuxd_log(LL_FATAL, "Could not daemonize!");
+97: 			goto terminate;
+98: 		}
+99: 	}
+100: 
+101: 	if (lockfile) {
+102: 		// now open the lockfile and place the lock
+103: 		res = lfd = open(lockfile, O_WRONLY|O_CREAT|O_TRUNC|O_EXCL, 0644);
+---
+101: 	if (lockfile) {
+102: 		// now open the lockfile and place the lock
+103: 		res = lfd = open(lockfile, O_WRONLY|O_CREAT|O_TRUNC|O_EXCL, 0644);
+104: 		if(res < 0) {
+105: 			usbmuxd_log(LL_FATAL, "Could not open pidfile '%s'", lockfile);
+106: 			goto terminate;
+107: 		}
+108: 		lock.l_type = F_WRLCK;
+109: 		lock.l_whence = SEEK_SET;
+110: 		lock.l_start = 0;
+111: 		lock.l_len = 0;
+112: 		if ((res = fcntl(lfd, F_SETLK, &lock)) < 0) {
+---
+109: 		lock.l_whence = SEEK_SET;
+110: 		lock.l_start = 0;
+111: 		lock.l_len = 0;
+112: 		if ((res = fcntl(lfd, F_SETLK, &lock)) < 0) {
+113: 			usbmuxd_log(LL_FATAL, "Locking pidfile '%s' failed!", lockfile);
+114: 			goto terminate;
+115: 		}
+116: 		sprintf(pids, "%d", getpid());
+117: 		if ((size_t)(res = write(lfd, pids, strlen(pids))) != strlen(pids)) {
+118: 			usbmuxd_log(LL_FATAL, "Could not write pidfile!");
+119: 			if(res >= 0)
+120: 				res = -2;
+---
+116: 		sprintf(pids, "%d", getpid());
+117: 		if ((size_t)(res = write(lfd, pids, strlen(pids))) != strlen(pids)) {
+118: 			usbmuxd_log(LL_FATAL, "Could not write pidfile!");
+119: 			if(res >= 0)
+120: 				res = -2;
+121: 			goto terminate;
+122: 		}
+123: 	}
+124: 
+125: 	// set number of file descriptors to higher value
+126: 	struct rlimit rlim;
+127: 	getrlimit(RLIMIT_NOFILE, &rlim);
+---
+129: 	setrlimit(RLIMIT_NOFILE, (const struct rlimit*)&rlim);
+130: 
+131: 	usbmuxd_log(LL_INFO, "Creating socket");
+132: 	res = listenfd = create_socket();
+133: 	if(listenfd < 0)
+134: 		goto terminate;
+135: 
+136: #ifdef HAVE_LIBIMOBILEDEVICE
+137: 	const char* userprefdir = config_get_config_dir();
+138: 	usbmuxd_log(LL_NOTICE, "Configuration directory: %s", userprefdir);
+139: 	struct stat fst;
+140: 	memset(&fst, '\0', sizeof(struct stat));
+---
+140: 	memset(&fst, '\0', sizeof(struct stat));
+141: 	if (stat(userprefdir, &fst) < 0) {
+142: 		if (mkdir(userprefdir, 0775) < 0) {
+143: 			usbmuxd_log(LL_FATAL, "Failed to create configuration directory '%s': %s", userprefdir, strerror(errno));
+144: 			res = -1;
+145: 			goto terminate;
+146: 		}
+147: 		if (stat(userprefdir, &fst) < 0) {
+148: 			usbmuxd_log(LL_FATAL, "stat() failed after creating directory '%s': %s", userprefdir, strerror(errno));
+149: 			res = -1;
+150: 			goto terminate;
+151: 		}
+---
+145: 			goto terminate;
+146: 		}
+147: 		if (stat(userprefdir, &fst) < 0) {
+148: 			usbmuxd_log(LL_FATAL, "stat() failed after creating directory '%s': %s", userprefdir, strerror(errno));
+149: 			res = -1;
+150: 			goto terminate;
+151: 		}
+152: 	}
+153: 
+154: 	// make sure permission bits are set correctly
+155: 	if (fst.st_mode != 02775) {
+156: 		if (chmod(userprefdir, 02775) < 0) {
+---
+163: 	if (drop_privileges && (getuid() == 0 || geteuid() == 0)) {
+164: 		struct passwd *pw;
+165: 		if (!drop_user) {
+166: 			usbmuxd_log(LL_FATAL, "No user to drop privileges to?");
+167: 			res = -1;
+168: 			goto terminate;
+169: 		}
+170: 		pw = getpwnam(drop_user);
+171: 		if (!pw) {
+172: 			usbmuxd_log(LL_FATAL, "Dropping privileges failed, check if user '%s' exists!", drop_user);
+173: 			res = -1;
+174: 			goto terminate;
+---
+169: 		}
+170: 		pw = getpwnam(drop_user);
+171: 		if (!pw) {
+172: 			usbmuxd_log(LL_FATAL, "Dropping privileges failed, check if user '%s' exists!", drop_user);
+173: 			res = -1;
+174: 			goto terminate;
+175: 		}
+176: 		if (pw->pw_uid == 0) {
+177: 			usbmuxd_log(LL_INFO, "Not dropping privileges to root");
+178: 		} else {
+179: #ifdef HAVE_LIBIMOBILEDEVICE
+180: 			/* make sure the non-privileged user has proper access to the config directory */
+---
+185: 			}
+186: #endif
+187: 
+188: 			if ((res = initgroups(drop_user, pw->pw_gid)) < 0) {
+189: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set supplementary groups)");
+190: 				goto terminate;
+191: 			}
+192: 			if ((res = setgid(pw->pw_gid)) < 0) {
+193: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set group ID to %d)", pw->pw_gid);
+194: 				goto terminate;
+195: 			}
+196: 			if ((res = setuid(pw->pw_uid)) < 0) {
+---
+189: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set supplementary groups)");
+190: 				goto terminate;
+191: 			}
+192: 			if ((res = setgid(pw->pw_gid)) < 0) {
+193: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set group ID to %d)", pw->pw_gid);
+194: 				goto terminate;
+195: 			}
+196: 			if ((res = setuid(pw->pw_uid)) < 0) {
+197: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set user ID to %d)", pw->pw_uid);
+198: 				goto terminate;
+199: 			}
+200: 
+---
+193: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set group ID to %d)", pw->pw_gid);
+194: 				goto terminate;
+195: 			}
+196: 			if ((res = setuid(pw->pw_uid)) < 0) {
+197: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges (cannot set user ID to %d)", pw->pw_uid);
+198: 				goto terminate;
+199: 			}
+200: 
+201: 			// security check
+202: 			if (setuid(0) != -1) {
+203: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges properly!");
+204: 				res = -1;
+---
+200: 
+201: 			// security check
+202: 			if (setuid(0) != -1) {
+203: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges properly!");
+204: 				res = -1;
+205: 				goto terminate;
+206: 			}
+207: 			if (getuid() != pw->pw_uid || getgid() != pw->pw_gid) {
+208: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges properly!");
+209: 				res = -1;
+210: 				goto terminate;
+211: 			}
+---
+205: 				goto terminate;
+206: 			}
+207: 			if (getuid() != pw->pw_uid || getgid() != pw->pw_gid) {
+208: 				usbmuxd_log(LL_FATAL, "Failed to drop privileges properly!");
+209: 				res = -1;
+210: 				goto terminate;
+211: 			}
+212: 			usbmuxd_log(LL_NOTICE, "Successfully dropped privileges to '%s'", drop_user);
+213: 		}
+214: 	}
+215: 
+216: 	client_init();
+---
+214: 	}
+215: 
+216: 	client_init();
+217: 	device_init();
+218: 	usbmuxd_log(LL_INFO, "Initializing USB");
+219: 	if((res = usb_init()) < 0)
+220: 		goto terminate;
+221: 
+222: 	usbmuxd_log(LL_INFO, "%d device%s detected", res, (res==1)?"":"s");
+223: 
+224: 	usbmuxd_log(LL_NOTICE, "Initialization complete");
+225: 
+---
+215: 
+216: 	client_init();
+217: 	device_init();
+218: 	usbmuxd_log(LL_INFO, "Initializing USB");
+219: 	if((res = usb_init()) < 0)
+220: 		goto terminate;
+221: 
+222: 	usbmuxd_log(LL_INFO, "%d device%s detected", res, (res==1)?"":"s");
+223: 
+224: 	usbmuxd_log(LL_NOTICE, "Initialization complete");
+225: 
+226: 	if (report_to_parent)
+---
+223: 
+224: 	usbmuxd_log(LL_NOTICE, "Initialization complete");
+225: 
+226: 	if (report_to_parent)
+227: 		if((res = notify_parent(0)) < 0)
+228: 			goto terminate;
+229: 
+230: 	if(opt_disable_hotplug) {
+231: 		usbmuxd_log(LL_NOTICE, "Automatic device discovery on hotplug disabled.");
+232: 		usb_autodiscover(0); // discovery to be triggered by new instance
+233: 	}
+234: 	if (opt_enable_exit) {
+---
+239: 	if(res < 0)
+240: 		usbmuxd_log(LL_FATAL, "main_loop failed");
+241: 
+242: 	usbmuxd_log(LL_NOTICE, "usbmuxd shutting down");
+243: 	device_kill_connections();
+244: 	usb_shutdown();
+245: 	device_shutdown();
+246: 	client_shutdown();
+247: 	usbmuxd_log(LL_NOTICE, "Shutdown complete");
+248: 
+249: terminate:
+250: 	log_disable_syslog();
+---
+
+========== USB失败回收调用 ==========
+103: static void usb_disconnect(struct usb_device *dev)
+112: usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling RX xfer %p", xfer);
+117: usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling TX xfer %p", xfer);
+122: usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling control xfer %p", xfer);
+134: usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout for usb_disconnect failed: %s", libusb_error_name(res));
+139: collection_free(&dev->tx_xfers);
+140: collection_free(&dev->rx_xfers);
+141: collection_free(&dev->ctrl_xfers);
+149: static void reap_dead_devices(void) {
+152: device_remove(usbdev);
+153: usb_disconnect(usbdev);
+191: // we can't usb_disconnect here due to a deadlock, so instead mark it as dead and reap it after processing events
+192: // we'll do device_remove there too
+276: // we can't usb_disconnect here due to a deadlock, so instead mark it as dead and reap it after processing events
+277: // we'll do device_remove there too
+347: usb_disconnect(usbdev);
+366: device_remove(usbdev);
+367: usb_disconnect(usbdev);
+943: reap_dead_devices();
+1063: reap_dead_devices();
+1097: reap_dead_devices();
+1118: device_remove(usbdev);
+1201: libusb_exit(NULL);
+1211: libusb_exit(NULL);
+1274: device_remove(usbdev);
+1275: usb_disconnect(usbdev);
+1277: collection_free(&device_list);
+1278: libusb_exit(NULL);
+
+[命令退出状态] 0
