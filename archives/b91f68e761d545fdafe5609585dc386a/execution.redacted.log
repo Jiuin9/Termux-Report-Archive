@@ -1,0 +1,733 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：b91f68e761d545fdafe5609585dc386a
+开始时间：2026-11-30T09:39:47.918282+08:00
+命令：cat /data/data/com.termux/files/home/usbmuxd_android_fd/lifecycle_readback.txt
+源码状态：not_detected
+源码 SHA256：83455883dec8403f6a29492067be4570a4773d2960831217e1271194d619467d
+------------------------------------------------
+
+===== USB.C TOP 1-165 =====
+/*
+ * usb.c
+ *
+ * Copyright (C) 2009 Hector Martin <hector@marcansoft.com>
+ * Copyright (C) 2009 Nikias Bassen <nikias@gmx.li>
+ * Copyright (C) 2009-2020 Martin Szulecki <martin.szulecki@libimobiledevice.org>
+ * Copyright (C) 2014 Mikkel Kamstrup Erlandsen <mikkel.kamstrup@xamarin.com>
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 2 or version 3.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+ *
+ * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only
+ */
+
+#ifdef HAVE_CONFIG_H
+#include <config.h>
+#endif
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <stdint.h>
+#include <string.h>
+
+#include <libusb.h>
+
+#include <libimobiledevice-glue/collection.h>
+
+#include "usb.h"
+#include "log.h"
+#include "device.h"
+#include "utils.h"
+
+#if (defined(LIBUSB_API_VERSION) && (LIBUSB_API_VERSION >= 0x01000102)) || (defined(LIBUSBX_API_VERSION) && (LIBUSBX_API_VERSION >= 0x01000102))
+#define HAVE_LIBUSB_HOTPLUG_API 1
+#endif
+
+// interval for device connection/disconnection polling, in milliseconds
+// we need this because there is currently no asynchronous device discovery mechanism in libusb
+#define DEVICE_POLL_TIME 1000
+
+// Number of parallel bulk transfers we have running for reading data from the device.
+// Older versions of usbmuxd kept only 1, which leads to a mostly dormant USB port.
+// 3 seems to be an all round sensible number - giving better read perf than
+// Apples usbmuxd, at least.
+#define NUM_RX_LOOPS 3
+
+struct usb_device {
+	libusb_device_handle *handle;
+	uint8_t bus, address;
+	char serial[256];
+	int alive;
+	uint8_t interface, ep_in, ep_out;
+	struct collection rx_xfers;
+	struct collection tx_xfers;
+	struct collection ctrl_xfers; // pending init-time control transfers, must complete before the device is freed
+	int wMaxPacketSize;
+	uint64_t speed;
+	struct libusb_device_descriptor devdesc;
+};
+
+struct mode_context {
+	struct libusb_device* dev;
+	struct usb_device* usbdev;
+	uint8_t bus, address;
+	uint8_t bRequest;
+	uint16_t wValue, wIndex, wLength;
+	unsigned int timeout;
+};
+
+static struct collection device_list;
+
+static struct timeval next_dev_poll_time;
+
+static int devlist_failures;
+static int device_polling;
+static int device_hotplug = 1;
+
+static int submit_ctrl_transfer(struct usb_device *usbdev, struct libusb_transfer *transfer)
+{
+	int res = libusb_submit_transfer(transfer);
+	if(res == 0) {
+		collection_add(&usbdev->ctrl_xfers, transfer);
+	}
+	return res;
+}
+
+static void usb_disconnect(struct usb_device *dev)
+{
+	if(!dev->handle) {
+		return;
+	}
+
+	// kill the rx xfer and tx xfers and try to make sure the callbacks
+	// get called before we free the device
+	FOREACH(struct libusb_transfer *xfer, &dev->rx_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling RX xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	FOREACH(struct libusb_transfer *xfer, &dev->tx_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling TX xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	FOREACH(struct libusb_transfer *xfer, &dev->ctrl_xfers) {
+		usbmuxd_log(LL_DEBUG, "usb_disconnect: cancelling control xfer %p", xfer);
+		libusb_cancel_transfer(xfer);
+	} ENDFOREACH
+
+	// Busy-wait until all xfers are closed
+	while(collection_count(&dev->rx_xfers) || collection_count(&dev->tx_xfers) || collection_count(&dev->ctrl_xfers)) {
+		struct timeval tv;
+		int res;
+
+		tv.tv_sec = 0;
+		tv.tv_usec = 1000;
+		if((res = libusb_handle_events_timeout(NULL, &tv)) < 0) {
+			usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout for usb_disconnect failed: %s", libusb_error_name(res));
+			break;
+		}
+	}
+
+	collection_free(&dev->tx_xfers);
+	collection_free(&dev->rx_xfers);
+	collection_free(&dev->ctrl_xfers);
+	libusb_release_interface(dev->handle, dev->interface);
+	libusb_close(dev->handle);
+	dev->handle = NULL;
+	collection_remove(&device_list, dev);
+	free(dev);
+}
+
+static void reap_dead_devices(void) {
+	FOREACH(struct usb_device *usbdev, &device_list) {
+		if(!usbdev->alive) {
+			device_remove(usbdev);
+			usb_disconnect(usbdev);
+		}
+	} ENDFOREACH
+}
+
+// Callback from write operation
+static void tx_callback(struct libusb_transfer *xfer)
+{
+	struct usb_device *dev = xfer->user_data;
+	usbmuxd_log(LL_SPEW, "TX callback dev %d-%d len %d -> %d status %d", dev->bus, dev->address, xfer->length, xfer->actual_length, xfer->status);
+	if(xfer->status != LIBUSB_TRANSFER_COMPLETED) {
+		switch(xfer->status) {
+			case LIBUSB_TRANSFER_COMPLETED: //shut up compiler
+			case LIBUSB_TRANSFER_ERROR:
+				// funny, this happens when we disconnect the device while waiting for a transfer, sometimes
+				usbmuxd_log(LL_INFO, "Device %d-%d TX aborted due to error or disconnect", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_TIMED_OUT:
+				usbmuxd_log(LL_ERROR, "TX transfer timed out for device %d-%d", dev->bus, dev->address);
+
+===== USB DISCONNECT 165-280 =====
+				usbmuxd_log(LL_ERROR, "TX transfer timed out for device %d-%d", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_CANCELLED:
+				usbmuxd_log(LL_DEBUG, "Device %d-%d TX transfer cancelled", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_STALL:
+				usbmuxd_log(LL_ERROR, "TX transfer stalled for device %d-%d", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_NO_DEVICE:
+				// other times, this happens, and also even when we abort the transfer after device removal
+				usbmuxd_log(LL_INFO, "Device %d-%d TX aborted due to disconnect", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_OVERFLOW:
+				usbmuxd_log(LL_ERROR, "TX transfer overflow for device %d-%d", dev->bus, dev->address);
+				break;
+			// and nothing happens (this never gets called) if the device is freed after a disconnect! (bad)
+			default:
+				// this should never be reached.
+				break;
+		}
+		// we can't usb_disconnect here due to a deadlock, so instead mark it as dead and reap it after processing events
+		// we'll do device_remove there too
+		dev->alive = 0;
+	}
+	if(xfer->buffer)
+		free(xfer->buffer);
+	collection_remove(&dev->tx_xfers, xfer);
+	libusb_free_transfer(xfer);
+}
+
+int usb_send(struct usb_device *dev, const unsigned char *buf, int length)
+{
+	int res;
+	struct libusb_transfer *xfer = libusb_alloc_transfer(0);
+	libusb_fill_bulk_transfer(xfer, dev->handle, dev->ep_out, (void*)buf, length, tx_callback, dev, 0);
+	if((res = libusb_submit_transfer(xfer)) < 0) {
+		usbmuxd_log(LL_ERROR, "Failed to submit TX transfer %p len %d to device %d-%d: %s", buf, length, dev->bus, dev->address, libusb_error_name(res));
+		libusb_free_transfer(xfer);
+		return res;
+	}
+	collection_add(&dev->tx_xfers, xfer);
+	if (length % dev->wMaxPacketSize == 0) {
+		usbmuxd_log(LL_DEBUG, "Send ZLP");
+		// Send Zero Length Packet
+		xfer = libusb_alloc_transfer(0);
+		void *buffer = malloc(1);
+		libusb_fill_bulk_transfer(xfer, dev->handle, dev->ep_out, buffer, 0, tx_callback, dev, 0);
+		if((res = libusb_submit_transfer(xfer)) < 0) {
+			usbmuxd_log(LL_ERROR, "Failed to submit TX ZLP transfer to device %d-%d: %s", dev->bus, dev->address, libusb_error_name(res));
+			free(buffer);
+			libusb_free_transfer(xfer);
+			return res;
+		}
+		collection_add(&dev->tx_xfers, xfer);
+	}
+	return 0;
+}
+
+// Callback from read operation
+// Under normal operation this issues a new read transfer request immediately,
+// doing a kind of read-callback loop
+static void rx_callback(struct libusb_transfer *xfer)
+{
+	struct usb_device *dev = xfer->user_data;
+	usbmuxd_log(LL_SPEW, "RX callback dev %d-%d len %d status %d", dev->bus, dev->address, xfer->actual_length, xfer->status);
+	if(xfer->status == LIBUSB_TRANSFER_COMPLETED) {
+		device_data_input(dev, xfer->buffer, xfer->actual_length);
+		int res = libusb_submit_transfer(xfer);
+		if (res == 0)
+			return;
+		usbmuxd_log(LL_ERROR, "Failed to resubmit RX transfer to device %d-%d: %s", dev->bus, dev->address, libusb_error_name(res));
+	} else {
+		switch(xfer->status) {
+			case LIBUSB_TRANSFER_COMPLETED: //shut up compiler
+			case LIBUSB_TRANSFER_ERROR:
+				// funny, this happens when we disconnect the device while waiting for a transfer, sometimes
+				usbmuxd_log(LL_INFO, "Device %d-%d RX aborted due to error or disconnect", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_TIMED_OUT:
+				usbmuxd_log(LL_ERROR, "RX transfer timed out for device %d-%d", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_CANCELLED:
+				usbmuxd_log(LL_DEBUG, "Device %d-%d RX transfer cancelled", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_STALL:
+				usbmuxd_log(LL_ERROR, "RX transfer stalled for device %d-%d", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_NO_DEVICE:
+				// other times, this happens, and also even when we abort the transfer after device removal
+				usbmuxd_log(LL_INFO, "Device %d-%d RX aborted due to disconnect", dev->bus, dev->address);
+				break;
+			case LIBUSB_TRANSFER_OVERFLOW:
+				usbmuxd_log(LL_ERROR, "RX transfer overflow for device %d-%d", dev->bus, dev->address);
+				break;
+			// and nothing happens (this never gets called) if the device is freed after a disconnect! (bad)
+			default:
+				// this should never be reached.
+				break;
+		}
+	}
+
+	free(xfer->buffer);
+	collection_remove(&dev->rx_xfers, xfer);
+	libusb_free_transfer(xfer);
+
+	// we can't usb_disconnect here due to a deadlock, so instead mark it as dead and reap it after processing events
+	// we'll do device_remove there too
+	dev->alive = 0;
+}
+
+// Start a read-callback loop for this device
+static int start_rx_loop(struct usb_device *dev)
+{
+	int res;
+	void *buf;
+	struct libusb_transfer *xfer = libusb_alloc_transfer(0);
+
+===== DEVICE ADD 800-890 =====
+		usbmuxd_log(LL_WARNING, "Skipping switch device %i-%i mode from %i to %i", context->bus, context->address, guessed_mode, desired_mode);
+		device_complete_initialization(context, transfer->dev_handle);
+		free(context);
+	}
+	if(transfer->buffer)
+		free(transfer->buffer);
+}
+
+static int usb_device_add(libusb_device* dev)
+{
+	int res;
+	// the following are non-blocking operations on the device list
+	uint8_t bus = libusb_get_bus_number(dev);
+	uint8_t address = libusb_get_device_address(dev);
+	struct libusb_device_descriptor devdesc;
+	struct usb_device *usbdev = find_device(bus, address);
+	if(usbdev) {
+		usbdev->alive = 1;
+		return 0; //device already found
+	}
+
+	if((res = libusb_get_device_descriptor(dev, &devdesc)) != 0) {
+		usbmuxd_log(LL_WARNING, "Could not get device descriptor for device %d-%d: %s", bus, address, libusb_error_name(res));
+		return -1;
+	}
+	if(devdesc.idVendor != VID_APPLE)
+		return -1;
+	if((devdesc.idProduct != PID_APPLE_T2_COPROCESSOR) &&
+	   ((devdesc.idProduct < PID_APPLE_SILICON_RESTORE_LOW) ||
+		(devdesc.idProduct > PID_APPLE_SILICON_RESTORE_MAX)) &&
+	   ((devdesc.idProduct < PID_RANGE_LOW) ||
+		(devdesc.idProduct > PID_RANGE_MAX)))
+		return -1;
+	libusb_device_handle *handle;
+	usbmuxd_log(LL_INFO, "Found new device with v/p %04x:%04x at %d-%d", devdesc.idVendor, devdesc.idProduct, bus, address);
+	// No blocking operation can follow: it may be run in the libusb hotplug callback and libusb will refuse any
+	// blocking call
+	if((res = libusb_open(dev, &handle)) != 0) {
+		usbmuxd_log(LL_WARNING, "Could not open device %d-%d: %s", bus, address, libusb_error_name(res));
+		return -1;
+	}
+
+	// Add the created handle to the device list, so we can close it in case of failure/disconnection
+	usbdev = malloc(sizeof(struct usb_device));
+	memset(usbdev, 0, sizeof(*usbdev));
+
+	usbdev->serial[0] = 0;
+	usbdev->bus = bus;
+	usbdev->address = address;
+	usbdev->devdesc = devdesc;
+	usbdev->speed = 0;
+	usbdev->handle = handle;
+	usbdev->alive = 1;
+
+	collection_init(&usbdev->tx_xfers);
+	collection_init(&usbdev->rx_xfers);
+	collection_init(&usbdev->ctrl_xfers);
+
+	collection_add(&device_list, usbdev);
+
+	// On top of configurations, Apple have multiple "modes" for devices, namely:
+	// 1: An "initial" mode with 4 configurations
+	// 2: "Valeria" mode, where configuration 5 is included with interface for H.265 video capture (activated when recording screen with QuickTime in macOS)
+	// 3: "CDC NCM" mode, where configuration 5 is included with interface for Ethernet/USB (activated using internet-sharing feature in macOS)
+	// Request current mode asynchroniously, so it can be changed in callback if needed
+	usbmuxd_log(LL_INFO, "Requesting current mode from device %i-%i", bus, address);
+	struct mode_context* context = malloc(sizeof(struct mode_context));
+	context->dev = dev;
+	context->usbdev = usbdev;
+	context->bus = bus;
+	context->address = address;
+	context->bRequest = APPLE_VEND_SPECIFIC_GET_MODE;
+	context->wValue = 0;
+	context->wIndex = 0;
+	context->wLength = 4;
+	context->timeout = 1000;
+
+	if(submit_vendor_specific(handle, context, get_mode_cb) != 0) {
+		usbmuxd_log(LL_WARNING, "Could not request current mode from device %d-%d", bus, address);
+		// Schedule device for close and cleanup
+		usbdev->alive = 0;
+		free(context);
+		return -1;
+	}
+	return 0;
+}
+
+int usb_discover(void)
+{
+	int cnt, i;
+	int valid_count = 0;
+
+===== USB INIT 1020-1180 =====
+	if(res == 0)
+		return pollrem;
+	if(res < 0) {
+		usbmuxd_log(LL_ERROR, "libusb_get_next_timeout failed: %s", libusb_error_name(res));
+		return pollrem;
+	}
+	msec = tv.tv_sec * 1000;
+	msec += tv.tv_usec / 1000;
+	if(msec > pollrem)
+		return pollrem;
+	return msec;
+}
+
+int usb_process(void)
+{
+	int res;
+	struct timeval tv;
+	tv.tv_sec = tv.tv_usec = 0;
+	res = libusb_handle_events_timeout(NULL, &tv);
+	if(res < 0) {
+		usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout failed: %s", libusb_error_name(res));
+		return res;
+	}
+
+	// reap devices marked dead due to an RX error
+	reap_dead_devices();
+
+	if(dev_poll_remain_ms() <= 0) {
+		res = usb_discover();
+		if(res < 0) {
+			usbmuxd_log(LL_ERROR, "usb_discover failed: %s", libusb_error_name(res));
+			return res;
+		}
+	}
+	return 0;
+}
+
+int usb_process_timeout(int msec)
+{
+	int res;
+	struct timeval tleft, tcur, tfin;
+	get_tick_count(&tcur);
+	tfin.tv_sec = tcur.tv_sec + (msec / 1000);
+	tfin.tv_usec = tcur.tv_usec + (msec % 1000) * 1000;
+	tfin.tv_sec += tfin.tv_usec / 1000000;
+	tfin.tv_usec %= 1000000;
+	while((tfin.tv_sec > tcur.tv_sec) || ((tfin.tv_sec == tcur.tv_sec) && (tfin.tv_usec > tcur.tv_usec))) {
+		tleft.tv_sec = tfin.tv_sec - tcur.tv_sec;
+		tleft.tv_usec = tfin.tv_usec - tcur.tv_usec;
+		if(tleft.tv_usec < 0) {
+			tleft.tv_usec += 1000000;
+			tleft.tv_sec -= 1;
+		}
+		res = libusb_handle_events_timeout(NULL, &tleft);
+		if(res < 0) {
+			usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout failed: %s", libusb_error_name(res));
+			return res;
+		}
+		// reap devices marked dead due to an RX error
+		reap_dead_devices();
+		get_tick_count(&tcur);
+	}
+	return 0;
+}
+
+#ifdef HAVE_LIBUSB_HOTPLUG_API
+static libusb_hotplug_callback_handle usb_hotplug_cb_handle;
+
+static int usb_hotplug_cb(libusb_context *ctx, libusb_device *device, libusb_hotplug_event event, void *user_data)
+{
+	if (LIBUSB_HOTPLUG_EVENT_DEVICE_ARRIVED == event) {
+		if (device_hotplug) {
+			usb_device_add(device);
+		}
+	} else if (LIBUSB_HOTPLUG_EVENT_DEVICE_LEFT == event) {
+		uint8_t bus = libusb_get_bus_number(device);
+		uint8_t address = libusb_get_device_address(device);
+		FOREACH(struct usb_device *usbdev, &device_list) {
+			if(usbdev->bus == bus && usbdev->address == address) {
+				usbdev->alive = 0;
+				device_remove(usbdev);
+				break;
+			}
+		} ENDFOREACH
+	} else {
+		usbmuxd_log(LL_ERROR, "Unhandled event %d", event);
+	}
+	return 0;
+}
+#endif
+
+int usb_init(void)
+{
+	int res;
+	const struct libusb_version* libusb_version_info = libusb_get_version();
+	usbmuxd_log(LL_NOTICE, "Using libusb %d.%d.%d", libusb_version_info->major, libusb_version_info->minor, libusb_version_info->micro);
+
+	devlist_failures = 0;
+	device_polling = 1;
+	res = libusb_init(NULL);
+
+	if (res != 0) {
+		usbmuxd_log(LL_FATAL, "libusb_init failed: %s", libusb_error_name(res));
+		return -1;
+	}
+
+#if LIBUSB_API_VERSION >= 0x01000106
+	libusb_set_option(NULL, LIBUSB_OPTION_LOG_LEVEL, (log_level >= LL_DEBUG ? LIBUSB_LOG_LEVEL_DEBUG: (log_level >= LL_WARNING ? LIBUSB_LOG_LEVEL_WARNING: LIBUSB_LOG_LEVEL_NONE)));
+#else
+	libusb_set_debug(NULL, (log_level >= LL_DEBUG ? LIBUSB_LOG_LEVEL_DEBUG: (log_level >= LL_WARNING ? LIBUSB_LOG_LEVEL_WARNING: LIBUSB_LOG_LEVEL_NONE)));
+#endif
+
+	collection_init(&device_list);
+
+#ifdef HAVE_LIBUSB_HOTPLUG_API
+	if (libusb_has_capability(LIBUSB_CAP_HAS_HOTPLUG)) {
+		usbmuxd_log(LL_INFO, "Registering for libusb hotplug events");
+		res = libusb_hotplug_register_callback(NULL, LIBUSB_HOTPLUG_EVENT_DEVICE_ARRIVED | LIBUSB_HOTPLUG_EVENT_DEVICE_LEFT, LIBUSB_HOTPLUG_ENUMERATE, VID_APPLE, LIBUSB_HOTPLUG_MATCH_ANY, LIBUSB_HOTPLUG_MATCH_ANY, usb_hotplug_cb, NULL, &usb_hotplug_cb_handle);
+		if (res == LIBUSB_SUCCESS) {
+			device_polling = 0;
+		} else {
+			usbmuxd_log(LL_ERROR, "ERROR: Could not register for libusb hotplug events. %s", libusb_error_name(res));
+		}
+	} else {
+		usbmuxd_log(LL_ERROR, "libusb does not support hotplug events");
+	}
+#endif
+	if (device_polling) {
+		res = usb_discover();
+		if (res >= 0) {
+		}
+	} else {
+		res = collection_count(&device_list);
+	}
+	return res;
+}
+
+void usb_shutdown(void)
+{
+	usbmuxd_log(LL_DEBUG, "usb_shutdown");
+
+#ifdef HAVE_LIBUSB_HOTPLUG_API
+	libusb_hotplug_deregister_callback(NULL, usb_hotplug_cb_handle);
+#endif
+
+	FOREACH(struct usb_device *usbdev, &device_list) {
+		device_remove(usbdev);
+		usb_disconnect(usbdev);
+	} ENDFOREACH
+	collection_free(&device_list);
+	libusb_exit(NULL);
+}
+
+===== MAIN USB LOOP =====
+359:					usb_discover();
+363:			if(usb_process() < 0) {
+364:				usbmuxd_log(LL_FATAL, "usb_process() failed");
+374:						if(usb_process() < 0) {
+375:							usbmuxd_log(LL_FATAL, "usb_process() failed");
+901:	if((res = usb_init()) < 0)
+926:	usb_shutdown();
+
+===== USB HEADER =====
+/*
+ * usb.h
+ *
+ * Copyright (C) 2009 Hector Martin <hector@marcansoft.com>
+ * Copyright (C) 2009 Nikias Bassen <nikias@gmx.li>
+ * Copyright (C) 2009 Martin Szulecki <opensuse@sukimashita.com>
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 2 or version 3.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301  USA
+ *
+ * SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only
+ */
+
+#ifndef USB_H
+#define USB_H
+
+#include <stdint.h>
+#include "utils.h"
+
+#define INTERFACE_CLASS 255
+#define INTERFACE_SUBCLASS 254
+#define INTERFACE_PROTOCOL 2
+
+// libusb fragments packets larger than this (usbfs limitation)
+// on input, this creates race conditions and other issues
+#define USB_MRU 16384
+
+// max transmission packet size
+// libusb fragments these too, but doesn't send ZLPs so we're safe
+// but we need to send a ZLP ourselves at the end (see usb-linux.c)
+// we're using 3 * 16384 to optimize for the fragmentation
+// this results in three URBs per full transfer, 32 USB packets each
+// if there are ZLP issues this should make them show up easily too
+#define USB_MTU (3 * 16384)
+
+#define USB_PACKET_SIZE 512
+
+#define VID_APPLE 0x5ac
+#define PID_RANGE_LOW 0x1290
+#define PID_RANGE_MAX 0x12bf
+#define PID_APPLE_T2_COPROCESSOR 0x8600
+#define PID_APPLE_SILICON_RESTORE_LOW 0x1901
+#define PID_APPLE_SILICON_RESTORE_MAX 0x1905
+
+#define ENV_DEVICE_MODE "USBMUXD_DEFAULT_DEVICE_MODE"
+#define APPLE_VEND_SPECIFIC_GET_MODE 0x45
+#define APPLE_VEND_SPECIFIC_SET_MODE 0x52
+
+struct usb_device;
+
+int usb_init(void);
+void usb_shutdown(void);
+const char *usb_get_serial(struct usb_device *dev);
+uint32_t usb_get_location(struct usb_device *dev);
+uint16_t usb_get_pid(struct usb_device *dev);
+uint64_t usb_get_speed(struct usb_device *dev);
+void usb_get_fds(struct fdlist *list);
+int usb_get_timeout(void);
+int usb_send(struct usb_device *dev, const unsigned char *buf, int length);
+int usb_discover(void);
+void usb_autodiscover(int enable);
+int usb_process(void);
+int usb_process_timeout(int msec);
+
+#endif
+
+===== LIBUSB FD API =====
+1631-
+1632-	/** Do not scan for devices
+1633-	 *
+1634-	 * With this option set, libusb will skip scanning devices in
+1635-	 * libusb_init_context().
+1636-	 *
+1637-	 * Hotplug functionality will also be deactivated.
+1638-	 *
+1639:	 * The option is useful in combination with libusb_wrap_sys_device(),
+1640-	 * which can access a device directly without prior device scanning.
+1641-	 *
+1642-	 * This is typically needed on Android, where access to USB devices
+1643-	 * is limited.
+1644-	 *
+1645-	 * This option should only be used with libusb_init_context()
+1646-	 * otherwise unspecified behavior may occur.
+1647-	 *
+1648-	 * Only valid on Linux. Ignored on all other platforms.
+1649-	 */
+1650-	LIBUSB_OPTION_NO_DEVICE_DISCOVERY = 2,
+1651-
+1652-#define LIBUSB_OPTION_WEAK_AUTHORITY LIBUSB_OPTION_NO_DEVICE_DISCOVERY
+1653-
+1654-	/** Set the context log callback function.
+1655-	 *
+1656-	 * Set the log callback function either on a context or globally. This
+1657-	 * option must be provided an argument of type \ref libusb_log_cb.
+1658-	 * Using this option with a NULL context is equivalent to calling
+1659-	 * libusb_set_log_cb() with mode \ref LIBUSB_LOG_CB_GLOBAL.
+1660-	 * Using it with a non-NULL context is equivalent to calling
+1661-	 * libusb_set_log_cb() with mode \ref LIBUSB_LOG_CB_CONTEXT.
+1662-	 */
+1663-	LIBUSB_OPTION_LOG_CB = 3,
+1664-
+1665-	LIBUSB_OPTION_MAX = 4
+1666-};
+1667-
+1668-/** \ingroup libusb_desc
+1669- * The device string type.
+--
+1804-
+1805-int LIBUSB_CALL libusb_get_interface_association_descriptors(libusb_device *dev,
+1806-	uint8_t config_index, struct libusb_interface_association_descriptor_array **iad_array);
+1807-int LIBUSB_CALL libusb_get_active_interface_association_descriptors(libusb_device *dev,
+1808-	struct libusb_interface_association_descriptor_array **iad_array);
+1809-void LIBUSB_CALL libusb_free_interface_association_descriptors(
+1810-	struct libusb_interface_association_descriptor_array *iad_array);
+1811-
+1812:int LIBUSB_CALL libusb_wrap_sys_device(libusb_context *ctx, intptr_t sys_dev, libusb_device_handle **dev_handle);
+1813-int LIBUSB_CALL libusb_open(libusb_device *dev, libusb_device_handle **dev_handle);
+1814-void LIBUSB_CALL libusb_close(libusb_device_handle *dev_handle);
+1815-libusb_device * LIBUSB_CALL libusb_get_device(libusb_device_handle *dev_handle);
+1816-
+1817-int LIBUSB_CALL libusb_set_configuration(libusb_device_handle *dev_handle,
+1818-	int configuration);
+1819-int LIBUSB_CALL libusb_claim_interface(libusb_device_handle *dev_handle,
+1820-	int interface_number);
+1821-int LIBUSB_CALL libusb_release_interface(libusb_device_handle *dev_handle,
+1822-	int interface_number);
+1823-
+1824-libusb_device_handle * LIBUSB_CALL libusb_open_device_with_vid_pid(
+1825-	libusb_context *ctx, uint16_t vendor_id, uint16_t product_id);
+1826-
+1827-int LIBUSB_CALL libusb_set_interface_alt_setting(libusb_device_handle *dev_handle,
+1828-	int interface_number, int alternate_setting);
+1829-int LIBUSB_CALL libusb_clear_halt(libusb_device_handle *dev_handle,
+1830-	unsigned char endpoint);
+1831-int LIBUSB_CALL libusb_reset_device(libusb_device_handle *dev_handle);
+1832-
+1833-int LIBUSB_CALL libusb_alloc_streams(libusb_device_handle *dev_handle,
+1834-	uint32_t num_streams, unsigned char *endpoints, int num_endpoints);
+1835-int LIBUSB_CALL libusb_free_streams(libusb_device_handle *dev_handle,
+1836-	unsigned char *endpoints, int num_endpoints);
+1837-
+1838-unsigned char * LIBUSB_CALL libusb_dev_mem_alloc(libusb_device_handle *dev_handle,
+1839-	size_t length);
+1840-int LIBUSB_CALL libusb_dev_mem_free(libusb_device_handle *dev_handle,
+1841-	unsigned char *buffer, size_t length);
+1842-
+
+===== LIBUSB DEVICE API =====
+1810-	struct libusb_interface_association_descriptor_array *iad_array);
+1811-
+1812-int LIBUSB_CALL libusb_wrap_sys_device(libusb_context *ctx, intptr_t sys_dev, libusb_device_handle **dev_handle);
+1813-int LIBUSB_CALL libusb_open(libusb_device *dev, libusb_device_handle **dev_handle);
+1814-void LIBUSB_CALL libusb_close(libusb_device_handle *dev_handle);
+1815:libusb_device * LIBUSB_CALL libusb_get_device(libusb_device_handle *dev_handle);
+1816-
+1817-int LIBUSB_CALL libusb_set_configuration(libusb_device_handle *dev_handle,
+1818-	int configuration);
+1819-int LIBUSB_CALL libusb_claim_interface(libusb_device_handle *dev_handle,
+1820-	int interface_number);
+1821-int LIBUSB_CALL libusb_release_interface(libusb_device_handle *dev_handle,
+1822-	int interface_number);
+1823-
+1824-libusb_device_handle * LIBUSB_CALL libusb_open_device_with_vid_pid(
+1825-	libusb_context *ctx, uint16_t vendor_id, uint16_t product_id);
+1826-
+1827-int LIBUSB_CALL libusb_set_interface_alt_setting(libusb_device_handle *dev_handle,
+
+===== SOURCE STATUS =====
+
+===== SOURCE COMMIT =====
+78a75a31a6c016782a7aeb82cc14b331a7adbc83 Accept obsolete -f/--foreground with a warning
+
+[命令退出状态] 0
