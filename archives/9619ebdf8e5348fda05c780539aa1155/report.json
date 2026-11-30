@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "9619ebdf8e5348fda05c780539aa1155",
+  "started_at": "2026-11-30T23:23:37.828310+08:00",
+  "ended_at": "2026-11-30T23:23:38.114614+08:00",
+  "duration_seconds": 0.309,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nfrom pathlib import Path\nimport re\nfiles={\"原始\":Path(\"src/usb.c\").read_text(),\"候选\":Path(\"src/usb.c.fdpatch\").read_text(),\"主程序\":Path(\"src/main.c\").read_text()}\ndef extract(s,n):\n p=re.compile(r\"\\b\"+re.escape(n)+r\"\\s*\\([^;]*?\\)\\s*\\{\",re.S)\n for m in p.finditer(s):\n  d=0\n  for i in range(m.end()-1,len(s)):\n   if s[i]==\"{\":d+=1\n   elif s[i]==\"}\":\n    d-=1\n    if d==0:return s[m.start():i+1]\nfor n in [\"device_remove\",\"reap_dead_devices\",\"usb_disconnect\",\"usb_process\"]:\n print(\"\\n==========\",n,\"==========\")\n for k in [\"原始\",\"候选\"]:\n  print(\"\\n[\"+k+\"]\\n\",extract(files[k],n) or \"[未定位]\")\nprint(\"\\n========== main terminate路径 ==========\")\nb=extract(files[\"主程序\"],\"main\")\nif b:\n lines=b.splitlines()\n for i,l in enumerate(lines):\n  if any(x in l for x in [\"usb_init()\",\"goto terminate\",\"usb_shutdown()\"]):\n   print(\"\\n\".join(f\"{j+1}: {lines[j]}\" for j in range(max(0,i-5),min(len(lines),i+7))))\n   print(\"---\")\nprint(\"\\n========== USB失败回收调用 ==========\")\nfor i,l in enumerate(files[\"候选\"].splitlines(),1):\n if re.search(r\"reap_dead_devices|device_remove|usb_disconnect|collection_free|libusb_exit\",l):print(f\"{i}: {l.strip()}\")\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/python3",
+    "-c",
+    "\nfrom pathlib import Path\nimport re\nfiles={\"原始\":Path(\"src/usb.c\").read_text(),\"候选\":Path(\"src/usb.c.fdpatch\").read_text(),\"主程序\":Path(\"src/main.c\").read_text()}\ndef extract(s,n):\n p=re.compile(r\"\\b\"+re.escape(n)+r\"\\s*\\([^;]*?\\)\\s*\\{\",re.S)\n for m in p.finditer(s):\n  d=0\n  for i in range(m.end()-1,len(s)):\n   if s[i]==\"{\":d+=1\n   elif s[i]==\"}\":\n    d-=1\n    if d==0:return s[m.start():i+1]\nfor n in [\"device_remove\",\"reap_dead_devices\",\"usb_disconnect\",\"usb_process\"]:\n print(\"\\n==========\",n,\"==========\")\n for k in [\"原始\",\"候选\"]:\n  print(\"\\n[\"+k+\"]\\n\",extract(files[k],n) or \"[未定位]\")\nprint(\"\\n========== main terminate路径 ==========\")\nb=extract(files[\"主程序\"],\"main\")\nif b:\n lines=b.splitlines()\n for i,l in enumerate(lines):\n  if any(x in l for x in [\"usb_init()\",\"goto terminate\",\"usb_shutdown()\"]):\n   print(\"\\n\".join(f\"{j+1}: {lines[j]}\" for j in range(max(0,i-5),min(len(lines),i+7))))\n   print(\"---\")\nprint(\"\\n========== USB失败回收调用 ==========\")\nfor i,l in enumerate(files[\"候选\"].splitlines(),1):\n if re.search(r\"reap_dead_devices|device_remove|usb_disconnect|collection_free|libusb_exit\",l):print(f\"{i}: {l.strip()}\")\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "0806e6101e54f9caa40a8641f7c58a27ad8c364c2633a0a728726bb4bb4037a2",
+    "size_bytes": 1467,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home/usbmuxd-android-fd-src",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 14603440128
+    }
+  },
+  "log": {
+    "local_raw_sha256": "794d780b9f2d47ec407d6566cad918e1a7204e0b3ce4869f46ca625ba6f60225",
+    "uploaded_redacted_sha256": "794d780b9f2d47ec407d6566cad918e1a7204e0b3ce4869f46ca625ba6f60225",
+    "raw_size_bytes": 16478,
+    "redacted_size_bytes": 16478
+  }
+}
