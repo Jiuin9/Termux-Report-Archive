@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "45bbe9833be2409f961e41d2b4d86043",
+  "started_at": "2026-11-30T23:31:05.313087+08:00",
+  "ended_at": "2026-11-30T23:31:05.558565+08:00",
+  "duration_seconds": 0.288,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/usr/bin/python3 -c \nimport os\np=os.path.expanduser(\"~/usbmuxd-android-fd-src/src\")\nfor name in [\"usb.c\",\"usb.c.fdpatch\"]:\n f=os.path.join(p,name)\n print(\"\\n\"+\"=\"*48+\"\\n\"+name+\"\\n\"+\"=\"*48)\n if not os.path.isfile(f):\n  print(\"MISSING\")\n  continue\n s=open(f,encoding=\"utf-8\").read().splitlines()\n ranges=[(80,165),(320,380),(800,895),(1120,1285)]\n for a,b in ranges:\n  print(\"\\n--- lines %d-%d ---\"%(a,b))\n  for i in range(a,min(b,len(s))+1):\n   print(\"%4d %s\"%(i,s[i-1]))\n",
+  "command_argv": [
+    "/data/data/com.termux/files/usr/bin/python3",
+    "-c",
+    "\nimport os\np=os.path.expanduser(\"~/usbmuxd-android-fd-src/src\")\nfor name in [\"usb.c\",\"usb.c.fdpatch\"]:\n f=os.path.join(p,name)\n print(\"\\n\"+\"=\"*48+\"\\n\"+name+\"\\n\"+\"=\"*48)\n if not os.path.isfile(f):\n  print(\"MISSING\")\n  continue\n s=open(f,encoding=\"utf-8\").read().splitlines()\n ranges=[(80,165),(320,380),(800,895),(1120,1285)]\n for a,b in ranges:\n  print(\"\\n--- lines %d-%d ---\"%(a,b))\n  for i in range(a,min(b,len(s))+1):\n   print(\"%4d %s\"%(i,s[i-1]))\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "ca2a2200c10faa07ba1932b0fc3387bb9289be43b15994dbc2bb42b3b97b1d14",
+    "size_bytes": 680,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home/usbmuxd-android-fd-src",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 14602944512
+    }
+  },
+  "log": {
+    "local_raw_sha256": "9a11b47593bd39a8af10113dd6f58a2f8a97a610a56ed1be404b1409726e9009",
+    "uploaded_redacted_sha256": "9a11b47593bd39a8af10113dd6f58a2f8a97a610a56ed1be404b1409726e9009",
+    "raw_size_bytes": 28245,
+    "redacted_size_bytes": 28245
+  }
+}
