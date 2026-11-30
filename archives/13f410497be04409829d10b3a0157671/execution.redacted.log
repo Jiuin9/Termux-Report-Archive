@@ -1,0 +1,148 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：13f410497be04409829d10b3a0157671
+开始时间：2026-11-30T10:31:38.688749+08:00
+命令：bash -c 
+echo "================================================"
+echo -e "\033[1;92m执行：SideInstaller 配对协议识别与能力检查\033[0m"
+echo "================================================"
+
+echo "========== 1. USB 设备 =========="
+termux-usb -l
+
+echo
+echo "========== 2. usbmuxd 通信 =========="
+idevice_id -l 2>&1
+
+echo
+echo "========== 3. iPhone 系统信息 =========="
+ideviceinfo -k ProductType 2>&1
+ideviceinfo -k ProductVersion 2>&1
+ideviceinfo -k BuildVersion 2>&1
+ideviceinfo -k UniqueDeviceID 2>&1
+
+echo
+echo "========== 4. 配对状态 =========="
+idevicepair validate 2>&1
+idevicepair systembuid 2>&1
+idevicepair hostid 2>&1
+
+echo
+echo "========== 5. Remote Pairing 能力 =========="
+command -v idevicepair
+idevicepair --version
+pkg-config --modversion libimobiledevice
+pkg-config --modversion libusbmuxd
+pkg-config --modversion libplist
+
+echo
+echo "========== 6. usbmuxd FD 源码位置 =========="
+D="$HOME/usbmuxd_android_fd/source_fd"
+cd "$D" || exit 1
+grep -nE "usb_device_add|usb_init|usb_shutdown|usb_process|usb_get_fds|usb_get_timeout" src/usb.c
+
+echo
+echo "========== 7. 关键配对接口 =========="
+grep -RniE "remote.?pair|rp_pairing|pairing.?record|pair_record" \
+  "$PREFIX/include" "$PREFIX/lib/pkgconfig" 2>/dev/null | head -100
+
+echo
+echo "================================================"
+echo "[完成] 协议识别结束；未修改设备和源码"
+
+源码状态：not_detected
+源码 SHA256：6a56b51e2bab8c748d89cee8a8b61ebc3c38ecae363ab74d3e60ba240d642f0e
+------------------------------------------------
+================================================
+[1;92m执行：SideInstaller 配对协议识别与能力检查[0m
+================================================
+========== 1. USB 设备 ==========
+[
+  "/dev/bus/usb/001/002"
+]
+
+========== 2. usbmuxd 通信 ==========
+ERROR: Unable to retrieve device list!
+
+========== 3. iPhone 系统信息 ==========
+ERROR: No device found!
+ERROR: No device found!
+ERROR: No device found!
+ERROR: No device found!
+
+========== 4. 配对状态 ==========
+No device found.
+bash: line 23:  8505 Segmentation fault         idevicepair systembuid 2>&1
+No device found.
+
+========== 5. Remote Pairing 能力 ==========
+/data/data/com.termux/files/usr/bin/idevicepair
+idevicepair 1.4.0
+Package libimobiledevice was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libimobiledevice.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libimobiledevice' found
+Package libusbmuxd was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libusbmuxd.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libusbmuxd' found
+Package libplist was not found in the pkg-config search path.
+Perhaps you should add the directory containing `libplist.pc'
+to the PKG_CONFIG_PATH environment variable
+No package 'libplist' found
+
+========== 6. usbmuxd FD 源码位置 ==========
+808:static int usb_device_add(libusb_device* dev)
+923:		if (usb_device_add(dev) < 0) {
+974:void usb_get_fds(struct fdlist *list)
+1012:int usb_get_timeout(void)
+1033:int usb_process(void)
+1057:int usb_process_timeout(int msec)
+1092:			usb_device_add(device);
+1111:int usb_init(void)
+1119:	res = libusb_init(NULL);
+1122:		usbmuxd_log(LL_FATAL, "libusb_init failed: %s", libusb_error_name(res));
+1157:void usb_shutdown(void)
+1159:	usbmuxd_log(LL_DEBUG, "usb_shutdown");
+
+========== 7. 关键配对接口 ==========
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:68:	LOCKDOWN_E_MISSING_PAIR_RECORD                     = -29,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:69:	LOCKDOWN_E_SAVE_PAIR_RECORD_FAILED                 = -30,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:70:	LOCKDOWN_E_INVALID_PAIR_RECORD                     = -31,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:85:struct lockdownd_pair_record {
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:93:typedef struct lockdownd_pair_record *lockdownd_pair_record_t; /**< pair record */
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:138: * start_session calls. It uses the internal pairing record management.
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:300: * @param pair_record The pair record to use for pairing. If NULL is passed, then
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:305: *  LOCKDOWN_E_PLIST_ERROR if the pair_record certificates are wrong,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:310:LIBIMOBILEDEVICE_API lockdownd_error_t lockdownd_pair(lockdownd_client_t client, lockdownd_pair_record_t pair_record);
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:316: * @param pair_record The pair record to use for pairing. If NULL is passed, then
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:324: *  LOCKDOWN_E_PLIST_ERROR if the pair_record certificates are wrong,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:329:LIBIMOBILEDEVICE_API lockdownd_error_t lockdownd_pair_with_options(lockdownd_client_t client, lockdownd_pair_record_t pair_record, plist_t options, plist_t *response);
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:338: * @param pair_record The pair record to validate pairing with. If NULL is
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:339: *    passed, then the pair record is read from the internal pairing record
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:343: *  LOCKDOWN_E_PLIST_ERROR if the pair_record certificates are wrong,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:348:LIBIMOBILEDEVICE_API lockdownd_error_t lockdownd_validate_pair(lockdownd_client_t client, lockdownd_pair_record_t pair_record);
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:351: * Unpairs the device with the given HostID and removes the pairing records
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:352: * from the device and host if the internal pairing record management is used.
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:355: * @param pair_record The pair record to use for unpair. If NULL is passed, then
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:359: *  LOCKDOWN_E_PLIST_ERROR if the pair_record certificates are wrong,
+/data/data/com.termux/files/usr/include/libimobiledevice/lockdown.h:364:LIBIMOBILEDEVICE_API lockdownd_error_t lockdownd_unpair(lockdownd_client_t client, lockdownd_pair_record_t pair_record);
+/data/data/com.termux/files/usr/include/usbmuxd.h:283: * Read a pairing record
+/data/data/com.termux/files/usr/include/usbmuxd.h:285: * @param record_id the record identifier of the pairing record to retrieve
+/data/data/com.termux/files/usr/include/usbmuxd.h:287: *     newly allocated buffer containing the pairing record data
+/data/data/com.termux/files/usr/include/usbmuxd.h:293:USBMUXD_API int usbmuxd_read_pair_record(const char* record_id, char **record_data, uint32_t *record_size);
+/data/data/com.termux/files/usr/include/usbmuxd.h:296: * Save a pairing record
+/data/data/com.termux/files/usr/include/usbmuxd.h:298: * @param record_id the record identifier of the pairing record to save
+/data/data/com.termux/files/usr/include/usbmuxd.h:299: * @param record_data buffer containing the pairing record data
+/data/data/com.termux/files/usr/include/usbmuxd.h:304:USBMUXD_API int usbmuxd_save_pair_record(const char* record_id, const char *record_data, uint32_t record_size);
+/data/data/com.termux/files/usr/include/usbmuxd.h:307: * Save a pairing record with device identifier
+/data/data/com.termux/files/usr/include/usbmuxd.h:309: * @param record_id the record identifier of the pairing record to save
+/data/data/com.termux/files/usr/include/usbmuxd.h:311: * @param record_data buffer containing the pairing record data
+/data/data/com.termux/files/usr/include/usbmuxd.h:316:USBMUXD_API int usbmuxd_save_pair_record_with_device_id(const char* record_id, uint32_t device_id, const char *record_data, uint32_t record_size);
+/data/data/com.termux/files/usr/include/usbmuxd.h:319: * Delete a pairing record
+/data/data/com.termux/files/usr/include/usbmuxd.h:321: * @param record_id the record identifier of the pairing record to delete.
+/data/data/com.termux/files/usr/include/usbmuxd.h:325:USBMUXD_API int usbmuxd_delete_pair_record(const char* record_id);
+
+================================================
+[完成] 协议识别结束；未修改设备和源码
+
+[命令退出状态] 0
