@@ -1,0 +1,274 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：f1b6722c7724463086033a1b52510a20
+开始时间：2026-11-30T09:40:55.841640+08:00
+命令：cat /data/data/com.termux/files/home/usbmuxd_android_fd/fd_callback_context.txt
+源码状态：not_detected
+源码 SHA256：66ff35c50381bef2ca1d4ec6306c3c4298f32ba957c3c2d6167dbad15212ec66
+------------------------------------------------
+===== MODE CALLBACKS =====
+412:static int submit_vendor_specific(struct libusb_device_handle *handle, struct mode_context *context, libusb_transfer_cb_fn callback) 
+628:static void device_complete_initialization(struct mode_context *context, struct libusb_device_handle *handle) 
+723:static void switch_mode_cb(struct libusb_transfer* transfer) 
+739:		device_complete_initialization(context, transfer->dev_handle);
+746:			device_complete_initialization(context, transfer->dev_handle);
+754:static void get_mode_cb(struct libusb_transfer* transfer) 
+770:		device_complete_initialization(context, transfer->dev_handle);
+793:		if((res = submit_vendor_specific(transfer->dev_handle, context, switch_mode_cb)) != 0) {
+801:		device_complete_initialization(context, transfer->dev_handle);
+877:	if(submit_vendor_specific(handle, context, get_mode_cb) != 0) {
+===== DEVICE INITIALIZATION =====
+603-		}
+604-		
+605-		libusb_free_config_descriptor(config);
+606-		break;
+607-	}
+608-
+609-	if(!found) {
+610-		usbmuxd_log(LL_WARNING, "Could not find a suitable USB interface for device %i-%i", bus, address);
+611-		if(current_config == 0) {
+612-			// don't leave a device we cannot use unconfigured (e.g. after udev
+613-			// reset it), let the kernel drivers bind to the default configuration
+614-			if(libusb_get_config_descriptor(dev, 0, &config) == 0) {
+615-				usbmuxd_log(LL_NOTICE, "Restoring configuration %d of device %i-%i", config->bConfigurationValue, bus, address);
+616-				if((res = libusb_set_configuration(handle, config->bConfigurationValue)) != 0) {
+617-					usbmuxd_log(LL_WARNING, "Could not restore configuration %d for device %d-%d: %s", config->bConfigurationValue, bus, address, libusb_error_name(res));
+618-				}
+619-				libusb_free_config_descriptor(config);
+620-			}
+621-		}
+622-		return -1;
+623-	}
+624-
+625-	return 0;
+626-}
+627-
+628:static void device_complete_initialization(struct mode_context *context, struct libusb_device_handle *handle) 
+629-{
+630-	struct usb_device *usbdev = context->usbdev;
+631-	if(!usbdev->alive) {
+632-		usbmuxd_log(LL_INFO, "Device %d-%d is gone, aborting initialization", context->bus, context->address);
+633-		return;
+634-	}
+635-	struct libusb_device *dev = context->dev;
+636-	struct libusb_device_descriptor devdesc = usbdev->devdesc;
+637-	int bus = context->bus;
+638-	int address = context->address;
+639-	int res;
+640-	struct libusb_transfer *transfer;
+641-
+642-	if((res = set_valid_configuration(dev, usbdev, handle)) != 0) {
+643-		usbdev->alive = 0;
+644-		return;
+645-	}
+646-
+647-	if((res = libusb_claim_interface(handle, usbdev->interface)) != 0) {
+648-		usbmuxd_log(LL_WARNING, "Could not claim interface %d for device %d-%d: %s", usbdev->interface, bus, address, libusb_error_name(res));
+649-		usbdev->alive = 0;
+650-		return;
+651-	}
+652-
+653-	transfer = libusb_alloc_transfer(0);
+654-	if(!transfer) {
+655-		usbmuxd_log(LL_WARNING, "Failed to allocate transfer for device %d-%d: %s", bus, address, libusb_error_name(res));
+656-		usbdev->alive = 0;
+657-		return;
+658-	}
+659-
+660-	unsigned char *transfer_buffer = malloc(1024 + LIBUSB_CONTROL_SETUP_SIZE + 8);
+661-	if (!transfer_buffer) {
+662-		usbmuxd_log(LL_WARNING, "Failed to allocate transfer buffer for device %d-%d: %s", bus, address, libusb_error_name(res));
+663-		usbdev->alive = 0;
+664-		return;
+665-	}
+666-	memset(transfer_buffer, '\0', 1024 + LIBUSB_CONTROL_SETUP_SIZE + 8);
+667-
+668-	usbdev->serial[0] = 0;
+669-	usbdev->bus = bus;
+670-	usbdev->address = address;
+671-	usbdev->devdesc = devdesc;
+672-	usbdev->speed = 480000000;
+673-	usbdev->handle = handle;
+674-	usbdev->alive = 1;
+675-	usbdev->wMaxPacketSize = libusb_get_max_packet_size(dev, usbdev->ep_out);
+676-	if (usbdev->wMaxPacketSize <= 0) {
+677-		usbmuxd_log(LL_ERROR, "Could not determine wMaxPacketSize for device %d-%d, setting to 64", usbdev->bus, usbdev->address);
+678-		usbdev->wMaxPacketSize = 64;
+679-	} else {
+680-		usbmuxd_log(LL_INFO, "Using wMaxPacketSize=%d for device %d-%d", usbdev->wMaxPacketSize, usbdev->bus, usbdev->address);
+681-	}
+682-
+683-	switch (libusb_get_device_speed(dev)) {
+684-		case LIBUSB_SPEED_LOW:
+685-			usbdev->speed = 1500000;
+686-			break;
+687-		case LIBUSB_SPEED_FULL:
+688-			usbdev->speed = 12000000;
+689-			break;
+690-		case LIBUSB_SPEED_SUPER:
+691-			usbdev->speed = 5000000000;
+692-			break;
+693-		case LIBUSB_SPEED_SUPER_PLUS:
+694-			usbdev->speed = 10000000000;
+695-			break;
+696-		case LIBUSB_SPEED_HIGH:
+697-		case LIBUSB_SPEED_UNKNOWN:
+698-		default:
+699-			usbdev->speed = 480000000;
+700-			break;
+701-	}
+702-
+703-	usbmuxd_log(LL_INFO, "USB Speed is %g MBit/s for device %d-%d", (double)(usbdev->speed / 1000000.0), usbdev->bus, usbdev->address);
+704-
+705-	/**
+706-	 * From libusb:
+707-	 * 	Asking for the zero'th index is special - it returns a string
+708-	 * 	descriptor that contains all the language IDs supported by the
+709-	 * 	device.
+710-	 **/
+711-	libusb_fill_control_setup(transfer_buffer, LIBUSB_ENDPOINT_IN, LIBUSB_REQUEST_GET_DESCRIPTOR, LIBUSB_DT_STRING << 8, 0, 1024 + LIBUSB_CONTROL_SETUP_SIZE);
+712-	libusb_fill_control_transfer(transfer, handle, transfer_buffer, get_langid_callback, usbdev, 1000);
+713-
+714-	if((res = submit_ctrl_transfer(usbdev, transfer)) < 0) {
+715-		usbmuxd_log(LL_ERROR, "Could not request transfer for device %d-%d: %s", usbdev->bus, usbdev->address, libusb_error_name(res));
+716-		libusb_free_transfer(transfer);
+717-		free(transfer_buffer);
+718-		usbdev->alive = 0;
+719-		return;	
+720-	}
+721-}
+722-
+723-static void switch_mode_cb(struct libusb_transfer* transfer) 
+724-{
+725-	// For old devices not supporting mode swtich, if anything goes wrong - continue in current mode
+726-	struct mode_context* context = transfer->user_data;
+727-	struct usb_device *dev = context->usbdev;
+728-	collection_remove(&dev->ctrl_xfers, transfer);
+===== MODE CALLBACK IMPLEMENTATION =====
+734-		return;
+735-	}
+736-	if(transfer->status != LIBUSB_TRANSFER_COMPLETED) {
+737-		usbmuxd_log(LL_ERROR, "Failed to request mode switch for device %i-%i (%i). Completing initialization in current mode", 
+738-			context->bus, context->address, transfer->status);
+739-		device_complete_initialization(context, transfer->dev_handle);
+740-	}
+741-	else {
+742-		unsigned char *data = libusb_control_transfer_get_data(transfer);
+743-		if(data[0] != 0) {
+744-			usbmuxd_log(LL_INFO, "Received unexpected response for device %i-%i mode switch (%i). Completing initialization in current mode", 
+745-				context->bus, context->address, data[0]);
+746-			device_complete_initialization(context, transfer->dev_handle);
+747-		}
+748-	}
+749-	free(context);
+750-	if(transfer->buffer)
+751-		free(transfer->buffer);
+752-}
+753-
+754:static void get_mode_cb(struct libusb_transfer* transfer) 
+755-{
+756-	// For old devices not supporting mode swtich, if anything goes wrong - continue in current mode
+757-	int res;
+758-	struct mode_context* context = transfer->user_data;
+759-	struct usb_device *dev = context->usbdev;
+760-	collection_remove(&dev->ctrl_xfers, transfer);
+761-	if(!dev->alive) {
+762-		usbmuxd_log(LL_INFO, "Device %d-%d is gone, aborting mode switch", context->bus, context->address);
+763-		free(context);
+764-		return;
+765-	}
+766-
+767-	if(transfer->status != LIBUSB_TRANSFER_COMPLETED) {
+768-		usbmuxd_log(LL_ERROR, "Failed to request get mode for device %i-%i (%i). Completing initialization in current mode", 
+769-			context->bus, context->address, transfer->status);
+770-		device_complete_initialization(context, transfer->dev_handle);
+771-		free(context);
+772-		return;
+773-	}
+774-
+775-	unsigned char *data = libusb_control_transfer_get_data(transfer);
+776-
+777-	char* desired_mode_char = getenv(ENV_DEVICE_MODE);
+778-	int desired_mode = desired_mode_char ? atoi(desired_mode_char) : 1;
+779-	int guessed_mode = guess_mode(context->dev, dev);
+780-
+781-	// Response is 3:3:3:0 for initial mode, 5:3:3:0 otherwise.
+782-	usbmuxd_log(LL_INFO, "Received response %i:%i:%i:%i for get_mode request for device %i-%i", data[0], data[1], data[2], data[3], context->bus, context->address);
+783-	if(desired_mode >= 1 && desired_mode <= 5 &&
+784-	   guessed_mode > 0 && // do not switch mode if guess failed
+785-	   guessed_mode != desired_mode) {
+786-		usbmuxd_log(LL_WARNING, "Switching device %i-%i mode to %i", context->bus, context->address, desired_mode);
+787-		
+788-		context->bRequest = APPLE_VEND_SPECIFIC_SET_MODE;
+789-		context->wValue = 0;
+790-		context->wIndex = desired_mode;
+791-		context->wLength = 1;
+792-
+793-		if((res = submit_vendor_specific(transfer->dev_handle, context, switch_mode_cb)) != 0) {
+794-			usbmuxd_log(LL_WARNING, "Could not request to switch mode %i for device %i-%i (%i)", context->wIndex, context->bus, context->address, res);
+795-			dev->alive = 0;
+796-			free(context);
+797-		}
+798-	} 
+799-	else {
+800-		usbmuxd_log(LL_WARNING, "Skipping switch device %i-%i mode from %i to %i", context->bus, context->address, guessed_mode, desired_mode);
+801-		device_complete_initialization(context, transfer->dev_handle);
+802-		free(context);
+803-	}
+804-	if(transfer->buffer)
+805-		free(transfer->buffer);
+806-}
+807-
+808-static int usb_device_add(libusb_device* dev)
+809-{
+810-	int res;
+811-	// the following are non-blocking operations on the device list
+812-	uint8_t bus = libusb_get_bus_number(dev);
+813-	uint8_t address = libusb_get_device_address(dev);
+814-	struct libusb_device_descriptor devdesc;
+815-	struct usb_device *usbdev = find_device(bus, address);
+816-	if(usbdev) {
+817-		usbdev->alive = 1;
+818-		return 0; //device already found
+819-	}
+820-
+821-	if((res = libusb_get_device_descriptor(dev, &devdesc)) != 0) {
+822-		usbmuxd_log(LL_WARNING, "Could not get device descriptor for device %d-%d: %s", bus, address, libusb_error_name(res));
+823-		return -1;
+824-	}
+825-	if(devdesc.idVendor != VID_APPLE)
+826-		return -1;
+827-	if((devdesc.idProduct != PID_APPLE_T2_COPROCESSOR) &&
+828-	   ((devdesc.idProduct < PID_APPLE_SILICON_RESTORE_LOW) ||
+829-		(devdesc.idProduct > PID_APPLE_SILICON_RESTORE_MAX)) &&
+830-	   ((devdesc.idProduct < PID_RANGE_LOW) ||
+831-		(devdesc.idProduct > PID_RANGE_MAX)))
+832-		return -1;
+833-	libusb_device_handle *handle;
+834-	usbmuxd_log(LL_INFO, "Found new device with v/p %04x:%04x at %d-%d", devdesc.idVendor, devdesc.idProduct, bus, address);
+835-	// No blocking operation can follow: it may be run in the libusb hotplug callback and libusb will refuse any
+836-	// blocking call
+837-	if((res = libusb_open(dev, &handle)) != 0) {
+838-		usbmuxd_log(LL_WARNING, "Could not open device %d-%d: %s", bus, address, libusb_error_name(res));
+839-		return -1;
+840-	}
+841-
+842-	// Add the created handle to the device list, so we can close it in case of failure/disconnection
+843-	usbdev = malloc(sizeof(struct usb_device));
+844-	memset(usbdev, 0, sizeof(*usbdev));
+845-
+846-	usbdev->serial[0] = 0;
+847-	usbdev->bus = bus;
+848-	usbdev->address = address;
+849-	usbdev->devdesc = devdesc;
+850-	usbdev->speed = 0;
+851-	usbdev->handle = handle;
+852-	usbdev->alive = 1;
+853-
+854-	collection_init(&usbdev->tx_xfers);
+===== DEVICE DESCRIPTOR AND SPEED USE =====
+grep: Unmatched ( or \(
+===== INTERFACE CLAIM AND RELEASE =====
+136:	libusb_release_interface(dev->handle, dev->interface);
+647:	if((res = libusb_claim_interface(handle, usbdev->interface)) != 0) {
+
+[命令退出状态] 0
