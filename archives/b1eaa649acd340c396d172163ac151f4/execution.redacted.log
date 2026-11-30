@@ -1,0 +1,349 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：b1eaa649acd340c396d172163ac151f4
+开始时间：2026-11-30T23:32:05.125623+08:00
+命令：/data/data/com.termux/files/usr/bin/python3 -c 
+import os
+p=os.path.expanduser("~/usbmuxd-android-fd-src/src/usb.c.fdpatch")
+s=open(p,encoding="utf-8").read().splitlines()
+for a,b in [(250,370),(400,460),(970,1065),(1080,1125)]:
+ print("\n===== %d-%d ====="%(a,b))
+ for i in range(a,min(b,len(s))+1):
+  print("%4d %s"%(i,s[i-1]))
+
+源码状态：not_detected
+源码 SHA256：24897d465e4de39e4dfb6f1ead03dd99cd7116f88fa379822bddc8d2c6fd0e85
+------------------------------------------------
+
+===== 250-370 =====
+ 250 				usbmuxd_log(LL_ERROR, "RX transfer timed out for device %d-%d", dev->bus, dev->address);
+ 251 				break;
+ 252 			case LIBUSB_TRANSFER_CANCELLED:
+ 253 				usbmuxd_log(LL_DEBUG, "Device %d-%d RX transfer cancelled", dev->bus, dev->address);
+ 254 				break;
+ 255 			case LIBUSB_TRANSFER_STALL:
+ 256 				usbmuxd_log(LL_ERROR, "RX transfer stalled for device %d-%d", dev->bus, dev->address);
+ 257 				break;
+ 258 			case LIBUSB_TRANSFER_NO_DEVICE:
+ 259 				// other times, this happens, and also even when we abort the transfer after device removal
+ 260 				usbmuxd_log(LL_INFO, "Device %d-%d RX aborted due to disconnect", dev->bus, dev->address);
+ 261 				break;
+ 262 			case LIBUSB_TRANSFER_OVERFLOW:
+ 263 				usbmuxd_log(LL_ERROR, "RX transfer overflow for device %d-%d", dev->bus, dev->address);
+ 264 				break;
+ 265 			// and nothing happens (this never gets called) if the device is freed after a disconnect! (bad)
+ 266 			default:
+ 267 				// this should never be reached.
+ 268 				break;
+ 269 		}
+ 270 	}
+ 271 
+ 272 	free(xfer->buffer);
+ 273 	collection_remove(&dev->rx_xfers, xfer);
+ 274 	libusb_free_transfer(xfer);
+ 275 
+ 276 	// we can't usb_disconnect here due to a deadlock, so instead mark it as dead and reap it after processing events
+ 277 	// we'll do device_remove there too
+ 278 	dev->alive = 0;
+ 279 }
+ 280 
+ 281 // Start a read-callback loop for this device
+ 282 static int start_rx_loop(struct usb_device *dev)
+ 283 {
+ 284 	int res;
+ 285 	void *buf;
+ 286 	struct libusb_transfer *xfer = libusb_alloc_transfer(0);
+ 287 	buf = malloc(USB_MRU);
+ 288 	libusb_fill_bulk_transfer(xfer, dev->handle, dev->ep_in, buf, USB_MRU, rx_callback, dev, 0);
+ 289 	if((res = libusb_submit_transfer(xfer)) != 0) {
+ 290 		usbmuxd_log(LL_ERROR, "Failed to submit RX transfer to device %d-%d: %s", dev->bus, dev->address, libusb_error_name(res));
+ 291 		free(buf);
+ 292 		libusb_free_transfer(xfer);
+ 293 		return res;
+ 294 	}
+ 295 
+ 296 	collection_add(&dev->rx_xfers, xfer);
+ 297 
+ 298 	return 0;
+ 299 }
+ 300 
+ 301 static void get_serial_callback(struct libusb_transfer *transfer)
+ 302 {
+ 303 	unsigned int di, si;
+ 304 	struct usb_device *usbdev = transfer->user_data;
+ 305 
+ 306 	collection_remove(&usbdev->ctrl_xfers, transfer);
+ 307 
+ 308 	if(transfer->status != LIBUSB_TRANSFER_COMPLETED) {
+ 309 		usbmuxd_log(LL_ERROR, "Failed to request serial for device %d-%d (%i)", usbdev->bus, usbdev->address, transfer->status);
+ 310 		libusb_free_transfer(transfer);
+ 311 		// schedule device for cleanup
+ 312 		usbdev->alive = 0;
+ 313 		return;
+ 314 	}
+ 315 
+ 316 	if(!usbdev->alive) {
+ 317 		usbmuxd_log(LL_INFO, "Device %d-%d is gone, aborting initialization", usbdev->bus, usbdev->address);
+ 318 		libusb_free_transfer(transfer);
+ 319 		return;
+ 320 	}
+ 321 
+ 322 	/* De-unicode, taken from libusb */
+ 323 	unsigned char *data = libusb_control_transfer_get_data(transfer);
+ 324 	for (di = 0, si = 2; si < data[0] && di < sizeof(usbdev->serial)-1; si += 2) {
+ 325 		if ((data[si] & 0x80) || (data[si + 1])) /* non-ASCII */
+ 326 			usbdev->serial[di++] = '?';
+ 327 		else if (data[si] == '\0')
+ 328 			break;
+ 329 		else
+ 330 			usbdev->serial[di++] = data[si];
+ 331 	}
+ 332 	usbdev->serial[di] = '\0';
+ 333 
+ 334 	usbmuxd_log(LL_INFO, "Got serial '%s' for device %d-%d", usbdev->serial, usbdev->bus, usbdev->address);
+ 335 
+ 336 	libusb_free_transfer(transfer);
+ 337 
+ 338 	/* new style UDID: add hyphen between first 8 and following 16 digits */
+ 339 	if (di == 24) {
+ 340 		memmove(&usbdev->serial[9], &usbdev->serial[8], 16);
+ 341 		usbdev->serial[8] = '-';
+ 342 		usbdev->serial[di+1] = '\0';
+ 343 	}
+ 344 
+ 345 	/* Finish setup now */
+ 346 	if(device_add(usbdev) < 0) {
+ 347 		usb_disconnect(usbdev);
+ 348 		return;
+ 349 	}
+ 350 
+ 351 	// Spin up NUM_RX_LOOPS parallel usb data retrieval loops
+ 352 	// Old usbmuxds used only 1 rx loop, but that leaves the
+ 353 	// USB port sleeping most of the time
+ 354 	int rx_loops = NUM_RX_LOOPS;
+ 355 	for (rx_loops = NUM_RX_LOOPS; rx_loops > 0; rx_loops--) {
+ 356 		if(start_rx_loop(usbdev) < 0) {
+ 357 			usbmuxd_log(LL_WARNING, "Failed to start RX loop number %d", NUM_RX_LOOPS - rx_loops);
+ 358 			break;
+ 359 		}
+ 360 	}
+ 361 
+ 362 	// Ensure we have at least 1 RX loop going
+ 363 	if (rx_loops == NUM_RX_LOOPS) {
+ 364 		usbmuxd_log(LL_FATAL, "Failed to start any RX loop for device %d-%d",
+ 365 					usbdev->bus, usbdev->address);
+ 366 		device_remove(usbdev);
+ 367 		usb_disconnect(usbdev);
+ 368 		return;
+ 369 	} else if (rx_loops > 0) {
+ 370 		usbmuxd_log(LL_WARNING, "Failed to start all %d RX loops. Going on with %d loops. "
+
+===== 400-460 =====
+ 400 
+ 401 	unsigned char *data = libusb_control_transfer_get_data(transfer);
+ 402 	uint16_t langid = (uint16_t)(data[2] | (data[3] << 8));
+ 403 	usbmuxd_log(LL_INFO, "Got lang ID %u for device %d-%d", langid, usbdev->bus, usbdev->address);
+ 404 
+ 405 	/* re-use the same transfer */
+ 406 	libusb_fill_control_setup(transfer->buffer, LIBUSB_ENDPOINT_IN, LIBUSB_REQUEST_GET_DESCRIPTOR,
+ 407 			(uint16_t)((LIBUSB_DT_STRING << 8) | usbdev->devdesc.iSerialNumber),
+ 408 			langid, 1024 + LIBUSB_CONTROL_SETUP_SIZE);
+ 409 	libusb_fill_control_transfer(transfer, usbdev->handle, transfer->buffer, get_serial_callback, usbdev, 1000);
+ 410 
+ 411 	if((res = submit_ctrl_transfer(usbdev, transfer)) < 0) {
+ 412 		usbmuxd_log(LL_ERROR, "Could not request transfer for device %d-%d: %s", usbdev->bus, usbdev->address, libusb_error_name(res));
+ 413 		libusb_free_transfer(transfer);
+ 414 		usbdev->alive = 0;
+ 415 	}
+ 416 }
+ 417 
+ 418 static int submit_vendor_specific(struct libusb_device_handle *handle, struct mode_context *context, libusb_transfer_cb_fn callback) 
+ 419 {
+ 420 	struct libusb_transfer* ctrl_transfer = libusb_alloc_transfer(0);
+ 421 	int ret = 0; 
+ 422 	unsigned char* buffer = calloc(LIBUSB_CONTROL_SETUP_SIZE + context->wLength, 1);
+ 423 	uint8_t bRequestType = LIBUSB_REQUEST_TYPE_VENDOR | LIBUSB_ENDPOINT_IN | LIBUSB_RECIPIENT_DEVICE;
+ 424 	libusb_fill_control_setup(buffer, bRequestType, context->bRequest, context->wValue, context->wIndex, context->wLength);
+ 425 	
+ 426 	ctrl_transfer->flags = LIBUSB_TRANSFER_FREE_TRANSFER;
+ 427 	libusb_fill_control_transfer(ctrl_transfer, handle, buffer, callback, context, context->timeout);
+ 428 	
+ 429 	ret = submit_ctrl_transfer(context->usbdev, ctrl_transfer);
+ 430 	if(ret != 0) {
+ 431 		free(buffer);
+ 432 		libusb_free_transfer(ctrl_transfer);
+ 433 	}
+ 434 	return ret;
+ 435 }
+ 436 
+ 437 static struct usb_device* find_device(int bus, int address)
+ 438 {
+ 439 	FOREACH(struct usb_device *usbdev, &device_list) {
+ 440 		if(usbdev->bus == bus && usbdev->address == address) {
+ 441 			return usbdev;
+ 442 		}
+ 443 	} ENDFOREACH
+ 444 	return NULL;
+ 445 }
+ 446 
+ 447 /// @brief guess the current mode
+ 448 /// @param dev 
+ 449 /// @param usbdev 
+ 450 /// @param handle 
+ 451 /// @return 0 - undetermined, 1 - initial, 2 - valeria, 3 - cdc_ncm, 4 - usbeth+cdc_ncm, 5 - cdc_ncm direct
+ 452 static int guess_mode(struct libusb_device* dev, struct usb_device *usbdev)
+ 453 {
+ 454 	int res, j;
+ 455 	int has_valeria = 0, has_cdc_ncm = 0, has_usbmux = 0;
+ 456 	struct libusb_device_descriptor devdesc = usbdev->devdesc;
+ 457 	struct libusb_config_descriptor *config;
+ 458 	int bus = usbdev->bus;
+ 459 	int address = usbdev->address;
+ 460 
+
+===== 970-1065 =====
+ 970 
+ 971 uint16_t usb_get_pid(struct usb_device *dev)
+ 972 {
+ 973 	if(!dev->handle) {
+ 974 		return 0;
+ 975 	}
+ 976 	return dev->devdesc.idProduct;
+ 977 }
+ 978 
+ 979 uint64_t usb_get_speed(struct usb_device *dev)
+ 980 {
+ 981 	if (!dev->handle) {
+ 982 		return 0;
+ 983 	}
+ 984 	return dev->speed;
+ 985 }
+ 986 
+ 987 void usb_get_fds(struct fdlist *list)
+ 988 {
+ 989 	const struct libusb_pollfd **usbfds;
+ 990 	const struct libusb_pollfd **p;
+ 991 	usbfds = libusb_get_pollfds(NULL);
+ 992 	if(!usbfds) {
+ 993 		usbmuxd_log(LL_ERROR, "libusb_get_pollfds failed");
+ 994 		return;
+ 995 	}
+ 996 	p = usbfds;
+ 997 	while(*p) {
+ 998 		fdlist_add(list, FD_USB, (*p)->fd, (*p)->events);
+ 999 		p++;
+1000 	}
+1001 	free(usbfds);
+1002 }
+1003 
+1004 void usb_autodiscover(int enable)
+1005 {
+1006 	usbmuxd_log(LL_DEBUG, "usb polling enable: %d", enable);
+1007         if (termux_fd_mode) {
+1008                 device_polling = 0;
+1009                 device_hotplug = 0;
+1010                 return;
+1011         }
+1012 	device_polling = enable;
+1013 	device_hotplug = enable;
+1014 }
+1015 
+1016 static int dev_poll_remain_ms(void)
+1017 {
+1018 	int msecs;
+1019 	struct timeval tv;
+1020 	if(!device_polling)
+1021 		return 100000; // devices will never be polled if this is > 0
+1022 	get_tick_count(&tv);
+1023 	msecs = (next_dev_poll_time.tv_sec - tv.tv_sec) * 1000;
+1024 	msecs += (next_dev_poll_time.tv_usec - tv.tv_usec) / 1000;
+1025 	if(msecs < 0)
+1026 		return 0;
+1027 	return msecs;
+1028 }
+1029 
+1030 int usb_get_timeout(void)
+1031 {
+1032 	struct timeval tv;
+1033 	int msec;
+1034 	int res;
+1035 	int pollrem;
+1036 	pollrem = dev_poll_remain_ms();
+1037 	res = libusb_get_next_timeout(NULL, &tv);
+1038 	if(res == 0)
+1039 		return pollrem;
+1040 	if(res < 0) {
+1041 		usbmuxd_log(LL_ERROR, "libusb_get_next_timeout failed: %s", libusb_error_name(res));
+1042 		return pollrem;
+1043 	}
+1044 	msec = tv.tv_sec * 1000;
+1045 	msec += tv.tv_usec / 1000;
+1046 	if(msec > pollrem)
+1047 		return pollrem;
+1048 	return msec;
+1049 }
+1050 
+1051 int usb_process(void)
+1052 {
+1053 	int res;
+1054 	struct timeval tv;
+1055 	tv.tv_sec = tv.tv_usec = 0;
+1056 	res = libusb_handle_events_timeout(NULL, &tv);
+1057 	if(res < 0) {
+1058 		usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout failed: %s", libusb_error_name(res));
+1059 		return res;
+1060 	}
+1061 
+1062 	// reap devices marked dead due to an RX error
+1063 	reap_dead_devices();
+1064 
+1065 	if(dev_poll_remain_ms() <= 0) {
+
+===== 1080-1125 =====
+1080 	tfin.tv_sec = tcur.tv_sec + (msec / 1000);
+1081 	tfin.tv_usec = tcur.tv_usec + (msec % 1000) * 1000;
+1082 	tfin.tv_sec += tfin.tv_usec / 1000000;
+1083 	tfin.tv_usec %= 1000000;
+1084 	while((tfin.tv_sec > tcur.tv_sec) || ((tfin.tv_sec == tcur.tv_sec) && (tfin.tv_usec > tcur.tv_usec))) {
+1085 		tleft.tv_sec = tfin.tv_sec - tcur.tv_sec;
+1086 		tleft.tv_usec = tfin.tv_usec - tcur.tv_usec;
+1087 		if(tleft.tv_usec < 0) {
+1088 			tleft.tv_usec += 1000000;
+1089 			tleft.tv_sec -= 1;
+1090 		}
+1091 		res = libusb_handle_events_timeout(NULL, &tleft);
+1092 		if(res < 0) {
+1093 			usbmuxd_log(LL_ERROR, "libusb_handle_events_timeout failed: %s", libusb_error_name(res));
+1094 			return res;
+1095 		}
+1096 		// reap devices marked dead due to an RX error
+1097 		reap_dead_devices();
+1098 		get_tick_count(&tcur);
+1099 	}
+1100 	return 0;
+1101 }
+1102 
+1103 #ifdef HAVE_LIBUSB_HOTPLUG_API
+1104 static libusb_hotplug_callback_handle usb_hotplug_cb_handle;
+1105 
+1106 static int usb_hotplug_cb(libusb_context *ctx, libusb_device *device, libusb_hotplug_event event, void *user_data)
+1107 {
+1108 	if (LIBUSB_HOTPLUG_EVENT_DEVICE_ARRIVED == event) {
+1109 		if (device_hotplug) {
+1110 			usb_device_add(device);
+1111 		}
+1112 	} else if (LIBUSB_HOTPLUG_EVENT_DEVICE_LEFT == event) {
+1113 		uint8_t bus = libusb_get_bus_number(device);
+1114 		uint8_t address = libusb_get_device_address(device);
+1115 		FOREACH(struct usb_device *usbdev, &device_list) {
+1116 			if(usbdev->bus == bus && usbdev->address == address) {
+1117 				usbdev->alive = 0;
+1118 				device_remove(usbdev);
+1119 				break;
+1120 			}
+1121 		} ENDFOREACH
+1122 	} else {
+1123 		usbmuxd_log(LL_ERROR, "Unhandled event %d", event);
+1124 	}
+1125 	return 0;
+
+[命令退出状态] 0
