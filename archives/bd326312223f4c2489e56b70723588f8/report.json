@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "bd326312223f4c2489e56b70723588f8",
+  "started_at": "2026-11-30T10:26:48.233147+08:00",
+  "ended_at": "2026-11-30T10:26:48.552915+08:00",
+  "duration_seconds": 0.377,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \nD=\"$HOME/usbmuxd_android_fd/source_fd\"\n\necho \"================================================\"\necho -e \"\\033[1;92m执行：usbmuxd FD 接管路径深度审查\\033[0m\"\necho \"================================================\"\n\ncd \"$D\" || exit 1\n\necho \"========== A. 源码版本与状态 ==========\"\ngit rev-parse HEAD\ngit status --short\nsha256sum src/usb.c src/usb.h src/main.c\n\necho \"========== B. USB 设备结构与释放 ==========\"\nsed -n \"45,155p\" src/usb.c\n\necho \"========== C. 初始化与异步回调 ==========\"\nsed -n \"430,850p\" src/usb.c\n\necho \"========== D. 设备添加与发现 ==========\"\nsed -n \"800,975p\" src/usb.c\n\necho \"========== E. libusb 事件循环 ==========\"\nsed -n \"970,1110p\" src/usb.c\n\necho \"========== F. USB 初始化与关闭 ==========\"\nsed -n \"1110,1195p\" src/usb.c\n\necho \"========== G. 主程序启动与信号 ==========\"\ngrep -nE \"getopt|long_options|daemon|privilege|drop_privileges|usb_init|usb_discover|SIGUSR2|disable-hotplug|foreground|client_init|device_init\" src/main.c\n\necho \"================================================\"\necho \"[完成] 深度审查输出结束\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nD=\"$HOME/usbmuxd_android_fd/source_fd\"\n\necho \"================================================\"\necho -e \"\\033[1;92m执行：usbmuxd FD 接管路径深度审查\\033[0m\"\necho \"================================================\"\n\ncd \"$D\" || exit 1\n\necho \"========== A. 源码版本与状态 ==========\"\ngit rev-parse HEAD\ngit status --short\nsha256sum src/usb.c src/usb.h src/main.c\n\necho \"========== B. USB 设备结构与释放 ==========\"\nsed -n \"45,155p\" src/usb.c\n\necho \"========== C. 初始化与异步回调 ==========\"\nsed -n \"430,850p\" src/usb.c\n\necho \"========== D. 设备添加与发现 ==========\"\nsed -n \"800,975p\" src/usb.c\n\necho \"========== E. libusb 事件循环 ==========\"\nsed -n \"970,1110p\" src/usb.c\n\necho \"========== F. USB 初始化与关闭 ==========\"\nsed -n \"1110,1195p\" src/usb.c\n\necho \"========== G. 主程序启动与信号 ==========\"\ngrep -nE \"getopt|long_options|daemon|privilege|drop_privileges|usb_init|usb_discover|SIGUSR2|disable-hotplug|foreground|client_init|device_init\" src/main.c\n\necho \"================================================\"\necho \"[完成] 深度审查输出结束\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "022987a64d1181be77ea62c0c1b9416336f0bdae062d2c81d62cc6dc4ca3d385",
+    "size_bytes": 1336,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 18198405120
+    }
+  },
+  "log": {
+    "local_raw_sha256": "26e21f8bd2690384a272bf2cca0e591644daf713bbeaadd34a232b79bf6b1bfe",
+    "uploaded_redacted_sha256": "26e21f8bd2690384a272bf2cca0e591644daf713bbeaadd34a232b79bf6b1bfe",
+    "raw_size_bytes": 34977,
+    "redacted_size_bytes": 34977
+  }
+}
