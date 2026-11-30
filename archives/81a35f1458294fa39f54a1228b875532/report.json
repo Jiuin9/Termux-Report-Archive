@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "task_id": "81a35f1458294fa39f54a1228b875532",
+  "started_at": "2026-11-30T11:17:17.715575+08:00",
+  "ended_at": "2026-11-30T11:17:58.459757+08:00",
+  "duration_seconds": 40.769,
+  "exit_code": 2,
+  "success": false,
+  "interrupted": false,
+  "command": "/data/data/com.termux/files/home/repair_build_usbmuxd_fd.sh",
+  "command_argv": [
+    "/data/data/com.termux/files/home/repair_build_usbmuxd_fd.sh"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "captured",
+    "path": "/data/data/com.termux/files/home/repair_build_usbmuxd_fd.sh",
+    "archive_name": "source.sh",
+    "sha256": "8896f055d03576fc0aca90b351a63a6c9a35b04e40e9a0094b3b06beaea19bcd",
+    "size_bytes": 3755,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home/usbmuxd_android_fd/source_fd",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 18075492352
+    }
+  },
+  "log": {
+    "local_raw_sha256": "00d0f1f8a9dc4c3cd3050c5a6dc0c4f2eaf9619378ae987ba4f224c9c08fbf96",
+    "uploaded_redacted_sha256": "00d0f1f8a9dc4c3cd3050c5a6dc0c4f2eaf9619378ae987ba4f224c9c08fbf96",
+    "raw_size_bytes": 9320,
+    "redacted_size_bytes": 9320
+  }
+}
