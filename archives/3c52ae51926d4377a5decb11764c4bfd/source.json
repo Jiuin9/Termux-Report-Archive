@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c \nURL=\"https://raw.githubusercontent.com/doronz88/DeveloperDiskImage/main/PersonalizedImages/Xcode_iOS_DDI_Personalized/BuildManifest.plist\"\n\necho \"[1] Termux 原生网络\"\ncurl -sSIL --connect-timeout 10 --max-time 25 \\\n  -o /dev/null \\\n  -w \"HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}\\n\" \\\n  \"$URL\"\necho \"Termux_EXIT=$?\"\n\necho\necho \"[2] Debian PRoot 网络\"\nproot-distro login debian -- bash -lc \"\ncurl -sSIL --connect-timeout 10 --max-time 25 \\\n  -o /dev/null \\\n  -w HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}n \\\n  \n\"\necho \"Debian_EXIT=$?\"\n"
+}
