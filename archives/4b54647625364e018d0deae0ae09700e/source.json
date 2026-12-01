@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c \necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：OpenAI Tunnel 深度健康诊断\\n\"\necho \"================================================\"\nfor p in \"/health?details=true\" \"/health/mcp\" \"/health/control-plane\" \"/metrics\"; do\n  echo\n  echo \"========== $p ==========\"\n  curl -fsS --max-time 8 \"http://127.0.0.1:39381$p\" || echo \"[ERROR] 请求失败\"\n  echo\ndone\necho \"================================================\"\necho \"诊断结束\"\necho \"================================================\"\n"
+}
