@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "task_id": "3c52ae51926d4377a5decb11764c4bfd",
+  "created_at": "2026-12-02T06:57:57.953023+08:00",
+  "repository": "Jiuin9/Termux-Report-Archive",
+  "branch": "main",
+  "files": [
+    {
+      "name": "source.json",
+      "sha256": "0467ca8f0411a3d5c3e5a16fbe406a2a9b643c2b07cd3143f4043fd15158064b",
+      "size_bytes": 763,
+      "url": "https://github.com/Jiuin9/Termux-Report-Archive/blob/main/archives/3c52ae51926d4377a5decb11764c4bfd/source.json"
+    },
+    {
+      "name": "execution.redacted.log",
+      "sha256": "4d2d2614562003a3ae73c8c2efa13f39ffdf3ef95b39555f773558f946033ab6",
+      "size_bytes": 1125,
+      "url": "https://github.com/Jiuin9/Termux-Report-Archive/blob/main/archives/3c52ae51926d4377a5decb11764c4bfd/execution.redacted.log"
+    },
+    {
+      "name": "report.json",
+      "sha256": "5e25d345fe3fcba689240e847083b2f4a9227647e0b58e709cc1b96689e96083",
+      "size_bytes": 3657,
+      "url": "https://github.com/Jiuin9/Termux-Report-Archive/blob/main/archives/3c52ae51926d4377a5decb11764c4bfd/report.json"
+    }
+  ],
+  "linkage": "task_id plus SHA256",
+  "manifest_url": "https://github.com/Jiuin9/Termux-Report-Archive/blob/main/archives/3c52ae51926d4377a5decb11764c4bfd/manifest.json"
+}
