@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "task_id": "4b54647625364e018d0deae0ae09700e",
+  "started_at": "2026-12-02T01:21:14.679607+08:00",
+  "ended_at": "2026-12-02T01:21:15.318971+08:00",
+  "duration_seconds": 0.783,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "bash -c \necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：OpenAI Tunnel 深度健康诊断\\n\"\necho \"================================================\"\nfor p in \"/health?details=true\" \"/health/mcp\" \"/health/control-plane\" \"/metrics\"; do\n  echo\n  echo \"========== $p ==========\"\n  curl -fsS --max-time 8 \"http://127.0.0.1:39381$p\" || echo \"[ERROR] 请求失败\"\n  echo\ndone\necho \"================================================\"\necho \"诊断结束\"\necho \"================================================\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：OpenAI Tunnel 深度健康诊断\\n\"\necho \"================================================\"\nfor p in \"/health?details=true\" \"/health/mcp\" \"/health/control-plane\" \"/metrics\"; do\n  echo\n  echo \"========== $p ==========\"\n  curl -fsS --max-time 8 \"http://127.0.0.1:39381$p\" || echo \"[ERROR] 请求失败\"\n  echo\ndone\necho \"================================================\"\necho \"诊断结束\"\necho \"================================================\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "f6735db7012d53f3a6f1ea6aeee010c4ce1796720cfdae1cb88e43a213d7c1be",
+    "size_bytes": 725,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 13448445952
+    }
+  },
+  "log": {
+    "local_raw_sha256": "523cf2e85c7e718498415e95d6b7aed368873996369c23d29de7dd1389c125be",
+    "uploaded_redacted_sha256": "523cf2e85c7e718498415e95d6b7aed368873996369c23d29de7dd1389c125be",
+    "raw_size_bytes": 93381,
+    "redacted_size_bytes": 93381
+  }
+}
