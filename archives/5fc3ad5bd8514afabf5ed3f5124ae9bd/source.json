@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "proot-distro login debian -- bash -lc \nP=\"/root/.venvs/pymobiledevice3/bin/pymobiledevice3\"\nUDID=\"00008140-001068DE01D3001C\"\n\necho \"================================================\"\necho \"执行：Personalized DDI 下载及挂载诊断\"\necho \"================================================\"\n\necho \"[1] 检查 RemotePairing 发现\"\n\"$P\" bonjour remotepairing --timeout 20\n\necho\necho \"[2] 执行 Personalized DDI 自动挂载\"\n\"$P\" -vv mounter auto-mount --remotepairing --udid \"$UDID\"\nRC=$?\n\necho\necho \"[结果] DDI_AUTO_MOUNT_EXIT_CODE=$RC\"\n\nif [ \"$RC\" -eq 0 ]; then\n    echo\n    echo \"[3] 检查挂载列表\"\n    \"$P\" mounter list --remotepairing --udid \"$UDID\"\nelse\n    echo \"[诊断] 自动挂载失败，以上保留完整异常堆栈\"\nfi\n\necho\necho \"================================================\"\necho \"DDI 诊断结束\"\necho \"================================================\"\nexit 0\n"
+}
