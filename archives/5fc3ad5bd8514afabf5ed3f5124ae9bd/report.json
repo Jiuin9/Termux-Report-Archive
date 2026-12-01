@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "task_id": "5fc3ad5bd8514afabf5ed3f5124ae9bd",
+  "started_at": "2026-12-02T06:54:12.159631+08:00",
+  "ended_at": "2026-12-02T06:54:48.688839+08:00",
+  "duration_seconds": 36.566,
+  "exit_code": 0,
+  "success": true,
+  "interrupted": false,
+  "command": "proot-distro login debian -- bash -lc \nP=\"/root/.venvs/pymobiledevice3/bin/pymobiledevice3\"\nUDID=\"00008140-001068DE01D3001C\"\n\necho \"================================================\"\necho \"执行：Personalized DDI 下载及挂载诊断\"\necho \"================================================\"\n\necho \"[1] 检查 RemotePairing 发现\"\n\"$P\" bonjour remotepairing --timeout 20\n\necho\necho \"[2] 执行 Personalized DDI 自动挂载\"\n\"$P\" -vv mounter auto-mount --remotepairing --udid \"$UDID\"\nRC=$?\n\necho\necho \"[结果] DDI_AUTO_MOUNT_EXIT_CODE=$RC\"\n\nif [ \"$RC\" -eq 0 ]; then\n    echo\n    echo \"[3] 检查挂载列表\"\n    \"$P\" mounter list --remotepairing --udid \"$UDID\"\nelse\n    echo \"[诊断] 自动挂载失败，以上保留完整异常堆栈\"\nfi\n\necho\necho \"================================================\"\necho \"DDI 诊断结束\"\necho \"================================================\"\nexit 0\n",
+  "command_argv": [
+    "proot-distro",
+    "login",
+    "debian",
+    "--",
+    "bash",
+    "-lc",
+    "\nP=\"/root/.venvs/pymobiledevice3/bin/pymobiledevice3\"\nUDID=\"00008140-001068DE01D3001C\"\n\necho \"================================================\"\necho \"执行：Personalized DDI 下载及挂载诊断\"\necho \"================================================\"\n\necho \"[1] 检查 RemotePairing 发现\"\n\"$P\" bonjour remotepairing --timeout 20\n\necho\necho \"[2] 执行 Personalized DDI 自动挂载\"\n\"$P\" -vv mounter auto-mount --remotepairing --udid \"$UDID\"\nRC=$?\n\necho\necho \"[结果] DDI_AUTO_MOUNT_EXIT_CODE=$RC\"\n\nif [ \"$RC\" -eq 0 ]; then\n    echo\n    echo \"[3] 检查挂载列表\"\n    \"$P\" mounter list --remotepairing --udid \"$UDID\"\nelse\n    echo \"[诊断] 自动挂载失败，以上保留完整异常堆栈\"\nfi\n\necho\necho \"================================================\"\necho \"DDI 诊断结束\"\necho \"================================================\"\nexit 0\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "2b3c1163b16ec7ae1d25d1cffa09fa220709ad55da9650ff34b4fc8903dcd1f0",
+    "size_bytes": 1103,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 12949557248
+    }
+  },
+  "log": {
+    "local_raw_sha256": "1f6babacbd6dd7cce3ee1705f8bbf7f6e9fb395772fe1fffe17ba07fb564027c",
+    "uploaded_redacted_sha256": "a0f5bd7069dff728895f861026d3b73876459072626e125c62544991fba394aa",
+    "raw_size_bytes": 38007,
+    "redacted_size_bytes": 38020
+  }
+}
