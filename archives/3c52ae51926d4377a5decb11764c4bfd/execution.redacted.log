@@ -1,0 +1,35 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：3c52ae51926d4377a5decb11764c4bfd
+开始时间：2026-12-02T06:57:57.333327+08:00
+命令：bash -c 
+URL="https://raw.githubusercontent.com/doronz88/DeveloperDiskImage/main/PersonalizedImages/Xcode_iOS_DDI_Personalized/BuildManifest.plist"
+
+echo "[1] Termux 原生网络"
+curl -sSIL --connect-timeout 10 --max-time 25 \
+  -o /dev/null \
+  -w "HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}\n" \
+  "$URL"
+echo "Termux_EXIT=$?"
+
+echo
+echo "[2] Debian PRoot 网络"
+proot-distro login debian -- bash -lc "
+curl -sSIL --connect-timeout 10 --max-time 25 \
+  -o /dev/null \
+  -w HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}n \
+  
+"
+echo "Debian_EXIT=$?"
+
+源码状态：not_detected
+源码 SHA256：0467ca8f0411a3d5c3e5a16fbe406a2a9b643c2b07cd3143f4043fd15158064b
+------------------------------------------------
+[1] Termux 原生网络
+curl: (35) Recv failure: Connection reset by peer
+HTTP=000 TLS=1 IP=185.199.108.133
+Termux_EXIT=35
+
+[2] Debian PRoot 网络
+TLS=%{ssl_verify_result}: -c: line 13: unexpected EOF while looking for matching `"'
+
+[命令退出状态] 2
