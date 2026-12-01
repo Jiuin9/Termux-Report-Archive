@@ -1,0 +1,624 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：5fc3ad5bd8514afabf5ed3f5124ae9bd
+开始时间：2026-12-02T06:54:12.159631+08:00
+命令：proot-distro login debian -- bash -lc 
+P="/root/.venvs/pymobiledevice3/bin/pymobiledevice3"
+UDID="00008140-001068DE01D3001C"
+
+echo "================================================"
+echo "执行：Personalized DDI 下载及挂载诊断"
+echo "================================================"
+
+echo "[1] 检查 RemotePairing 发现"
+"$P" bonjour remotepairing --timeout 20
+
+echo
+echo "[2] 执行 Personalized DDI 自动挂载"
+"$P" -vv mounter auto-mount --remotepairing --udid "$UDID"
+RC=$?
+
+echo
+echo "[结果] DDI_AUTO_MOUNT_EXIT_CODE=$RC"
+
+if [ "$RC" -eq 0 ]; then
+    echo
+    echo "[3] 检查挂载列表"
+    "$P" mounter list --remotepairing --udid "$UDID"
+else
+    echo "[诊断] 自动挂载失败，以上保留完整异常堆栈"
+fi
+
+echo
+echo "================================================"
+echo "DDI 诊断结束"
+echo "================================================"
+exit 0
+
+源码状态：not_detected
+源码 SHA256：2b3c1163b16ec7ae1d25d1cffa09fa220709ad55da9650ff34b4fc8903dcd1f0
+------------------------------------------------
+================================================
+执行：Personalized DDI 下载及挂载诊断
+================================================
+[1] 检查 RemotePairing 发现
+[]
+
+[2] 执行 Personalized DDI 自动挂载
+2026-12-01 22:54:42 localhost pymobiledevice3.pair_records[28014] DEBUG Looking for pymobiledevice3 pairing record
+2026-12-01 22:54:43 localhost pymobiledevice3.remote.userspace_tunnel[28014] DEBUG userspace tunnel up: pytcp L2 iface=1 addr=fdfa:965e:4363::2/64 mtu=16000
+2026-12-01 22:54:44 localhost pymobiledevice3.remote.userspace_tunnel[28014] DEBUG userspace RSD established (no root): fdfa:965e:4363::1 rsd_port=56719
+╭───────── Traceback (most recent call last) ──────────╮
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:793 in urlopen       │
+│                                                      │
+│    790 │   │   │   response_conn = conn if not       │
+│        release_conn else None                        │
+│    791 │   │   │                                     │
+│    792 │   │   │   # Make the request on the         │
+│        HTTPConnection object                         │
+│ ❱  793 │   │   │   response = self._make_request(    │
+│    794 │   │   │   │   conn,                         │
+│    795 │   │   │   │   method,                       │
+│    796 │   │   │   │   url,                          │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:494 in _make_request │
+│                                                      │
+│    491 │   │   │   │   new_e, (OSError,              │
+│        NewConnectionError, TimeoutError, SSLError)   │
+│    492 │   │   │   ) and (conn and conn.proxy and    │
+│        not conn.has_connected_to_proxy):             │
+│    493 │   │   │   │   new_e =                       │
+│        _wrap_proxy_error(new_e, conn.proxy.scheme)   │
+│ ❱  494 │   │   │   raise new_e                       │
+│    495 │   │                                         │
+│    496 │   │   # conn.request() calls                │
+│        http.client.*.request, not the method in      │
+│    497 │   │   # urllib3.request. It also calls      │
+│        makefile (recv) on the socket.                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:470 in _make_request │
+│                                                      │
+│    467 │   │   try:                                  │
+│    468 │   │   │   # Trigger any extra validation we │
+│        need to do.                                   │
+│    469 │   │   │   try:                              │
+│ ❱  470 │   │   │   │   self._validate_conn(conn)     │
+│    471 │   │   │   except (SocketTimeout,            │
+│        BaseSSLError) as e:                           │
+│    472 │   │   │   │   self._raise_timeout(err=e,    │
+│        url=url, timeout_value=conn.timeout)          │
+│    473 │   │   │   │   raise                         │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:1125 in              │
+│ _validate_conn                                       │
+│                                                      │
+│   1122 │   │                                         │
+│   1123 │   │   # Force connect early to allow us to  │
+│        validate the connection.                      │
+│   1124 │   │   if conn.is_closed:                    │
+│ ❱ 1125 │   │   │   conn.connect()                    │
+│   1126 │   │                                         │
+│   1127 │   │   # TODO revise this, see               │
+│        https://github.com/urllib3/urllib3/issues/279 │
+│        1                                             │
+│   1128 │   │   if not conn.is_verified and not       │
+│        conn.proxy_is_verified:                       │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connection.py:878 in connect           │
+│                                                      │
+│    875 │   │   │   │   wrapped_socket =              │
+│        self._connect_tls_proxy(self.host, sock)      │
+│    876 │   │   │   │   is_verified =                 │
+│        self.proxy_is_verified is True                │
+│    877 │   │   │   else:                             │
+│ ❱  878 │   │   │   │   wrapped_socket, is_verified = │
+│        _ssl_wrap_socket_and_match_hostname(          │
+│    879 │   │   │   │   │   sock=sock,                │
+│    880 │   │   │   │   │   cert_reqs=self.cert_reqs, │
+│    881 │   │   │   │   │                             │
+│        ssl_version=self.ssl_version,                 │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connection.py:1080 in                  │
+│ _ssl_wrap_socket_and_match_hostname                  │
+│                                                      │
+│   1077 │   │   if is_ipaddress(normalized):          │
+│   1078 │   │   │   server_hostname = normalized      │
+│   1079 │                                             │
+│ ❱ 1080 │   ssl_sock = ssl_wrap_socket(               │
+│   1081 │   │   sock=sock,                            │
+│   1082 │   │   keyfile=key_file,                     │
+│   1083 │   │   certfile=cert_file,                   │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/util/ssl_.py:437 in ssl_wrap_socket    │
+│                                                      │
+│   434 │                                              │
+│   435 │   context.set_alpn_protocols(ALPN_PROTOCOLS) │
+│   436 │                                              │
+│ ❱ 437 │   ssl_sock = _ssl_wrap_socket_impl(sock,     │
+│       context, tls_in_tls, server_hostname)          │
+│   438 │   return ssl_sock                            │
+│   439                                                │
+│   440                                                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/util/ssl_.py:481 in                    │
+│ _ssl_wrap_socket_impl                                │
+│                                                      │
+│   478 │   │                                          │
+│       SSLTransport._validate_ssl_context_for_tls_in_ │
+│       tls(ssl_context)                               │
+│   479 │   │   return SSLTransport(sock, ssl_context, │
+│       server_hostname)                               │
+│   480 │                                              │
+│ ❱ 481 │   return ssl_context.wrap_socket(sock,       │
+│       server_hostname=server_hostname)               │
+│   482                                                │
+│                                                      │
+│ /usr/lib/python3.13/ssl.py:455 in wrap_socket        │
+│                                                      │
+│    452 │   │   │   │   │   server_hostname=None,     │
+│        session=None):                                │
+│    453 │   │   # SSLSocket class handles             │
+│        server_hostname encoding before it calls      │
+│    454 │   │   # ctx._wrap_socket()                  │
+│ ❱  455 │   │   return self.sslsocket_class._create(  │
+│    456 │   │   │   sock=sock,                        │
+│    457 │   │   │   server_side=server_side,          │
+│    458 │   │   │                                     │
+│        do_handshake_on_connect=do_handshake_on_conne │
+│        ct,                                           │
+│                                                      │
+│ /usr/lib/python3.13/ssl.py:1076 in _create           │
+│                                                      │
+│   1073 │   │   │   │   │   if timeout == 0.0:        │
+│   1074 │   │   │   │   │   │   # non-blocking        │
+│   1075 │   │   │   │   │   │   raise                 │
+│        ValueError("do_handshake_on_connect should    │
+│        not be specified for non-blocking sockets")   │
+│ ❱ 1076 │   │   │   │   │   self.do_handshake()       │
+│   1077 │   │   except:                               │
+│   1078 │   │   │   try:                              │
+│   1079 │   │   │   │   self.close()                  │
+│                                                      │
+│ /usr/lib/python3.13/ssl.py:1372 in do_handshake      │
+│                                                      │
+│   1369 │   │   try:                                  │
+│   1370 │   │   │   if timeout == 0.0 and block:      │
+│   1371 │   │   │   │   self.settimeout(None)         │
+│ ❱ 1372 │   │   │   self._sslobj.do_handshake()       │
+│   1373 │   │   finally:                              │
+│   1374 │   │   │   self.settimeout(timeout)          │
+│   1375                                               │
+╰──────────────────────────────────────────────────────╯
+ConnectionResetError: [Errno 104] Connection reset by 
+peer
+
+During handling of the above exception, another 
+exception occurred:
+
+╭───────── Traceback (most recent call last) ──────────╮
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/requests/adapters.py:696 in send               │
+│                                                      │
+│   693 │   │   │   resolved_timeout =                 │
+│       TimeoutSauce(connect=timeout, read=timeout)    │
+│   694 │   │                                          │
+│   695 │   │   try:                                   │
+│ ❱ 696 │   │   │   resp = conn.urlopen(               │
+│   697 │   │   │   │   method=request.method,         │
+│   698 │   │   │   │   url=url,                       │
+│   699 │   │   │   │   body=request.body,  # type:    │
+│       ignore[arg-type]  # urllib3 stubs don't accept │
+│       Iterable[bytes | str]                          │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:847 in urlopen       │
+│                                                      │
+│    844 │   │   │   elif isinstance(new_e, (OSError,  │
+│        HTTPException)):                              │
+│    845 │   │   │   │   new_e =                       │
+│        ProtocolError("Connection aborted.", new_e)   │
+│    846 │   │   │                                     │
+│ ❱  847 │   │   │   retries = retries.increment(      │
+│    848 │   │   │   │   method, url, error=new_e,     │
+│        _pool=self, _stacktrace=sys.exc_info()[2]     │
+│    849 │   │   │   )                                 │
+│    850 │   │   │   retries.sleep()                   │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/util/retry.py:510 in increment         │
+│                                                      │
+│   507 │   │   elif error and                         │
+│       self._is_read_error(error):                    │
+│   508 │   │   │   # Read retry?                      │
+│   509 │   │   │   if read is False or method is None │
+│       or not self._is_method_retryable(method):      │
+│ ❱ 510 │   │   │   │   raise reraise(type(error),     │
+│       error, _stacktrace)                            │
+│   511 │   │   │   elif read is not None:             │
+│   512 │   │   │   │   read -= 1                      │
+│   513                                                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/util/util.py:38 in reraise             │
+│                                                      │
+│   35 ) -> typing.NoReturn:                           │
+│   36 │   try:                                        │
+│   37 │   │   if value.__traceback__ is not tb:       │
+│ ❱ 38 │   │   │   raise value.with_traceback(tb)      │
+│   39 │   │   raise value                             │
+│   40 │   finally:                                    │
+│   41 │   │   value = None  # type:                   │
+│      ignore[assignment]                              │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:793 in urlopen       │
+│                                                      │
+│    790 │   │   │   response_conn = conn if not       │
+│        release_conn else None                        │
+│    791 │   │   │                                     │
+│    792 │   │   │   # Make the request on the         │
+│        HTTPConnection object                         │
+│ ❱  793 │   │   │   response = self._make_request(    │
+│    794 │   │   │   │   conn,                         │
+│    795 │   │   │   │   method,                       │
+│    796 │   │   │   │   url,                          │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:494 in _make_request │
+│                                                      │
+│    491 │   │   │   │   new_e, (OSError,              │
+│        NewConnectionError, TimeoutError, SSLError)   │
+│    492 │   │   │   ) and (conn and conn.proxy and    │
+│        not conn.has_connected_to_proxy):             │
+│    493 │   │   │   │   new_e =                       │
+│        _wrap_proxy_error(new_e, conn.proxy.scheme)   │
+│ ❱  494 │   │   │   raise new_e                       │
+│    495 │   │                                         │
+│    496 │   │   # conn.request() calls                │
+│        http.client.*.request, not the method in      │
+│    497 │   │   # urllib3.request. It also calls      │
+│        makefile (recv) on the socket.                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:470 in _make_request │
+│                                                      │
+│    467 │   │   try:                                  │
+│    468 │   │   │   # Trigger any extra validation we │
+│        need to do.                                   │
+│    469 │   │   │   try:                              │
+│ ❱  470 │   │   │   │   self._validate_conn(conn)     │
+│    471 │   │   │   except (SocketTimeout,            │
+│        BaseSSLError) as e:                           │
+│    472 │   │   │   │   self._raise_timeout(err=e,    │
+│        url=url, timeout_value=conn.timeout)          │
+│    473 │   │   │   │   raise                         │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connectionpool.py:1125 in              │
+│ _validate_conn                                       │
+│                                                      │
+│   1122 │   │                                         │
+│   1123 │   │   # Force connect early to allow us to  │
+│        validate the connection.                      │
+│   1124 │   │   if conn.is_closed:                    │
+│ ❱ 1125 │   │   │   conn.connect()                    │
+│   1126 │   │                                         │
+│   1127 │   │   # TODO revise this, see               │
+│        https://github.com/urllib3/urllib3/issues/279 │
+│        1                                             │
+│   1128 │   │   if not conn.is_verified and not       │
+│        conn.proxy_is_verified:                       │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connection.py:878 in connect           │
+│                                                      │
+│    875 │   │   │   │   wrapped_socket =              │
+│        self._connect_tls_proxy(self.host, sock)      │
+│    876 │   │   │   │   is_verified =                 │
+│        self.proxy_is_verified is True                │
+│    877 │   │   │   else:                             │
+│ ❱  878 │   │   │   │   wrapped_socket, is_verified = │
+│        _ssl_wrap_socket_and_match_hostname(          │
+│    879 │   │   │   │   │   sock=sock,                │
+│    880 │   │   │   │   │   cert_reqs=self.cert_reqs, │
+│    881 │   │   │   │   │                             │
+│        ssl_version=self.ssl_version,                 │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/connection.py:1080 in                  │
+│ _ssl_wrap_socket_and_match_hostname                  │
+│                                                      │
+│   1077 │   │   if is_ipaddress(normalized):          │
+│   1078 │   │   │   server_hostname = normalized      │
+│   1079 │                                             │
+│ ❱ 1080 │   ssl_sock = ssl_wrap_socket(               │
+│   1081 │   │   sock=sock,                            │
+│   1082 │   │   keyfile=key_file,                     │
+│   1083 │   │   certfile=cert_file,                   │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/util/ssl_.py:437 in ssl_wrap_socket    │
+│                                                      │
+│   434 │                                              │
+│   435 │   context.set_alpn_protocols(ALPN_PROTOCOLS) │
+│   436 │                                              │
+│ ❱ 437 │   ssl_sock = _ssl_wrap_socket_impl(sock,     │
+│       context, tls_in_tls, server_hostname)          │
+│   438 │   return ssl_sock                            │
+│   439                                                │
+│   440                                                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/urllib3/util/ssl_.py:481 in                    │
+│ _ssl_wrap_socket_impl                                │
+│                                                      │
+│   478 │   │                                          │
+│       SSLTransport._validate_ssl_context_for_tls_in_ │
+│       tls(ssl_context)                               │
+│   479 │   │   return SSLTransport(sock, ssl_context, │
+│       server_hostname)                               │
+│   480 │                                              │
+│ ❱ 481 │   return ssl_context.wrap_socket(sock,       │
+│       server_hostname=server_hostname)               │
+│   482                                                │
+│                                                      │
+│ /usr/lib/python3.13/ssl.py:455 in wrap_socket        │
+│                                                      │
+│    452 │   │   │   │   │   server_hostname=None,     │
+│        session=None):                                │
+│    453 │   │   # SSLSocket class handles             │
+│        server_hostname encoding before it calls      │
+│    454 │   │   # ctx._wrap_socket()                  │
+│ ❱  455 │   │   return self.sslsocket_class._create(  │
+│    456 │   │   │   sock=sock,                        │
+│    457 │   │   │   server_side=server_side,          │
+│    458 │   │   │                                     │
+│        do_handshake_on_connect=do_handshake_on_conne │
+│        ct,                                           │
+│                                                      │
+│ /usr/lib/python3.13/ssl.py:1076 in _create           │
+│                                                      │
+│   1073 │   │   │   │   │   if timeout == 0.0:        │
+│   1074 │   │   │   │   │   │   # non-blocking        │
+│   1075 │   │   │   │   │   │   raise                 │
+│        ValueError("do_handshake_on_connect should    │
+│        not be specified for non-blocking sockets")   │
+│ ❱ 1076 │   │   │   │   │   self.do_handshake()       │
+│   1077 │   │   except:                               │
+│   1078 │   │   │   try:                              │
+│   1079 │   │   │   │   self.close()                  │
+│                                                      │
+│ /usr/lib/python3.13/ssl.py:1372 in do_handshake      │
+│                                                      │
+│   1369 │   │   try:                                  │
+│   1370 │   │   │   if timeout == 0.0 and block:      │
+│   1371 │   │   │   │   self.settimeout(None)         │
+│ ❱ 1372 │   │   │   self._sslobj.do_handshake()       │
+│   1373 │   │   finally:                              │
+│   1374 │   │   │   self.settimeout(timeout)          │
+│   1375                                               │
+╰──────────────────────────────────────────────────────╯
+ProtocolError: ('Connection aborted.', 
+ConnectionResetError(104, 'Connection reset by peer'))
+
+During handling of the above exception, another 
+exception occurred:
+
+╭───────── Traceback (most recent call last) ──────────╮
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/typer_injector/_inject.py:154 in wrapper       │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/typer_injector/_inject.py:125 in               │
+│ invoke_with_dependencies                             │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/pymobiledevice3/cli/cli_common.py:284 in       │
+│ wrapper                                              │
+│                                                      │
+│   281 │   │   task =                                 │
+│       cli_loop.create_task(func(*args, **kwargs))    │
+│   282 │   │   try:                                   │
+│   283 │   │   │   with cancel_on_sigint(task):       │
+│ ❱ 284 │   │   │   │   return                         │
+│       cli_loop.run_until_complete(task)              │
+│   285 │   │   except asyncio.CancelledError:         │
+│   286 │   │   │   raise typer.Exit(code=130) from    │
+│       None                                           │
+│   287 │   │   except KeyboardInterrupt:              │
+│                                                      │
+│ /usr/lib/python3.13/asyncio/base_events.py:725 in    │
+│ run_until_complete                                   │
+│                                                      │
+│    722 │   │   if not future.done():                 │
+│    723 │   │   │   raise RuntimeError('Event loop    │
+│        stopped before Future completed.')            │
+│    724 │   │                                         │
+│ ❱  725 │   │   return future.result()                │
+│    726 │                                             │
+│    727 │   def stop(self):                           │
+│    728 │   │   """Stop running the event loop.       │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/pymobiledevice3/cli/mounter.py:248 in          │
+│ mounter_auto_mount                                   │
+│                                                      │
+│   245 │   │   logger.error(f"--image {image.value}   │
+│       needs iOS 17 or later")                        │
+│   246 │   │   raise typer.Exit(1)                    │
+│   247 │   try:                                       │
+│ ❱ 248 │   │   await auto_mount(                      │
+│   249 │   │   │   service_provider,                  │
+│   250 │   │   │   xcode=str(xcode) if xcode is not   │
+│       None else None,                                │
+│   251 │   │   │   version=version,                   │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/pymobiledevice3/services/mobile_image_mounter. │
+│ py:832 in auto_mount                                 │
+│                                                      │
+│   829 │   :raises ValueError: if `image` is given    │
+│       for a device below iOS 17.0.                   │
+│   830 │   """                                        │
+│   831 │   if uses_personalized_image(lockdown):      │
+│ ❱ 832 │   │   await                                  │
+│       auto_mount_personalized(lockdown, image=image, │
+│       replace=replace)                               │
+│   833 │   elif image is not None:                    │
+│   834 │   │   raise ValueError(f"{image.value} is an │
+│       iOS {PERSONALIZED_IMAGE_MIN_VERSION}+ image")  │
+│   835 │   else:                                      │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/pymobiledevice3/services/mobile_image_mounter. │
+│ py:777 in auto_mount_personalized                    │
+│                                                      │
+│   774 │   │   await                                  │
+│       CryptexdService(cast(RemoteServiceDiscoverySer │
+│       vice, lockdown)).auto_install_ddi()            │
+│   775 │   │   return                                 │
+│   776 │                                              │
+│ ❱ 777 │   dmg, build_manifest, trustcache =          │
+│       fetch_personalized_ddi()                       │
+│   778 │   if replace:                                │
+│   779 │   │   # Checked before the mounted image     │
+│       goes: an image that does not list this device  │
+│       would                                          │
+│   780 │   │   # otherwise fail to mount only after   │
+│       it, leaving the device with none               │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/pymobiledevice3/services/mobile_image_mounter. │
+│ py:670 in fetch_personalized_ddi                     │
+│                                                      │
+│   667 │   ):                                         │
+│   668 │   │   # download the Personalized image from │
+│       our repository                                 │
+│   669 │   │   repo =                                 │
+│       DeveloperDiskImageRepository.create()          │
+│ ❱ 670 │   │   personalized_image =                   │
+│       repo.get_personalized_disk_image()             │
+│   671 │   │                                          │
+│   672 │   │                                          │
+│       image.write_bytes(personalized_image.image)    │
+│   673 │   │                                          │
+│       build_manifest.write_bytes(personalized_image. │
+│       build_manifest)                                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/developer_disk_image/repo.py:83 in             │
+│ get_personalized_disk_image                          │
+│                                                      │
+│    80 │   │   return DeveloperDiskImage(image=image, │
+│       signature=signature)                           │
+│    81 │                                              │
+│    82 │   def get_personalized_disk_image(self) ->   │
+│       PersonalizedImage:                             │
+│ ❱  83 │   │   image =                                │
+│       self._get_blob('PersonalizedImages/Xcode_iOS_D │
+│       DI_Personalized/Image.dmg')                    │
+│    84 │   │   build_manifest =                       │
+│       self._get_blob('PersonalizedImages/Xcode_iOS_D │
+│       DI_Personalized/BuildManifest.plist')          │
+│    85 │   │   trustcache = self._get_blob(           │
+│    86 │   │   │                                      │
+│       'PersonalizedImages/Xcode_iOS_DDI_Personalized │
+│       /Image.dmg.trustcache')                        │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/developer_disk_image/repo.py:111 in _get_blob  │
+│                                                      │
+│   108 │   │   if self.github_token is not None:      │
+│   109 │   │   │   headers['Authorization'] = '[认证凭据已脱敏]
+│       ' + self.github_token                          │
+│   110 │   │                                          │
+│ ❱ 111 │   │   response = requests.get(url,           │
+│       headers=headers)                               │
+│   112 │   │   if response.status_code == 404:        │
+│   113 │   │   │   return None                        │
+│   114 │   │   if response.status_code != 200:        │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/requests/api.py:87 in get                      │
+│                                                      │
+│    84 │   :rtype: requests.Response                  │
+│    85 │   """                                        │
+│    86 │                                              │
+│ ❱  87 │   return request("get", url, params=params,  │
+│       **kwargs)                                      │
+│    88                                                │
+│    89                                                │
+│    90 def options(url: _t.UriType, **kwargs:         │
+│       Unpack[_t.RequestKwargs]) -> Response:         │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/requests/api.py:71 in request                  │
+│                                                      │
+│    68 │   # avoid leaving sockets open which can     │
+│       trigger a ResourceWarning in some              │
+│    69 │   # cases, and look like a memory leak in    │
+│       others.                                        │
+│    70 │   with sessions.Session() as session:        │
+│ ❱  71 │   │   return session.request(method=method,  │
+│       url=url, **kwargs)                             │
+│    72                                                │
+│    73                                                │
+│    74 def get(                                       │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/requests/sessions.py:651 in request            │
+│                                                      │
+│   648 │   │   │   "allow_redirects":                 │
+│       allow_redirects,                               │
+│   649 │   │   }                                      │
+│   650 │   │   send_kwargs.update(settings)           │
+│ ❱ 651 │   │   resp = self.send(prep, **send_kwargs)  │
+│   652 │   │                                          │
+│   653 │   │   return resp                            │
+│   654                                                │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/requests/sessions.py:784 in send               │
+│                                                      │
+│   781 │   │   start = preferred_clock()              │
+│   782 │   │                                          │
+│   783 │   │   # Send the request                     │
+│ ❱ 784 │   │   r = adapter.send(request, **kwargs)    │
+│   785 │   │                                          │
+│   786 │   │   # Total elapsed time of the request    │
+│       (approximately)                                │
+│   787 │   │   elapsed = preferred_clock() - start    │
+│                                                      │
+│ /root/.venvs/pymobiledevice3/lib/python3.13/site-pac │
+│ kages/requests/adapters.py:711 in send               │
+│                                                      │
+│   708 │   │   │   )                                  │
+│   709 │   │                                          │
+│   710 │   │   except (ProtocolError, OSError) as     │
+│       err:                                           │
+│ ❱ 711 │   │   │   raise ConnectionError(err,         │
+│       request=request)                               │
+│   712 │   │                                          │
+│   713 │   │   except MaxRetryError as e:             │
+│   714 │   │   │   if isinstance(e.reason,            │
+│       ConnectTimeoutError):                          │
+╰──────────────────────────────────────────────────────╯
+ConnectionError: ('Connection aborted.', 
+ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-01 22:54:48 localhost pymobiledevice3.remote.tunnel_service.RemotePairingTcpTunnel[28014] DEBUG [Task-11] stopping tunnel
+
+[结果] DDI_AUTO_MOUNT_EXIT_CODE=1
+[诊断] 自动挂载失败，以上保留完整异常堆栈
+
+================================================
+DDI 诊断结束
+================================================
+
+[命令退出状态] 0
