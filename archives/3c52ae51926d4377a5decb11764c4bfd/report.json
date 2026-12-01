@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "task_id": "3c52ae51926d4377a5decb11764c4bfd",
+  "started_at": "2026-12-02T06:57:57.333327+08:00",
+  "ended_at": "2026-12-02T06:57:57.953023+08:00",
+  "duration_seconds": 0.631,
+  "exit_code": 2,
+  "success": false,
+  "interrupted": false,
+  "command": "bash -c \nURL=\"https://raw.githubusercontent.com/doronz88/DeveloperDiskImage/main/PersonalizedImages/Xcode_iOS_DDI_Personalized/BuildManifest.plist\"\n\necho \"[1] Termux 原生网络\"\ncurl -sSIL --connect-timeout 10 --max-time 25 \\\n  -o /dev/null \\\n  -w \"HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}\\n\" \\\n  \"$URL\"\necho \"Termux_EXIT=$?\"\n\necho\necho \"[2] Debian PRoot 网络\"\nproot-distro login debian -- bash -lc \"\ncurl -sSIL --connect-timeout 10 --max-time 25 \\\n  -o /dev/null \\\n  -w HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}n \\\n  \n\"\necho \"Debian_EXIT=$?\"\n",
+  "command_argv": [
+    "bash",
+    "-c",
+    "\nURL=\"https://raw.githubusercontent.com/doronz88/DeveloperDiskImage/main/PersonalizedImages/Xcode_iOS_DDI_Personalized/BuildManifest.plist\"\n\necho \"[1] Termux 原生网络\"\ncurl -sSIL --connect-timeout 10 --max-time 25 \\\n  -o /dev/null \\\n  -w \"HTTP=%{http_code} TLS=%{ssl_verify_result} IP=%{remote_ip}\\n\" \\\n  \"$URL\"\necho \"Termux_EXIT=$?\"\n\necho\necho \"[2] Debian PRoot 网络\"\nproot-distro login debian -- bash -lc \"\ncurl -sSIL --connect-timeout 10 --max-time 25 \\\n  -o /dev/null \\\n  -w HTTP=%{http_code}",
+    "TLS=%{ssl_verify_result}",
+    "IP=%{remote_ip}n \\\n  \n\"\necho \"Debian_EXIT=$?\"\n"
+  ],
+  "output_capture": "stdout_and_stderr_combined",
+  "source": {
+    "status": "not_detected",
+    "path": null,
+    "archive_name": "source.json",
+    "sha256": "0467ca8f0411a3d5c3e5a16fbe406a2a9b643c2b07cd3143f4043fd15158064b",
+    "size_bytes": 763,
+    "sensitive_scan_passed": true,
+    "sensitive_scan_reason": ""
+  },
+  "environment": {
+    "os": "Android-12-aarch64-64bit-ELF",
+    "system": "Android",
+    "release": "12",
+    "machine": "aarch64",
+    "python": "3.14.10 (main, Nov 29 2026, 15:10:59) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 9f872551d",
+    "python_executable": "/data/data/com.termux/files/usr/bin/python3",
+    "prefix": "/data/data/com.termux/files/usr",
+    "home": "/data/data/com.termux/files/home",
+    "cwd": "/data/data/com.termux/files/home",
+    "termux_version": "0.118.3",
+    "android": {
+      "ro.build.version.release": "12",
+      "ro.build.version.sdk": "32",
+      "ro.product.manufacturer": "OnePlus",
+      "ro.product.model": "ONEPLUS A5010",
+      "ro.build.id": "SQ3A.220705.004"
+    },
+    "dependencies": {
+      "git": {
+        "path": "/data/data/com.termux/files/usr/bin/git",
+        "version": "git version 2.56.1"
+      },
+      "curl": {
+        "path": "/data/data/com.termux/files/usr/bin/curl",
+        "version": "curl 8.23.0 (aarch64-unknown-linux-android) libcurl/8.23.0 OpenSSL/3.6.5 zlib/1.4 libssh2/1.11.1 nghttp2/1.71.0 ngtcp2/1.26.0 nghttp3/1.19.0"
+      },
+      "jq": {
+        "path": "/data/data/com.termux/files/usr/bin/jq",
+        "version": "jq-1.8.2"
+      },
+      "python3": {
+        "path": "/data/data/com.termux/files/usr/bin/python3",
+        "version": "Python 3.14.10"
+      }
+    },
+    "disk": {
+      "total_bytes": 119123607552,
+      "free_bytes": 12949065728
+    }
+  },
+  "log": {
+    "local_raw_sha256": "4d2d2614562003a3ae73c8c2efa13f39ffdf3ef95b39555f773558f946033ab6",
+    "uploaded_redacted_sha256": "4d2d2614562003a3ae73c8c2efa13f39ffdf3ef95b39555f773558f946033ab6",
+    "raw_size_bytes": 1125,
+    "redacted_size_bytes": 1125
+  }
+}
