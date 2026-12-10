@@ -1,0 +1,5 @@
+{
+  "status": "source_file_not_detected",
+  "note": "没有检测到独立脚本文件，命令参数已脱敏记录。",
+  "command": "bash -c \necho \"================================================\"\nprintf \"\\033[1;92m执行\\033[0m：Tunnel 故障现场采集\\n\"\necho \"================================================\"\n\ncurl -fsS --max-time 45 \\\n  \"http://127.0.0.1:39381/api/logs/export?minutes=30\" |\npython3 -c \"\nimport sys, zipfile, io\nz = zipfile.ZipFile(io.BytesIO(sys.stdin.buffer.read()))\nfor n in z.namelist():\n    if n.endswith((.json, .txt, .ndjson, .prom)):\n        print(n==========  + n +  ==========)\n        print(z.read(n).decode(utf-8, replace))\n\"\n\necho\necho \"================================================\"\necho \"故障现场采集结束\"\necho \"================================================\"\n"
+}
