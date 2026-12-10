@@ -185,6 +185,8 @@ exit 1
 
 注意：此脚本要求准确配置设备 MAC 和输入设备名称，不猜测 PhoneKB 的 HID product name。必须先通过真实设备配对后读取 `bluetoothctl info MAC`、`/sys/class/input/event*/device/name` 和 `udevadm info` 的实际结果。若实际 udev 属性或设备名称不同，应按现场结果修订脚本，不能直接假定匹配成功。
 
+**重要补充（本轮二次审计）：此脚本是“等待并验收”，不是“主动建立连接”。它不会调用 `bluetoothctl connect`，也不能唤醒或启动 9 Pro 上的 PhoneKB。PhoneKB 必须在 Android 端已启动并按其实现自动向已配对主机建立 HID 连接；若实测需要手动打开 App/点击连接，则当前无人值守启动目标尚未达成，不能启用 tty1 门控。BlueZ 的 `Device1.Connect()` 对 LE 设备还要求先收到有效 advertising report，因此不能在没有确认 PhoneKB 广播方式前盲目加入固定 connect 命令。
+
 配置文件 `/etc/default/phonekb-hid` 示例（占位值必须替换）：
 
 ```sh
@@ -199,7 +201,8 @@ PHONEKB_INPUT_NAME='REPLACE_WITH_REAL_INPUT_DEVICE_NAME'
 ```ini
 [Unit]
 Description=Wait for OnePlus 5T Bluetooth HCI controller
-After=systemd-udev-trigger.service
+Requires=systemd-udevd.service systemd-udev-trigger.service
+After=systemd-udevd.service systemd-udev-trigger.service
 Before=bluetooth.service
 
 [Service]
@@ -286,7 +289,7 @@ UserspaceHID=true
 6. 运行 shell 语法检查：`sh -n /usr/local/libexec/wait-bt-hci.sh` 与 `sh -n /usr/local/libexec/wait-phonekb-hid.sh`。
 7. 运行 `systemd-analyze verify` 检查 unit 文件；执行 `systemctl daemon-reload`。
 8. 手动运行 HCI 等待脚本、HID 等待脚本，均成功后再启用门控。
-9. 启用 `bluetooth.service`；启用/安装 readiness unit 和 tty1 drop-in。
+9. 确认 `bluetooth.service` 已启用并会在目标启动目标中被拉起；HCI readiness 由其 drop-in 的 `Requires/After` 自动拉起，不要把“enable 一个 oneshot unit”误当作依赖关系。启用 tty1 drop-in 前，再次确认维护通道可用。
 10. 重启后检查 `systemctl status bluetooth-hci-ready bluetooth debian-bluetooth-ready getty@tty1` 与 `journalctl -b -u ...`。
 11. 最终验收：登录提示出现前，PhoneKB 已连接且 HID 键盘输入设备存在；实际输入用户名和密码成功。
 
@@ -312,7 +315,7 @@ UserspaceHID=true
 | 项目 | 状态 |
 |---|---|
 | 旧方案 HCI 与 HID 混为一谈 | 已在文档/脚本设计中修正 |
-| HCI 与 BlueZ 启动顺序 | 已拆分并建立 systemd 依赖 |
+| HCI 与 BlueZ 启动顺序 | 已拆分并建立 systemd 依赖；本轮补齐 udevd/udev-trigger 的显式 Requires/After |
 | 蓝牙上电检查 | 已加入 `bluetoothctl power on` |
 | 首次配对遗漏 | 已补充为门控启用前的必经步骤 |
 | 错误固件名 crnv21.bin | 已纠正为 nv21.bin |
