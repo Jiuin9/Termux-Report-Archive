@@ -154,7 +154,7 @@ while [ "$(date +%s)" -lt "$deadline" ]; do
     controller=$(bluetoothctl show 2>/dev/null || true)
     info=$(bluetoothctl info "$PHONEKB_MAC" 2>/dev/null || true)
 
-    if printf '%s\\n' "$controller" | grep -q 'Powered: yes' &&
+    if printf '%s\n' "$controller" | grep -q 'Powered: yes' &&
        printf '%s\n' "$info" | grep -q 'Connected: yes' &&
        printf '%s\n' "$info" | grep -q 'Trusted: yes'; then
 
