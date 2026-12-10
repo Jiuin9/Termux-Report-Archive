@@ -282,7 +282,7 @@ UserspaceHID=true
 2. 准备固件文件并校验哈希；确认目标 rootfs 可安全读写（原始镜像保留备份）。
 3. 安装 bluez、dbus、rfkill、systemd-udev。
 4. 不启用 tty1 门控，先启动 Debian 并通过维护终端完成首次配对、信任与输入设备识别。
-5. 安装两个等待脚本和三个 unit/drop-in。
+5. 安装两个等待脚本、两个 systemd service unit 和两个 service drop-in（共四份 unit/drop-in 配置）。
 6. 运行 shell 语法检查：`sh -n /usr/local/libexec/wait-bt-hci.sh` 与 `sh -n /usr/local/libexec/wait-phonekb-hid.sh`。
 7. 运行 `systemd-analyze verify` 检查 unit 文件；执行 `systemctl daemon-reload`。
 8. 手动运行 HCI 等待脚本、HID 等待脚本，均成功后再启用门控。
