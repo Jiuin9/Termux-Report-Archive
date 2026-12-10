@@ -1,0 +1,33 @@
+GPT LOG BRIDGE ARCHIVE
+任务 UUID：1adbd7e475434f66bbc30a8d71e880fc
+开始时间：2026-12-10T18:18:54.609924+08:00
+命令：bash -c 
+echo "================================================"
+printf "\033[1;92m执行\033[0m：Tunnel 故障现场采集\n"
+echo "================================================"
+
+curl -fsS --max-time 45 \
+  "http://127.0.0.1:39381/api/logs/export?minutes=30" |
+python3 -c "
+import sys, zipfile, io
+z = zipfile.ZipFile(io.BytesIO(sys.stdin.buffer.read()))
+for n in z.namelist():
+    if n.endswith((.json, .txt, .ndjson, .prom)):
+        print(n==========  + n +  ==========)
+        print(z.read(n).decode(utf-8, replace))
+"
+
+echo
+echo "================================================"
+echo "故障现场采集结束"
+echo "================================================"
+
+源码状态：not_detected
+源码 SHA256：95d9670eafde477d8d0874e7ea34601a2f2bb94885cef7222ae92cc6c66fa3e5
+------------------------------------------------
+================================================
+[1;92m执行[0m：Tunnel 故障现场采集
+================================================
+ + n + : -c: line 8: unexpected EOF while looking for matching `"'
+
+[命令退出状态] 2
