@@ -1,0 +1,273 @@
+========== Dumpling 下载文件核验 ==========
+Sat Dec 19 20:59:45 CST 2026
+检查目录：/storage/emulated/0/Download
+
+
+========== boot-dumpling.img ==========
+-rwxrwx---. 1 u0_a246 media_rw 6.3M 2026-12-19 20:53 /storage/emulated/0/Download/boot-dumpling.img
+大小(bytes): 6563840 | 修改时间: 2026-12-19 20:53:11.234994520 +0800
+SHA256:
+dc75c79e2c4be0d1d24ff40406226cab39b3b90c1408e08dc54b3a7ae9052870  /storage/emulated/0/Download/boot-dumpling.img
+文件类型:
+/storage/emulated/0/Download/boot-dumpling.img: Android bootimg, kernel, ramdisk, page size: 2048
+镜像头前64字节:
+00000000: 414e 4452 4f49 4421 8015 6400 0000 0000  ANDROID!..d.....
+00000010: 0100 0000 0000 0000 0000 0000 0000 0000  ................
+00000020: 0000 0000 0008 0000 0000 0000 0000 0000  ................
+00000030: 0000 0000 0000 0000 0000 0000 0000 0000  ................
+识别结果: Android boot image 标记 ANDROID!
+镜像内部字符串（节选）:
+ANDROID!
+tcsr-boot-misc-detect
+boot_stats@6b0
+!qcom,msm-imem-boot_stats
+android
+!android,firmware
+!android,fstab
+!android,vendor
+!android,system
+qcom,allocate-boot-time
+qcom,commonlib64-loaded-by-uefi
+qcom,boot-option
+bootargs
+
+========== boot-dumpling (1).img ==========
+-rwxrwx---. 1 u0_a246 media_rw 5.8M 2026-12-19 20:55 /storage/emulated/0/Download/boot-dumpling (1).img
+大小(bytes): 6068224 | 修改时间: 2026-12-19 20:55:14.646994473 +0800
+SHA256:
+3ebdf3d3960bbb1c5cf6ae40b8dcd01d7246cda97d0c90ecafce04b632317542  /storage/emulated/0/Download/boot-dumpling (1).img
+文件类型:
+/storage/emulated/0/Download/boot-dumpling (1).img: Android bootimg, kernel (0x10000000), ramdisk (0x10000000), page size: 2048
+镜像头前64字节:
+00000000: 414e 4452 4f49 4421 2f80 5c00 0000 0010  ANDROID!/.\.....
+00000010: 0100 0000 0000 0010 0000 0000 0000 0000  ................
+00000020: 0000 0010 0008 0000 0100 0000 6801 0018  ............h...
+00000030: 0000 0000 0000 0000 0000 0000 0000 0000  ................
+识别结果: Android boot image 标记 ANDROID!
+镜像内部字符串（节选）:
+ANDROID!/
+tcsr-boot-misc-detect
+boot_stats@6b0
+!qcom,msm-imem-boot_stats
+android
+!android,firmware
+!android,fstab
+!android,vendor
+!android,system
+qcom,allocate-boot-time
+qcom,commonlib64-loaded-by-uefi
+qcom,boot-option
+bootargs
+
+========== boot-mh2lm.img ==========
+-rwxrwx---. 1 u0_a246 media_rw 7.0M 2026-12-19 20:52 /storage/emulated/0/Download/boot-mh2lm.img
+大小(bytes): 7280640 | 修改时间: 2026-12-19 20:52:46.110994530 +0800
+SHA256:
+3b96fa9e3793f5b0febedcb193c98ae5cec90bc738a3fb714cdfa70916033a3c  /storage/emulated/0/Download/boot-mh2lm.img
+文件类型:
+/storage/emulated/0/Download/boot-mh2lm.img: Android bootimg, kernel (0x10000000), ramdisk (0x10000000), page size: 2048
+镜像头前64字节:
+00000000: 414e 4452 4f49 4421 5e05 6f00 0000 0010  ANDROID!^.o.....
+00000010: 0100 0000 0000 0010 0000 0000 0000 0000  ................
+00000020: 0000 0010 0008 0000 0100 0000 6601 0018  ............f...
+00000030: 0000 0000 0000 0000 0000 0000 0000 0000  ................
+识别结果: Android boot image 标记 ANDROID!
+镜像内部字符串（节选）:
+ANDROID!^
+boot_stats@6b0
+!qcom,msm-imem-boot_stats
+tcsr-boot-misc-detect
+android
+!android,firmware
+!android,vbmeta
+Hwvbmeta,boot,system,vendor,dtbo,product
+!android,fstab
+!android,vendor
+/firmware/android/vbmeta
+/firmware/android/fstab
+qcom,allocate-boot-time
+qcom,early-boot
+qcom,commonlib64-loaded-by-uefi
+qcom,boot-option
+bootargs
+android_q_fstab
+boot_stats@6b0
+!qcom,msm-imem-boot_stats
+
+========== dumpling.zip ==========
+-rwxrwx---. 1 u0_a246 media_rw 39M 2026-12-19 20:51 /storage/emulated/0/Download/dumpling.zip
+大小(bytes): 40466960 | 修改时间: 2026-12-19 20:51:37.986994556 +0800
+SHA256:
+907a645dca600d69811ad4b9982e3bdda6af3b0da7dd3e659fbb7ed7228b508b  /storage/emulated/0/Download/dumpling.zip
+文件类型:
+/storage/emulated/0/Download/dumpling.zip: Zip archive data, at least v2.0 to extract, compression method=deflate
+ZIP 完整性:
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 40466960 bytes (39 MiB)
+
+Testing archive: /storage/emulated/0/Download/dumpling.zip
+--
+Path = /storage/emulated/0/Download/dumpling.zip
+Type = zip
+Physical Size = 40466960
+
+Everything is Ok
+
+Folders: 2
+Files: 157
+Size:       107096048
+Compressed: 40466960
+ZIP 内部文件列表（前120项）:
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 40466960 bytes (39 MiB)
+
+Listing archive: /storage/emulated/0/Download/dumpling.zip
+
+--
+Path = /storage/emulated/0/Download/dumpling.zip
+Type = zip
+Physical Size = 40466960
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2022-10-25 15:10:50 .....        56180        40250  Bluetooth/UART/crbtfw20.tlv
+2022-10-25 15:10:50 .....       120524        85311  Bluetooth/UART/crbtfw21.tlv
+2022-10-25 15:10:50 .....         3936         1786  Bluetooth/UART/crnv20_chain2.bin
+2022-10-25 15:10:50 .....         3936         1788  Bluetooth/UART/crnv20.bin
+2022-10-25 15:10:50 .....         4501         2147  Bluetooth/UART/crnv21_chain2.bin
+2022-10-25 15:10:50 .....         4493         2143  Bluetooth/UART/crnv21.bin
+2022-10-25 15:12:10 .....         6344         3169  Bluetooth/UART/qcbtfmuart8998.cat
+2022-10-25 15:10:50 .....         8492         1945  Bluetooth/UART/qcbtfmuart8998.inf
+2022-10-25 15:12:10 .....       326856       136878  Bluetooth/UART/qcbtfmuart8998.sys
+2022-10-25 15:12:10 .....         3622         2581  Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+2022-10-25 15:10:50 .....         3242          892  Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+2022-10-25 15:12:10 .....         3794         2622  Cellular/DiagBridge/qcdiagbridge8998.cat
+2022-10-25 15:10:50 .....         5518         1478  Cellular/DiagBridge/QCDiagBridge8998.inf
+2022-10-25 15:12:10 .....        79560        34723  Cellular/DiagBridge/QCDiagBridge8998.sys
+2022-10-25 15:12:10 .....         3770         2620  Cellular/DiagCSI/qcdiagcsi8998.cat
+2022-10-25 15:10:50 .....         4384         1280  Cellular/DiagCSI/qcdiagcsi8998.inf
+2022-10-25 15:12:10 .....        59592        27391  Cellular/DiagCSI/qcdiagcsi8998.sys
+2022-10-25 15:10:50 .....        49648        24424  Cellular/DiagRouter/qcdiaglogging8998.dll
+2022-10-25 15:12:10 .....         4262         2736  Cellular/DiagRouter/qcdiagrouter8998.cat
+2022-10-25 15:10:50 .....         4958         1440  Cellular/DiagRouter/qcdiagrouter8998.inf
+2022-10-25 15:12:10 .....       177864        74745  Cellular/DiagRouter/qcdiagrouter8998.sys
+2022-10-25 15:12:10 .....         3786         2627  Cellular/DplBridge/qcdplbridge8998.cat
+2022-10-25 15:10:50 .....         3158          998  Cellular/DplBridge/qcdplbridge8998.inf
+2022-10-25 15:12:10 .....        71368        32115  Cellular/DplBridge/qcdplbridge8998.sys
+2022-10-25 15:12:10 .....         3746         2617  Cellular/MBRG/qcmbrg8998.cat
+2022-10-25 15:10:50 .....         3030          985  Cellular/MBRG/qcmbrg8998.inf
+2022-10-25 15:12:12 .....        43720        18512  Cellular/MBRG/qcmbrg8998.sys
+2022-10-25 15:12:12 .....         4250         2733  Cellular/RemoteAt/qcremoteat8998.cat
+2022-10-25 15:10:50 .....         4654         1260  Cellular/RemoteAt/qcremoteat8998.inf
+2022-10-25 15:12:12 .....        52424        24291  Cellular/RemoteAt/qcremoteat8998.sys
+2022-10-25 15:10:50 .....        41296        21290  Cellular/RemoteAt/qcremoteatsrvc8998.exe
+2022-10-25 15:12:12 .....         3778         2624  Cellular/RemoteFS/qcremotefs8998.cat
+2022-10-25 15:10:50 .....         3990         1210  Cellular/RemoteFS/qcremotefs8998.inf
+2022-10-25 15:12:12 .....        63176        29800  Cellular/RemoteFS/qcremotefs8998.sys
+2022-10-25 15:12:12 .....         3802         2623  Cellular/RmnetBridge/qcrmnetbridge8998.cat
+2022-10-25 15:10:50 .....         3170          990  Cellular/RmnetBridge/qcrmnetbridge8998.inf
+2022-10-25 15:12:12 .....       124616        51323  Cellular/RmnetBridge/qcrmnetbridge8998.sys
+2022-10-25 15:10:50 .....      1502672       681092  GPU/qcdx11arm32um8998.dll
+2022-10-25 15:10:50 .....      1855240       729881  GPU/qcdx11arm64um8998.dll
+2022-10-25 15:10:50 .....      3318840      1113405  GPU/qcdx11chpeum8998.dll
+2022-10-25 15:10:50 .....      2354576       964766  GPU/qcdx11x86um8998.dll
+2022-10-25 15:10:50 .....      2744024       506932  GPU/qcdx12arm32um8998.dll
+2022-10-25 15:10:50 .....      4257144       591537  GPU/qcdx12arm64um8998.dll
+2022-10-25 15:10:50 .....      4126360       872561  GPU/qcdx12chpeum8998.dll
+2022-10-25 15:10:50 .....      3393080       780070  GPU/qcdx12x86um8998.dll
+2022-10-25 15:12:12 .....       799280       774781  GPU/qcdx8998.cat
+2022-10-25 15:10:50 .....       138380         8659  GPU/qcdx8998.inf
+2022-10-25 15:10:50 .....       120988        11726  GPU/qcdx8998.PNF
+2022-10-25 15:10:50 .....      8377496      4470094  GPU/qcdxarm32compiler8998.DLL
+2022-10-25 15:10:50 .....     12809496      5468187  GPU/qcdxarm64compiler8998.DLL
+2022-10-25 15:10:50 .....     27254176      9284704  GPU/qcdxchpecompiler8998.dll
+2022-10-25 15:12:12 .....      2598600      1129830  GPU/qcdxkm8998.sys
+2022-10-25 15:10:50 .....        17204         4101  GPU/qcdxkmsuc8998.mbn
+2022-10-25 15:10:50 .....     18654240      7826137  GPU/qcdxx86compiler8998.DLL
+2022-10-25 15:10:50 .....        74416        31338  GPU/qchdcpumd8998.dll
+2022-10-25 15:10:50 .....       203160        83922  GPU/qcviddecarm64mft8998.DLL
+2022-10-25 15:10:50 .....       169712        84859  GPU/qcviddecmft8998.DLL
+2022-10-25 15:10:50 .....       236624       119319  GPU/qcviddecx86mft8998.DLL
+2022-10-25 15:10:50 .....       477144       175496  GPU/qcvidencarm64mfth2638998.DLL
+2022-10-25 15:10:50 .....       477144       175482  GPU/qcvidencarm64mfth2648998.DLL
+2022-10-25 15:10:50 .....       477144       175503  GPU/qcvidencarm64mfthevc8998.DLL
+2022-10-25 15:10:50 .....       477144       175453  GPU/qcvidencarm64mftmpeg48998.DLL
+2022-10-25 15:10:50 .....       110496        44110  GPU/qcvidencarm64um8998.DLL
+2022-10-25 15:10:50 .....       378272       172809  GPU/qcvidencmfth2638998.DLL
+2022-10-25 15:10:50 .....       378272       172183  GPU/qcvidencmfth2648998.DLL
+2022-10-25 15:10:50 .....       378264       172864  GPU/qcvidencmfthevc8998.DLL
+2022-10-25 15:10:50 .....       378264       172877  GPU/qcvidencmftmpeg48998.DLL
+2022-10-25 15:10:50 .....        91408        44384  GPU/qcvidencum8998.DLL
+2022-10-25 15:10:50 .....       419960       174396  GPU/qcvidencx86mfth2638998.DLL
+2022-10-25 15:10:50 .....       419976       174467  GPU/qcvidencx86mfth2648998.DLL
+2022-10-25 15:10:50 .....       419976       174499  GPU/qcvidencx86mfthevc8998.DLL
+2022-10-25 15:10:50 .....       419984       174482  GPU/qcvidencx86mftmpeg48998.DLL
+2022-10-25 15:10:50 .....       101712        46123  GPU/qcvidencx86um8998.DLL
+2022-10-25 15:10:50 .....       965916       489882  GPU/qcvss8998.mbn
+2022-10-25 15:12:12 .....         3738         2613  HexagonLoader/qcpil8998.cat
+2022-10-25 15:10:50 .....        21850         2814  HexagonLoader/qcpil8998.inf
+2022-10-25 15:12:12 .....       124104        54941  HexagonLoader/qcpil8998.sys
+2022-10-25 15:12:24 D....            0            0  minimal/Cellular
+2022-10-25 15:12:24 D....            0            0  minimal/USB
+2022-10-25 15:12:12 .....         3738         2615  minimal/ACPI/qcabd8998.cat
+2022-10-25 15:10:50 .....         3914         1285  minimal/ACPI/qcabd8998.inf
+2022-10-25 15:12:12 .....        34504        15356  minimal/ACPI/qcabd8998.sys
+2022-10-25 15:12:12 .....         3804         2621  minimal/BUS/qci2c8998.cat
+2022-10-25 15:10:50 .....         3804         1201  minimal/BUS/qci2c8998.inf
+2022-10-25 15:12:12 .....        62664        27877  minimal/BUS/qci2c8998.sys
+2022-10-25 15:12:14 .....         3812         2622  minimal/BUS/qcuart8998.cat
+2022-10-25 15:10:50 .....         2672          845  minimal/BUS/qcuart8998.inf
+2022-10-25 15:12:14 .....       113352        46230  minimal/BUS/qcuart8998.sys
+2022-10-25 15:12:14 .....         3738         2613  minimal/Cellular/IPA/qcgsi8998.cat
+2022-10-25 15:10:50 .....         5208         1587  minimal/Cellular/IPA/qcgsi8998.inf
+2022-10-25 15:12:14 .....        91848        36165  minimal/Cellular/IPA/qcgsi8998.sys
+2022-10-25 15:10:50 .....         9748         1683  minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+2022-10-25 15:12:14 .....         4266         2758  minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+2022-10-25 15:12:14 .....        71880        32385  minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+2022-10-25 15:10:50 .....        44488        22458  minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+2022-10-25 15:12:14 .....         3754         2616  minimal/GLINK/qcglink8998.cat
+2022-10-25 15:10:50 .....         8736         1835  minimal/GLINK/qcglink8998.inf
+2022-10-25 15:12:14 .....       174792        73650  minimal/GLINK/qcglink8998.sys
+2022-10-25 15:12:14 .....         3730         2624  minimal/GPIO/qcgpio.cat
+2022-10-25 15:12:14 .....        27336        12136  minimal/GPIO/qcgpio.sys
+2022-10-25 15:10:50 .....         3944         1225  minimal/GPIO/qcgpio8998.inf
+2022-10-25 15:12:14 .....         3818         2649  minimal/HALs/HalExtQCWdogTimer.cat
+2022-10-25 15:10:50 .....        15856         7360  minimal/HALs/HalExtQCWdogTimer.dll
+2022-10-25 15:10:50 .....         3158          997  minimal/HALs/HalExtQCWdogTimer8998.inf
+2022-10-25 15:10:50 .....        18444         2562  minimal/PEP/qcpep.wd8998.inf
+2022-10-25 15:12:14 .....         6184         2911  minimal/PEP/qcpep8998.cat
+2022-10-25 15:12:14 .....      1787592       526495  minimal/PEP/qcpep8998.sys
+2022-10-25 15:12:14 .....         3964         2664  minimal/PMIC/qcpmic8998.cat
+2022-10-25 15:10:50 .....         3978         1278  minimal/PMIC/qcpmic8998.inf
+2022-10-25 15:12:14 .....       250568        94985  minimal/PMIC/qcpmic8998.sys
+2022-10-25 15:12:16 .....         3996         2669  minimal/PMIC/qcpmicapps8998.cat
+2022-10-25 15:10:50 .....         5776         1526  minimal/PMIC/QcPmicApps8998.inf
+2022-10-25 15:12:16 .....        43208        19313  minimal/PMIC/QcPmicApps8998.sys
+2022-10-25 15:12:16 .....         3996         2672  minimal/PMIC/qcpmicgpio8998.cat
+2022-10-25 15:10:50 .....         3900         1243  minimal/PMIC/qcpmicgpio8998.inf
+2022-10-25 15:12:16 .....       102088        37633  minimal/PMIC/qcpmicgpio8998.sys
+2022-10-25 15:12:16 .....         3804         2623  minimal/ResetPower/qccdi8998.cat
+2022-10-25 15:10:50 .....        11628         2003  minimal/ResetPower/qccdi8998.inf
+2022-10-25 15:12:16 .....       123592        48934  minimal/ResetPower/qccdi8998.sys
+2022-10-25 15:12:16 .....         3812         2619  minimal/ResetPower/qcrpen8998.cat
+2022-10-25 15:10:50 .....         6364         1661  minimal/ResetPower/qcrpen8998.inf
+2022-10-25 15:12:16 .....        69320        27353  minimal/ResetPower/qcrpen8998.sys
+2022-10-25 15:12:16 .....         3738         2611  minimal/RNG/qcrng8998.cat
+2022-10-25 15:10:50 .....         3710         1173  minimal/RNG/qcRng8998.inf
+
+========== 相同文件检查 ==========
+内容不同: boot-dumpling.img != boot-mh2lm.img
+内容不同: boot-dumpling (1).img != boot-dumpling.img
+内容不同: boot-dumpling (1).img != boot-mh2lm.img
+
+========== 核验结束 ==========
+报告保存位置: /storage/emulated/0/1Txt/dumpling_download_check.txt
+本次没有删除、移动或修改任何文件。
