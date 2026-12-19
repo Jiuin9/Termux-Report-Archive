@@ -1,0 +1,474 @@
+===== Dumpling WinInstaller 适配审查 =====
+Sat Dec 19 21:12:46 CST 2026
+
+===== 1. 当前准备包 =====
+-rw-rw----. 1 u0_a246 media_rw 365M Dec 19 21:10 /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+b413e488ca5475eb4efe5316a3467caea66c34d41f0630578ba53b396fa45f8f  /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+
+===== 2. 当前设备配置 =====
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================================ Configurations ================================
+
+DEVICE_CODE="nabu"                     #   Device codename (ensure this matches your device)
+WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+ESP_MIN_SIZE=349                       #   Minimum required size for ESP partition (in MB)
+REQUIRED_BATTERY=50                    #   Minimum battery percentage required to proceed with the installation
+WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+WINDOWS_EDITIONS=(
+  "Windows 11 Pro"
+  "Windows 11 IoT Enterprise LTSC"
+  "Windows 11 Enterprise LTSC"
+  "Windows 11 Enterprise"
+  "Windows 11 Home"
+  "Windows 10 Pro"
+  "Windows 10 Home"
+)                                      #  Priority-ordered list of supported Windows editions.
+DEVICE_NAME="Xiaomi Pad 5"             #  Name of the device
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+BUILD_DATE="16-Jun-2025"                #  Build date of the installer
+MAINTAINER="Project-Aloha,map220v,remtrik And idk"
+# ============================== Configurations End ==============================
+
+===== 3. 完整 updater-script =====
+     1	#!/sbin/bash
+     2	#
+     3	# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+     4	#
+     5	# Made for Windows Installation on WOA Devices 
+     6	#
+     7	
+     8	# ================= Load Config =================
+     9	source "$CONFIG_FILE"
+    10	# ======================= UI Prints / Functions / Execution ========================
+    11	# NOTE: 95% of code moved to update-binary functions for modularity/no need changes
+    12	# TO-DO: Add multi-language support for the print.
+    13	#       Will implement this after figuring out proper handling of volume key input
+    14	#       along with a timeout mechanism for user selections
+    15	
+    16	print_line = # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+    17	print_centered "Welcome to WinInstaller for $DEVICE_NAME"
+    18	print_centered "Version: $WI_VERSION"
+    19	print_centered "Build date: $BUILD_DATE"
+    20	print_centered "Made by: Kumar_Jy & ArKT"
+    21	print_centered "Help and suggestions by: Sog, Andre_grams"
+    22	print_centered "Drivers & UEFI: $MAINTAINER"
+    23	print_line =
+    24	verify_device
+    25	print_centered "Verifying required Partitions"
+    26	verify_part
+    27	print_line # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+    28	print_centered "Checking battery status"
+    29	if verify_battery; then
+    30	print_centered "Battery percentage is sufficient: $CURRENT_BATTERY%"
+    31	else
+    32	print_centered "Battery below $REQUIRED_BATTERY%, proceed at your own risk"
+    33	print_centered "Device may brick if battery dies mid-install"
+    34	print_line
+    35	batteryask=("Option 1: Exit" "Option 2: Continue anyway")
+    36	navigate_menu_timeout "${batteryask[@]}"
+    37	case "$selection" in
+    38	  0)
+    39	    abort "Battery is below $REQUIRED_BATTERY%, exiting ..."
+    40	    ;;
+    41	  1)
+    42	    print_line
+    43	    print_centered "Proceeding anyway with $CURRENT_BATTERY% battery"
+    44	    ;;
+    45	esac
+    46	fi
+    47	print_line
+    48	verify_boot
+    49	print_line
+    50	print_centered "Fixing GPT"
+    51	aio_progress 0.5 10   # start progress from 0% to 50% in 10 seconds
+    52	run_gptfix
+    53	print_line
+    54	print_centered "Checking if Windows is already installed"
+    55	print_line
+    56	if is_windows_installed; then
+    57	print_centered "Windows is already installed"
+    58	print_line
+    59	aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+    60	winask=("Option 1: Driver update/install only" "Option 2: Windows re-install (with format)")
+    61	navigate_menu_timeout "${winask[@]}"
+    62	case "$selection" in
+    63	  0)
+    64	    if is_partition_rw; then
+    65	    print_line
+    66	    print_centered "Skipping format and copy steps"
+    67	    print_centered "and processing for driver installation"
+    68	    else
+    69	    print_exit
+    70	    print_centered "Error: Partition is read-only"
+    71	    nl_print_centered "Go to Windows then reboot into Android and try again"
+    72	    umount "$WIN_PATH"
+    73	    exit 1
+    74	    fi
+    75	    ;;
+    76	  1)
+    77	    aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+    78	    print_line
+    79	    print_centered "You chose to reinstall Windows"
+    80	    print_centered "Proceeding with formatting and installation"
+    81	    print_line
+    82	    Windows_Installation
+    83	    ;;
+    84	  esac
+    85	else
+    86	aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+    87	print_centered "Windows is not yet installed"
+    88	print_centered "Proceeding with Windows installation"
+    89	print_line
+    90	Windows_Installation
+    91	fi
+    92	if ! is_windows_installed; then
+    93	print_exit
+    94	print_centered "$SELECTED_EDITION failed to install "
+    95	print_centered "ESD/WIM file may be corrupted..."
+    96	nl_print_centered "Reboot to Android and check the ESD/WIM file."
+    97	umount "$WIN_PATH"
+    98	exit 1
+    99	fi
+   100	# Not sure if I'll make any improvements/modular here, but may be as of now currently doesn't seem necessary
+   101	# Already handled non-A/B device support in a one-liner
+   102	aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+   103	aio_progress 0.95 50  # moves progress from 50% to 95% in 50 seconds
+   104	print_line
+   105	print_centered "Extracting installation File";
+   106	package_extract_folder "installer" "$WIN_MOUNT_FOLDER" || { abort "Error extracting installation file"; }
+   107	print_line
+   108	print_centered "Verifying Checksum for Installer"
+   109	(cd $WIN_MOUNT_FOLDER/installer && sha256sum -c sha256sum) || { abort "Checksum verification failed, zip file is corrupted, download it again"; }
+   110	print_centered "Checksum verification success"
+   111	print_line
+   112	for var in ESP_PART_NAME ESP_PART_NO DEVICE_NAME WI_VERSION BUILD_DATE SECURE_BOOT MAINTAINER; do
+   113	  eval value=\$$var
+   114	  sed -i "s|^set $var=.*|set $var=$value|" "$PE_INSTALLER"
+   115	done
+   116	package_extract_folder "ToolBox" "$WIN_MOUNT_FOLDER"
+   117	mv "$WIN_MOUNT_FOLDER/ToolBox" "$WIN_MOUNT_FOLDER/Toolbox"
+   118	package_extract_file "woahelper.apk" "/sdcard/woahelper.apk"
+   119	print_line
+   120	print_centered "Flashing UEFI image"
+   121	rm -rf /sdcard/UEFI
+   122	mkdir -p /sdcard/UEFI
+   123	dd if="$WIN_MOUNT_FOLDER/installer/uefi.img" of="/sdcard/UEFI/uefi.img" bs=1M || { abort "Error copying uefi.img"; }
+   124	dd if="/sdcard/WinInstaller/backup/boot$(getprop ro.boot.slot_suffix).img" of="$WIN_MOUNT_FOLDER/boot.img" bs=16M || { abort "Error copying boot.img in Windows"; }
+   125	dd if="$WIN_MOUNT_FOLDER/installer/pe.img" of="$BASE_PATH/esp" bs=16M || { abort "Error flashing WinPE.img"; }
+   126	if [ -f "$WIN_MOUNT_FOLDER/installer/uefiboot.img" ]; then
+   127	    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefiboot.img"
+   128	else
+   129	    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefi.img"
+   130	fi
+   131	dd if="$UEFI_IMG" of="$BASE_PATH/boot$(getprop ro.boot.slot_suffix)" bs=1M || { abort "Error flashing uefi on boot partition"; }
+   132	umount "$WIN_PATH" "$ESP_PATH"
+   133	sleep 1
+   134	print_line =
+   135	print_centered "Flashing completed. Now reboot to the system"
+   136	print_centered "Installation will start automatically"
+   137	print_line =
+   138	print_centered "If it fails, don't flash it again"
+   139	print_centered "Ask for help on Telegram: @wininstaller"
+   140	print_centered "Thanks to all WOA Developers & Maintainers"
+   141	print_line =
+   142	exitask=("Option 1: Reboot device" "Option 2: Exit")
+   143	navigate_menu_timeout "${exitask[@]}"
+   144	case "$selection" in
+   145	  0)
+   146	    print_line
+   147	    print_centered "Your device will reboot now!"
+   148	    print_line
+   149	    sleep 1
+   150		  reboot
+   151	    ;;
+   152	  1)
+   153	    print_line
+   154	    print_centered "WinInstaller nuke done!"
+   155	    print_line
+   156	    exit
+   157	    ;;
+   158	esac
+   159	exit
+
+===== 4. 安装器分区及设备相关逻辑 =====
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/install.bat ---
+5:    reg add "HKCU\Console" /v FontSize /t REG_DWORD /d 0x00220000 /f >nul 2>&1
+7:    reg add "HKCU\Console" /v WindowSize /t REG_DWORD /d 0x00190050 /f >nul 2>&1
+8:    reg add "HKCU\Console" /v WindowPosition /t REG_DWORD /d 0x00000000 /f >nul 2>&1
+19:set ESP_PART_NAME=
+20:set ESP_PART_NO=
+23:set DEVICE_NAME=
+24:set SECURE_BOOT=
+28:echo     Welcome to Windows Installation in %DEVICE_NAME%    
+33:echo     Drivers And UEFI: %MAINTAINER%
+36:if not exist "%~d0\boot.img" echo Failed to find the boot image. & goto fail
+38:"%~dp0sta" -p "%~d0\boot.img" -n || echo Failed to flash the boot image. && goto fail
+42:echo             Checking for Windows installation...
+50:rem Check if Windows is already installed
+51:if exist "%~d0\Windows\explorer.exe" (
+52:    echo Windows is already installed.
+53:    goto formatAndAssign
+55:    echo Windows is not installed
+59::formatAndAssign
+61:echo           Formatting and assigning drive letter to bootloader
+65:rem Format the volume, assign the drive letter S, and label it accordingly
+68:    echo select partition %ESP_PART_NO%
+69:    echo format fs=fat32 quick label=%ESP_PART_NAME%
+71:) | diskpart
+75:echo           Creating bootloader files...
+79:call :addbootentry %~d0 || goto fail
+110:echo Installation completed. Rebooting into Windows in 5 seconds.
+112:"%~dp0sta" -p "%~dp0uefi.img" -n || echo Failed to flash the UEFI image. && goto fail
+118:rmdir /s /q "%~dp0" & wpeutil reboot
+121:echo Take a picture of the error, force reboot and ask for help on Telegram @wininstaller or @woahelperchat
+124::addbootentry
+125:bcdboot %~1\Windows /s S: /f UEFI || exit /b 1
+126:if not "%SECURE_BOOT%"=="TRUE" (
+127:	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} testsigning on || exit /b 1
+128:	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} nointegritychecks on || exit /b 1
+129:	rem bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} recoveryenabled no || exit /b 1
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/META-INF/com/google/android/update-binary ---
+5:# Made for Windows Installation on WOA Devices 
+16:BASE_PATH="/dev/block/by-name"  # Base path for named partition symlinks
+17:WIN_PATH="$BASE_PATH/win"  # Path to the Windows partition block
+18:ESP_PATH="$BASE_PATH/esp"  # Path to the EFI System Partition (ESP) block
+19:ESP_PART_NO=$(realpath "$BASE_PATH/esp" | grep -o '[0-9]*$')
+21:PARTITION_BACKUP="boot dtbo vendor_boot fsc fsg modemst1 modemst2 persist"  # Partitions to back up, automatically handles A/B and non-A/B devices
+22:CHAR_WIDTH=49  # Maximum no. of characters per line for formatted output, char exceeding this will wrap automatically to next line
+99:  umount "$WIN_PATH" "$ESP_PATH"
+301:verify_device() {
+303:  if [ "$current" != "$DEVICE_CODE" ]; then
+305:    print_centered "This script is only for $DEVICE_CODE "
+313:verify_part() {
+314:  UD_PATH="$BASE_PATH/userdata" # Userdata partition block name (same for all devices)
+315:  if [ ! -e "$WIN_PATH" ] || [ ! -e "$ESP_PATH" ]; then
+316:    abort "Required partition(s) ($WIN_PATH and/or $ESP_PATH) do not exist."
+320:  local ESP_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$ESP_PATH") / 1e6}")
+323:  local ESP_R=$(round "$ESP_GB")
+325:  print_centered "ESP Size: ${ESP_R}MB"
+326:  print_centered "Windows Size: ${WIN_R}GB"
+327:  if [ "$WIN_R" -ge "$WIN_MIN_SIZE" ] && [ "$ESP_R" -ge "$ESP_MIN_SIZE" ]; then
+328:    print_centered "Partitions verified & meets requirements"
+331:    print_centered "Partition size doesn't meet requirements."
+332:    nl_print_centered "Minimum ${WIN_MIN_SIZE}GB for Windows and ${ESP_MIN_SIZE}MB for ESP partition size are required."
+340:        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+345:verify_battery() {
+349:backup_partitions() {
+350:  slot=$(getprop ro.boot.slot_suffix)
+351:  for part in "$@"; do
+352:    if [[ "$part" == "boot" || "$part" == "dtbo" || "$part" == "vendor_boot" ]]; then
+353:      if [ -n "$slot" ] && [ -e "$BASE_PATH/${part}${slot}" ]; then
+354:        part="${part}${slot}"
+358:    if [ -e "$BASE_PATH/$part" ]; then
+359:      dd if="$BASE_PATH/$part" of="$IMG_BACKUP_FOLDER/$part.img" bs=8M
+370:is_windows_installed() {
+378:    abort "NTFS is in an unsafe state! Boot into Windows and reboot to Android, then try again."
+381:  [ -f "$WIN_MOUNT_FOLDER/Windows/System32/ntoskrnl.exe" ]
+384:is_partition_rw() { touch "$WIN_MOUNT_FOLDER/rw_test" 2>/dev/null && rm "$WIN_MOUNT_FOLDER/rw_test"; }
+405:  for EDITION in "${WINDOWS_EDITIONS[@]}"; do
+412:    print_centered " Windows Version Details "
+413:    ui_print " Windows Edition :  $SELECTED_EDITION "
+466:format_win() {
+468:  mkfs.ntfs -f "$WIN_PATH" -L "$WIN_PART_NAME"
+472:Windows_Installation() {
+473:    print_centered "Proceeding with formatting and installation"
+475:    print_centered "Searching for Windows Image"
+478:    print_centered "Verifying Windows Edition"
+482:    format_win
+494:verify_boot() {
+495:  print_centered "Verifying current boot partition"
+496:  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+497:  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+500:    abort "Active slot has UEFI boot image"
+502:    print_centered "Active slot has Android boot image"
+504:    print_centered "Backing up critical partitions to WinInstaller folder"
+505:    backup_partitions $PARTITION_BACKUP
+528:for b in gdisk ntfsfix wimlib-imagex; do
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/wininstaller.conf ---
+4:# Made for Windows Installation on WOA Devices 
+9:DEVICE_CODE="nabu"                     #   Device codename (ensure this matches your device)
+10:WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+11:ESP_MIN_SIZE=349                       #   Minimum required size for ESP partition (in MB)
+13:WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+14:ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+15:SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+16:WINDOWS_EDITIONS=(
+17:  "Windows 11 Pro"
+18:  "Windows 11 IoT Enterprise LTSC"
+19:  "Windows 11 Enterprise LTSC"
+20:  "Windows 11 Enterprise"
+21:  "Windows 11 Home"
+22:  "Windows 10 Pro"
+23:  "Windows 10 Home"
+24:)                                      #  Priority-ordered list of supported Windows editions.
+25:DEVICE_NAME="Xiaomi Pad 5"             #  Name of the device
+26:WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+
+===== 5. 工程目录中的设备配置候选 =====
+
+===== 6. 搜索现有工程中的 Dumpling / Nabu 配置 =====
+/storage/emulated/0/1Mindows/dumpling_woa_build/WinInstaller/wininstaller.conf
+/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/wininstaller.conf
+
+===== 7. UEFI 与 PE 镜像核验 =====
+-rw-rw----. 1 u0_a246 media_rw 6.3M Dec 19 21:10 /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+dc75c79e2c4be0d1d24ff40406226cab39b3b90c1408e08dc54b3a7ae9052870  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img: Android bootimg, kernel, ramdisk, page size: 2048
+-rw-rw----. 1 u0_a246 media_rw 331M Dec 19 20:27 /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img: DOS/MBR boot sector, code offset 0x58+2, OEM-ID "mkfs.fat", Bytes/sector 4096, Media descriptor 0xf8, sectors/track 63, heads 255, hidden sectors 21234176, sectors 84544 (volumes > 32 MB), FAT (32 bit), sectors/FAT 83, reserved 0x1, serial number 0xd935821c, label: "PE         "
+
+===== 8. 驱动包内容核验 =====
+-rw-rw----. 1 u0_a246 media_rw 39M Dec 19 19:55 /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+907a645dca600d69811ad4b9982e3bdda6af3b0da7dd3e659fbb7ed7228b508b  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 40466960 bytes (39 MiB)
+
+Testing archive: /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+--
+Path = /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+Type = zip
+Physical Size = 40466960
+
+Everything is Ok
+
+Folders: 2
+Files: 157
+Size:       107096048
+Compressed: 40466960
+--- 设备相关驱动条目 ---
+Listing archive: /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+Path = /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+2022-10-25 15:12:10 .....         6344         3169  Bluetooth/UART/qcbtfmuart8998.cat
+2022-10-25 15:10:50 .....         8492         1945  Bluetooth/UART/qcbtfmuart8998.inf
+2022-10-25 15:12:10 .....       326856       136878  Bluetooth/UART/qcbtfmuart8998.sys
+2022-10-25 15:12:10 .....         3622         2581  Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+2022-10-25 15:10:50 .....         3242          892  Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+2022-10-25 15:12:10 .....         3794         2622  Cellular/DiagBridge/qcdiagbridge8998.cat
+2022-10-25 15:10:50 .....         5518         1478  Cellular/DiagBridge/QCDiagBridge8998.inf
+2022-10-25 15:12:10 .....        79560        34723  Cellular/DiagBridge/QCDiagBridge8998.sys
+2022-10-25 15:12:10 .....         3770         2620  Cellular/DiagCSI/qcdiagcsi8998.cat
+2022-10-25 15:10:50 .....         4384         1280  Cellular/DiagCSI/qcdiagcsi8998.inf
+2022-10-25 15:12:10 .....        59592        27391  Cellular/DiagCSI/qcdiagcsi8998.sys
+2022-10-25 15:10:50 .....        49648        24424  Cellular/DiagRouter/qcdiaglogging8998.dll
+2022-10-25 15:12:10 .....         4262         2736  Cellular/DiagRouter/qcdiagrouter8998.cat
+2022-10-25 15:10:50 .....         4958         1440  Cellular/DiagRouter/qcdiagrouter8998.inf
+2022-10-25 15:12:10 .....       177864        74745  Cellular/DiagRouter/qcdiagrouter8998.sys
+2022-10-25 15:12:10 .....         3786         2627  Cellular/DplBridge/qcdplbridge8998.cat
+2022-10-25 15:10:50 .....         3158          998  Cellular/DplBridge/qcdplbridge8998.inf
+2022-10-25 15:12:10 .....        71368        32115  Cellular/DplBridge/qcdplbridge8998.sys
+2022-10-25 15:12:10 .....         3746         2617  Cellular/MBRG/qcmbrg8998.cat
+2022-10-25 15:10:50 .....         3030          985  Cellular/MBRG/qcmbrg8998.inf
+2022-10-25 15:12:12 .....        43720        18512  Cellular/MBRG/qcmbrg8998.sys
+2022-10-25 15:12:12 .....         4250         2733  Cellular/RemoteAt/qcremoteat8998.cat
+2022-10-25 15:10:50 .....         4654         1260  Cellular/RemoteAt/qcremoteat8998.inf
+2022-10-25 15:12:12 .....        52424        24291  Cellular/RemoteAt/qcremoteat8998.sys
+2022-10-25 15:10:50 .....        41296        21290  Cellular/RemoteAt/qcremoteatsrvc8998.exe
+2022-10-25 15:12:12 .....         3778         2624  Cellular/RemoteFS/qcremotefs8998.cat
+2022-10-25 15:10:50 .....         3990         1210  Cellular/RemoteFS/qcremotefs8998.inf
+2022-10-25 15:12:12 .....        63176        29800  Cellular/RemoteFS/qcremotefs8998.sys
+2022-10-25 15:12:12 .....         3802         2623  Cellular/RmnetBridge/qcrmnetbridge8998.cat
+2022-10-25 15:10:50 .....         3170          990  Cellular/RmnetBridge/qcrmnetbridge8998.inf
+2022-10-25 15:12:12 .....       124616        51323  Cellular/RmnetBridge/qcrmnetbridge8998.sys
+2022-10-25 15:10:50 .....      1502672       681092  GPU/qcdx11arm32um8998.dll
+2022-10-25 15:10:50 .....      1855240       729881  GPU/qcdx11arm64um8998.dll
+2022-10-25 15:10:50 .....      3318840      1113405  GPU/qcdx11chpeum8998.dll
+2022-10-25 15:10:50 .....      2354576       964766  GPU/qcdx11x86um8998.dll
+2022-10-25 15:10:50 .....      2744024       506932  GPU/qcdx12arm32um8998.dll
+2022-10-25 15:10:50 .....      4257144       591537  GPU/qcdx12arm64um8998.dll
+2022-10-25 15:10:50 .....      4126360       872561  GPU/qcdx12chpeum8998.dll
+2022-10-25 15:10:50 .....      3393080       780070  GPU/qcdx12x86um8998.dll
+2022-10-25 15:12:12 .....       799280       774781  GPU/qcdx8998.cat
+2022-10-25 15:10:50 .....       138380         8659  GPU/qcdx8998.inf
+2022-10-25 15:10:50 .....       120988        11726  GPU/qcdx8998.PNF
+2022-10-25 15:10:50 .....      8377496      4470094  GPU/qcdxarm32compiler8998.DLL
+2022-10-25 15:10:50 .....     12809496      5468187  GPU/qcdxarm64compiler8998.DLL
+2022-10-25 15:10:50 .....     27254176      9284704  GPU/qcdxchpecompiler8998.dll
+2022-10-25 15:12:12 .....      2598600      1129830  GPU/qcdxkm8998.sys
+2022-10-25 15:10:50 .....        17204         4101  GPU/qcdxkmsuc8998.mbn
+2022-10-25 15:10:50 .....     18654240      7826137  GPU/qcdxx86compiler8998.DLL
+2022-10-25 15:10:50 .....        74416        31338  GPU/qchdcpumd8998.dll
+2022-10-25 15:10:50 .....       203160        83922  GPU/qcviddecarm64mft8998.DLL
+2022-10-25 15:10:50 .....       169712        84859  GPU/qcviddecmft8998.DLL
+2022-10-25 15:10:50 .....       236624       119319  GPU/qcviddecx86mft8998.DLL
+2022-10-25 15:10:50 .....       477144       175496  GPU/qcvidencarm64mfth2638998.DLL
+2022-10-25 15:10:50 .....       477144       175482  GPU/qcvidencarm64mfth2648998.DLL
+2022-10-25 15:10:50 .....       477144       175503  GPU/qcvidencarm64mfthevc8998.DLL
+2022-10-25 15:10:50 .....       477144       175453  GPU/qcvidencarm64mftmpeg48998.DLL
+2022-10-25 15:10:50 .....       110496        44110  GPU/qcvidencarm64um8998.DLL
+2022-10-25 15:10:50 .....       378272       172809  GPU/qcvidencmfth2638998.DLL
+2022-10-25 15:10:50 .....       378272       172183  GPU/qcvidencmfth2648998.DLL
+2022-10-25 15:10:50 .....       378264       172864  GPU/qcvidencmfthevc8998.DLL
+2022-10-25 15:10:50 .....       378264       172877  GPU/qcvidencmftmpeg48998.DLL
+2022-10-25 15:10:50 .....        91408        44384  GPU/qcvidencum8998.DLL
+2022-10-25 15:10:50 .....       419960       174396  GPU/qcvidencx86mfth2638998.DLL
+2022-10-25 15:10:50 .....       419976       174467  GPU/qcvidencx86mfth2648998.DLL
+2022-10-25 15:10:50 .....       419976       174499  GPU/qcvidencx86mfthevc8998.DLL
+2022-10-25 15:10:50 .....       419984       174482  GPU/qcvidencx86mftmpeg48998.DLL
+2022-10-25 15:10:50 .....       101712        46123  GPU/qcvidencx86um8998.DLL
+2022-10-25 15:10:50 .....       965916       489882  GPU/qcvss8998.mbn
+2022-10-25 15:12:12 .....         3738         2613  HexagonLoader/qcpil8998.cat
+2022-10-25 15:10:50 .....        21850         2814  HexagonLoader/qcpil8998.inf
+2022-10-25 15:12:12 .....       124104        54941  HexagonLoader/qcpil8998.sys
+2022-10-25 15:12:12 .....         3738         2615  minimal/ACPI/qcabd8998.cat
+2022-10-25 15:10:50 .....         3914         1285  minimal/ACPI/qcabd8998.inf
+2022-10-25 15:12:12 .....        34504        15356  minimal/ACPI/qcabd8998.sys
+2022-10-25 15:12:12 .....         3804         2621  minimal/BUS/qci2c8998.cat
+2022-10-25 15:10:50 .....         3804         1201  minimal/BUS/qci2c8998.inf
+2022-10-25 15:12:12 .....        62664        27877  minimal/BUS/qci2c8998.sys
+2022-10-25 15:12:14 .....         3812         2622  minimal/BUS/qcuart8998.cat
+2022-10-25 15:10:50 .....         2672          845  minimal/BUS/qcuart8998.inf
+2022-10-25 15:12:14 .....       113352        46230  minimal/BUS/qcuart8998.sys
+2022-10-25 15:12:14 .....         3738         2613  minimal/Cellular/IPA/qcgsi8998.cat
+2022-10-25 15:10:50 .....         5208         1587  minimal/Cellular/IPA/qcgsi8998.inf
+2022-10-25 15:12:14 .....        91848        36165  minimal/Cellular/IPA/qcgsi8998.sys
+2022-10-25 15:10:50 .....         9748         1683  minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+2022-10-25 15:12:14 .....         4266         2758  minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+2022-10-25 15:12:14 .....        71880        32385  minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+2022-10-25 15:10:50 .....        44488        22458  minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+2022-10-25 15:12:14 .....         3754         2616  minimal/GLINK/qcglink8998.cat
+2022-10-25 15:10:50 .....         8736         1835  minimal/GLINK/qcglink8998.inf
+2022-10-25 15:12:14 .....       174792        73650  minimal/GLINK/qcglink8998.sys
+2022-10-25 15:10:50 .....         3944         1225  minimal/GPIO/qcgpio8998.inf
+2022-10-25 15:10:50 .....         3158          997  minimal/HALs/HalExtQCWdogTimer8998.inf
+2022-10-25 15:10:50 .....        18444         2562  minimal/PEP/qcpep.wd8998.inf
+2022-10-25 15:12:14 .....         6184         2911  minimal/PEP/qcpep8998.cat
+2022-10-25 15:12:14 .....      1787592       526495  minimal/PEP/qcpep8998.sys
+2022-10-25 15:12:14 .....         3964         2664  minimal/PMIC/qcpmic8998.cat
+2022-10-25 15:10:50 .....         3978         1278  minimal/PMIC/qcpmic8998.inf
+2022-10-25 15:12:14 .....       250568        94985  minimal/PMIC/qcpmic8998.sys
+
+===== 9. 安装脚本中的危险操作统计 =====
+12:# TO-DO: Add multi-language support for the print.
+60:winask=("Option 1: Driver update/install only" "Option 2: Windows re-install (with format)")
+66:    print_centered "Skipping format and copy steps"
+71:    nl_print_centered "Go to Windows then reboot into Android and try again"
+80:    print_centered "Proceeding with formatting and installation"
+96:nl_print_centered "Reboot to Android and check the ESD/WIM file."
+118:package_extract_file "woahelper.apk" "/sdcard/woahelper.apk"
+123:dd if="$WIN_MOUNT_FOLDER/installer/uefi.img" of="/sdcard/UEFI/uefi.img" bs=1M || { abort "Error copying uefi.img"; }
+124:dd if="/sdcard/WinInstaller/backup/boot$(getprop ro.boot.slot_suffix).img" of="$WIN_MOUNT_FOLDER/boot.img" bs=16M || { abort "Error copying boot.img in Windows"; }
+125:dd if="$WIN_MOUNT_FOLDER/installer/pe.img" of="$BASE_PATH/esp" bs=16M || { abort "Error flashing WinPE.img"; }
+131:dd if="$UEFI_IMG" of="$BASE_PATH/boot$(getprop ro.boot.slot_suffix)" bs=1M || { abort "Error flashing uefi on boot partition"; }
+135:print_centered "Flashing completed. Now reboot to the system"
+142:exitask=("Option 1: Reboot device" "Option 2: Exit")
+147:    print_centered "Your device will reboot now!"
+150:	  reboot
+
+===== 审查完成 =====
+报告：/storage/emulated/0/1Txt/dumpling_installer_adaptation_audit.txt
+本次只读，没有修改 ZIP、配置或设备分区。
