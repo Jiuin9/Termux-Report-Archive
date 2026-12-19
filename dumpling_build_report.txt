@@ -1,0 +1,1685 @@
+========== DUMPLING WINDOWS ARM BUILD REPORT ==========
+Sat Dec 19 19:02:36 CST 2026
+
+========== 1. PATHS ==========
+MW=/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8
+WOA=/data/data/com.termux/files/home/dumpling_woa_build/source/woares
+AND=/data/data/com.termux/files/home/dumpling_woa_build/source/andres
+drwx------. 3 u0_a8   u0_a8    3440 Dec 19 18:48 /data/data/com.termux/files/home/dumpling_woa_build/source/andres
+drwx------. 3 u0_a8   u0_a8    3440 Dec 19 18:48 /data/data/com.termux/files/home/dumpling_woa_build/source/woares
+drwxrws---. 5 u0_a246 media_rw 3440 Dec 19 18:52 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8
+
+========== 2. TOOLBOX FILE INVENTORY ==========
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/Mindowsä¸€é”®å®‰è£….bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/Mindowså·¥å…·ç®±.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/KCNLanzouDirectLink.Command.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/calc.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/chkdev.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/choice.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/clean.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/conf/dev.csv
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/conf/fixed.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/dl.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/framwork.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/imgkit.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/info.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/log.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/mindows.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/open.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/par.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/pic/dlmagisk.png
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/pic/entermsm-esp.jpg
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/pic/entermsm-uefimenu.jpg
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/pic/mountwinpar.jpg
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/random.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/read.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/reboot.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/scrcpy.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/sel.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/slot.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/bcdboot
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/blktool
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/bootctl
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/busybox
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/dmsetup
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/magisk/26400.apk
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/magisk/config.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/misc_tofastboot.img
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/misc_torecovery.img
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/mke2fs
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/mkfs.exfat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/mkfs.fat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/mkntfs
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/mount
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/ntfs-3g
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/ntfsfix
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/parted
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/sgdisk
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/wimlib-imagex
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/BCD.bcd
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Unattend.xml
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/7z.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/7z.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/AdbWinApi.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/AdbWinUsbApi.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_1.9.0.0/DriverUpdater.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_1.9.0.0/DriverUpdater.pdb
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_2.0.0.0/DriverUpdater.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_Latest/DriverUpdater.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ECHOC.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/InstSelector.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/MoPlugin.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudo.json
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoAPI.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoAPI.lib
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoDM.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoLC.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoPluginHost.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/Notepad3.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/Notepad3.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/Themes/Dark.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/Themes/Obsidian.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/Themes/Sombra.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/grepWinNP3.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/lng/mplng.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/lng/np3lng.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/lng/zh-CN/mplng.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/lng/zh-CN/np3lng.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/minipath.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/minipath.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ParSizeSelector.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/QSaharaServer.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/ResourceHacker.def
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/ResourceHacker.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/ResourceHacker.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/ResourceHacker.log
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base1.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base2.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base3.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base4.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base5.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base6.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base7.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/base8.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/d3d.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/shell1.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/shell2.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/res/shell3.res
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/SwitcherIntroduction.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Vieas/ChineseTraditional.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Vieas/Vieas.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Vieas/Vieas.ini
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/adb.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/aria2c.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/blktool.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/busybox-bfflogviewer.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/busybox.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/calc.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/curl.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/devcon.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/0.è¯´æ˜.txt
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/Microsoft.Dism.Powershell.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/WimMountAdkSetupX86.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dism.Format.ps1xml
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dism.Types.ps1xml
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dism.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dism.psd1
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dism.psm1
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dismapi.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dismcore.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dismcoreps.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dismprov.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/VHDProvider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/dism.exe.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/dismapi.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/dismcore.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/dismprov.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/ffuprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/folderprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/imagingprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/logprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/siloedpackageprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/wimgapi.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/en-us/wimprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/ffuprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/folderprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/imagex.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/imagingprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/logprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/pkgmgr.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/siloedpackageprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/ssshim.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/vhdprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/wimgapi.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/wimmount.sys
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/wimprovider.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/wimserv.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/wofadk.sys
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/VHDProvider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/dism.exe.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/dismapi.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/dismcore.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/dismprov.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/ffuprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/folderprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/imagingprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/logprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/siloedpackageprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/wimgapi.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/zh-cn/wimprovider.dll.mui
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dualbootpatcher.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/fastboot.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/fastboot_vivo.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/fh_loader.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/filedialog.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/gap.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/gettime.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/libcurl.def
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/libcurl.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/magiskboot.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/numcomp.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/resizecmdwindow.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/strtofile.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/wimxmlreader.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/esp_empty.img
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/logo.txt
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msm-common.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msminit-common-alllun.sh
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msminit-common-sda.sh
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/7z.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/Mindowsä¸€é”®åˆ‡æ¢.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/blktool_arm64.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/conf/fixed.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/conf/user.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/dd_cygwin/cyggcc_s-1.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/dd_cygwin/cygiconv-2.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/dd_cygwin/cygintl-8.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/dd_cygwin/cygwin1.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/dd_cygwin/dd.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/gap.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/æ‰“ä¸å¼€å…ˆå®‰è£…æˆ‘.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/è®¾ç½®.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®æ¿€æ´».bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/MindowsåŠ©æ‰‹.apk
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/100%.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/125%.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/150%.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/175%.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/setdpi/SetDpi.exe
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/setdpi/msvcp140.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/setdpi/vcruntime140.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/setdpi/vcruntime140_1.dll
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/setdpi/å¼€æºåœ°å€.txt
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/æ‰“å¼€å±å¹•é”®ç›˜.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/æ›´å¤šWOAè½¯ä»¶.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/toolbox.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/write.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/å‘½ä»¤è¡Œ.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/å®‰è£…åˆ·æœºé©±åŠ¨.txt
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/ç‚¹æˆ‘è§£å†³ï¼šæ‰“ä¸å¼€ï¼Œé—ªé€€ï¼Œç¼ºdll.txt
+
+========== 3. RELEVANT TOOLBOX SCRIPTS ==========
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/mindows.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msm-common.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msminit-common-alllun.sh
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msminit-common-sda.sh
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/Mindowsä¸€é”®åˆ‡æ¢.bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®æ¿€æ´».bat
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/Mindowsä¸€é”®å®‰è£….bat
+
+========== 4. ANDRES INFO ==========
+set andres_ver=2023.10.15-1
+set andres_updatelog=ÎŞ
+
+========== 5. PARTITION LAYOUT FILES ==========
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.txt
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-parted.txt -----
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sda: 121920029kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start     End          Size         File system  Name         Flags
+ 1      24.6kB    32.8kB       8.19kB                    ssd
+ 2      32.8kB    33587kB      33554kB      ext4         persist
+ 3      33587kB   302023kB     268435kB     ext4         cache
+ 4      302023kB  303071kB     1049kB                    misc
+ 5      303071kB  303596kB     524kB                     keystore
+ 6      303596kB  304120kB     524kB                     frp
+ 7      304120kB  314606kB     10486kB                   oem_dycnvbk
+ 8      314606kB  325091kB     10486kB                   oem_stanvbk
+ 9      325091kB  326140kB     1049kB                    param
+10      326140kB  334430kB     8290kB                    reserve1
+11      334430kB  351011kB     16581kB                   reserve2
+12      351011kB  351535kB     524kB                     config
+13      351535kB  121920020kB  121568485kB  ext4         userdata
+
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.bak -----
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 îÿÿÿ   ÿ/Æ                                                UªEFI PART   \   w"å           ÿ/Æ           ı/Æ    $ñ*.î‚VÈœÜ}G           €   ]ØÕ                                                                                                                                                                                                                                                                                                                                                                                                                                    EFI PART   \   Q8‹.    ÿ/Æ                  ı/Æ    $ñ*.î‚VÈœÜ}Gş/Æ        €   ]ØÕ                                                                                                                                                                                                                                                                                                                                                                                                                                    Bç†,^tİO¿Ø¶§¬c‡rNÈ±{ˆ²z÷~Ó“]…                      s s d                                                                   8â•lCã¨K´‰†í"­=÷ò{-0—Á L                      p e r s i s t                                                           ”Æ”UqÈ_K±i
+ohà÷:IùóKçú…Ëã™ÅÙ                     c a c h e                                                               É¬‚|5hJœh#¡äÉb9 şë} ”FQ7®      !             m i s c                                                                 )@}Ş[ÈA®~öÀ# +3CÏËÜ™I—ª™`äERÃ!     ‡!             k e y s t o r e                                                         M-·‘àq¿L›#cÏñzø4ô5wšE(ø&eŸ~J/ˆ!     "             f r p                                                                   ®­¾ëÉ";ã]hjhÌOw…oá›‘G<vş±¡•"     ,             o e m _ d y c n v b k                                                   ‹(
+É";ã]hjhÌÅÌTÂy-ª6#a¹„ó%©ú,     6             o e m _ s t a n v b k                                                   «›gmÇ#nF¬£˜—ÁV@q™qåƒ\ğ,¡êBÁÛ¸6     7             p a r a m                                                               8hJ *ßDRO4"UÕf2èïo7•­Bp¤ä7     ï>             r e s e r v e 1                                                         8hJ *ßDRO4"UV# Á8„=fø$¾lÄb:ğ>     ¿N             r e s e r v e 2                                                         Tw7dŞÛJ…/ğp-ñ;’NÉ¤¬~°6©¿Y#ÌEÀN     ?O             c o n f i g                                                             ¯=Æƒ„rGy=iØG}ä¥lEÇšD•G¼ÍÒï†%@O     ı/Æ            u s e r d a t a                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.txt -----
+Disk dev/block/sda: 29765632 sectors, 113.5 GiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 2AF18D24-2E0B-11EE-8256-C89CDC7D1D47
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 29765629
+Partitions will be aligned on 2-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6               7   8.0 KiB     FFFF  ssd
+   2               8            8199   32.0 MiB    FFFF  persist
+   3            8200           73735   256.0 MiB   FFFF  cache
+   4           73736           73991   1024.0 KiB  FFFF  misc
+   5           73992           74119   512.0 KiB   FFFF  keystore
+   6           74120           74247   512.0 KiB   FFFF  frp
+   7           74248           76807   10.0 MiB    FFFF  oem_dycnvbk
+   8           76808           79367   10.0 MiB    FFFF  oem_stanvbk
+   9           79368           79623   1024.0 KiB  FFFF  param
+  10           79624           81647   7.9 MiB     FFFF  reserve1
+  11           81648           85695   15.8 MiB    FFFF  reserve2
+  12           85696           85823   512.0 KiB   FFFF  config
+  13           85824        29765629   113.2 GiB   8300  userdata
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-parted.txt -----
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdb: 4194kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start   End     Size    File system  Name  Flags
+ 1      24.6kB  4174kB  4149kB               xbl
+
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.bak -----
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 î    ÿ                                                  UªEFI PART   \   £Êİy           ÿ             ú      2˜â»òK n+³=             €   Èœÿ                                                                                                                                                                                                                                                                                                                                                                                                                                    EFI PART   \   >ØQ    ÿ                    ú      2˜â»òK n+³=  û          €   Èœÿ                                                                                                                                                                                                                                                                                                                                                                                                                                    ,º ŞİËH´ùô(%>˜ 4éİPnÌáâ]®…õ       ú             x b l                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.txt -----
+Disk dev/block/sdb: 1024 sectors, 4.0 MiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 1018
+Partitions will be aligned on 2-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6            1018   4.0 MiB     FFFF  xbl
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-parted.txt -----
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdc: 4194kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start   End     Size    File system  Name    Flags
+ 1      24.6kB  4174kB  4149kB               xblbak
+
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.bak -----
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 î    ÿ                                                  UªEFI PART   \   ºÖj           ÿ             ú      2˜â»òK n+³=             €   ½Şä                                                                                                                                                                                                                                                                                                                                                                                                                                    EFI PART   \   'ÄÁB    ÿ                    ú      2˜â»òK n+³=  û          €   ½Şä                                                                                                                                                                                                                                                                                                                                                                                                                                    ,º ŞİËH´ùô(%>˜Sa&Ÿ‹N¦¹#ŞdöV       ú             x b l b a k                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.txt -----
+Disk dev/block/sdc: 1024 sectors, 4.0 MiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 1018
+Partitions will be aligned on 2-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6            1018   4.0 MiB     FFFF  xblbak
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-parted.txt -----
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdd: 134218kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start   End     Size    File system  Name     Flags
+ 1      24.6kB  57.3kB  32.8kB               reserve
+ 2      57.3kB  61.4kB  4.10kB               cdt
+ 3      61.4kB  1110kB  1049kB               ddr
+
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.bak -----
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 î ~   ÿ                                                  UªEFI PART   \   NµB           ÿ             ú      2˜â»òK n+³=             €   ñÒhL                                                                                                                                                                                                                                                                                                                                                                                                                                    EFI PART   \   ¢_ôï    ÿ                    ú      2˜â»òK n+³=  û          €   ñÒhL                                                                                                                                                                                                                                                                                                                                                                                                                                    ¡7zğH¥¼“^W•ÛµøÍØÎ6aµ@ì¤P|å                     r e s e r v e                                                           _ Ÿ¡ØÌmK-›ÂLÿ±M|²¤ ,ãŒï
+g,                     c d t                                                                   œÁ  j(úBœçöL2&§”`j D”VÖÉ¡<Ì›wyèÒ                    d d r                                                                                   Ãa¾‘KØ©Á™ŒñS	Ø\      ú             l a s t _ p a r t i                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.txt -----
+Disk dev/block/sdd: 32768 sectors, 128.0 MiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 32762
+Partitions will be aligned on 1-sector boundaries
+Total free space is 32492 sectors (126.9 MiB)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6              13   32.0 KiB    FFFF  reserve
+   2              14              14   4.0 KiB     FFFF  cdt
+   3              15             270   1024.0 KiB  FFFF  ddr
+   4             271           32762   126.9 MiB   FFFF  last_parti
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-parted.txt -----
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sde: 4294967kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start      End        Size       File system  Name           Flags
+ 1      24.6kB     549kB      524kB                   rpm
+ 2      549kB      1073kB     524kB                   rpmbak
+ 3      1073kB     3170kB     2097kB                  tz
+ 4      3170kB     5267kB     2097kB                  tzbak
+ 5      5267kB     5792kB     524kB                   hyp
+ 6      5792kB     6316kB     524kB                   hypbak
+ 7      6316kB     6332kB     16.4kB                  sec
+ 8      6332kB     6857kB     524kB                   pmic
+ 9      6857kB     7381kB     524kB                   pmicbak
+10      7381kB     122724kB   115343kB                modem          msftdata
+11      122724kB   139502kB   16777kB    ext4         dsp
+12      139502kB   143696kB   4194kB                  mdtpsecapp
+13      143696kB   147890kB   4194kB                  mdtpsecappbak
+14      147890kB   148939kB   1049kB                  dip
+15      148939kB   182493kB   33554kB                 mdtp
+16      182493kB   190882kB   8389kB                  abl
+17      190882kB   199270kB   8389kB                  ablbak
+18      199270kB   216048kB   16777kB                 LOGO
+19      216048kB   283156kB   67109kB                 boot
+20      283156kB   350265kB   67109kB                 boot_aging
+21      350265kB   3571491kB  3221225kB  ext2         system
+22      3571491kB  3638600kB  67109kB                 recovery
+23      3638600kB  3638604kB  4.10kB                  devinfo
+24      3638604kB  3639652kB  1049kB                  bluetooth
+25      3639652kB  3640177kB  524kB                   keymaster
+26      3640177kB  3640701kB  524kB                   keymasterbak
+27      3640701kB  3641225kB  524kB                   cmnlib
+28      3641225kB  3641750kB  524kB                   cmnlibbak
+29      3641750kB  3642274kB  524kB                   cmnlib64
+30      3642274kB  3642798kB  524kB                   cmnlib64bak
+31      3642798kB  3643060kB  262kB                   apdp
+32      3643060kB  3643322kB  262kB                   msadp
+33      3643322kB  3643326kB  4.10kB                  dpo
+34      3643326kB  3677553kB  34226kB                 splash
+35      3677553kB  3677557kB  4.10kB                  limits
+36      3677557kB  3678605kB  1049kB                  toolsfv
+37      3678605kB  3686994kB  8389kB                  logfs
+38      3686994kB  3689091kB  2097kB                  sti
+39      3689091kB  3689222kB  131kB                   devcfg
+40      3689222kB  3756331kB  67109kB                 logdump
+41      3756331kB  3756462kB  131kB                   storsec
+42      3756462kB  3756593kB  131kB                   storsecbak
+43      3756593kB  3758690kB  2097kB                  fw_4j1ed
+44      3758690kB  3760787kB  2097kB                  fw_8v1ee
+45      3760787kB  3762885kB  2097kB                  fw_4g9n4
+46      3762885kB  3764982kB  2097kB                  fw_4t0n8
+47      3764982kB  4294947kB  529965kB                minidump
+
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.bak -----
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 î    ÿÿ                                                 UªEFI PART   \   íQó¹           ÿÿ            úÿ     2˜â»òK n+³=         @   €   p¢ºd                                                                                                                                                                                                                                                                                                                                                                                                                                    EFI PART   \   »ïQi    ÿÿ                   úÿ     2˜â»òK n+³=  ûÿ     @   €   p¢ºd                                                                                                                                                                                                                                                                                                                                                                                                                                    “÷	×=AN‰×w"(©|¤¥òíYâª¶.áì®       …              r p m                                                                   “÷	×=AN‰×w"(k>PA¿±‰H0E0³v †                     r p m b a k                                                             ªS ¸@Kº/h¬q¤ô•Vá(_’oú#Î%÷p'p                   t z                                                                     ªS ¸@Kº/h¬q¤ôl@ ¦º3±”@õ¬aŞ¿                    t z b a k                                                               ‰¦¦áÆL´èU¤2½Šıª y4!¸ç_L÷TLs€      …              h y p                                                                   ‰¦¦áÆL´èU¤2½Šw8Ö³!e–…rº †ÿÉ†                    h y p b a k                                                             Ãj>0¯TL›Ù¨ûìôBZW„pÛì>ì¿tw      	             s e c                                                                   $ïÀ	wÖC—™İ+Az<ÌìGàŠ}<Àø§ Ä
+      ‰              p m i c                                                                 $ïÀ	wÖC—™İ+Az<@xä ÿy1w‡‹³ÎğŠ      	              p m i c b a k                                                           ¢ Ğëå¹3D‡Àh¶·&™ÇıNŒ_İbş\Œ=+rPD
+      	u             m o d e m                                                               Pş~*J¸¼™W5—ÏknÄt½ì¤Id
+u      	…             d s p                                                                   €Öê‡RE£¾æx)Áæ77'ngsÙQ:—uÖx˜Ë
+…      	‰             m d t p s e c a p p                                                     €Öê‡RE£¾æx)Áæ×mş/âÎWZ¾ “Ôì
+‰      	             m d t p s e c a p p b a k                                               w°A] N¬Œ´“½¦„ûÂÆâa½‘‰¯3K¾Îè“´T
+      	             d i p                                                                   Š@x8câgK¸xc@³[ãt*º gŞ—lÈ ìóã‹°W
+      	®             m d t p                                                                 ¡(i½àL8 O:•ãíßûRÿ§J…ş³¹ÓõÈö€{Ş
+®      	¶             a b l                                                                   ¡(i½àL8 O:•ãíßû™Ë%×9#h¾áÔ²¯
+¶      	¾             a b l b a k                                                             MÕšˆ0êCÇ™ÖøkIK=F	h{ÄïI 
+¾      	Î              L O G O                                                                 † …éWC¹î7KÁØH}vß¡* Õ»û€»Ç³~¶Ğ
+Î      	             b o o t                                                                 —˜Ê¨BC¼tXÑ¶9¶6Ü‚§4ƒ%sÏÂŞÑŒ}
+     	N            b o o t _ a g i n g                                                     °×—ÚT5H³Ä‘zÖç=tKÈ\0¹F¤úfºePu-
+N     	N             s y s t e m                                                             äÔrX™ÚB¬&¾§©41Ì­}	k3nÈ:>è„…ÁE
+N     	             r e c o v e r y                                                         ôÜ­e\šM¬-Ù\¿ÍQì­T{×¦æÈ ğï8
+     
+            d e v i n f o                                                           ñG·lïÂ’@­ĞÊ9÷œzô"¢HşÒ&ã.‹™%~ñ     
+            b l u e t o o t h                                                       |*¡*Ø/LŠ$f&ÌØıá¥¿ÑU©uº¬(P     Š            k e y m a s t e r                                                       |*¡*Ø/LŠ$f&œz’Dm	ı\êÑÌ½¦‹     
+            k e y m a s t e r b a k                                                 •GsT«ùC¨GOrê\¾õÇ¨ÚqC/Á¥ñõù|,     Š            c m n l i b                                                             •GsT«ùC¨GOrê\¾õurUoœS“ş?}eêl“‹     
+‘            c m n l i b b a k                                                       “H¦gJ”||6*Ê­,Ï¬_ è~J ‚ÚëXçë¦‘     Š‘            c m n l i b 6 4                                                         “H¦gJ”||6*Ê­,@û1váq¢|ÓüiÑ‹‘     
+’            c m n l i b 6 4 b a k                                                   ¢éæ*âM«3}ê¥
+»ŞµöÈ ö“Š)	Qk’     J’             a p d p                                                                 íú·F‚ªXw ¬ùt„*Û¹í
+ÕC=u­NK’     Š’             m s a d p                                                               5o@siH€{'ßq€(}­ OJè¥æh]…â‹’     ‹’             d p o                                                                   ò™­qÜ0N–0áïU=jÖ$ D‹e¢³FyÊ²zEŒ’     /³             s p l a s h                                                             œÁ jQDT\ãfL2&§”À°ùÈ¾£Àš¾Ö(šh0³     0³            l i m i t s                                                             ºZt—ZÃDšÜaasÂLÃË ¢2bà´ïöÚr˜1³     0´            t o o l s f v                                                           ë0¼4QI¦‰¾3r¡ÊÄªª.–1¬ÛFÎ‰æ;1´     0¼             l o g f s                                                               L\šªO:}J"½3¿q‘ğˆcù‚Z‰ïä¡,´™F»1¼     0¾             s t i                                                                   K]ö=4%Nªü¾™¶UjmŞ\§Š‰ËÂÃÖ NôQ1¾     P¾             d e v c f g                                                             	øZ»ªCI‘hÍü8t%˜«åsşåàíW³¤°5Í@Q¾     Pş             l o g d u m p                                                           şEÛ­¶L®Ì BÆ7ŞúùI½åÔŒıhB'å.¯ÜQş     pş            s t o r s e c                                                           şEÛ­¶L®Ì BÆ7Şú™“ÆĞX&ûø"õ>áKÇqş     ş            s t o r s e c b a k                                                     ZbF˜	ş[B +õñøØ8cnO¸ÀŞ0°Sùy½ç-‘ş                   f w _ 4 j 1 e d                                                         ZbF˜	ş[B +õñøØ8Üt&)ÉÇu@$@5,Šã‘                   f w _ 8 v 1 e e                                                         ZbF˜	ş[B +õñøØ8VËĞ‰–Zù’ül÷	‘                  f w _ 4 g 9 n 4                                                         ZbF˜	ş[B +õñøØ8û‡IkéföĞN83a‘                  f w _ 4 t 0 n 8                                                         ÊC–½ÕH½Œ%ïë|zÂÕÏâ˜ä¶œ·î"í=,L‘     úÿ             m i n i d u m p                                                                         †äªd¢Mòë^z…#‘&     &            l a s t _ p a r t i                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.txt -----
+Disk dev/block/sde: 1048576 sectors, 4.0 GiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 64 entries
+First usable sector is 6, last usable sector is 1048570
+Partitions will be aligned on 1-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6             133   512.0 KiB   FFFF  rpm
+   2             134             261   512.0 KiB   FFFF  rpmbak
+   3             262             773   2.0 MiB     FFFF  tz
+   4             774            1285   2.0 MiB     FFFF  tzbak
+   5            1286            1413   512.0 KiB   FFFF  hyp
+   6            1414            1541   512.0 KiB   FFFF  hypbak
+   7            1542            1545   16.0 KiB    FFFF  sec
+   8            1546            1673   512.0 KiB   FFFF  pmic
+   9            1674            1801   512.0 KiB   FFFF  pmicbak
+  10            1802           29961   110.0 MiB   0700  modem
+  11           29962           34057   16.0 MiB    FFFF  dsp
+  12           34058           35081   4.0 MiB     FFFF  mdtpsecapp
+  13           35082           36105   4.0 MiB     FFFF  mdtpsecappbak
+  14           36106           36361   1024.0 KiB  FFFF  dip
+  15           36362           44553   32.0 MiB    FFFF  mdtp
+  16           44554           46601   8.0 MiB     FFFF  abl
+  17           46602           48649   8.0 MiB     FFFF  ablbak
+  18           48650           52745   16.0 MiB    FFFF  LOGO
+  19           52746           69129   64.0 MiB    FFFF  boot
+  20           69130           85513   64.0 MiB    FFFF  boot_aging
+  21           85514          871945   3.0 GiB     FFFF  system
+  22          871946          888329   64.0 MiB    FFFF  recovery
+  23          888330          888330   4.0 KiB     FFFF  devinfo
+  24          888331          888586   1024.0 KiB  FFFF  bluetooth
+  25          888587          888714   512.0 KiB   FFFF  keymaster
+  26          888715          888842   512.0 KiB   FFFF  keymasterbak
+  27          888843          888970   512.0 KiB   FFFF  cmnlib
+  28          888971          889098   512.0 KiB   FFFF  cmnlibbak
+  29          889099          889226   512.0 KiB   FFFF  cmnlib64
+  30          889227          889354   512.0 KiB   FFFF  cmnlib64bak
+  31          889355          889418   256.0 KiB   FFFF  apdp
+  32          889419          889482   256.0 KiB   FFFF  msadp
+  33          889483          889483   4.0 KiB     FFFF  dpo
+  34          889484          897839   32.6 MiB    FFFF  splash
+  35          897840          897840   4.0 KiB     FFFF  limits
+  36          897841          898096   1024.0 KiB  FFFF  toolsfv
+  37          898097          900144   8.0 MiB     FFFF  logfs
+  38          900145          900656   2.0 MiB     FFFF  sti
+  39          900657          900688   128.0 KiB   FFFF  devcfg
+  40          900689          917072   64.0 MiB    FFFF  logdump
+  41          917073          917104   128.0 KiB   FFFF  storsec
+  42          917105          917136   128.0 KiB   FFFF  storsecbak
+  43          917137          917648   2.0 MiB     FFFF  fw_4j1ed
+  44          917649          918160   2.0 MiB     FFFF  fw_8v1ee
+  45          918161          918672   2.0 MiB     FFFF  fw_4g9n4
+  46          918673          919184   2.0 MiB     FFFF  fw_4t0n8
+  47          919185         1048570   505.4 MiB   FFFF  minidump
+  48          927377          927376   0 bytes     FFFF  last_parti
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-parted.txt -----
+Fixing, due to --fix
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdf: 1610613kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start      End        Size       File system  Name      Flags
+ 1      24.6kB     2122kB     2097kB                  modemst1
+ 2      2122kB     4219kB     2097kB                  modemst2
+ 3      4219kB     6316kB     2097kB                  fsg
+ 4      6316kB     6320kB     4.10kB                  fsc
+ 5      6320kB     6844kB     524kB                   md5
+ 6      6844kB     1080586kB  1073742kB  ext2         vendor
+ 7      1080586kB  1610478kB  529891kB                reserve3
+
+
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.bak -----
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                 î*~   ÿÿ                                                 UªEFI PART   \   ë³îì           ÿÿ            Şÿ     2˜â»òK n+³=             €   ßöWD                                                                                                                                                                                                                                                                                                                                                                                                                                    EFI PART   \   "ğe    ÿÿ                   Şÿ     2˜â»òK n+³=  ßÿ         €   ßöWD                                                                                                                                                                                                                                                                                                                                                                                                                                    ¯­¾ëÉ";ã]hjhË#7‘p_Àíd·¥t¿€                     m o d e m s t 1                                                         ‹(
+É";ã]hjhË9“áÒ¤$×G/]/ãr
+Ì                    m o d e m s t 2                                                         âøcÉ";ã]hjhËÏ¨QÄŠƒOvc¾È¨´·                   f s g                                                                   
+¹WÉ";ã]hjhËt’#Ò”€tÍmÏ´¼™—                     f s c                                                                   ZbF˜	ş[B +õñøØ8 OóµQš¥,è; !ò)B      †              m d 5                                                                   °×—ÚT5H³Ä‘zÖç=txûúaí-]U›zü­I9‡      †             v e n d o r                                                             8hJ *ßDRO4"Uens™Ó™;ÅU‡     Şÿ             r e s e r v e 3                                                                         3`¥×Ÿò¯Ù¹­wD²W     V            l a s t _ p a r t i                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     5o@siH€{'ßq€(}­ OJè¥æh]…â‹’     ‹’             d p o                                                                   ò™­qÜ0N–0áïU=jÖ$ D‹e¢³FyÊ²zEŒ’     /³             s p l a s h                                                             œÁ jQDT\ãfL2&§”À°ùÈ¾£Àš¾Ö(šh0³     0³            l i m i t s                                                             ºZt—ZÃDšÜaasÂLÃË ¢2bà´ïöÚr˜1³     0´            t o o l s f v                                                           ë0¼4QI¦‰¾3r¡ÊÄªª.–1¬ÛFÎ‰æ;1´     0¼             l o g f s                                                               L\šªO:}J"½3¿q‘ğˆcù‚Z‰ïä¡,´™F»1¼     0¾             s t i                                                                   K]ö=4%Nªü¾™¶UjmŞ\§Š‰ËÂÃÖ NôQ1¾     P¾             d e v c f g                                                             	øZ»ªCI‘hÍü8t%˜«åsşåàíW³¤°5Í@Q¾     Pş             l o g d u m p                                                           şEÛ­¶L®Ì BÆ7ŞúùI½åÔŒıhB'å.¯ÜQş     pş            s t o r s e c                                                           şEÛ­¶L®Ì BÆ7Şú™“ÆĞX&ûø"õ>áKÇqş     ş            s t o r s e c b a k                                                     ZbF˜	ş[B +õñøØ8cnO¸ÀŞ0°Sùy½ç-‘ş                   f w _ 4 j 1 e d                                                         ZbF˜	ş[B +õñøØ8Üt&)ÉÇu@$@5,Šã‘                   f w _ 8 v 1 e e                                                         ZbF˜	ş[B +õñøØ8VËĞ‰–Zù’ül÷	‘                  f w _ 4 g 9 n 4                                                         ZbF˜	ş[B +õñøØ8û‡IkéföĞN83a‘                  f w _ 4 t 0 n 8                                                         ÊC–½ÕH½Œ%ïë|zÂÕÏâ˜ä¶œ·î"í=,L‘     úÿ             m i n i d u m p                                                                         †äªd¢Mòë^z…#‘&     &            l a s t _ p a r t i                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+----- /data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.txt -----
+Disk dev/block/sdf: 393216 sectors, 1.5 GiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 393182
+Partitions will be aligned on 1-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6             517   2.0 MiB     FFFF  modemst1
+   2             518            1029   2.0 MiB     FFFF  modemst2
+   3            1030            1541   2.0 MiB     FFFF  fsg
+   4            1542            1542   4.0 KiB     FFFF  fsc
+   5            1543            1670   512.0 KiB   FFFF  md5
+   6            1671          263814   1024.0 MiB  FFFF  vendor
+   7          263815          393182   505.3 MiB   FFFF  reserve3
+   8          267863          267862   0 bytes     FFFF  last_parti
+
+========== 6. IMAGE FILES AND HEADERS ==========
+-rw-rw----. 1 u0_a246 media_rw 12M Nov 12  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/magisk/26400.apk
+-rw-rw----. 1 u0_a246 media_rw 8.0K Sep 27  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/misc_tofastboot.img
+-rw-rw----. 1 u0_a246 media_rw 8.0K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Android/misc_torecovery.img
+-rw-rw----. 1 u0_a246 media_rw 3.8M Jul 26  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/esp_empty.img
+-rw-rw----. 1 u0_a246 media_rw 228K Jul  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/dism.exe
+-rw-rw----. 1 u0_a246 media_rw 681K Jul  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/imagex.exe
+-rw-rw----. 1 u0_a246 media_rw 251K Jul  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/pkgmgr.exe
+-rw-rw----. 1 u0_a246 media_rw 25K Jul  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/WimMountAdkSetupX86.exe
+-rw-rw----. 1 u0_a246 media_rw 472K Jul  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dism_xbzj/wimserv.exe
+-rw-rw----. 1 u0_a246 media_rw 15M Mar 26  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_1.9.0.0/DriverUpdater.exe
+-rw-rw----. 1 u0_a246 media_rw 1.1M Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/grepWinNP3.exe
+-rw-rw----. 1 u0_a246 media_rw 938K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/minipath.exe
+-rw-rw----. 1 u0_a246 media_rw 3.8M Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Notepad3/Notepad3.exe
+-rw-rw----. 1 u0_a246 media_rw 158K Aug 28  2021 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoLC.exe
+-rw-rw----. 1 u0_a246 media_rw 171K Aug 28  2021 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/NSudo/NSudoPluginHost.exe
+-rw-rw----. 1 u0_a246 media_rw 5.0M Apr 13  2018 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ResourceHacker/ResourceHacker.exe
+-rw-rw----. 1 u0_a246 media_rw 978K Jun 26  2015 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/Vieas/Vieas.exe
+-rw-rw----. 1 u0_a246 media_rw 322K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/7z.exe
+-rw-rw----. 1 u0_a246 media_rw 5.8M Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/adb.exe
+-rw-rw----. 1 u0_a246 media_rw 5.7M Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/aria2c.exe
+-rw-rw----. 1 u0_a246 media_rw 227K May  1  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/blktool.exe
+-rw-rw----. 1 u0_a246 media_rw 566K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/busybox-bfflogviewer.exe
+-rw-rw----. 1 u0_a246 media_rw 566K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/busybox.exe
+-rw-rw----. 1 u0_a246 media_rw 5.0K Sep 24  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/calc.exe
+-rw-rw----. 1 u0_a246 media_rw 4.5M Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/curl.exe
+-rw-rw----. 1 u0_a246 media_rw 75K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/devcon.exe
+-rw-rw----. 1 u0_a246 media_rw 61M Dec 16  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_2.0.0.0/DriverUpdater.exe
+-rw-rw----. 1 u0_a246 media_rw 61M Mar 11  2024 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/DriverUpdater_Latest/DriverUpdater.exe
+-rw-rw----. 1 u0_a246 media_rw 64M Feb 15  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/dualbootpatcher.exe
+-rw-rw----. 1 u0_a246 media_rw 26K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ECHOC.exe
+-rw-rw----. 1 u0_a246 media_rw 1.6M Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/fastboot.exe
+-rw-rw----. 1 u0_a246 media_rw 849K Dec  7  2017 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/fastboot_vivo.exe
+-rw-rw----. 1 u0_a246 media_rw 548K Aug  6  2019 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/fh_loader.exe
+-rw-rw----. 1 u0_a246 media_rw 21K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/filedialog.exe
+-rw-rw----. 1 u0_a246 media_rw 7.5K Jun  5  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/gap.exe
+-rw-rw----. 1 u0_a246 media_rw 125K Feb 22  2024 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/gettime.exe
+-rw-rw----. 1 u0_a246 media_rw 566K Nov 10  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/InstSelector.exe
+-rw-rw----. 1 u0_a246 media_rw 637K Oct 22  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/magiskboot.exe
+-rw-rw----. 1 u0_a246 media_rw 13K Jul 20  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/numcomp.exe
+-rw-rw----. 1 u0_a246 media_rw 553K Sep  2  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/ParSizeSelector.exe
+-rw-rw----. 1 u0_a246 media_rw 172K Aug  6  2019 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/QSaharaServer.exe
+-rw-rw----. 1 u0_a246 media_rw 62K Apr  9  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/resizecmdwindow.exe
+-rw-rw----. 1 u0_a246 media_rw 210K Sep 21  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/strtofile.exe
+-rw-rw----. 1 u0_a246 media_rw 662K Aug 26  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/SwitcherIntroduction.exe
+-rw-rw----. 1 u0_a246 media_rw 5.5K Jun 19  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/Windows/wimxmlreader.exe
+-rw-rw----. 1 u0_a246 media_rw 74K Aug  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/blktool_arm64.exe
+-rw-rw----. 1 u0_a246 media_rw 102K Jul 15  2022 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/dd_cygwin/dd.exe
+-rw-rw----. 1 u0_a246 media_rw 7.5K Aug  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/bin/gap.exe
+-rw-rw----. 1 u0_a246 media_rw 11M Aug  8  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/æ‰“ä¸å¼€å…ˆå®‰è£…æˆ‘.exe
+-rw-rw----. 1 u0_a246 media_rw 7.4M Aug 27  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/MindowsåŠ©æ‰‹.apk
+-rw-rw----. 1 u0_a246 media_rw 23K Feb 12  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/ä¸€é”®è®¾ç½®æ˜¾ç¤ºå¤§å°/setdpi/SetDpi.exe
+-rw-rw----. 1 u0_a246 media_rw 1.5M Aug 12  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/7z.exe
+-rw-rw----. 1 u0_a246 media_rw 9.1M Nov 29 02:31 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/KCNLanzouDirectLink.Command.exe
+-rw-rw----. 1 u0_a246 media_rw 1.7M Dec 24  2023 /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/Mindowså·¥å…·ç®±.exe
+-rw-------. 1 u0_a8 u0_a8 3.9K Oct 25  2022 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv20.bin
+-rw-------. 1 u0_a8 u0_a8 3.9K Oct 25  2022 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv20_chain2.bin
+-rw-------. 1 u0_a8 u0_a8 4.4K Oct 25  2022 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv21.bin
+-rw-------. 1 u0_a8 u0_a8 4.4K Oct 25  2022 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv21_chain2.bin
+-rw-------. 1 u0_a8 u0_a8 19K Dec  3  2020 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.bin
+-rw-------. 1 u0_a8 u0_a8 128K Aug  9  2018 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbbsrvc8998.exe
+-rw-------. 1 u0_a8 u0_a8 31K Jul 17  2017 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+-rw-------. 1 u0_a8 u0_a8 6.3M Jan 29  2023 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/msm-common.img
+-rw-------. 1 u0_a8 u0_a8 5.8M Jun  3  2023 /data/data/com.termux/files/home/dumpling_woa_build/source/woares/uefi-common.img
+-rw-------. 1 u0_a8 u0_a8 40M Feb 17  2023 /data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-10.img
+-rw-------. 1 u0_a8 u0_a8 35M May  6  2022 /data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-9.img
+
+----- IMAGE HEADER: /data/data/com.termux/files/home/dumpling_woa_build/source/woares/uefi-common.img -----
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/uefi-common.img: Android boot image v1
+ 41 4e 44 52 4f 49 44 21 61 80 5c 00 00 00 00 10
+ 01 00 00 00 00 00 00 10 00 00 00 00 00 00 00 00
+ 00 00 00 10 00 08 00 00 01 00 00 00 68 01 00 18
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+----- IMAGE HEADER: /data/data/com.termux/files/home/dumpling_woa_build/source/woares/msm-common.img -----
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/msm-common.img: Android boot image v0
+ 41 4e 44 52 4f 49 44 21 2d 20 64 00 00 00 00 00
+ 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+ 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 00
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+----- IMAGE HEADER: /data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-10.img -----
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-10.img: Android boot image v0
+ 41 4e 44 52 4f 49 44 21 d8 fd 03 01 00 80 00 00
+ eb 62 74 01 00 00 00 01 00 00 00 00 00 00 00 00
+ 00 01 00 00 00 10 00 00 00 00 00 00 3c 26 5d c7
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+----- IMAGE HEADER: /data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-9.img -----
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-9.img: Android boot image v0
+ 41 4e 44 52 4f 49 44 21 72 0b 04 01 00 80 00 00
+ 30 14 1e 01 00 00 00 01 00 00 00 00 00 00 f0 00
+ 00 01 00 00 00 10 00 00 00 00 00 00 34 01 04 20
+ 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+----- IMAGE HEADER: /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/esp_empty.img -----
+/storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/esp_empty.img: data
+ eb 58 90 4d 53 44 4f 53 35 2e 30 00 10 01 6a 03
+ 02 00 00 00 00 f8 00 00 3f 00 ff 00 00 c0 01 00
+ 01 2c 01 00 4b 00 00 00 00 00 00 00 02 00 00 00
+ 01 00 06 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+========== 7. DRIVER INVENTORY ==========
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crbtfw20.tlv
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crbtfw21.tlv
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv20.bin
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv20_chain2.bin
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv21.bin
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv21_chain2.bin
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/SurfaceBattery.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/SurfaceBattery.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/surfacebattery.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/AlacDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/ApeDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/AudioSphereModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/CFCMModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/DTS_HPX_MODULE.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/Data.msc
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/DolbyMobileModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/DolbySurroundModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/EtsiAmrWbPlusDecModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/EtsiEaacPlusEncAndCmnModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/FlacDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/HeaacDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/HpMp2DecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/SAPlusCmnModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/VorbisDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WLANMDSP.MBN
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WmaProDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WmaStdDecoderModule.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b09
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b0b
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b33
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b34
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.bin
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/fastrpc_shell_0
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/fluence_voiceplus_module.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libc++.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libc++abi.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libstability_skel.so
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libsysmon_skel.so
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libsysmondomain_skel.so
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/map_SHARED_LIBS_AAAAAAAAQ.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/map_avs_shared_libs.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/mmecns_module.so.1
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcadsp8998.mbn
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcdsp1v28998.mbn
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcdsp28998.mbn
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcslpi8998.mbn
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qdsp6m.qdb
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan_wd8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Extensions/Bluetooth/qcbtfmuart_ext8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Extensions/Bluetooth/qcbtfmuart_ext8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11arm32um8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11arm64um8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11chpeum8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11x86um8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12arm32um8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12arm64um8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12chpeum8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12x86um8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.PNF
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxarm32compiler8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxarm64compiler8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxchpecompiler8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxkm8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxkmsuc8998.mbn
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxx86compiler8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qchdcpumd8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcviddecarm64mft8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcviddecmft8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcviddecx86mft8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mfth2638998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mfth2648998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mfthevc8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mftmpeg48998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64um8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmfth2638998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmfth2648998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmfthevc8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmftmpeg48998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencum8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mfth2638998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mfth2648998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mfthevc8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mftmpeg48998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86um8998.DLL
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvss8998.mbn
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/libadsprpc.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/QCDiagBridge8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/QCDiagBridge8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/qcdiagbridge8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiaglogging8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qsocketipcrum8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbbsrvc8998.exe
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer.dll
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/QcPmicApps8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/QcPmicApps8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicapps8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep.wd8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmBam8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmbam8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmbam8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.sys
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.cat
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.inf
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/driver/Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.sys
+
+========== 8. WINDOWS INSTALL MEDIA ==========
+-rw-rw----. 1 u0_a246 media_rw 337M Dec 16 22:12 /storage/emulated/0/1ROM/Arm_Windows/sources/boot.wim
+-rw-rw----. 1 u0_a246 media_rw 3.3G Dec 16 22:12 /storage/emulated/0/1ROM/Arm_Windows/sources/install.wim
+
+========== 9. TOOLBOX INSTALLER SCRIPT CONTENTS ==========
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/mindows.bat -----
+::call mindows
+
+::             selwin
+::             instwimmsm        wimÂ·¾¶                  ·Ö¾í±àºÅ                  winÅÌ·û(ÎÄ¼ş¼Ğ)
+::             instwimrec        wimÂ·¾¶                  ·Ö¾í±àºÅ                  win·ÖÇøÂ·¾¶
+::             instmtip          ÕûºÏ°üÂ·¾¶                boot·ÖÇøÂ·¾¶              win·ÖÇøÂ·¾¶
+::             instpe            peÏµÍ³°üÂ·¾¶              Ä¿±ê·ÖÇøÂ·¾¶
+::             mountwim          wimÂ·¾¶                  ·Ö¾í±àºÅ
+::             unmountwim
+::             unpackmtip        [pc dev readinfo]        °üÂ·¾¶
+
+::             entermsm          [rec fb fbb]
+::             chkmsmdev
+::             setpartypemsm     ´ÅÅÌ±àºÅ                  [vol par]               ·ÖÇø»ò¾í±àºÅ              ·ÖÇøÀàĞÍID
+::             activeespmsm      ´ÅÅÌ±àºÅ                  [vol par]               ·ÖÇø»ò¾í±àºÅ
+::             activeesprec      ´ÅÅÌÂ·¾¶                  esp·ÖÇø±àºÅ
+::             createwinbootenv  [msm rec]                espÅÌ·û»ò·ÖÇøÂ·¾¶         winÅÌ·û»ò·ÖÇøÂ·¾¶
+::             cleanupesprec     esp·ÖÇøÂ·¾¶
+::             instdrv           Çı¶¯ÎÄ¼ş¼ĞÂ·¾¶             winÅÌ·û(ÎÄ¼ş¼Ğ)
+::             deldrv            [all]                    winÅÌ·û(ÎÄ¼ş¼Ğ)
+::             formatparmsm      ´ÅÅÌ±àºÅ                  [vol par]               ·ÖÇø»ò¾í±àºÅ              ¸ñÊ½               ¾í±ê(¿ÉÑ¡)
+::             findltr
+::             assignltr         ´ÅÅÌ±àºÅ                  [vol par]               ·ÖÇø»ò¾í±àºÅ              [A B C... auto]
+
+::             regedit           [win11skiponline]        winÅÌ·û(ÎÄ¼ş¼Ğ)
+::                                skipoobe                winÅÌ·û(ÎÄ¼ş¼Ğ)
+::                                closediskchk            winÅÌ·û(ÎÄ¼ş¼Ğ)
+::                                disableautorepaire      winÅÌ·û(ÎÄ¼ş¼Ğ)
+::                                setusbmode-edk2         winÅÌ·û(ÎÄ¼ş¼Ğ)          USBÄ£Ê½ÊıÖµ
+::                                setusbmode-mu           winÅÌ·û(ÎÄ¼ş¼Ğ)          USBÄ£Ê½ÊıÖµ
+::             autooobe          [msm rec]                winÅÌ·û(ÎÄ¼ş¼Ğ)»ò·ÖÇøÂ·¾¶
+::             pushtool          [msm rec]                winÅÌ·û(ÎÄ¼ş¼Ğ)»ò·ÖÇøÂ·¾¶
+::             rmtestmark        winÅÌ·û(ÎÄ¼ş¼Ğ)
+
+::             replacedtb        ĞèÒªÌæ»»dtbµÄbootÍêÕûÂ·¾¶  Ìá¹©dtbµÄbootÍêÕûÂ·¾¶     Êä³öbootÂ·¾¶(°üÀ¨ÎÄ¼şÃû)
+::             replaceuefidtb
+::             replacemsmdtb
+::             makedualboot      ĞèÒªĞŞ²¹µÄbootÍêÕûÂ·¾¶     fdÍêÕûÂ·¾¶               Êä³öbootÂ·¾¶(°üÀ¨ÎÄ¼şÃû)     noprompt(¿ÉÑ¡)
+::             makemsmboot
+
+::             bakpartable
+::             bakbbp
+
+::             flashuefi         [recovery fastboot]      ·ÖÇøÃû
+::             fbbootuefi
+
+::             confdevpre
+
+::             mountwinparrec    [esp win dat pe]         ·ÖÇøÂ·¾¶
+
+::             readzhihuinfo     ÖªºõÁ´½Ó
+
+::             f2r               [chk rechk](¿ÉÑ¡)         Èç¹ûrechkÔòÌîÃëÊı(¿ÉÑ¡)
+
+@ECHO OFF
+set var1=%1& set var2=%2& set var3=%3& set var4=%4& set var5=%5& set var6=%6& set var7=%7& set var8=%8& set var9=%9
+goto %var1%
+
+
+
+
+
+:INSTPE
+SETLOCAL
+set logger=mindows.bat-instpe
+set pepath=%var2%& set targetparpath=%var3%
+call log %logger% I ½ÓÊÕ±äÁ¿:pepath:%pepath%.targetparpath:%targetparpath%
+:INSTPE-1
+call log %logger% I ¹ÒÔØPE·ÖÇø
+call mindows mountwinparrec pe %targetparpath%
+call log %logger% I ÍÆËÍPEÒıµ¼
+call write adbpush %framwork_workspace%\res\%product%\woa\pe_env.zip pe_env.zip common
+call log %logger% I ½âÑ¹PEÒıµ¼
+call framwork adbpre busybox
+adb.exe shell unzip -o -d ./mindowspe %write__adbpush__filepath% 1>>%logfile% 2>&1 || ECHOC {%c_e%}½âÑ¹PEÒıµ¼Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}&& call log %logger% E ½âÑ¹PEÒıµ¼Ê§°Ü&& pause>nul && ECHO.ÖØÊÔ... && goto INSTPE-1
+call log %logger% I ÍÆËÍPEÏµÍ³°ü
+::´Ë´¦²»ÄÜÏÈpushÔÙmv, »á³ö´í£¬Ö»ÄÜÖ±½Ópushµ½Î»
+adb.exe push %pepath% ./mindowspe/sources/boot.wim 1>>%logfile% 2>&1 || ECHOC {%c_e%}ÍÆËÍ%pepath%µ½./mindowspe/sources/boot.wimÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}&& call log %logger% E ÍÆËÍ%pepath%µ½./mindowspe/sources/boot.wimÊ§°Ü&& pause>nul && ECHO.ÖØÊÔ... && goto INSTPE-1
+call log %logger% I °²×°PEÍê³É
+ENDLOCAL
+goto :eof
+
+
+:BAKBBP
+SETLOCAL
+set logger=mindows.bat-bakbbp
+call log %logger% I ¿ªÊ¼±¸·İ»ù´ø·ÖÇø
+for /f %%a in ('gettime.exe ^| find "."') do set var=res\%product%\usr\bbpbak\%%a
+md %var%
+call read recovery fsc %var%\fsc.img
+call read recovery fsg %var%\fsg.img
+call read recovery modemst1 %var%\modemst1.img
+call read recovery modemst2 %var%\modemst2.img
+if "%brand%"=="lg" call read recovery ftm %var%\ftm.img
+call log %logger% I ±¸·İ»ù´ø·ÖÇøÍê³É
+ENDLOCAL
+goto :eof
+
+
+:MOUNTWINPARREC
+SETLOCAL
+set logger=mindows.bat-mountwinparrec
+set partype=%var2%& set parpath=%var3%
+call log %logger% I ½ÓÊÕ±äÁ¿:partype:%partype%.parpath:%parpath%
+goto MOUNTWINPARREC-%partype%
+:MOUNTWINPARREC-ESP
+call log %logger% I ³¢ÊÔĞ¶ÔØ%parpath%.ÈôÄ¿±ê·ÖÇøÎ´¹ÒÔØÔò±¨´íÊôÓÚÕı³£ÏÖÏó
+adb.exe shell umount -f -d %parpath% 1>>%logfile% 2>&1
+call framwork adbpre mount
+call log %logger% I ¿ªÊ¼¹ÒÔØ%partype%:%parpath%
+adb.exe shell mkdir -p ./mindows%partype% 1>>%logfile% 2>&1 || ECHOC {%c_w%}´´½¨./mindows%partype%Ê§°Ü{%c_i%}{\n}&& call log %logger% W ´´½¨./mindows%partype%Ê§°Ü
+adb.exe shell ./mount -t vfat -o rw,noatime %parpath% ./mindows%partype% 1>>%logfile% 2>&1
+goto MOUNTWINPARREC-CHK
+:MOUNTWINPARREC-WIN
+call log %logger% I ³¢ÊÔĞ¶ÔØ%parpath%.ÈôÄ¿±ê·ÖÇøÎ´¹ÒÔØÔò±¨´íÊôÓÚÕı³£ÏÖÏó
+adb.exe shell umount -f -d %parpath% 1>>%logfile% 2>&1
+::call framwork adbpre ntfsfix
+call framwork adbpre ntfs-3g
+::call log %logger% I ³¢ÊÔNTFSĞŞ¸´
+::adb.exe shell ./ntfsfix -b -d %parpath% 1>>%logfile% 2>&1
+call log %logger% I ¿ªÊ¼¹ÒÔØ%partype%:%parpath%
+adb.exe shell mkdir -p ./mindows%partype% 1>>%logfile% 2>&1 || ECHOC {%c_w%}´´½¨./mindows%partype%Ê§°Ü{%c_i%}{\n}&& call log %logger% W ´´½¨./mindows%partype%Ê§°Ü
+adb.exe shell ./ntfs-3g %parpath% ./mindows%partype% 1>>%logfile% 2>&1
+goto MOUNTWINPARREC-CHK
+:MOUNTWINPARREC-DAT
+call log %logger% I ³¢ÊÔĞ¶ÔØ%parpath%.ÈôÄ¿±ê·ÖÇøÎ´¹ÒÔØÔò±¨´íÊôÓÚÕı³£ÏÖÏó
+adb.exe shell umount -f -d %parpath% 1>>%logfile% 2>&1
+call framwork adbpre ntfs-3g
+call log %logger% I ¿ªÊ¼¹ÒÔØ%partype%:%parpath%
+adb.exe shell mkdir -p ./mindows%partype% 1>>%logfile% 2>&1 || ECHOC {%c_w%}´´½¨./mindows%partype%Ê§°Ü{%c_i%}{\n}&& call log %logger% W ´´½¨./mindows%partype%Ê§°Ü
+adb.exe shell ./ntfs-3g %parpath% ./mindows%partype% 1>>%logfile% 2>&1
+goto MOUNTWINPARREC-CHK
+:MOUNTWINPARREC-PE
+call log %logger% I ³¢ÊÔĞ¶ÔØ%parpath%.ÈôÄ¿±ê·ÖÇøÎ´¹ÒÔØÔò±¨´íÊôÓÚÕı³£ÏÖÏó
+adb.exe shell umount -f -d %parpath% 1>>%logfile% 2>&1
+call framwork adbpre mount
+call log %logger% I ¿ªÊ¼¹ÒÔØ%partype%:%parpath%
+adb.exe shell mkdir -p ./mindows%partype% 1>>%logfile% 2>&1 || ECHOC {%c_w%}´´½¨./mindows%partype%Ê§°Ü{%c_i%}{\n}&& call log %logger% W ´´½¨./mindows%partype%Ê§°Ü
+adb.exe shell ./mount -t vfat -o rw,noatime %parpath% ./mindows%partype% 1>>%logfile% 2>&1
+goto MOUNTWINPARREC-CHK
+:MOUNTWINPARREC-CHK
+call log %logger% I ¼ì²é%partype%¹ÒÔØ
+adb.exe shell df -a -k 1>tmp\output.txt 2>&1 || ECHOC {%c_e%}¼ì²é%partype%¹ÒÔØÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}&& type tmp\output.txt>>%logfile% && call log %logger% E ¼ì²é%partype%¹ÒÔØÊ§°Ü&& pause>nul && ECHO.ÖØÊÔ... && goto MOUNTWINPARREC-%partype%
+type tmp\output.txt>>%logfile%
+busybox.exe sed -i "s/$/& /g" tmp\output.txt 1>>%logfile% 2>&1 || ECHOC {%c_e%}sed´¦Àítmp\output.txtÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}&& call log %logger% E sed´¦Àítmp\output.txtÊ§°Ü&& pause>nul && ECHO.ÖØÊÔ... && goto MOUNTWINPARREC-%partype%
+find " /mindows%partype%" "tmp\output.txt" 1>nul 2>nul || ECHOC {%c_e%}%partype%¹ÒÔØÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}&& call log %logger% E %partype%¹ÒÔØÊ§°Ü&& pause>nul && ECHO.ÖØÊÔ... && goto MOUNTWINPARREC-%partype%
+goto MOUNTWINPARREC-DONE
+:MOUNTWINPARREC-DONE
+call log %logger% I ¹ÒÔØ%partype%:%parpath%Íê³É
+ENDLOCAL
+goto :eof
+
+
+:RMTESTMARK
+SETLOCAL
+set logger=mindows.bat-rmtestmark
+set winltr=%var2%
+call log %logger% I ½ÓÊÕ±äÁ¿:winltr:%winltr%
+call log %logger% I ÇåÀí»·¾³
+if exist tmp\rmtestmark rd /s /q tmp\rmtestmark 1>nul
+md tmp\rmtestmark
+call log %logger% I ²âÊÔÌáÈ¨TrustedInstaller
+echo.@ECHO OFF>tmp\cmd.bat & echo.whoami>>tmp\cmd.bat & echo.goto :eof>>tmp\cmd.bat
+tool\Windows\NSudo\NSudoLC.exe -U:T -P:E -M:S -Wait -UseCurrentConsole -CurrentDirectory:%framwork_workspace% tmp\cmd.bat 1>tmp\output.txt 2>&1 || type tmp\output.txt>>%logfile% && ECHOC {%c_e%}NSudoLC.exeÖ´ĞĞtmp\cmd.batÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E NSudoLC.exeÖ´ĞĞtmp\cmd.batÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto RMTESTMARK-DONE
+type tmp\output.txt>>%logfile%
+find "nt authority\system" "tmp\output.txt" 1>nul 2>nul || ECHOC {%c_e%}ÌáÈ¨TrustedInstallerÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ÌáÈ¨TrustedInstallerÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto REGEDIT-DONE
+call log %logger% I ¿ªÊ¼È¥³ı²âÊÔÄ£Ê½Ë®Ó¡
+tool\Windows\NSudo\NSudoLC.exe -U:T -P:E -M:S -Wait -UseCurrentConsole -CurrentDirectory:%framwork_workspace% mindows.bat RMTESTMARK-NSUDO || ECHOC {%c_e%}NSudoLC.exeÖ´ĞĞmindows.bat:RMTESTMARK-NSUDOÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E NSudoLC.exeÖ´ĞĞmindows.bat:RMTESTMARK-NSUDOÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto REGEDIT-DONE
+goto RMTESTMARK-DONE
+:RMTESTMARK-NSUDO
+call log %logger% I ÉèÖÃÈ¨ÏŞ
+takeown /f %winltr%\Windows\Branding\Basebrd\zh-CN /a /r /d y 1>>%logfile% 2>&1 || ECHOC {%c_e%}ÉèÖÃ%winltr%\Windows\Branding\Basebrd\zh-CNÈ¨ÏŞÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ÉèÖÃ%winltr%\Windows\Branding\Basebrd\zh-CNÈ¨ÏŞÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+takeown /f %winltr%\Windows\System32\zh-CN /a /r /d y 1>>%logfile% 2>&1 || ECHOC {%c_e%}ÉèÖÃ%winltr%\Windows\System32\zh-CNÈ¨ÏŞÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ÉèÖÃ%winltr%\Windows\System32\zh-CNÈ¨ÏŞÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+icacls %winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.mui /grant Administrators:F /T /C 1>>%logfile% 2>&1 || ECHOC {%c_e%}ÉèÖÃ%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiÈ¨ÏŞÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ÉèÖÃ%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiÈ¨ÏŞÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+icacls %winltr%\Windows\System32\zh-CN\shell32.dll.mui /grant Administrators:F /T /C 1>>%logfile% 2>&1 || ECHOC {%c_e%}ÉèÖÃ%winltr%\Windows\System32\zh-CN\shell32.dll.muiÈ¨ÏŞÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ÉèÖÃ%winltr%\Windows\System32\zh-CN\shell32.dll.muiÈ¨ÏŞÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+icacls %winltr%\Windows\System32\zh-CN\dxdiag.exe.mui /grant Administrators:F /T /C 1>>%logfile% 2>&1 || ECHOC {%c_e%}ÉèÖÃ%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiÈ¨ÏŞÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ÉèÖÃ%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiÈ¨ÏŞÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+call log %logger% I ¶Á³öÎÄ¼ş
+echo.F|xcopy /Y %winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.mui tmp\rmtestmark\basebrd.dll.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆ%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiµ½tmp\rmtestmark\basebrd.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆ%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiµ½tmp\rmtestmark\basebrd.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+echo.F|xcopy /Y %winltr%\Windows\System32\zh-CN\shell32.dll.mui tmp\rmtestmark\shell32.dll.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆ%winltr%\Windows\System32\zh-CN\shell32.dll.muiµ½tmp\rmtestmark\shell32.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆ%winltr%\Windows\System32\zh-CN\shell32.dll.muiµ½tmp\rmtestmark\shell32.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+echo.F|xcopy /Y %winltr%\Windows\System32\zh-CN\dxdiag.exe.mui tmp\rmtestmark\dxdiag.exe.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆ%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiµ½tmp\rmtestmark\dxdiag.exe.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆ%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiµ½tmp\rmtestmark\dxdiag.exe.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+call log %logger% I ĞŞ¸ÄÎÄ¼ş
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui", "tmp\rmtestmark\basebrd.dll.mui_tmp1", "tool\Windows\ResourceHacker\res\base1.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp1", "tmp\rmtestmark\basebrd.dll.mui_tmp2", "tool\Windows\ResourceHacker\res\base2.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp1Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp1Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp2", "tmp\rmtestmark\basebrd.dll.mui_tmp3", "tool\Windows\ResourceHacker\res\base3.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp2Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp2Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp3", "tmp\rmtestmark\basebrd.dll.mui_tmp4", "tool\Windows\ResourceHacker\res\base4.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp3Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp3Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp4", "tmp\rmtestmark\basebrd.dll.mui_tmp5", "tool\Windows\ResourceHacker\res\base5.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp4Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp4Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp5", "tmp\rmtestmark\basebrd.dll.mui_tmp6", "tool\Windows\ResourceHacker\res\base6.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp5Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp5Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp6", "tmp\rmtestmark\basebrd.dll.mui_tmp7", "tool\Windows\ResourceHacker\res\base7.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp6Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp6Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\basebrd.dll.mui_tmp7", "tmp\rmtestmark\basebrd.dll.mui_new", "tool\Windows\ResourceHacker\res\base8.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp7Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\basebrd.dll.mui_tmp7Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\shell32.dll.mui", "tmp\rmtestmark\shell32.dll.mui_tmp1", "tool\Windows\ResourceHacker\res\shell1.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\shell32.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\shell32.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\shell32.dll.mui_tmp1", "tmp\rmtestmark\shell32.dll.mui_tmp2", "tool\Windows\ResourceHacker\res\shell2.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\shell32.dll.mui_tmp1Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\shell32.dll.mui_tmp1Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\shell32.dll.mui_tmp2", "tmp\rmtestmark\shell32.dll.mui_new", "tool\Windows\ResourceHacker\res\shell3.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\shell32.dll.mui_tmp2Ê§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\shell32.dll.mui_tmp2Ê§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+tool\Windows\ResourceHacker\ResourceHacker.exe -addoverwrite "tmp\rmtestmark\dxdiag.exe.mui", "tmp\rmtestmark\dxdiag.exe.mui_new", "tool\Windows\ResourceHacker\res\d3d.res" ,,, 1>>%logfile% 2>&1 || ECHOC {%c_e%}ĞŞ¸Ätmp\rmtestmark\dxdiag.exe.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ĞŞ¸Ätmp\rmtestmark\dxdiag.exe.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+call log %logger% I Ìæ»»ÎÄ¼ş
+del /f %winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}É¾³ı%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E É¾³ı%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+echo.F|xcopy /Y /H /R tmp\rmtestmark\basebrd.dll.mui_new %winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆtmp\rmtestmark\basebrd.dll.mui_newµ½%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆtmp\rmtestmark\basebrd.dll.mui_newµ½%winltr%\Windows\Branding\Basebrd\zh-CN\basebrd.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+del /f %winltr%\Windows\System32\zh-CN\shell32.dll.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}É¾³ı%winltr%\Windows\System32\zh-CN\shell32.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E É¾³ı%winltr%\Windows\System32\zh-CN\shell32.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+echo.F|xcopy /Y /H /R tmp\rmtestmark\shell32.dll.mui_new %winltr%\Windows\System32\zh-CN\shell32.dll.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆtmp\rmtestmark\shell32.dll.mui_newµ½%winltr%\Windows\System32\zh-CN\shell32.dll.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆtmp\rmtestmark\shell32.dll.mui_newµ½%winltr%\Windows\System32\zh-CN\shell32.dll.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+del /f %winltr%\Windows\System32\zh-CN\dxdiag.exe.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}É¾³ı%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E É¾³ı%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+echo.F|xcopy /Y /H /R tmp\rmtestmark\dxdiag.exe.mui_new %winltr%\Windows\System32\zh-CN\dxdiag.exe.mui 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆtmp\rmtestmark\dxdiag.exe.mui_newµ½%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆtmp\rmtestmark\dxdiag.exe.mui_newµ½%winltr%\Windows\System32\zh-CN\dxdiag.exe.muiÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto :eof
+call log %logger% I È¥³ı²âÊÔÄ£Ê½Ë®Ó¡Íê³É
+goto :eof
+:RMTESTMARK-DONE
+ENDLOCAL
+goto :eof
+
+
+:AUTOOOBE
+SETLOCAL
+set logger=mindows.bat-autooobe
+set mode=%var2%& set target=%var3%
+call log %logger% I ½ÓÊÕ±äÁ¿:mode:%mode%.target:%target%
+:AUTOOOBE-1
+if "%mode%"=="msm" (
+    call log %logger% I ¸´ÖÆÎŞÈËÖµÊØÎÄ¼ş
+    echo.F|xcopy /H /Y tool\Unattend.xml %target%\Windows\Panther\Unattend.xml 1>>%logfile% 2>&1 || ECHOC {%c_e%}¸´ÖÆtool\Unattend.xmlµ½%target%\Windows\Panther\Unattend.xmlÊ§°Ü. {%c_h%}°´ÈÎÒâ¼üÌø¹ı´Ë²½Öè...{%c_i%}{\n}&& call log %logger% E ¸´ÖÆtool\Unattend.xmlµ½%target%\Windows\Panther\Unattend.xmlÊ§°Ü&& pause>nul && ECHO.¼ÌĞø... && goto AUTOOOBE-2
+    call log %logger% I ¸´ÖÆÎŞÈËÖµÊØÎÄ¼şÍê³É)
+if "%mode%"=="rec" (
+    call mindows mountwinparrec win %target%
+    call log %logger% I ¸´ÖÆÎŞÈËÖµÊØÎÄ¼ş
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msm-common.bat -----
+@ECHO OFF
+adb shell "echo 0xEF > /config/usb_gadget/g1/bDeviceClass; echo 0x02 > /config/usb_gadget/g1/bDeviceSubClass; echo 0x01 > /config/usb_gadget/g1/bDeviceProtocol" || ECHO.´íÎó1£¡°´ÈÎÒâ¼ü¼ÌĞø... && pause>nul
+adb shell "ln -s /config/usb_gadget/g1/functions/mass_storage.0/ /config/usb_gadget/g1/configs/b.1/" || ECHO.´íÎó2£¡°´ÈÎÒâ¼ü¼ÌĞø... && pause>nul
+adb shell "echo /dev/block/sda > /config/usb_gadget/g1/configs/b.1/mass_storage.0/lun.0/file" || ECHO.´íÎó3£¡°´ÈÎÒâ¼ü¼ÌĞø... && pause>nul
+adb shell "echo 0 > /config/usb_gadget/g1/configs/b.1/mass_storage.0/lun.0/removable" || ECHO.´íÎó4£¡°´ÈÎÒâ¼ü¼ÌĞø... && pause>nul
+adb shell "sh -c 'echo > /config/usb_gadget/g1/UDC; echo a600000.dwc3 > /config/usb_gadget/g1/UDC' &" || ECHO.´íÎó5£¡°´ÈÎÒâ¼ü¼ÌĞø... && pause>nul
+goto :eof
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msminit-common-alllun.sh -----
+#!/busybox ash
+/busybox mkdir -p /dev /proc /sys /root /configfs
+/busybox mountpoint -q /dev||/busybox mount -t devtmpfs devfs /dev
+/busybox mountpoint -q /dev||/busybox mount -t tmpfs devfs /dev
+/busybox mountpoint -q /sys||/busybox mount -t sysfs sysfs /sys
+/busybox mountpoint -q /proc||/busybox mount -t proc proc /proc
+/busybox mountpoint -q /configfs||/busybox mount -t configfs configfs /configfs
+/busybox mdev -s
+cd /configfs/usb_gadget
+/busybox mkdir g0
+cd g0
+echo 0x05F9 > idVendor
+echo 0x1234 > idProduct
+echo 0x0200 > bcdUSB
+/busybox mkdir configs/a.1 strings/0x409
+echo 1234567890 > strings/0x409/serialnumber
+echo USB > strings/0x409/manufacturer
+echo MassStorage > strings/0x409/product
+echo 1 > os_desc/use
+echo 0x1 > os_desc/b_vendor_code
+echo MSFT100 > os_desc/qw_sign
+ln -s configs/a.1 os_desc/a.1
+/busybox mkdir configs/a.1/strings/0x409
+b=0
+for i in /dev/sd?
+do	b=$((b+1))
+	/busybox mkdir functions/mass_storage.blk$b
+	/busybox echo $i > functions/mass_storage.blk$b/lun.0/file
+	/busybox ln -s functions/mass_storage.blk$b configs/a.1/blk$b
+done
+for i in /sys/class/udc/*
+do	/busybox basename $i > UDC
+	break
+done
+while true
+do /busybox 3600
+done
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/msminit-common-sda.sh -----
+#!/busybox ash
+/busybox mkdir -p /dev /proc /sys /root /configfs
+/busybox mountpoint -q /dev||/busybox mount -t devtmpfs devfs /dev
+/busybox mountpoint -q /dev||/busybox mount -t tmpfs devfs /dev
+/busybox mountpoint -q /sys||/busybox mount -t sysfs sysfs /sys
+/busybox mountpoint -q /proc||/busybox mount -t proc proc /proc
+/busybox mountpoint -q /configfs||/busybox mount -t configfs configfs /configfs
+/busybox mdev -s
+cd /configfs/usb_gadget
+/busybox mkdir g0
+cd g0
+echo 0x05F9 > idVendor
+echo 0x1234 > idProduct
+echo 0x0200 > bcdUSB
+/busybox mkdir configs/a.1 strings/0x409
+echo 1234567890 > strings/0x409/serialnumber
+echo USB > strings/0x409/manufacturer
+echo MassStorage > strings/0x409/product
+echo 1 > os_desc/use
+echo 0x1 > os_desc/b_vendor_code
+echo MSFT100 > os_desc/qw_sign
+ln -s configs/a.1 os_desc/a.1
+/busybox mkdir configs/a.1/strings/0x409
+b=0
+for i in /dev/sda
+do	b=$((b+1))
+	/busybox mkdir functions/mass_storage.blk$b
+	/busybox echo $i > functions/mass_storage.blk$b/lun.0/file
+	/busybox ln -s functions/mass_storage.blk$b configs/a.1/blk$b
+done
+for i in /sys/class/udc/*
+do	/busybox basename $i > UDC
+	break
+done
+while true
+do /busybox 3600
+done
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®åˆ‡æ¢/Mindowsä¸€é”®åˆ‡æ¢.bat -----
+@ECHO OFF
+chcp 936>nul
+cd /d %~dp0
+if exist bin (cd bin) else (ECHO.ÕÒ²»µ½bin. ÇëÏÈ½âÑ¹ÔÙÔËĞĞ½Å±¾, ²¢È·±£½Å±¾ÔÚÕıÈ·µÄÄ¿Â¼ÄÚ. & goto FATAL)
+
+if exist conf\fixed.bat (call conf\fixed) else (ECHO.ÕÒ²»µ½conf\fixed.bat & goto FATAL)
+if exist conf\user.bat call conf\user
+if "%waittime%"=="" set waittime=6
+if "%backup%"=="" set backup=n
+if "%erasemisc%"=="" set erasemisc=n
+
+COLOR 0E
+
+TITLE MindowsÒ»¼üÇĞ»»Æô¶¯ÖĞ...
+mode con cols=66 lines=30
+
+ECHO.×¢Òâ: ´Ë¹¤¾ß½öÓÃÓÚÒÑË¢ÈëWindowsµÄÉè±¸ÉÏ, ÇĞÎğÔÚµçÄÔÉÏÊ¹ÓÃ.
+
+if not exist gap.exe ECHO.ÕÒ²»µ½gap.exe & goto FATAL
+if exist %windir%\System32\bff-test rd %windir%\System32\bff-test 1>nul || start gap.exe %0 && EXIT || EXIT
+md %windir%\System32\bff-test 1>nul || start gap.exe %0 && EXIT || EXIT
+rd %windir%\System32\bff-test 1>nul || start gap.exe %0 && EXIT || EXIT
+
+::ECHO.¼ì²éfindÃüÁî...
+find /? | find "string" 1>nul || ECHO.Ö´ĞĞfindÃüÁîÊ§°Ü&& goto FATAL
+::ECHO.¼ì²éfindstrÃüÁî...
+findstr /? | findstr "string" 1>nul || ECHO.Ö´ĞĞfindstrÃüÁîÊ§°Ü&& goto FATAL
+::ECHO.¼ì²éºÍ±£´æ¹¤×÷Ä¿Â¼Â·¾¶...
+for /f "tokens=1 delims=() " %%i in ('echo.%cd%') do (if not "%%i"=="%cd%" ECHO.¹¤¾ßÏäÂ·¾¶ÖĞ²»ÔÊĞíÓĞ¿Õ¸ñ»òÓ¢ÎÄÀ¨ºÅ& goto FATAL)
+set framwork_workspace=%cd%
+::ECHO.¼ì²éblktool_arm64.exe
+if not exist blktool_arm64.exe ECHO.ÕÒ²»µ½blktool_arm64.exe& goto FATAL
+blktool_arm64.exe -h 2>&1 | find "Usage" 1>nul 2>nul || ECHO.blktool_arm64.exeÎŞ·¨ÔËĞĞ&& goto FATAL
+::ECHO.¼ì²édd_cygwin\dd.exe
+if not exist dd_cygwin\dd.exe ECHO.ÕÒ²»µ½dd_cygwin\dd.exe& goto FATAL
+dd_cygwin\dd.exe --help 2>&1 | find "Usage" 1>nul 2>nul || ECHO.dd_cygwin\dd.exeÎŞ·¨ÔËĞĞ&& goto FATAL
+TITLE MindowsÒ»¼üÇĞ»» %prog_ver% [ÓÀ¾ÃÃâ·Ñ ½ûÖ¹ÓÃÓÚÊÕ·Ñ´úË¢]
+CLS
+goto START
+
+
+:START
+CLS
+ECHO.=---------------------------------------------------------------=
+ECHO.
+ECHO.                         MindowsÒ»¼üÇĞ»»
+ECHO.
+ECHO.=---------------------------------------------------------------=
+ECHO.
+ECHO.
+dir /A:-D /B ..\boot.img.img 1>nul 2>nul && ren ..\boot.img.img boot.img 1>nul
+dir /A:-D /B ..\boot.img 1>nul 2>nul || ECHO.ÕÒ²»µ½boot.img. Çë½«°²×¿bootÎÄ¼ş·ÅÖÃÔÚºÍ±¾½Å±¾Í¬Ò»Ä¿Â¼, ²¢ÖØÃüÃûÎªboot.img. ÌáÊ¾: Äã¿ÉÒÔÊ¹ÓÃ¹¤¾ßÏäÓÃ»§ÎÄ¼ş¼ĞÖĞµÄboot.img. && goto FATAL
+ECHO. %waittime% Ãëºó½«ÇĞ»»µ½°²×¿ÏµÍ³. Á¢¿Ì¹Ø±Õ´°¿ÚÒÔÈ¡ÏûÇĞ»».
+ECHO.
+ECHO.
+TIMEOUT /T %waittime% /NOBREAK>nul
+ECHO.¼ì²é·ÖÇø...
+::ECHO.¼ì²éboot...
+set boot_result=n
+set boot_disknum=unknown
+set boot_parnum=unknown
+blktool_arm64.exe -n -N boot --print-disk --print-part 1>tmp\output.txt 2>&1 && set boot_result=y
+if "%boot_result%"=="n" (find "list failed: no any match block found" "tmp\output.txt" 1>nul 2>nul || ECHO.»ñÈ¡boot·ÖÇøĞÅÏ¢Ê§°Ü. && goto FATAL)
+if "%boot_result%"=="y" (for /f "tokens=1,2 delims= " %%a in (tmp\output.txt) do (set boot_disknum=%%a& set boot_parnum=%%b))
+if "%boot_result%"=="y" (
+    if "%boot_disknum%"=="unknown" ECHO.¶ÁÈ¡boot·ÖÇøËùÔÚ´ÅÅÌ±àºÅÊ§°Ü. & goto FATAL
+    if "%boot_parnum%"=="unknown" ECHO.¶ÁÈ¡boot·ÖÇø±àºÅÊ§°Ü. & goto FATAL
+    ::set boot_path=\\?\Device\Harddisk%boot_disknum%\Partition%boot_parnum%
+    if "%boot_disknum%"=="0" set boot_path=/dev/sda%boot_parnum%
+    if "%boot_disknum%"=="1" set boot_path=/dev/sdb%boot_parnum%
+    if "%boot_disknum%"=="2" set boot_path=/dev/sdc%boot_parnum%
+    if "%boot_disknum%"=="3" set boot_path=/dev/sdd%boot_parnum%
+    if "%boot_disknum%"=="4" set boot_path=/dev/sde%boot_parnum%
+    if "%boot_disknum%"=="5" set boot_path=/dev/sdf%boot_parnum%)
+::ECHO.¼ì²éboot_a...
+set boot_a_result=n
+set boot_a_disknum=unknown
+set boot_a_parnum=unknown
+blktool_arm64.exe -n -N boot_a --print-disk --print-part 1>tmp\output.txt 2>&1 && set boot_a_result=y
+if "%boot_a_result%"=="n" (find "list failed: no any match block found" "tmp\output.txt" 1>nul 2>nul || ECHO.»ñÈ¡boot_a·ÖÇøĞÅÏ¢Ê§°Ü. && goto FATAL)
+if "%boot_a_result%"=="y" (for /f "tokens=1,2 delims= " %%a in (tmp\output.txt) do (set boot_a_disknum=%%a& set boot_a_parnum=%%b))
+if "%boot_a_result%"=="y" (
+    if "%boot_a_disknum%"=="unknown" ECHO.¶ÁÈ¡boot_a·ÖÇøËùÔÚ´ÅÅÌ±àºÅÊ§°Ü. & goto FATAL
+    if "%boot_a_parnum%"=="unknown" ECHO.¶ÁÈ¡boot_a·ÖÇø±àºÅÊ§°Ü. & goto FATAL
+    ::set boot_a_path=\\?\Device\Harddisk%boot_a_disknum%\Partition%boot_a_parnum%
+    if "%boot_a_disknum%"=="0" set boot_a_path=/dev/sda%boot_a_parnum%
+    if "%boot_a_disknum%"=="1" set boot_a_path=/dev/sdb%boot_a_parnum%
+    if "%boot_a_disknum%"=="2" set boot_a_path=/dev/sdc%boot_a_parnum%
+    if "%boot_a_disknum%"=="3" set boot_a_path=/dev/sdd%boot_a_parnum%
+    if "%boot_a_disknum%"=="4" set boot_a_path=/dev/sde%boot_a_parnum%
+    if "%boot_a_disknum%"=="5" set boot_a_path=/dev/sdf%boot_a_parnum%)
+::ECHO.¼ì²éboot_b...
+set boot_b_result=n
+set boot_b_disknum=unknown
+set boot_b_parnum=unknown
+blktool_arm64.exe -n -N boot_b --print-disk --print-part 1>tmp\output.txt 2>&1 && set boot_b_result=y
+if "%boot_b_result%"=="n" (find "list failed: no any match block found" "tmp\output.txt" 1>nul 2>nul || ECHO.»ñÈ¡boot_b·ÖÇøĞÅÏ¢Ê§°Ü. && goto FATAL)
+if "%boot_b_result%"=="y" (for /f "tokens=1,2 delims= " %%a in (tmp\output.txt) do (set boot_b_disknum=%%a& set boot_b_parnum=%%b))
+if "%boot_b_result%"=="y" (
+    if "%boot_b_disknum%"=="unknown" ECHO.¶ÁÈ¡boot_b·ÖÇøËùÔÚ´ÅÅÌ±àºÅÊ§°Ü. & goto FATAL
+    if "%boot_b_parnum%"=="unknown" ECHO.¶ÁÈ¡boot_b·ÖÇø±àºÅÊ§°Ü. & goto FATAL
+    ::set boot_b_path=\\?\Device\Harddisk%boot_b_disknum%\Partition%boot_b_parnum%
+    if "%boot_b_disknum%"=="0" set boot_b_path=/dev/sda%boot_b_parnum%
+    if "%boot_b_disknum%"=="1" set boot_b_path=/dev/sdb%boot_b_parnum%
+    if "%boot_b_disknum%"=="2" set boot_b_path=/dev/sdc%boot_b_parnum%
+    if "%boot_b_disknum%"=="3" set boot_b_path=/dev/sdd%boot_b_parnum%
+    if "%boot_b_disknum%"=="4" set boot_b_path=/dev/sde%boot_b_parnum%
+    if "%boot_b_disknum%"=="5" set boot_b_path=/dev/sdf%boot_b_parnum%)
+::ECHO.¼ì²émisc...
+set misc_result=n
+set misc_disknum=unknown
+set misc_parnum=unknown
+blktool_arm64.exe -n -N misc --print-disk --print-part 1>tmp\output.txt 2>&1 && set misc_result=y
+if "%misc_result%"=="n" (find "list failed: no any match block found" "tmp\output.txt" 1>nul 2>nul || ECHO.»ñÈ¡misc·ÖÇøĞÅÏ¢Ê§°Ü. && goto FATAL)
+if "%misc_result%"=="y" (for /f "tokens=1,2 delims= " %%a in (tmp\output.txt) do (set misc_disknum=%%a& set misc_parnum=%%b))
+if "%misc_result%"=="y" (
+    if "%misc_disknum%"=="unknown" ECHO.¶ÁÈ¡misc·ÖÇøËùÔÚ´ÅÅÌ±àºÅÊ§°Ü. & goto FATAL
+    if "%misc_parnum%"=="unknown" ECHO.¶ÁÈ¡misc·ÖÇø±àºÅÊ§°Ü. & goto FATAL
+    ::set misc_path=\\?\Device\Harddisk%misc_disknum%\Partition%misc_parnum%
+    if "%misc_disknum%"=="0" set misc_path=/dev/sda%misc_parnum%
+    if "%misc_disknum%"=="1" set misc_path=/dev/sdb%misc_parnum%
+    if "%misc_disknum%"=="2" set misc_path=/dev/sdc%misc_parnum%
+    if "%misc_disknum%"=="3" set misc_path=/dev/sdd%misc_parnum%
+    if "%misc_disknum%"=="4" set misc_path=/dev/sde%misc_parnum%
+    if "%misc_disknum%"=="5" set misc_path=/dev/sdf%misc_parnum%)
+::¶ÁÈ¡·ÖÇøĞÅÏ¢Íê±Ï
+if "%erasemisc%"=="y" (if "%misc_result%"=="n" ECHO.ÄãÉèÖÃÁËÇå³ımisc, µ«misc·ÖÇø²»´æÔÚ. ÇëÔÚÉèÖÃÖĞÈ¡Ïû´ËÑ¡Ïî. °´ÈÎÒâ¼üÌø¹ı´Ë²½Öè... & pause>nul)
+if "%boot_result%"=="y" (if "%boot_a_result%"=="n" (if "%boot_b_result%"=="n" goto FLASH))
+if "%boot_result%"=="n" (if "%boot_a_result%"=="y" (if "%boot_b_result%"=="y" goto FLASH))
+ECHO.·ÖÇøĞÅÏ¢²»ÕıÈ·. bootÊÇ·ñ´æÔÚ:%boot_result%. boot_aÊÇ·ñ´æÔÚ:%boot_a_result%. boot_bÊÇ·ñ´æÔÚ:%boot_b_result%.
+goto FATAL
+:FLASH
+::ÏÈ³¢ÊÔÁª»ú´ÅÅÌ
+if "%boot_result%"=="y" echo.sel dis %boot_disknum% >tmp\cmd.txt & echo.online disk>>tmp\cmd.txt & diskpart /s tmp\cmd.txt 1>>tmp\output.txt 2>&1
+if "%boot_a_result%"=="y" echo.sel dis %boot_a_disknum% >tmp\cmd.txt & echo.online disk>>tmp\cmd.txt & diskpart /s tmp\cmd.txt 1>>tmp\output.txt 2>&1
+if "%boot_b_result%"=="y" echo.sel dis %boot_b_disknum% >tmp\cmd.txt & echo.online disk>>tmp\cmd.txt & diskpart /s tmp\cmd.txt 1>>tmp\output.txt 2>&1
+if "%erasemisc%"=="y" (if "%misc_result%"=="y" echo.sel dis %misc_disknum% >tmp\cmd.txt & echo.online disk>>tmp\cmd.txt & diskpart /s tmp\cmd.txt 1>>tmp\output.txt 2>&1)
+::±¸·İ
+if "%backup%"=="n" goto FLASH-1
+ECHO.¿ªÊ¼±¸·İµ½bin\bak...
+if "%boot_result%"=="y" (
+    if exist bak\boot.img del bak\boot.img 1>nul
+    ECHO.[%boot_path%]
+    ::dd.exe if=%boot_path% of=bak\boot.img bs=32M --size --progress 1>nul || ECHO.±¸·İbootÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL
+    dd_cygwin\dd.exe if=%boot_path% of=bak\boot.img bs=32M 1>>tmp\output.txt 2>&1 || ECHO.±¸·İbootÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL)
+if "%boot_a_result%"=="y" (
+    if exist bak\boot_a.img del bak\boot_a.img 1>nul
+    ECHO.[%boot_a_path%]
+    ::dd.exe if=%boot_a_path% of=bak\boot_a.img bs=32M --size --progress 1>nul || ECHO.±¸·İboot_aÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL
+    dd_cygwin\dd.exe if=%boot_a_path% of=bak\boot_a.img bs=32M 1>>tmp\output.txt 2>&1 || ECHO.±¸·İboot_aÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL)
+if "%boot_b_result%"=="y" (
+    if exist bak\boot_b.img del bak\boot_b.img 1>nul
+    ECHO.[%boot_b_path%]
+    ::dd.exe if=%boot_b_path% of=bak\boot_b.img bs=32M --size --progress 1>nul || ECHO.±¸·İboot_bÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL
+    dd_cygwin\dd.exe if=%boot_b_path% of=bak\boot_b.img bs=32M 1>>tmp\output.txt 2>&1 || ECHO.±¸·İboot_bÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL)
+:FLASH-1
+::Ë¢Èë
+ECHO.[MindowsÓÀ¾ÃÃâ·Ñ, ½ûÖ¹µ¹Âô, ½ûÖ¹ÓÃÓÚÊÕ·Ñ´úË¢]
+ECHO.¿ªÊ¼ÇĞ»». ÇëÎğ²Ù×÷Éè±¸...
+if "%boot_result%"=="y" (
+    ECHO.[%boot_path%]
+    ::dd.exe if=..\boot.img of=%boot_path% bs=32M --size --progress 1>>tmp\output.txt 2>&1 || ECHO.Ğ´ÈëbootÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL
+    dd_cygwin\dd.exe if=..\boot.img of=%boot_path% bs=32M 1>>tmp\output.txt 2>&1 || ECHO.Ğ´ÈëbootÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL)
+if "%boot_a_result%"=="y" (
+    ECHO.[%boot_a_path%]
+    ::dd.exe if=..\boot.img of=%boot_a_path% bs=32M --size --progress 1>>tmp\output.txt 2>&1 || ECHO.Ğ´Èëboot_aÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL
+    dd_cygwin\dd.exe if=..\boot.img of=%boot_a_path% bs=32M 1>>tmp\output.txt 2>&1 || ECHO.Ğ´Èëboot_aÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL)
+if "%boot_b_result%"=="y" (
+    ECHO.[%boot_b_path%]
+    ::dd.exe if=..\boot.img of=%boot_b_path% bs=32M --size --progress 1>>tmp\output.txt 2>&1 || ECHO.Ğ´Èëboot_bÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL
+    dd_cygwin\dd.exe if=..\boot.img of=%boot_b_path% bs=32M 1>>tmp\output.txt 2>&1 || ECHO.Ğ´Èëboot_bÊ§°Ü. ÇëQQÁªÏµ1330250642. && goto FATAL)
+::Çå³ımisc
+if "%erasemisc%"=="y" (
+    if "%misc_result%"=="y" ECHO.Çå³ımisc... & ECHO.[%misc_path%] & dd_cygwin\dd.exe if=/dev/zero of=%misc_path% 1>>tmp\output.txt 2>&1
+    )
+ECHO.ÖØÆô... & shutdown /r /t 0 & ECHO.ÇëµÈ´ıÖØÆô. °´ÈÎÒâ¼üÍË³ö... & pause>nul & EXIT
+
+
+
+
+
+
+:FATAL
+ECHO. & ECHO.±§Ç¸, ½Å±¾³ö´í, ÎŞ·¨¼ÌĞøÔËĞĞ. °´ÈÎÒâ¼üÍË³ö... & pause>nul & EXIT
+
+
+
+
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/bin/tool/woatool/Mindowsä¸€é”®æ¿€æ´».bat -----
+@ECHO OFF
+mode con cols=66 lines=30
+COLOR 0E
+TITLE MindowsÒ»¼ü¼¤»îV1.0¡¾¿ªÔ´Ãâ·Ñ½ûÖ¹µ¹Âô¡¿
+cd %~dp0 & cd /d %~dp0
+
+::¼¤»î·şÎñÆ÷µØÖ·
+set kmsserver=kms.ghpym.com
+
+:CHK
+CLS
+ECHO.                         MindowsÒ»¼ü¼¤»î
+ECHO.=---------------------------ÌØ±ğÃùĞ»----------------------------=
+ECHO.    ¸ĞĞ» ¹ûºË°ş¿Ç£¨https://www.ghxi.com/£© Ìá¹©KMS¼¤»î·şÎñÆ÷
+ECHO.  ¸ĞĞ» ¹ûºË°ş¿Ç@edragon µÄ¼¤»î½Å±¾£¨www.ghxi.com/ghkmsbat.html£©
+ECHO.=---------------------------------------------------------------=
+ECHO.
+ECHO.¼ì²é¹ÜÀíÔ±È¨ÏŞ...
+if exist "%WinDir%\System32\Mindows-test" rd "%WinDir%\System32\Mindows-test" 1>nul || ECHO.¡øÎŞ¹ÜÀíÔ±È¨ÏŞ£¡Çë¶Ô½Å±¾µã»÷ÓÒ¼ü£¬Ñ¡Ôñ¡°ÒÔ¹ÜÀíÔ±Éí·İÔËĞĞ¡±¡£ && pause>nul && EXIT
+md "%WinDir%\System32\Mindows-test" 1>nul || ECHO.¡øÎŞ¹ÜÀíÔ±È¨ÏŞ£¡Çë¶Ô½Å±¾µã»÷ÓÒ¼ü£¬Ñ¡Ôñ¡°ÒÔ¹ÜÀíÔ±Éí·İÔËĞĞ¡±¡£ && pause>nul && EXIT
+rd "%WinDir%\System32\Mindows-test" 1>nul || ECHO.¡øÎŞ¹ÜÀíÔ±È¨ÏŞ£¡Çë¶Ô½Å±¾µã»÷ÓÒ¼ü£¬Ñ¡Ôñ¡°ÒÔ¹ÜÀíÔ±Éí·İÔËĞĞ¡±¡£ && pause>nul && EXIT
+ECHO.¼ì²éÏµÍ³ÓïÑÔÊÇ·ñ¼òÌåÖĞÎÄ... & ver | find "°æ±¾" 1>nul 2>nul || ECHO.¡øÇë½«ÏµÍ³ÓïÑÔÉèÖÃÎª¼òÌåÖĞÎÄ¡£ && ECHO.Please set the system language to Chinese(simplified). && ECHO.½Å±¾Òªµ÷ÓÃÒ»Ğ©³ÌĞò²¢¶ÁÈ¡Êä³öĞÅÏ¢£¬ÇÒÖ»ÄÜ¶ÁÈ¡¼òÌåÖĞÎÄµÄÊä³öĞÅÏ¢¡£ && ECHO.The script need to call some programs and read the output information.It can only read the information in simplified Chinese. && pause>nul && EXIT
+ECHO.¼ì²éWindows°æ±¾... & ver | find "10.0." 1>nul 2>nul || ECHO.MindowsÒ»¼ü¼¤»î½öÖ§³ÖWindows10¡¢11¡£&& pause>nul && EXIT
+ECHO.»ñÈ¡ÃÜÔ¿... & for /f "tokens=3 delims= " %%i in ('reg QUERY "HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion" /v "EditionID"') do set editionid=%%i
+find "¡¶%editionid%¡·" %0 1>nul 2>nul || ECHO.MindowsÒ»¼ü¼¤»î²»Ö§³Öµ±Ç°°æ±¾£¨%editionid%£©¡£&& pause>nul && EXIT
+for /f "tokens=2 delims= " %%i in ('find "¡¶%editionid%¡·" %0') do set kmskey=%%i
+ECHO.[%editionid%] [%kmskey%]
+ECHO.¼ì²éWindows¼¤»î×´Ì¬... & cscript %windir%\system32\slmgr.vbs -dlv | find "Ğí¿ÉÖ¤×´Ì¬: ÒÑÊÚÈ¨" 1>nul 2>nul && ECHO.WindowsÒÑ¼¤»î£¡ && cscript %windir%\system32\slmgr.vbs -dlv | find "ÅúÁ¿¼¤»î¹ıÆÚ:" && ECHO.°´ÈÎÒâ¼üÖØĞÂ¼¤»î... && pause>nul
+ECHO.¼ì²éÍøÂç... & ping -n 1 www.baidu.com | find "(0%" 1>nul 2>nul || ECHO.¡øÎŞÍøÂçÁ¬½Ó£¡ÈÔÒª¼ÌĞø£¬Çë°´ÈÎÒâ¼ü... && pause>nul
+ECHO.¼ì²é¼¤»î·şÎñÆ÷Á¬½Ó£¨%kmsserver%£©... & ping -n 1 %kmsserver% | find "(0%" 1>nul 2>nul || ECHO.¡øÁ¬½ÓÊ§°Ü£¡ÈÔÒª¼ÌĞø£¬Çë°´ÈÎÒâ¼ü... && pause>nul
+ECHO.Ğ¶ÔØµ±Ç°ÃÜÔ¿... && cscript //Nologo %windir%\system32\slmgr.vbs /upk 1>nul 2>nul
+ECHO.°²×°ÃÜÔ¿... & cscript //Nologo %windir%\system32\slmgr.vbs /ipk %kmskey% | find "´íÎó" 2>nul && ECHO.¡ø°²×°ÃÜÔ¿³ö´í£¡ÈÔÒª¼ÌĞø£¬Çë°´ÈÎÒâ¼ü... && pause>nul
+ECHO.ÉèÖÃ¼¤»î·şÎñÆ÷... & cscript //Nologo %windir%\system32\slmgr.vbs /skms %kmsserver% | find "ÃÜÔ¿¹ÜÀí·şÎñ¼ÆËã»úÃû³Æ³É¹¦µØÉèÖÃÎª" 1>nul 2>nul || ECHO.¡øÉèÖÃ¼¤»î·şÎñÆ÷³ö´í£¡ÈÔÒª¼ÌĞø£¬Çë°´ÈÎÒâ¼ü... && pause>nul
+ECHO.ÕıÔÚ¼¤»îWindows... & cscript //Nologo %windir%\system32\slmgr.vbs /ato | find "´íÎó" 2>nul && ECHO.¡ø¼¤»îWindows³ö´í£¡
+ECHO. & ECHO.Íê³É£¬°´ÈÎÒâ¼ü¹Ø±Õ¡£ & pause>nul & EXIT
+
+
+¡¶Core¡· TX9XD-98N7V-6WMQ6-BX7FG-H8Q99
+¡¶CoreCountrySpecific¡· PVMJN-6DFY6-9CCP6-7BKTT-D3WVR
+¡¶CoreN¡· 3KHY7-WNT83-DGQKR-F7HPR-844BM
+¡¶CoreSingleLanguage¡· 7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH
+¡¶Professional¡· W269N-WFGWX-YVC9B-4J6C9-T83GX
+¡¶ProfessionalN¡· MH37W-N47XK-V7XM9-C7227-GCQG9
+¡¶Enterprise¡· NPPR9-FWDCX-D2C8J-H872K-2YT43
+¡¶EnterpriseN¡· DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4
+¡¶Education¡· NW6C2-QMPVW-D7KKK-3GKT6-VCFB2
+¡¶EducationN¡· 2WH4N-8QGBV-H22JP-CT43Q-MDWWJ
+¡¶EnterpriseS¡· WNMTR-4C88C-JK8YV-HQ7T2-76DF9
+¡¶EnterpriseSN¡· 2F77B-TNFGY-69QQF-B8YKP-D69TJ
+¡¶ServerDatacenter¡· CB7KF-BWN84-R7R2Y-793K2-8XDDG
+¡¶ServerStandard¡· WC2BQ-8NRM3-FDDYY-2BFGV-KHKQY
+¡¶ServerEssentials¡· JCKRF-N37P4-C2D82-9YXRT-4M63B
+¡¶EnterpriseG¡· YYVX9-NTFWV-6MDM3-9PT4T-4M68B
+¡¶EnterpriseGN¡· 44RPN-FTY23-9VTTB-MP9BX-T84FV
+¡¶ProfessionalEducation¡· 6TP4R-GNPTD-KYYHQ-7B7DP-J447Y
+¡¶ProfessionalEducationN¡· YVWGF-BXNMC-HTQYQ-CPQ99-66QFC
+¡¶ProfessionalWorkstation¡· NRG8B-VKK3Q-CXVCJ-9G2XF-6Q84J
+¡¶ProfessionalWorkstations¡· NRG8B-VKK3Q-CXVCJ-9G2XF-6Q84J
+¡¶ProfessionalWorkstationsN¡· 9FNHH-K3HBT-3W4TD-6383H-6XYWF
+¡¶ServerDatacenter¡· WMDGN-G9PQG-XVVXX-R3X43-63DFG
+¡¶ServerStandard¡· N69G4-B89J2-4G8F4-WWYCC-J464C
+¡¶ServerEssentials¡· WVDHN-86M7X-466P6-VHXV7-YY726
+¡¶ServerRdsh¡· CPWHC-NT2C7-VYW78-DHDB2-PG3GK
+
+¡¶EnterpriseS¡· DCPHK-NFMTC-H88MJ-PFHPY-QJ4BJ
+
+
+
+----- /storage/emulated/0/1Mindows/Mindowså·¥å…·ç®±V8.7zMindowså·¥å…·ç®±V8/Mindowsä¸€é”®å®‰è£….bat -----
+::Mindows¶ÔBFFµÄĞŞ¸Ä°üÀ¨ÒÔÏÂÎÄ¼ş:
+::framwork STARTPRE
+::chkdev FASTBOOT ALL
+
+::³£¹æ×¼±¸,ÇëÎğ¸Ä¶¯
+@ECHO OFF
+chcp 936>nul
+cd /d %~dp0
+if exist bin (cd bin) else (ECHO.ÕÒ²»µ½bin. ÇëÏÈ½âÑ¹ÔÙÔËĞĞ½Å±¾, ²¢È·±£½Å±¾ÔÚÕıÈ·µÄÄ¿Â¼ÄÚ. & goto FATAL)
+
+::¼ÓÔØÅäÖÃ,Èç¹ûÓĞ×Ô¶¨ÒåµÄÅäÖÃÎÄ¼şÒ²¿ÉÒÔ¼ÓÔÚÏÂÃæ
+if exist conf\fixed.bat (call conf\fixed) else (ECHO.ÕÒ²»µ½conf\fixed.bat & goto FATAL)
+if exist conf\user.bat call conf\user
+if "%product%"=="" ECHO.Î´Ñ¡Ôñ»úĞÍ. ÇëÏÈÊ¹ÓÃ¹¤¾ßÏä"Ñ¡Ôñ/ÇĞ»»»úĞÍ"¹¦ÄÜ. & goto FATAL
+if exist conf\dev-%product%.bat (call conf\dev-%product%) else (ECHO.ÕÒ²»µ½conf\dev-%product%.bat. ÇëÏÈÊ¹ÓÃ¹¤¾ßÏä"Ñ¡Ôñ/ÇĞ»»»úĞÍ"¹¦ÄÜ. & goto FATAL)
+if "%chktestver%"=="" set chktestver=n
+if "%manuallydlres%"=="" set manuallydlres=n
+::if exist conf\dev.bat (call conf\dev) else (ECHO.ÕÒ²»µ½conf\dev.bat & goto FATAL)
+::if exist conf\user-%product%.bat (call conf\user-%product%) else (echo.>conf\user-%product%.bat)
+
+::¼ÓÔØÖ÷Ìâ,ÇëÎğ¸Ä¶¯
+if "%framwork_theme%"=="" set framwork_theme=default
+call framwork theme %framwork_theme%
+COLOR %c_i%
+
+::×Ô¶¨Òå´°¿Ú´óĞ¡,¿ÉÒÔ°´ÕÕĞèÒª¸Ä¶¯
+TITLE MindowsÒ»¼ü°²×°Æô¶¯ÖĞ...
+mode con cols=71
+
+::¼ì²éºÍ»ñÈ¡¹ÜÀíÔ±È¨ÏŞ,Èç²»ĞèÒª¿ÉÒÔÈ¥³ı
+if not exist tool\Windows\gap.exe ECHO.ÕÒ²»µ½gap.exe & goto FATAL
+if exist %windir%\System32\bff-test rd %windir%\System32\bff-test 1>nul || start tool\Windows\gap.exe %0 && EXIT || EXIT
+md %windir%\System32\bff-test 1>nul || start tool\Windows\gap.exe %0 && EXIT || EXIT
+rd %windir%\System32\bff-test 1>nul || start tool\Windows\gap.exe %0 && EXIT || EXIT
+
+::Æô¶¯×¼±¸ºÍ¼ì²é,ÇëÎğ¸Ä¶¯
+call framwork startpre
+
+::Íê³ÉÆô¶¯
+TITLE [%model%] MindowsÒ»¼ü°²×° %prog_ver% [ÓÀ¾ÃÃâ·Ñ ½ûÖ¹ÓÃÓÚÊÕ·Ñ´úË¢]
+::call mindows confdevpre
+::start framwork logviewer start %logfile%
+CLS
+
+::´¦ÀíÌø×ª
+if "%1"=="" (goto MENU) else (goto %1)
+
+
+
+
+
+
+
+:MENU
+CLS
+ECHOC {%c_a%}Mindows¹¤¾ßÏä ========================================================{%c_i%}{\n}
+ECHOC {%c_a%}# # #                                                                #{%c_i%}{\n}
+ECHOC {%c_a%}# #                     Íæ  ×ª  ÕÆ  ÉÏ  Windows                    # #{%c_i%}{\n}
+ECHOC {%c_a%}#                                                                # # #{%c_i%}{\n}
+ECHOC {%c_a%}=========================================================== mindows.cn{%c_i%}{\n}
+ECHO.
+ECHO.
+ECHOC {%c_a%}»¶Ó­Ê¹ÓÃMindowsÒ»¼ü°²×°! ´Ë½Å±¾½«Òıµ¼ÄãÍê³É°²×¿+WindowsË«ÏµÍ³µÄ²¿Êğ. Ô¤×£Ë¢»úË³Àû!{%c_i%}{\n}
+ECHO.
+ECHO.
+ECHOC {%c_a%}[Éè±¸ĞÅÏ¢]{%c_i%}{\n}
+ECHOC {%c_i%}»úĞÍ: %model% (²»ÕıÈ·ÇëÎğ¼ÌĞø){%c_i%}{\n}
+ECHOC {%c_a%}[°²×°·½°¸]{%c_i%}{\n}
+if "%woaplan%"=="full" (ECHO.ÍêÕû°²×°Windows) else (ECHO.½öÖ§³ÖWindows PE)
+ECHOC {%c_a%}[×¢ÒâÊÂÏî]{%c_i%}{\n}
+ECHO.Éè±¸ÄÚËùÓĞ¸öÈËÊı¾İ¶¼½«±»³¹µ×É¾³ı, ÇëÌáÇ°×ÔĞĞ±¸·İµ½µçÄÔ.
+ECHO.²»½¨ÒéÔÚÍø°É»òĞéÄâ»úË¢»ú.
+ECHO.Èç¹ûÓÃUSB3²å¿ÚË¢»úÓöµ½ÎÊÌâ, ³¢ÊÔ¸ü»»USB2²å¿Ú.
+ECHO.²¢·ÇËùÓĞµÄÓ²¼şÔÚWindowsÉÏ¶¼¿ÉÓÃ. ÏêÇéÇë²é¿´Éè±¸Ö§³ÖÁĞ±í.
+ECHO.Èç¹û¸ü»»¹ı·ÇÔ­×°Ó²¼ş(ÈçÆÁÄ»), Ôò¸ÃÓ²¼şÔÚWindows´ó¸ÅÂÊÎŞ·¨Ê¹ÓÃ.
+if not "%introduction%"=="n" ECHOC {%c_a%}[ÌØ±ğËµÃ÷]{%c_i%}{\n}& ECHO.%introduction%
+ECHO.
+if not "%installer__pre%"=="y" ECHOC {%c_h%}ÁË½âÒÔÉÏÄÚÈİ, Çë°´ÈÎÒâ¼ü¿ªÊ¼...{%c_i%}{\n}& pause>nul & goto PRE
+ECHO.=--------------------------------------------------------------------=
+ECHO.
+if not "%installer__startup%"=="y" set var=startup
+if not "%installer__inst%"=="y" set var=inst
+if not "%installer__par%"=="y" set var=par
+if not "%installer__pre%"=="y" set var=pre
+ECHOC {%c_a%}ÇëÑ¡ÔñÄãÒª½øĞĞµÄ²½Öè{%c_i%}{\n}& ECHO.Èç¹ûÉÏ´ÎË¢»úÖĞ¶Ï, ÄãÓ¦¸Ã´ÓÎ´Íê³ÉµÄ²½Öè¼ÌĞøÍê³É.
+ECHO.
+if "%var%"=="pre" ECHOC {%c_a%}
+if "%installer__pre%"=="y" (ECHOC {%c_we%}1.×¼±¸¹¤×÷ - ÒÑÍê³É{%c_i%}{\n}) else (ECHO.1.×¼±¸¹¤×÷)
+if "%var%"=="pre" ECHOC {%c_i%}
+if "%var%"=="par" ECHOC {%c_a%}
+if "%installer__par%"=="y" (ECHOC {%c_we%}2.´´½¨·ÖÇø - ÒÑÍê³É{%c_i%}{\n}) else (ECHO.2.´´½¨·ÖÇø)
+if "%var%"=="par" ECHOC {%c_i%}
+if "%var%"=="inst" ECHOC {%c_a%}
+if "%installer__inst%"=="y" (ECHOC {%c_we%}3.°²×°ÏµÍ³ - ÒÑÍê³É{%c_i%}{\n}) else (ECHO.3.°²×°ÏµÍ³)
+if "%var%"=="inst" ECHOC {%c_i%}
+ECHO.
+ECHO.A.²é¿´³£¼ûÎÊÌâ
+ECHO.B.Éè±¸Ö§³ÖÁĞ±í
+ECHO.C.ÏÂÔØARM64°æ±¾µÄWindows¾µÏñ
+ECHO.
+call choice common [1][2][3][A][B][C]
+if "%choice%"=="1" goto PRE
+if "%choice%"=="2" goto PAR
+if "%choice%"=="3" goto INST
+if "%choice%"=="A" call open common https://www.kdocs.cn/l/cbqbn7spvArz?f=201 & goto MENU
+if "%choice%"=="B" call open common https://www.kdocs.cn/l/cjI6xbkJFxs2?f=201 & goto MENU
+if "%choice%"=="C" call open common https://www.123pan.com/s/8eP9-BkTGA & goto MENU
+
+
+:PRE
+CLS
+ECHOC {%c_a%}Mindows¹¤¾ßÏä ========================================================{%c_i%}{\n}
+ECHOC {%c_a%}# # #                                                                #{%c_i%}{\n}
+ECHOC {%c_a%}# #{%c_i%}               {%c_a%}/×¼±¸¹¤×÷/{%c_i%}   ´´½¨·ÖÇø    °²×°ÏµÍ³                {%c_a%}# #{%c_i%}{\n}
+ECHOC {%c_a%}#                                                                # # #{%c_i%}{\n}
+ECHOC {%c_a%}=========================================================== mindows.cn{%c_i%}{\n}
+ECHO.
+ECHO.
+ECHOC {%c_a%}ÕâÒ»²½Íê³É×¼±¸¹¤×÷, °üÀ¨¼ì²éÉè±¸, Ë¢ÈëTWRP, ±¸·İ·ÖÇø, RootÏµÍ³µÈ.{%c_i%}{\n}
+ECHO.
+ECHO.
+::´ò¿ª¹¤¾ßÏäµÄ"Ë¢»ú»·¾³ÅäÖÃ"¹¦ÄÜ,°üº¬¹Ø±Õcmd´°¿Ú¿ìËÙ±à¼­Ä£Ê½,ĞŞ¸´USB3,°²×°Çı¶¯,¹Ø±Õ×Ô¶¯²¥·Å
+if not "%installer__pre%"=="y" ECHOC {%c_a%}[ÅäÖÃË¢»ú»·¾³]{%c_i%}{\n}& ECHO.½¨Òé°´ÒÔÏÂ²½ÖèÅäÖÃË¢»ú»·¾³: ´ò¿ª¹¤¾ßÏäÉèÖÃ-°²×°Ë¢»úÇı¶¯-ĞŞ¸´USB3.0-¹Ø±Õ¿ìËÙ±à¼­-¹Ø±Õ×Ô¶¯²¥·Å. & ECHOC {%c_h%}°´ÈÎÒâ¼ü¼ÌĞø...{%c_i%}{\n}& pause>nul
+::ÌáÊ¾ÏÂÔØWindowsÏµÍ³°ü
+ECHOC {%c_a%}[ÏÂÔØWindowsÏµÍ³°ü]{%c_i%}{\n}
+if not "%installer__pre%"=="y" call open common https://www.123pan.com/s/8eP9-BkTGA
+ECHO.ÇëÔÚ¹¤¾ßÏä×ÊÔ´Á´½ÓÖĞÏÂÔØÒ»¸öWindowsÏµÍ³°üµ½µçÄÔ. Èç¹ûÊ¹ÓÃÆäËûÀ´Ô´µÄÏµÍ³°ü, ÇëÈ·±£ÎªARM64°æ±¾, WIM¸ñÊ½. & ECHO.ÔÚµÈ´ıÏÂÔØµÄ¹ı³ÌÖĞ, Äã¿ÉÒÔ¼ÌĞøÍê³É"×¼±¸¹¤×÷"ºÍ"´´½¨·ÖÇø"Á½¸ö²½Öè. & ECHOC {%c_h%}°´ÈÎÒâ¼ü¼ÌĞø...{%c_i%}{\n}& pause>nul
+::¼ì²éÉè±¸ĞÅÏ¢
+:PRE-3
+ECHOC {%c_h%}Çë½«Éè±¸½øÈëÏµÍ³, Á¬½ÓµçÄÔ, ²¢¿ªÆôºÍÍ¬ÒâUSBµ÷ÊÔ...{%c_i%}{\n}& call chkdev all
+if "%chkdev__all__mode%"=="system" goto PRE-4
+if not "%chkdev__all__mode%"=="fastboot" ECHOC {%c_e%}Éè±¸Ä£Ê½´íÎó(%chkdev__all__mode%). {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}& pause>nul & goto PRE-3
+ECHOC {%c_w%}²»½¨Òé´ÓFastboot¿ªÊ¼. {%c_i%}ÔÚÏµÍ³ÏÂ¿ÉÒÔ×Ô¶¯¶ÁÈ¡Éè±¸ĞÅÏ¢, Çë¿ª»ú½øÈëÏµÍ³, È»ºóÑ¡Ôñ"´ÓÏµÍ³¿ªÊ¼".{%c_i%}{\n}
+ECHO.1.´ÓÏµÍ³¿ªÊ¼   2.´ÓFastboot¿ªÊ¼
+call choice common #[1][2]
+if "%choice%"=="1" goto PRE-3
+ECHO.Éè±¸´úºÅ[product]:      [%product%]
+ECHO.°²×¿°æ±¾[androidver]:   [%androidver%]
+if not "%parlayout%"=="aonly" ECHO.µ±Ç°²ÛÎ»[slot_use]:     [%slot_use%]& ECHO.ÁíÒ»²ÛÎ»[slot_use_oth]: [%slot_use_oth%]
+ECHOC {%c_h%}Çë¼ì²éÒÔÉÏĞÅÏ¢. {%c_i%}ÈÎºÎÒ»ÌõÈôÓĞ´íÎó»òÒÅÂ©, ÇëÏÈ±à¼­¹¤¾ßÏäbin\conf\dev-%product%.batĞŞ¸Ä, È»ºóÖØĞÂ´ò¿ª´Ë½Å±¾.{%c_i%}{\n}
+ECHO.1.ÎÒÈ·ÈÏÒÔÉÏĞÅÏ¢ÕıÈ·ÎŞÎó   2.ÎÒ²»ÖªµÀÈçºÎĞŞ¸Ä
+call choice common [1][2]
+if "%choice%"=="1" call conf\dev-%product%.bat& goto PRE-2
+if "%choice%"=="2" goto PRE-3
+:PRE-4
+ECHOC {%c_a%}[¼ì²éÉè±¸ĞÅÏ¢]{%c_i%}{\n}
+call info adb
+if not "%product%"=="%info__adb__product%" (
+	if "%product%"=="16thPlus" (if "%info__adb__product%"=="16th" goto PRE-1)
+	if "%product%"=="16T" (if "%info__adb__product%"=="meizu16T" goto PRE-1)
+	if "%product%"=="mh2lm" (if "%info__adb__product%"=="mh2lm_5g" goto PRE-1)
+	if "%product%"=="alphaplus" (if "%info__adb__product%"=="alphalm" goto PRE-1)
+	if "%product%"=="linus" (
+		if "%info__adb__product%"=="bolt" goto PRE-1
+		if "%info__adb__product%"=="aura" goto PRE-1)
+	if "%product%"=="readboy_c18" (if "%info__adb__product%"=="msm8998" goto PRE-1)
+	ECHOC {%c_e%}ĞÍºÅ´íÎó. µ±Ç°Á¬½ÓµÄ»úĞÍ%info__adb__product%Óë¹¤¾ßÏäĞÍºÅ%product%²»Ò»ÖÂ. Èç¹ûÄãÈ·¶¨»úĞÍÎŞÎó, Çë°´ÈÎÒâ¼ü¼ÌĞø, ·ñÔòÇë²»Òª¼ÌĞø.{%c_i%}{\n}& pause>nul)
+:PRE-1
+set androidver=%info__adb__androidver%& call framwork conf dev-%product%.bat androidver %info__adb__androidver%
+if not "%parlayout%"=="aonly" call slot system chk
+if not "%parlayout%"=="aonly" set slot_use=%slot__cur%& set slot_use_oth=%slot__cur_oth%& call framwork conf dev-%product%.bat slot_use %slot__cur%& call framwork conf dev-%product%.bat slot_use_oth %slot__cur_oth%
+ECHOC {%c_i%}°²×¿°æ±¾: %androidver%  
+if not "%parlayout%"=="aonly" (ECHO.µ±Ç°²ÛÎ»: %slot_use%  ÁíÒ»²ÛÎ»: %slot_use_oth%) else (ECHO.)
+:PRE-2
+if not exist res\%product%\and\rec-%androidver%.img ECHOC {%c_e%}¹¤¾ßÏäÄÚÃ»ÓĞ°²×¿%androidver%µÄRecovery×ÊÔ´. Çë×ÔĞĞ×¼±¸ºÏÊÊµÄµÚÈı·½Recovery, Ê¹ÓÃ¹¤¾ßÏä"µ¼Èë×ÊÔ´"¹¦ÄÜµ¼Èë. {%c_h%}°´ÈÎÒâ¼üÖØÊÔ...{%c_i%}{\n}& pause>nul & ECHO.ÖØÊÔ... & goto PRE-2
+ECHOC {%c_h%}°´¼ü½øÈëFastbootÄ£Ê½ÊÇ±ØĞëÕÆÎÕµÄ²Ù×÷Ö®Ò». Çë²»Òª½èÖúÃüÁî, ÊÖ¶¯°´¼ü½«Éè±¸½øÈëFastbootÄ£Ê½.{%c_i%}{\n}& ECHO.Èç¹ûÎŞ·¨½øÈë, Çë²Î¿¼https://kdocs.cn/l/chnmEH8Ub9LT?f=201
+call chkdev fastboot rechk 1
+call info fastboot
+if not "%info__fastboot__unlocked%"=="yes" ECHOC {%c_e%}ÄãµÄÉè±¸ÉĞÎ´½âËøBLËø. ÇëÏÈ½âËøÔÙË¢»ú. ¹¤¾ßÏäÄÚÓĞ½âËøBL¹¦ÄÜ. {%c_h%}ÈÔÒª¼ÌĞø, Çë°´ÈÎÒâ¼ü...{%c_i%}{\n}& pause>nul
+::Ë¢ÈëDevcfg
+if exist res\%product%\woa\devcfg.img ECHOC {%c_a%}[Ë¢ÈëDevcfg]{%c_i%}{\n}& call write fastboot devcfg_ab res\%product%\woa\devcfg.img
+::±¸·İBoot,Ë¢ÈëTWRP
+if "%parlayout%"=="ab" (
+	ECHOC {%c_a%}[±¸·İBoot·ÖÇø]{%c_i%}{\n}
+	if "%fbb%"=="y" (
+		ECHO.ÁÙÊ±Æô¶¯Recovery... & call write fastbootboot res\%product%\and\rec-%androidver%.img
+		call chkdev recovery rechk %recwait%
+		ECHO.ÌáÈ¡Boot... & call read recovery boot_%slot_use% res\%product%\usr\boot_orig.img noprompt& call read recovery boot_%slot_use_oth% res\%product%\usr\boot_orig_%slot_use_oth%.img noprompt)
+	if "%fbb%"=="n" (
+		if "%fbss%"=="y" (
+			call slot fastboot set %slot_use_oth%
+			ECHO.ÁÙÊ±Ë¢ÈëRecoveryÖÁboot_%slot_use_oth%... & call write fastboot boot_%slot_use_oth% res\%product%\and\rec-%androidver%.img
+			call mindows f2r rechk %recwait%
+			ECHO.ÌáÈ¡Boot... & call read recovery boot_%slot_use% res\%product%\usr\boot_orig.img noprompt
+			if "%recss%"=="y" call slot recovery set %slot_use%
+			if "%recss%"=="n" (
+				call reboot recovery fastboot chk
+				call slot fastboot set %slot_use%
+				ECHO.ÁÙÊ±Ë¢ÈëRecoveryÖÁµ±Ç°²ÛÎ»boot_%slot_use%... & call write fastboot boot_%slot_use% res\%product%\and\rec-%androidver%.img
+				call mindows f2r rechk %recwait%))
+		if "%fbss%"=="n" (
+			ECHO.ÁÙÊ±Ë¢ÈëRecoveryÖÁµ±Ç°²ÛÎ»boot_%slot_use%... & call write fastboot boot_%slot_use% res\%product%\and\rec-%androidver%.img
+			call mindows f2r rechk %recwait%
+			ECHO.ÌáÈ¡Boot... & call read recovery boot_%slot_use_oth% res\%product%\usr\boot_orig.img noprompt))
+	if "%insttwrp%"=="y" (
+		ECHOC {%c_a%}[×¢ÈëRecovery]{%c_i%}{\n}& call imgkit recinst %framwork_workspace%\res\%product%\usr\boot_orig.img res\%product%\usr\boot.img %framwork_workspace%\res\%product%\and\rec-%androidver%.img noprompt
+		if "%instmagisk%"=="y" ECHOC {%c_a%}[MagiskĞŞ²¹]{%c_i%}{\n}& call imgkit magiskpatch %framwork_workspace%\res\%product%\usr\boot.img res\%product%\usr\boot.img tool\Android\magisk\26400.apk noprompt
+		ECHOC {%c_a%}[Ë¢ÈëBoot_%slot_use%]{%c_i%}{\n}& call write recovery boot_%slot_use% res\%product%\usr\boot.img
+		call reboot recovery recovery rechk %recwait%)
+	if "%insttwrp%"=="n" (
+		if "%instmagisk%"=="y" (ECHOC {%c_a%}[MagiskĞŞ²¹]{%c_i%}{\n}& call imgkit magiskpatch %framwork_workspace%\res\%product%\usr\boot_orig.img res\%product%\usr\boot.img tool\Android\magisk\26400.apk noprompt) else (copy res\%product%\usr\boot_orig.img res\%product%\usr\boot.img 1>nul || ECHOC {%c_e%}¸´ÖÆres\%product%\usr\boot_orig.imgµ½res\%product%\usr\boot.imgÊ§°Ü.{%c_i%}{\n}&& goto FATAL)
+		ECHOC {%c_a%}[×¢ÈëRecovery]{%c_i%}{\n}& call imgkit recinst %framwork_workspace%\res\%product%\usr\boot_orig.img tmp\boot.img %framwork_workspace%\res\%product%\and\rec-%androidver%.img noprompt
+		ECHOC {%c_a%}[Ë¢ÈëBoot_%slot_use%]{%c_i%}{\n}& call write recovery boot_%slot_use% tmp\boot.img
+		call reboot recovery recovery rechk %recwait%))
+if not "%parlayout%"=="ab" (
+	if "%parlayout%"=="aonly" set var=
+	if "%parlayout%"=="ab_rec" set var=_%slot_use%)
+if not "%parlayout%"=="ab" (
+	ECHOC {%c_a%}[Ë¢ÈëRecovery%var%]{%c_i%}{\n}
+	if "%fbf%"=="y" (
+		call write fastboot recovery res\%product%\and\rec-%androidver%.img
+		call mindows f2r rechk %recwait%)
+	if "%fbf%"=="n" (
+		call write fastbootboot res\%product%\and\rec-%androidver%.img
+		call chkdev recovery rechk %recwait%
+	    call write recovery recovery%var% res\%product%\and\rec-%androidver%.img)
+    ECHOC {%c_a%}[±¸·İBoot·ÖÇø]{%c_i%}{\n}& call read recovery boot%var% res\%product%\usr\boot_orig.img noprompt
+	if "%parlayout%"=="ab_rec" call read recovery boot_%slot_use_oth% res\%product%\usr\boot_orig_%slot_use_oth%.img noprompt
+	if "%instmagisk%"=="y" (ECHOC {%c_a%}[MagiskĞŞ²¹]{%c_i%}{\n}& call imgkit magiskpatch %framwork_workspace%\res\%product%\usr\boot_orig.img res\%product%\usr\boot.img tool\Android\magisk\26400.apk noprompt) else (copy res\%product%\usr\boot_orig.img res\%product%\usr\boot.img 1>nul || ECHOC {%c_e%}¸´ÖÆres\%product%\usr\boot_orig.imgµ½res\%product%\usr\boot.imgÊ§°Ü.{%c_i%}{\n}&& goto FATAL)
+	ECHOC {%c_a%}[Ë¢ÈëBoot%var%]{%c_i%}{\n}& call write recovery boot%var% res\%product%\usr\boot.img)
+
+========== END OF REPORT ==========
