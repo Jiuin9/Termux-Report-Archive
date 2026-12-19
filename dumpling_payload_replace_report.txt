@@ -1,0 +1,79 @@
+OnePlus 5T payload replacement
+Sat Dec 19 21:32:19 CST 2026
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 40466960 bytes (39 MiB)
+
+Extracting archive: /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+--
+Path = /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+Type = zip
+Physical Size = 40466960
+
+Everything is Ok
+
+Folders: 2
+Files: 157
+Size:       107096048
+Compressed: 40466960
+update-binary preserved; GPT write path requires manual audit.
+
+DEVICE CONFIG:
+DEVICE_CODE="dumpling"
+WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+DEVICE_NAME="OnePlus 5T"
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+
+UEFI IMAGE:
+dc75c79e2c4be0d1d24ff40406226cab39b3b90c1408e08dc54b3a7ae9052870  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+
+DRIVER FILE COUNT: 157
+
+PE IMAGE:
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive:
+47 folders, 172 files, 471592346 bytes (450 MiB)
+
+Creating archive: /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+
+Add new data to archive: 47 folders, 172 files, 471592346 bytes (450 MiB)
+
+
+Files read from disk: 172
+Archive size: 382572506 bytes (365 MiB)
+Everything is Ok
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382572506 bytes (365 MiB)
+
+Testing archive: /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+--
+Path = /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+Type = zip
+Physical Size = 382572506
+
+Everything is Ok
+
+Folders: 47
+Files: 172
+Size:       471592346
+Compressed: 382572506
+
+OUTPUT: /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+ZIP SIZE: 382572506 bytes
+ZIP SHA256:
+5472d74f95ee8e7e8f6006dc48a21f819c51eb5dc33310a2e8057f200590f158  /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+
+STATUS: PAYLOAD REPLACED; NOT VERIFIED FOR FLASHING.
+GPT layout, partition numbers, boot-slot handling and recovery write operations remain unverified.
