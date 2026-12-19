@@ -1,0 +1,243 @@
+===== DUMPLING CONFIG =====
+===== DEVICE CONFIG CONTENT =====
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/conf/dev.csv
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/conf/fixed.bat
+===== INSTALLER REFERENCES =====
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/conf/dev.csv:2:[product],[model],[brand],[woaplan],[parlayout],[recwait],[disktype],[lunnum],[datadisk],[uefidtb],[msm],[sysswitch],[f2r],[bbpbak],[setmaxparnum],[instmagisk_bak],[instmagisk],[fbf],[fbb],[fbss],[recss],[insttwrp],[introduction],[done]
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/conf/dev.csv:111:,,vivo,,,,,,,,esp,,,,,,,,,,,,,
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/framwork.bat:227:call write adbpush tool\Android\parted parted program_su
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/framwork.bat:228:call write adbpush tool\Android\sgdisk sgdisk program_su
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:77:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:78:::call framwork adbpre parted
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:107:::if "%chkdev__all__mode%"=="system" echo.su>tmp\cmd.txt& echo../data/local/tmp/parted %diskpath% p>>tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:108:::if "%chkdev__all__mode%"=="recovery" echo../parted %diskpath% p>tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:123:if "%chkdev__all__mode%"=="system" echo.su>tmp\cmd.txt& echo../data/local/tmp/sgdisk -p %diskpath% >>tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:124:if "%chkdev__all__mode%"=="recovery" echo../sgdisk -p %diskpath% >tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:150:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:167:if "%chkdev__all__mode%"=="system" echo.su>tmp\cmd.txt& echo../data/local/tmp/sgdisk -p %diskpath% >>tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/info.bat:168:if "%chkdev__all__mode%"=="recovery" echo../sgdisk -p %diskpath% >tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:106::MOUNTWINPARREC-ESP
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:497::CLEANUPESPREC
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:499:set logger=mindows.bat-cleanupesprec
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:502::CLEANUPESPREC-1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:506:call write adbpush tool\esp_empty.img esp_empty.img common
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:540:if "%msm%"=="esp" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:541:    call write fastboot mindowsesp res\%product%\woa\msmesp.img
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:543:    call open pic pic\entermsm-esp.jpg)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:547:    if "%parlayout%"=="aonly" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:550:    if "%parlayout:~0,2%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:558:if "%msm%"=="esp" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:559:    call write fastboot mindowsesp res\%product%\woa\msmesp.img
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:560:    if "%parlayout%"=="aonly" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:563:    if "%parlayout:~0,2%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:567:    call open pic pic\entermsm-esp.jpg)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:571:    if "%parlayout%"=="aonly" call write recovery boot %target%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:572:    if "%parlayout:~0,2%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:577:if "%msm%"=="esp" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:578:    call write recovery mindowsesp res\%product%\woa\msmesp.img
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:579:    if "%parlayout%"=="aonly" call mindows flashuefi recovery boot
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:580:    if "%parlayout:~0,2%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:584:    call open pic pic\entermsm-esp.jpg)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:608::ACTIVEESPREC
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:610:set logger=mindows.bat-activeesprec
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:613::ACTIVEESPREC-1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:615:call framwork adbpre parted
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:622::ACTIVEESPMSM
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:624:set logger=mindows.bat-activeespmsm
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:627::ACTIVEESPMSM-1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:706:set mode=%var2%& set espinfo=%var3%& set wininfo=%var4%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:722:call mindows mountwinparrec esp %espinfo%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:822:blktool.exe -n -N userdata -A gpt --print-disk --print-media 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:834::CHKMSMDEV-ESP
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:836:set esp_exist=y
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:837:set esp_parnum=unknown
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:838:set esp_volnum=unknown
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:839:set esp_ltr=unknown
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:840:blktool.exe -n -N mindowsesp -D %disknum% -A gpt --print-part --print-media 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:843:if "%esp_exist%"=="n" goto CHKMSMDEV-WIN
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:844:for /f "tokens=1 delims= " %%a in ('type tmp\output.txt ^| find " usb"') do set esp_parnum=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:846:echo.sel dis %disknum% 1>tmp\cmd.txt & echo.sel par %esp_parnum% 1>>tmp\cmd.txt & echo.detail par 1>>tmp\cmd.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:851:blktool.exe -n -D %disknum% -P %esp_parnum% -A gpt --print-mount 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:853:find ":\" "tmp\output.txt" 1>nul 2>nul || set esp_ltr=blank&& goto CHKMSMDEV-ESP-1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:854:for /f "tokens=1 delims=:\" %%a in ('type tmp\output.txt ^| find ":\"') do set esp_ltr=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:855::CHKMSMDEV-ESP-1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:909:ENDLOCAL & set mindows__chkmsmdev__disknum=%disknum%& set mindows__chkmsmdev__esp_exist=%esp_exist%& set mindows__chkmsmdev__esp_parnum=%esp_parnum%& set mindows__chkmsmdev__esp_volnum=%esp_volnum%& set mindows__chkmsmdev__esp_ltr=%esp_ltr%& set mindows__chkmsmdev__win_exist=%win_exist%& set mindows__chkmsmdev__win_parnum=%win_parnum%& set mindows__chkmsmdev__win_volnum=%win_volnum%& set mindows__chkmsmdev__win_ltr=%win_ltr%& set mindows__chkmsmdev__dat_exist=%dat_exist%& set mindows__chkmsmdev__dat_parnum=%dat_parnum%& set mindows__chkmsmdev__dat_volnum=%dat_volnum%& set mindows__chkmsmdev__dat_ltr=%dat_ltr%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1130:call framwork adbpre parted
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1133:    call par bakpartable dev/block/sda %folderpath%\sda-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1134:    call par bakpartable dev/block/sdb %folderpath%\sdb-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1135:    call par bakpartable dev/block/sdc %folderpath%\sdc-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1136:    call par bakpartable dev/block/sdd %folderpath%\sdd-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1137:    call par bakpartable dev/block/sde %folderpath%\sde-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1138:    call par bakpartable dev/block/sdf %folderpath%\sdf-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1139:    if "%lunnum%"=="7" call par bakpartable dev/block/sdg %folderpath%\sdg-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/mindows.bat:1158:    call par bakpartable dev/block/mmcblk0 %folderpath%\mmcblk0-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:20:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:21:call write adbpush %filepath% bff_sgdiskpartable.bak common
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:23:adb.exe shell ./sgdisk -l %write__adbpush__filepath% %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:38:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:39:adb.exe shell ./sgdisk -b ./bff_sgdiskpartable.bak %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:53:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:72:adb.exe shell ./sgdisk -n %parnum%:%parstart_sec%:%parend_sec% %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:77:adb.exe shell ./sgdisk -c %parnum%:%parname% %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:82:adb.exe shell ./sgdisk -t %parnum%:%partype% %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:96:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:105:adb.exe shell ./sgdisk -d %parnum% %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:120:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/par.bat:123:adb.exe shell ./sgdisk --resize-table=%target% %diskpath% 1>tmp\output.txt 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Unattend.xml:30:			<UserData>
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Unattend.xml:34:			</UserData>
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Windows/Notepad3/Notepad3.ini:57:;ExtendedWhiteSpaceChars=
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Windows/Notepad3/Themes/Dark.ini:28:Whitespace (Colors, Size 0-12)=fore:#666600
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Windows/Notepad3/Themes/Dark.ini:45:2nd Whitespace (Colors, Size 0-12)=fore:#666600; back:#252526
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Windows/Notepad3/Themes/Obsidian.ini:19:Whitespace (Colors, Size 0-12)=fore:#FF4000
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/tool/Windows/Notepad3/Themes/Obsidian.ini:32:2nd Whitespace (Colors, Size 0-12)=fore:#FF4000
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:324:if not "%parlayout%"=="aonly" set var=_ab
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:990:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1037:if "%choice%"=="2" goto RECPARTABLE-SGDISKBAKFILE-FROMTOOLBOX
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1038:if "%choice%"=="3" goto RECPARTABLE-SGDISKBAKFILE-FROMUSER
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1042:call info par esp back
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1048:call info par mindowsesp back
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1058:call info par userdata back
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1062:for /f %%a in ('numcomp.exe %parstart_esp% %parstart_win%') do set var=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1063:if "%var%"=="greater" (set target=%parstart_win%) else (set target=%parstart_esp%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1066:for /f %%a in ('numcomp.exe %target% %parstart_mindowsesp%') do set var=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1067:if "%var%"=="greater" (set target=%parstart_mindowsesp%) else (set target=%target%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1074:for /f %%a in ('numcomp.exe %target% %parstart_userdata%') do set var=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1075:if "%var%"=="greater" (set target=%parstart_userdata%) else (set target=%target%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1078:for /f %%a in ('numcomp.exe %parend_esp% %parend_win%') do set var=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1079:if "%var%"=="less" (set target=%parend_win%) else (set target=%parend_esp%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1082:for /f %%a in ('numcomp.exe %target% %parend_mindowsesp%') do set var=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1083:if "%var%"=="less" (set target=%parend_mindowsesp%) else (set target=%target%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1090:for /f %%a in ('numcomp.exe %target% %parend_userdata%') do set var=%%a
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1091:if "%var%"=="less" (set target=%parend_userdata%) else (set target=%target%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1094:call par mk %diskpath_userdata% userdata %partype_userdata% %parstart% %parend%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1098::RECPARTABLE-SGDISKBAKFILE-FROMTOOLBOX
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1101::RECPARTABLE-SGDISKBAKFILE-FROMTOOLBOX-1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1102:call framwork adbpre sgdisk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1119:set sgdiskbakfile_path=res\%product%\and\opt-%rom%\%datadisk%-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1120:goto RECPARTABLE-SGDISKBAKFILE
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1121::RECPARTABLE-SGDISKBAKFILE-FROMUSER
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1123:if "%var%"=="" goto RECPARTABLE-SGDISKBAKFILE-FROMUSER-SEL
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1124:set sgdiskbakfile_path=%framwork_workspace%\res\%product%\usr\partablebak\%var%\%datadisk%-sgdisk.bak
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1125:if not exist %sgdiskbakfile_path% goto RECPARTABLE-SGDISKBAKFILE-FROMUSER-SEL
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1130:if "%choice%"=="2" goto RECPARTABLE-SGDISKBAKFILE-FROMUSER-SEL
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1131::RECPARTABLE-SGDISKBAKFILE-FROMUSER-SEL
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1133:set sgdiskbakfile_path=%sel__file_path%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1135:goto RECPARTABLE-SGDISKBAKFILE
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1136::RECPARTABLE-SGDISKBAKFILE
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1180:adb.exe shell ./dmsetup remove -f userdata 1>>%logfile% 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1263:if "%parlayout%"=="aonly" call write %chkdev__all__mode% recovery %recpath% & goto FLASHREC-DONE
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1265:if "%parlayout%"=="ab" call write %chkdev__all__mode% boot_%slot__cur% tmp\toolbox-flashrec-twrpboot.img
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1266:if "%parlayout%"=="ab_rec" call write %chkdev__all__mode% recovery_%slot__cur% %recpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1309:if "%parlayout%"=="aonly" call write %chkdev__all__mode% boot %filepath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1310:if not "%parlayout%"=="aonly" call write %chkdev__all__mode% boot_%slot__cur% %filepath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1343:if "%parlayout%"=="aonly" call mindows flashuefi %chkdev__all__mode% boot
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1344:if not "%parlayout%"=="aonly" call mindows flashuefi %chkdev__all__mode% boot_%slot__cur%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1541:call mindows setpartypemsm %mindows__chkmsmdev__disknum% par %mindows__chkmsmdev__esp_parnum% ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1546:call mindows formatparmsm %mindows__chkmsmdev__disknum% par %mindows__chkmsmdev__esp_parnum% FAT32
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1547:call mindows createwinbootenv msm %mindows__chkmsmdev__esp_ltr% %mindows__chkmsmdev__win_ltr%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1548:call mindows setpartypemsm %mindows__chkmsmdev__disknum% par %mindows__chkmsmdev__esp_parnum% c12a7328-f81f-11d2-ba4b-00a0c93ec93b
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1553:call info par mindowsesp
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1554:set esppath=%info__par__path%& set espdiskpath=%info__par__diskpath%& set espnum=%info__par__num%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1558:call clean formatfat32 path:%esppath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1560:call mindows createwinbootenv rec %esppath% %winpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:1561:call mindows activeesprec %espdiskpath% %espnum%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/bin/toolbox.bat:2080:if "%mindows__chkmsmdev__esp_exist%"=="y" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:160:if not "%parlayout%"=="aonly" call slot system chk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:161:if not "%parlayout%"=="aonly" set slot_use=%slot__cur%& set slot_use_oth=%slot__cur_oth%& call framwork conf dev-%product%.bat slot_use %slot__cur%& call framwork conf dev-%product%.bat slot_use_oth %slot__cur_oth%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:173:if "%parlayout%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:205:if not "%parlayout%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:206:	if "%parlayout%"=="aonly" set var=
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:207:	if "%parlayout%"=="ab_rec" set var=_%slot_use%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:208:if not "%parlayout%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:218:	if "%parlayout%"=="ab_rec" call read recovery boot_%slot_use_oth% res\%product%\usr\boot_orig_%slot_use_oth%.img noprompt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:264:call info par esp back
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:270:call info par mindowsesp back
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:283:set userdata_size_min=1048576& set woa_size_min=15728640
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:285:call info par userdata fail
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:286:set userdata_size=%info__par__size%& set userdata_start=%info__par__start%& set userdata_end=%info__par__end%& set userdata_diskpath=%info__par__diskpath%& set userdata_parnum=%info__par__num%& set userdata_partype=%info__par__type%& set disksecsize_b=%info__par__disksecsize%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:289:call calc p var nodec %userdata_size_min% %woa_size_min%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:294:call calc kb2gb userdata_size_gb nodec %userdata_size%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:296:call calc kb2gb userdata_size_min_gb nodec %userdata_size_min%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:306:call calc p new_userdata_start nodec %userdata_start% %woa_size%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:307:set new_userdata_end=%userdata_end%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:308:set mindowsesp_start=%userdata_start%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:309:call calc p mindowsesp_end nodec %mindowsesp_start% 307200
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:312:call calc p mindowswin_start nodec %mindowsesp_end% %var%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:313:call calc s mindowswin_end nodec %new_userdata_start% %var%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:316:call calc s mindowsdat_end nodec %new_userdata_start% %var%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:318:call calc p mindowswin_start nodec %mindowsesp_end% %var%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:329:call info par userdata fail
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:330:set userdata_size=%info__par__size%& set userdata_start=%info__par__start%& set userdata_end=%info__par__end%& set userdata_diskpath=%info__par__diskpath%& set userdata_parnum=%info__par__num%& set userdata_partype=%info__par__type%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:350:call calc p new_userdata_start nodec %userdata_start% %mindowspe_size%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:351:set new_userdata_end=%userdata_end%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:352:set mindowspe_start=%userdata_start%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:353:set mindowspe_end=%new_userdata_start%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:357:::ECHO.%mindowsesp_start% %mindowsesp_end%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:360:::ECHO.%new_userdata_start% %new_userdata_end%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:362:::ECHO.%userdata_start% %userdata_end%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:364:::ECHO.%new_userdata_start% %new_userdata_end%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:375:	call par setmaxparnum %userdata_diskpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:393:adb.exe shell ./dmsetup remove -f userdata 1>>%logfile% 2>&1
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:394:call clean formatext4 name:userdata
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:466:	call mindows setpartypemsm %mindows__chkmsmdev__disknum% par %mindows__chkmsmdev__esp_parnum% ebd0a0a2-b9e5-4433-87c0-68b6b72699c7
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:473:	call mindows formatparmsm %mindows__chkmsmdev__disknum% par %mindows__chkmsmdev__esp_parnum% fat32
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:495:	call info par mindowsesp fail
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:496:	set inst_mindowsesp_parpath=%info__par__path%& set inst_mindowsesp_diskpath=%info__par__diskpath%& set inst_mindowsesp_parnum=%info__par__num%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:501:	call clean formatfat32 path:%inst_mindowsesp_parpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:502:	::call mindows cleanupesprec %inst_mindowsesp_parpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:537:		call mindows createwinbootenv msm %mindows__chkmsmdev__esp_ltr% %mindows__chkmsmdev__win_ltr%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:538:		call mindows setpartypemsm %mindows__chkmsmdev__disknum% par %mindows__chkmsmdev__esp_parnum% c12a7328-f81f-11d2-ba4b-00a0c93ec93b)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:540:		call mindows createwinbootenv rec %inst_mindowsesp_parpath% %inst_mindowswin_parpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:541:		call mindows activeesprec %inst_mindowsesp_diskpath% %inst_mindowsesp_parnum%)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:561:if "%parlayout%"=="aonly" call mindows flashuefi %chkdev__all__mode% boot
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:562:if "%parlayout:~0,2%"=="ab" (
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:578:call info par mindowsesp fail
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:579:set inst_mindowsesp_parpath=%info__par__path%& set inst_mindowsesp_diskpath=%info__par__diskpath%& set inst_mindowsesp_parnum=%info__par__num%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:582:if "%parlayout%"=="aonly" call info par boot fail
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:583:if "%parlayout%"=="aonly" set inst_boot_parpath=%info__par__path%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:584:if "%parlayout:~0,2%"=="ab" call slot recovery chk
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:585:if "%parlayout:~0,2%"=="ab" call info par boot_%slot__cur% fail
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:586:if "%parlayout:~0,2%"=="ab" set inst_boot_parpath=%info__par__path%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:589:call clean formatfat32 path:%inst_mindowsesp_parpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:590:::call mindows cleanupesprec %inst_mindowsesp_parpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:601:call mindows createwinbootenv rec %inst_mindowsesp_parpath% %inst_mindowswin_parpath%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:602:call mindows activeesprec %inst_mindowsesp_diskpath% %inst_mindowsesp_parnum%
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:635:if "%disktype%"=="EMMC" adb.exe shell ./sgdisk -p /dev/block/mmcblk0 1>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:637:	adb.exe shell ./sgdisk -p /dev/block/sda 1>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:638:	adb.exe shell ./sgdisk -p /dev/block/sdb 1>>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:639:	adb.exe shell ./sgdisk -p /dev/block/sdc 1>>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:640:	adb.exe shell ./sgdisk -p /dev/block/sdd 1>>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:641:	adb.exe shell ./sgdisk -p /dev/block/sde 1>>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:642:	adb.exe shell ./sgdisk -p /dev/block/sdf 1>>tmp\output.txt
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:643:	if "%lunnum%"=="7" adb.exe shell ./sgdisk -p /dev/block/sdg 1>>tmp\output.txt)
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:667:if "%parlayout%"=="aonly" call mindows flashuefi recovery boot
+/storage/emulated/0/1Mindows/Mindows工具箱V8.7zMindows工具箱V8/Mindows一键安装.bat:668:if "%parlayout:~0,2%"=="ab" (
+===== ANDRES RESOURCES =====
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-parted.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.bak
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.txt
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/info.bat
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-10.img
+/data/data/com.termux/files/home/dumpling_woa_build/source/andres/rec-9.img
+===== WOA RESOURCES =====
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/msm-common.img
+/data/data/com.termux/files/home/dumpling_woa_build/source/woares/uefi-common.img
+===== WINDOWS IMAGES =====
+-rw-rw----. 1 u0_a246 media_rw 337M Dec 16 22:12 /storage/emulated/0/1ROM/Arm_Windows/sources/boot.wim
+-rw-rw----. 1 u0_a246 media_rw 3.3G Dec 16 22:12 /storage/emulated/0/1ROM/Arm_Windows/sources/install.wim
