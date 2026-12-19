@@ -1,0 +1,513 @@
+===== UPDATE-BINARY: DEVICE / PARTITION / GPT =====
+          fi
+        done
+        last_selection=$selection
+      fi
+    elif [ $key_result -eq 1 ]; then
+      #ui_print " "
+      #print_line
+      #print_centered "You selected: ${options[selection]}"
+      #print_line
+      ui_print " "
+      break
+    fi
+  done
+  return $selection
+}
+
+verify_device() {
+  current="$(getprop ro.product.device)"
+  if [ "$current" != "$DEVICE_CODE" ]; then
+    print_exit
+    print_centered "This script is only for $DEVICE_CODE "
+    nl_print_centered "Your device is: $current"
+    exit 1
+  fi
+}
+
+round() { awk "BEGIN {print int($1 + 0.5)}"; }
+
+verify_part() {
+  UD_PATH="$BASE_PATH/userdata" # Userdata partition block name (same for all devices)
+  if [ ! -e "$WIN_PATH" ] || [ ! -e "$ESP_PATH" ]; then
+    abort "Required partition(s) ($WIN_PATH and/or $ESP_PATH) do not exist."
+  fi
+  local UD_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$UD_PATH") / 1e9}")
+  local WIN_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$WIN_PATH") / 1e9}")
+  local ESP_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$ESP_PATH") / 1e6}")
+  local UD_R=$(round "$UD_GB")
+  local WIN_R=$(round "$WIN_GB")
+  local ESP_R=$(round "$ESP_GB")
+  print_centered "Userdata Size: ${UD_R}GB"
+  print_centered "ESP Size: ${ESP_R}MB"
+  print_centered "Windows Size: ${WIN_R}GB"
+  if [ "$WIN_R" -ge "$WIN_MIN_SIZE" ] && [ "$ESP_R" -ge "$ESP_MIN_SIZE" ]; then
+    print_centered "Partitions verified & meets requirements"
+  else
+    print_exit
+    print_centered "Partition size doesn't meet requirements."
+    nl_print_centered "Minimum ${WIN_MIN_SIZE}GB for Windows and ${ESP_MIN_SIZE}MB for ESP partition size are required."
+    exit 1
+  fi
+}
+
+run_gptfix() {
+  for d in /dev/block/sd?; do
+    if [ -b "$d" ]; then print_centered "Fixing GPT on $d"
+        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+    fi
+  done
+}
+
+verify_battery() {
+  [ "$CURRENT_BATTERY" -ge "$REQUIRED_BATTERY" ]
+}
+
+backup_partitions() {
+  slot=$(getprop ro.boot.slot_suffix)
+  for part in "$@"; do
+    if [[ "$part" == "boot" || "$part" == "dtbo" || "$part" == "vendor_boot" ]]; then
+      if [ -n "$slot" ] && [ -e "$BASE_PATH/${part}${slot}" ]; then
+        part="${part}${slot}"
+      fi
+    fi
+
+    if [ -e "$BASE_PATH/$part" ]; then
+      dd if="$BASE_PATH/$part" of="$IMG_BACKUP_FOLDER/$part.img" bs=8M
+    fi
+  done
+  for j in /sdcard /external_sd /usbstorage /usb_otg; do
+    if [ -d "$j" ]; then
+      mkdir -p "$j/WinInstaller"
+      cp -rf "$IMG_BACKUP_FOLDER" "$j/WinInstaller" 2>/dev/null
+    fi
+  done
+}
+
+is_windows_installed() {
+
+===== UPDATE-BINARY: BACKUP / BOOT CHECK =====
+        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+    fi
+  done
+}
+
+verify_battery() {
+  [ "$CURRENT_BATTERY" -ge "$REQUIRED_BATTERY" ]
+}
+
+backup_partitions() {
+  slot=$(getprop ro.boot.slot_suffix)
+  for part in "$@"; do
+    if [[ "$part" == "boot" || "$part" == "dtbo" || "$part" == "vendor_boot" ]]; then
+      if [ -n "$slot" ] && [ -e "$BASE_PATH/${part}${slot}" ]; then
+        part="${part}${slot}"
+      fi
+    fi
+
+    if [ -e "$BASE_PATH/$part" ]; then
+      dd if="$BASE_PATH/$part" of="$IMG_BACKUP_FOLDER/$part.img" bs=8M
+    fi
+  done
+  for j in /sdcard /external_sd /usbstorage /usb_otg; do
+    if [ -d "$j" ]; then
+      mkdir -p "$j/WinInstaller"
+      cp -rf "$IMG_BACKUP_FOLDER" "$j/WinInstaller" 2>/dev/null
+    fi
+  done
+}
+
+is_windows_installed() {
+        if echo "$line" | grep -q "Extracting file data.*%"; then
+            percent=$(echo "$line" | grep -o '[0-9]*%' | tr -d '%')
+            if [ -n "$percent" ]; then
+                set_progress_percent "$percent"
+            fi
+        fi
+    done
+}
+
+verify_boot() {
+  print_centered "Verifying current boot partition"
+  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+
+  if [ -n "$size" ] && [ "$size" -lt 5000000 ]; then
+    abort "Active slot has UEFI boot image"
+  else
+    print_centered "Active slot has Android boot image"
+    print_line
+    print_centered "Backing up critical partitions to WinInstaller folder"
+    backup_partitions $PARTITION_BACKUP
+  fi
+}
+
+rm -rf "$UPD_TEMP_FOLDER"
+mkdir -p "$UPD_TEMP_FOLDER"
+mkdir -p "$IMG_BACKUP_FOLDER"
+mkdir -p "$WIN_MOUNT_FOLDER"
+
+package_extract_file "wininstaller.conf" "$CONFIG_FILE" || {
+    ui_print " "
+    ui_print " Error: WinInstaller configuration file not found or empty"
+    ui_print " " 
+    ui_print " Make sure you have the file (wininstaller.conf) in the main directory with all configurations"
+    ui_print " " 
+    exit 1
+}
+
+package_extract_file "META-INF/com/google/android/updater-script" "$UPD_TEMP_FOLDER/updater-script" || {
+    ui_print " Cannot extract updater-script. Do you have it in package?"
+    exit 1
+}
+
+for b in gdisk ntfsfix wimlib-imagex; do
+    package_extract_file "META-INF/com/bin/$b" "$UPD_TEMP_FOLDER/$b"
+done
+
+chmod -R 0777 "$UPD_TEMP_FOLDER"
+
+# Source the updater-script (Only if it's a valid shell script)
+if grep -q "^#!/" "$UPD_TEMP_FOLDER/updater-script"; then
+    . "$UPD_TEMP_FOLDER/updater-script" "$@"
+else
+    ui_print " Error: updater-script is not a shell script"
+    exit 1
+fi
+exit $?
+
+===== UPDATER-SCRIPT: COMPLETE =====
+#!/sbin/bash
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================= Load Config =================
+source "$CONFIG_FILE"
+# ======================= UI Prints / Functions / Execution ========================
+# NOTE: 95% of code moved to update-binary functions for modularity/no need changes
+# TO-DO: Add multi-language support for the print.
+#       Will implement this after figuring out proper handling of volume key input
+#       along with a timeout mechanism for user selections
+
+print_line = # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+print_centered "Welcome to WinInstaller for $DEVICE_NAME"
+print_centered "Version: $WI_VERSION"
+print_centered "Build date: $BUILD_DATE"
+print_centered "Made by: Kumar_Jy & ArKT"
+print_centered "Help and suggestions by: Sog, Andre_grams"
+print_centered "Drivers & UEFI: $MAINTAINER"
+print_line =
+verify_device
+print_centered "Verifying required Partitions"
+verify_part
+print_line # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+print_centered "Checking battery status"
+if verify_battery; then
+print_centered "Battery percentage is sufficient: $CURRENT_BATTERY%"
+else
+print_centered "Battery below $REQUIRED_BATTERY%, proceed at your own risk"
+print_centered "Device may brick if battery dies mid-install"
+print_line
+batteryask=("Option 1: Exit" "Option 2: Continue anyway")
+navigate_menu_timeout "${batteryask[@]}"
+case "$selection" in
+  0)
+    abort "Battery is below $REQUIRED_BATTERY%, exiting ..."
+    ;;
+  1)
+    print_line
+    print_centered "Proceeding anyway with $CURRENT_BATTERY% battery"
+    ;;
+esac
+fi
+print_line
+verify_boot
+print_line
+print_centered "Fixing GPT"
+aio_progress 0.5 10   # start progress from 0% to 50% in 10 seconds
+run_gptfix
+print_line
+print_centered "Checking if Windows is already installed"
+print_line
+if is_windows_installed; then
+print_centered "Windows is already installed"
+print_line
+aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+winask=("Option 1: Driver update/install only" "Option 2: Windows re-install (with format)")
+navigate_menu_timeout "${winask[@]}"
+case "$selection" in
+  0)
+    if is_partition_rw; then
+    print_line
+    print_centered "Skipping format and copy steps"
+    print_centered "and processing for driver installation"
+    else
+    print_exit
+    print_centered "Error: Partition is read-only"
+    nl_print_centered "Go to Windows then reboot into Android and try again"
+    umount "$WIN_PATH"
+    exit 1
+    fi
+    ;;
+  1)
+    aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+    print_line
+    print_centered "You chose to reinstall Windows"
+    print_centered "Proceeding with formatting and installation"
+    print_line
+    Windows_Installation
+    ;;
+  esac
+else
+aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+print_centered "Windows is not yet installed"
+print_centered "Proceeding with Windows installation"
+print_line
+Windows_Installation
+fi
+if ! is_windows_installed; then
+print_exit
+print_centered "$SELECTED_EDITION failed to install "
+print_centered "ESD/WIM file may be corrupted..."
+nl_print_centered "Reboot to Android and check the ESD/WIM file."
+umount "$WIN_PATH"
+exit 1
+fi
+# Not sure if I'll make any improvements/modular here, but may be as of now currently doesn't seem necessary
+# Already handled non-A/B device support in a one-liner
+aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+aio_progress 0.95 50  # moves progress from 50% to 95% in 50 seconds
+print_line
+print_centered "Extracting installation File";
+package_extract_folder "installer" "$WIN_MOUNT_FOLDER" || { abort "Error extracting installation file"; }
+print_line
+print_centered "Verifying Checksum for Installer"
+(cd $WIN_MOUNT_FOLDER/installer && sha256sum -c sha256sum) || { abort "Checksum verification failed, zip file is corrupted, download it again"; }
+print_centered "Checksum verification success"
+print_line
+for var in ESP_PART_NAME ESP_PART_NO DEVICE_NAME WI_VERSION BUILD_DATE SECURE_BOOT MAINTAINER; do
+  eval value=\$$var
+  sed -i "s|^set $var=.*|set $var=$value|" "$PE_INSTALLER"
+done
+package_extract_folder "ToolBox" "$WIN_MOUNT_FOLDER"
+mv "$WIN_MOUNT_FOLDER/ToolBox" "$WIN_MOUNT_FOLDER/Toolbox"
+package_extract_file "woahelper.apk" "/sdcard/woahelper.apk"
+print_line
+print_centered "Flashing UEFI image"
+rm -rf /sdcard/UEFI
+mkdir -p /sdcard/UEFI
+dd if="$WIN_MOUNT_FOLDER/installer/uefi.img" of="/sdcard/UEFI/uefi.img" bs=1M || { abort "Error copying uefi.img"; }
+dd if="/sdcard/WinInstaller/backup/boot$(getprop ro.boot.slot_suffix).img" of="$WIN_MOUNT_FOLDER/boot.img" bs=16M || { abort "Error copying boot.img in Windows"; }
+dd if="$WIN_MOUNT_FOLDER/installer/pe.img" of="$BASE_PATH/esp" bs=16M || { abort "Error flashing WinPE.img"; }
+if [ -f "$WIN_MOUNT_FOLDER/installer/uefiboot.img" ]; then
+    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefiboot.img"
+else
+    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefi.img"
+fi
+dd if="$UEFI_IMG" of="$BASE_PATH/boot$(getprop ro.boot.slot_suffix)" bs=1M || { abort "Error flashing uefi on boot partition"; }
+umount "$WIN_PATH" "$ESP_PATH"
+sleep 1
+print_line =
+print_centered "Flashing completed. Now reboot to the system"
+print_centered "Installation will start automatically"
+print_line =
+print_centered "If it fails, don't flash it again"
+print_centered "Ask for help on Telegram: @wininstaller"
+print_centered "Thanks to all WOA Developers & Maintainers"
+print_line =
+exitask=("Option 1: Reboot device" "Option 2: Exit")
+navigate_menu_timeout "${exitask[@]}"
+case "$selection" in
+  0)
+    print_line
+    print_centered "Your device will reboot now!"
+    print_line
+    sleep 1
+	  reboot
+    ;;
+  1)
+    print_line
+    print_centered "WinInstaller nuke done!"
+    print_line
+    exit
+    ;;
+esac
+exit
+
+===== INSTALL.BAT: COMPLETE =====
+@echo off
+:: Check if font has already been set because if not then it will loop
+if "%1" neq "nofont" (
+    :: CMD font size set to approx. 34 in hex 0x00220000
+    reg add "HKCU\Console" /v FontSize /t REG_DWORD /d 0x00220000 /f >nul 2>&1
+	:: maximize CMD window
+    reg add "HKCU\Console" /v WindowSize /t REG_DWORD /d 0x00190050 /f >nul 2>&1
+    reg add "HKCU\Console" /v WindowPosition /t REG_DWORD /d 0x00000000 /f >nul 2>&1
+    :: re-run the batch file with a flag so it doesn't loop
+    start "" /wait cmd /c "%~f0" nofont
+    exit /b
+)
+
+setlocal enabledelayedexpansion
+:: Set console max char to 99 (as best for 34 font size) so the text can be wrapped to next line
+::mode con: cols=99
+mode 800
+:: wininstaller.conf variables
+set ESP_PART_NAME=
+set ESP_PART_NO=
+set WI_VERSION=
+set BUILD_DATE=
+set DEVICE_NAME=
+set SECURE_BOOT=
+set MAINTAINER=
+echo(
+echo ============================================================
+echo     Welcome to Windows Installation in %DEVICE_NAME%    
+echo              Version: %WI_VERSION%              
+echo              Date   : %BUILD_DATE%                           
+echo              Made by: Kumar_Jy, ArKT, bibarub                          
+echo     Help and suggestions: Sog, Andre_grams.        
+echo     Drivers And UEFI: %MAINTAINER%
+echo ============================================================
+echo(
+if not exist "%~d0\boot.img" echo Failed to find the boot image. & goto fail
+if not exist "%~dp0sta.exe" echo Failed to find sta.exe. & goto fail
+"%~dp0sta" -p "%~d0\boot.img" -n || echo Failed to flash the boot image. && goto fail
+
+echo(
+echo ============================================================
+echo             Checking for Windows installation...
+echo ============================================================
+echo(
+echo Running CHKDSK to fix NTFS volume...
+chkdsk %~d0 /F /X
+echo CHKDSK complete.
+echo(
+
+rem Check if Windows is already installed
+if exist "%~d0\Windows\explorer.exe" (
+    echo Windows is already installed.
+    goto formatAndAssign
+) else (
+    echo Windows is not installed
+    goto fail
+)
+
+:formatAndAssign
+echo ============================================================
+echo           Formatting and assigning drive letter to bootloader
+echo ============================================================
+echo(
+
+rem Format the volume, assign the drive letter S, and label it accordingly
+(
+    echo select volume %~d0
+    echo select partition %ESP_PART_NO%
+    echo format fs=fat32 quick label=%ESP_PART_NAME%
+    echo assign letter=S
+) | diskpart
+
+echo(
+echo ============================================================
+echo           Creating bootloader files...
+echo ============================================================
+echo(
+
+call :addbootentry %~d0 || goto fail
+
+echo(
+echo ==========================================================
+echo           Now performing driver installation...
+echo ==========================================================
+
+rem Searching for an XML file in the target directory
+set "repo=%~dp0Driver"
+for %%f in ("%repo%\definitions\Desktop\ARM64\Internal\*.xml") do (
+    set "xmlFile=%%f"
+    goto xmlFound
+)
+
+echo No XML files found in %repo%\definitions\Desktop\ARM64\Internal\. & goto fail
+
+:xmlFound
+echo XML file found at %xmlFile%.
+
+"%repo%\tools\DriverUpdater\%PROCESSOR_ARCHITECTURE%\DriverUpdater.exe" -r "%repo%\." -d "%xmlFile%" -p %~d0 || echo Failed to install the drivers. && goto fail
+
+echo(
+echo ==========================================================
+echo           Copying STA and Desktop Shortcut...
+echo ==========================================================
+mkdir "%~d0\ProgramData\sta" "%~d0\Users\Public\Desktop" 2>nul
+copy /y "%~dp0sta.exe" "%~d0\ProgramData\sta\" >nul
+copy /y "%~dp0Switch2Android.lnk" "%~d0\Users\Public\Desktop\" >nul
+
+echo(
+echo ==========================================================
+echo Installation completed. Rebooting into Windows in 5 seconds.
+echo ==========================================================
+"%~dp0sta" -p "%~dp0uefi.img" -n || echo Failed to flash the UEFI image. && goto fail
+
+echo(
+echo ==========================================================
+echo           Cleaning installation files........
+echo ==========================================================
+rmdir /s /q "%~dp0" & wpeutil reboot
+
+:fail
+echo Take a picture of the error, force reboot and ask for help on Telegram @wininstaller or @woahelperchat
+pause
+exit /b 1
+:addbootentry
+bcdboot %~1\Windows /s S: /f UEFI || exit /b 1
+if not "%SECURE_BOOT%"=="TRUE" (
+	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} testsigning on || exit /b 1
+	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} nointegritychecks on || exit /b 1
+	rem bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} recoveryenabled no || exit /b 1
+)
+exit /b
+:indexlookup
+for /f "tokens=2 delims=: " %%a in ('dism /Get-WimInfo /WimFile:%imageFile% ^| findstr /i /c:"Index :"') do (
+    set currentIndex=%%a
+    for /f "delims=" %%b in ('dism /Get-WimInfo /WimFile:%imageFile% /Index:%%a ^| findstr /i /c:"Name : %~1"') do (
+        set index=%%a
+		echo Index value %%a found for %~1
+        exit /b
+    )
+)
+echo %~1 not found in the image file.
+exit /b 1
+
+===== CONFIG: COMPLETE =====
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================================ Configurations ================================
+
+DEVICE_CODE="nabu"                     #   Device codename (ensure this matches your device)
+WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+ESP_MIN_SIZE=349                       #   Minimum required size for ESP partition (in MB)
+REQUIRED_BATTERY=50                    #   Minimum battery percentage required to proceed with the installation
+WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+WINDOWS_EDITIONS=(
+  "Windows 11 Pro"
+  "Windows 11 IoT Enterprise LTSC"
+  "Windows 11 Enterprise LTSC"
+  "Windows 11 Enterprise"
+  "Windows 11 Home"
+  "Windows 10 Pro"
+  "Windows 10 Home"
+)                                      #  Priority-ordered list of supported Windows editions.
+DEVICE_NAME="Xiaomi Pad 5"             #  Name of the device
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+BUILD_DATE="16-Jun-2025"                #  Build date of the installer
+MAINTAINER="Project-Aloha,map220v,remtrik And idk"
+# ============================== Configurations End ==============================
