@@ -1,4 +1,942 @@
 ========== OnePlus 5T WinInstaller Audit ==========
-Tue Dec 29 06:37:29 CST 2026
+Tue Dec 29 06:40:32 CST 2026
 ZIP: /sdcard/Download/dumpling_wininstaller_final.zip
-FATAL: ZIP_NOT_FOUND
+
+========== 1. ZIP BASIC INFORMATION ==========
+-rw-rw----. 1 u0_a246 media_rw 452M Dec 28 17:56 /sdcard/Download/dumpling_wininstaller_final.zip
+473254058
+8ba166713677cbcfc3a7ac3bd34c5ee7f9f3ff114f9425b6fc1249cb968a2cb3  /sdcard/Download/dumpling_wininstaller_final.zip
+
+========== 2. ZIP INTEGRITY ==========
+Archive:  /sdcard/Download/dumpling_wininstaller_final.zip
+    testing: META-INF/                OK
+    testing: META-INF/com/            OK
+    testing: META-INF/com/bin/        OK
+    testing: META-INF/com/bin/gdisk   OK
+    testing: META-INF/com/bin/ntfsfix   OK
+    testing: META-INF/com/bin/wimlib-imagex   OK
+    testing: META-INF/com/google/     OK
+    testing: META-INF/com/google/android/   OK
+    testing: META-INF/com/google/android/update-binary   OK
+    testing: META-INF/com/google/android/update-binary.before_dumpling_payload   OK
+    testing: META-INF/com/google/android/updater-script   OK
+    testing: ToolBox/                 OK
+    testing: ToolBox/winactivator.bat   OK
+    testing: installer/               OK
+    testing: installer/Driver/        OK
+    testing: installer/Driver/Bluetooth/   OK
+    testing: installer/Driver/Bluetooth/UART/   OK
+    testing: installer/Driver/Bluetooth/UART/crbtfw20.tlv   OK
+    testing: installer/Driver/Bluetooth/UART/crbtfw21.tlv   OK
+    testing: installer/Driver/Bluetooth/UART/crnv20.bin   OK
+    testing: installer/Driver/Bluetooth/UART/crnv20_chain2.bin   OK
+    testing: installer/Driver/Bluetooth/UART/crnv21.bin   OK
+    testing: installer/Driver/Bluetooth/UART/crnv21_chain2.bin   OK
+    testing: installer/Driver/Bluetooth/UART/qcbtfmuart8998.cat   OK
+    testing: installer/Driver/Bluetooth/UART/qcbtfmuart8998.inf   OK
+    testing: installer/Driver/Bluetooth/UART/qcbtfmuart8998.sys   OK
+    testing: installer/Driver/Bluetooth/UART_ext/   OK
+    testing: installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat   OK
+    testing: installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf   OK
+    testing: installer/Driver/Cellular/   OK
+    testing: installer/Driver/Cellular/DiagBridge/   OK
+    testing: installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.inf   OK
+    testing: installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.sys   OK
+    testing: installer/Driver/Cellular/DiagBridge/qcdiagbridge8998.cat   OK
+    testing: installer/Driver/Cellular/DiagCSI/   OK
+    testing: installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.cat   OK
+    testing: installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.inf   OK
+    testing: installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.sys   OK
+    testing: installer/Driver/Cellular/DiagRouter/   OK
+    testing: installer/Driver/Cellular/DiagRouter/qcdiaglogging8998.dll   OK
+    testing: installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.cat   OK
+    testing: installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.inf   OK
+    testing: installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.sys   OK
+    testing: installer/Driver/Cellular/DplBridge/   OK
+    testing: installer/Driver/Cellular/DplBridge/qcdplbridge8998.cat   OK
+    testing: installer/Driver/Cellular/DplBridge/qcdplbridge8998.inf   OK
+    testing: installer/Driver/Cellular/DplBridge/qcdplbridge8998.sys   OK
+    testing: installer/Driver/Cellular/MBRG/   OK
+    testing: installer/Driver/Cellular/MBRG/qcmbrg8998.cat   OK
+    testing: installer/Driver/Cellular/MBRG/qcmbrg8998.inf   OK
+    testing: installer/Driver/Cellular/MBRG/qcmbrg8998.sys   OK
+    testing: installer/Driver/Cellular/RemoteAt/   OK
+    testing: installer/Driver/Cellular/RemoteAt/qcremoteat8998.cat   OK
+    testing: installer/Driver/Cellular/RemoteAt/qcremoteat8998.inf   OK
+    testing: installer/Driver/Cellular/RemoteAt/qcremoteat8998.sys   OK
+    testing: installer/Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe   OK
+    testing: installer/Driver/Cellular/RemoteFS/   OK
+    testing: installer/Driver/Cellular/RemoteFS/qcremotefs8998.cat   OK
+    testing: installer/Driver/Cellular/RemoteFS/qcremotefs8998.inf   OK
+    testing: installer/Driver/Cellular/RemoteFS/qcremotefs8998.sys   OK
+    testing: installer/Driver/Cellular/RmnetBridge/   OK
+    testing: installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat   OK
+    testing: installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf   OK
+    testing: installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys   OK
+    testing: installer/Driver/GPU/    OK
+    testing: installer/Driver/GPU/qcdx11arm32um8998.dll   OK
+    testing: installer/Driver/GPU/qcdx11arm64um8998.dll   OK
+    testing: installer/Driver/GPU/qcdx11chpeum8998.dll   OK
+    testing: installer/Driver/GPU/qcdx11x86um8998.dll   OK
+    testing: installer/Driver/GPU/qcdx12arm32um8998.dll   OK
+    testing: installer/Driver/GPU/qcdx12arm64um8998.dll   OK
+    testing: installer/Driver/GPU/qcdx12chpeum8998.dll   OK
+    testing: installer/Driver/GPU/qcdx12x86um8998.dll   OK
+    testing: installer/Driver/GPU/qcdx8998.PNF   OK
+    testing: installer/Driver/GPU/qcdx8998.cat   OK
+    testing: installer/Driver/GPU/qcdx8998.inf   OK
+    testing: installer/Driver/GPU/qcdxarm32compiler8998.DLL   OK
+    testing: installer/Driver/GPU/qcdxarm64compiler8998.DLL   OK
+    testing: installer/Driver/GPU/qcdxchpecompiler8998.dll   OK
+    testing: installer/Driver/GPU/qcdxkm8998.sys   OK
+    testing: installer/Driver/GPU/qcdxkmsuc8998.mbn   OK
+    testing: installer/Driver/GPU/qcdxx86compiler8998.DLL   OK
+    testing: installer/Driver/GPU/qchdcpumd8998.dll   OK
+    testing: installer/Driver/GPU/qcviddecarm64mft8998.DLL   OK
+    testing: installer/Driver/GPU/qcviddecmft8998.DLL   OK
+    testing: installer/Driver/GPU/qcviddecx86mft8998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencarm64mfth2638998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencarm64mfth2648998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencarm64mfthevc8998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencarm64mftmpeg48998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencarm64um8998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencmfth2638998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencmfth2648998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencmfthevc8998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencmftmpeg48998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencum8998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencx86mfth2638998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencx86mfth2648998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencx86mfthevc8998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencx86mftmpeg48998.DLL   OK
+    testing: installer/Driver/GPU/qcvidencx86um8998.DLL   OK
+    testing: installer/Driver/GPU/qcvss8998.mbn   OK
+    testing: installer/Driver/HexagonLoader/   OK
+    testing: installer/Driver/HexagonLoader/qcpil8998.cat   OK
+    testing: installer/Driver/HexagonLoader/qcpil8998.inf   OK
+    testing: installer/Driver/HexagonLoader/qcpil8998.sys   OK
+    testing: installer/Driver/PDSR/   OK
+    testing: installer/Driver/PDSR/qcpdsr8998.cat   OK
+    testing: installer/Driver/PDSR/qcpdsr8998.inf   OK
+    testing: installer/Driver/PDSR/qcpdsr8998.sys   OK
+    testing: installer/Driver/SCM/    OK
+    testing: installer/Driver/SCM/qcscm8998.cat   OK
+    testing: installer/Driver/SCM/qcscm8998.inf   OK
+    testing: installer/Driver/SCM/qcscm8998.sys   OK
+    testing: installer/Driver/SynapticsTouch-OP5T/   OK
+    testing: installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.cat   OK
+    testing: installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.inf   OK
+    testing: installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.sys   OK
+    testing: installer/Driver/Tftp/   OK
+    testing: installer/Driver/Tftp/QcTftpKmdf8998.cat   OK
+    testing: installer/Driver/Tftp/QcTftpKmdf8998.inf   OK
+    testing: installer/Driver/Tftp/QcTftpKmdf8998.sys   OK
+    testing: installer/Driver/TrEE/   OK
+    testing: installer/Driver/TrEE/QcTrEE8998.cat   OK
+    testing: installer/Driver/TrEE/QcTrEE8998.inf   OK
+    testing: installer/Driver/TrEE/QcTrEE8998.sys   OK
+    testing: installer/Driver/minimal/   OK
+    testing: installer/Driver/minimal/ACPI/   OK
+    testing: installer/Driver/minimal/ACPI/qcabd8998.cat   OK
+    testing: installer/Driver/minimal/ACPI/qcabd8998.inf   OK
+    testing: installer/Driver/minimal/ACPI/qcabd8998.sys   OK
+    testing: installer/Driver/minimal/BUS/   OK
+    testing: installer/Driver/minimal/BUS/qci2c8998.cat   OK
+    testing: installer/Driver/minimal/BUS/qci2c8998.inf   OK
+    testing: installer/Driver/minimal/BUS/qci2c8998.sys   OK
+    testing: installer/Driver/minimal/BUS/qcuart8998.cat   OK
+    testing: installer/Driver/minimal/BUS/qcuart8998.inf   OK
+    testing: installer/Driver/minimal/BUS/qcuart8998.sys   OK
+    testing: installer/Driver/minimal/Cellular/   OK
+    testing: installer/Driver/minimal/Cellular/IPA/   OK
+    testing: installer/Driver/minimal/Cellular/IPA/qcgsi8998.cat   OK
+    testing: installer/Driver/minimal/Cellular/IPA/qcgsi8998.inf   OK
+    testing: installer/Driver/minimal/Cellular/IPA/qcgsi8998.sys   OK
+    testing: installer/Driver/minimal/Cellular/IPCRouter/   OK
+    testing: installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat   OK
+    testing: installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys   OK
+    testing: installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf   OK
+    testing: installer/Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll   OK
+    testing: installer/Driver/minimal/GLINK/   OK
+    testing: installer/Driver/minimal/GLINK/qcglink8998.cat   OK
+    testing: installer/Driver/minimal/GLINK/qcglink8998.inf   OK
+    testing: installer/Driver/minimal/GLINK/qcglink8998.sys   OK
+    testing: installer/Driver/minimal/GPIO/   OK
+    testing: installer/Driver/minimal/GPIO/qcgpio.cat   OK
+    testing: installer/Driver/minimal/GPIO/qcgpio.sys   OK
+    testing: installer/Driver/minimal/GPIO/qcgpio8998.inf   OK
+    testing: installer/Driver/minimal/HALs/   OK
+    testing: installer/Driver/minimal/HALs/HalExtQCWdogTimer.cat   OK
+    testing: installer/Driver/minimal/HALs/HalExtQCWdogTimer.dll   OK
+    testing: installer/Driver/minimal/HALs/HalExtQCWdogTimer8998.inf   OK
+    testing: installer/Driver/minimal/PEP/   OK
+    testing: installer/Driver/minimal/PEP/qcpep.wd8998.inf   OK
+    testing: installer/Driver/minimal/PEP/qcpep8998.cat   OK
+    testing: installer/Driver/minimal/PEP/qcpep8998.sys   OK
+    testing: installer/Driver/minimal/PMIC/   OK
+    testing: installer/Driver/minimal/PMIC/QcPmicApps8998.inf   OK
+    testing: installer/Driver/minimal/PMIC/QcPmicApps8998.sys   OK
+    testing: installer/Driver/minimal/PMIC/qcpmic8998.cat   OK
+    testing: installer/Driver/minimal/PMIC/qcpmic8998.inf   OK
+    testing: installer/Driver/minimal/PMIC/qcpmic8998.sys   OK
+    testing: installer/Driver/minimal/PMIC/qcpmicapps8998.cat   OK
+    testing: installer/Driver/minimal/PMIC/qcpmicgpio8998.cat   OK
+    testing: installer/Driver/minimal/PMIC/qcpmicgpio8998.inf   OK
+    testing: installer/Driver/minimal/PMIC/qcpmicgpio8998.sys   OK
+    testing: installer/Driver/minimal/RNG/   OK
+    testing: installer/Driver/minimal/RNG/qcRng8998.inf   OK
+    testing: installer/Driver/minimal/RNG/qcRng8998.sys   OK
+    testing: installer/Driver/minimal/RNG/qcrng8998.cat   OK
+    testing: installer/Driver/minimal/ResetPower/   OK
+    testing: installer/Driver/minimal/ResetPower/qccdi8998.cat   OK
+    testing: installer/Driver/minimal/ResetPower/qccdi8998.inf   OK
+    testing: installer/Driver/minimal/ResetPower/qccdi8998.sys   OK
+    testing: installer/Driver/minimal/ResetPower/qcrpen8998.cat   OK
+    testing: installer/Driver/minimal/ResetPower/qcrpen8998.inf   OK
+    testing: installer/Driver/minimal/ResetPower/qcrpen8998.sys   OK
+    testing: installer/Driver/minimal/SMMU/   OK
+    testing: installer/Driver/minimal/SMMU/qcsmmu8998.cat   OK
+    testing: installer/Driver/minimal/SMMU/qcsmmu8998.inf   OK
+    testing: installer/Driver/minimal/SMMU/qcsmmu8998.sys   OK
+    testing: installer/Driver/minimal/SPMI/   OK
+    testing: installer/Driver/minimal/SPMI/qcspmi8998.cat   OK
+    testing: installer/Driver/minimal/SPMI/qcspmi8998.inf   OK
+    testing: installer/Driver/minimal/SPMI/qcspmi8998.sys   OK
+    testing: installer/Driver/minimal/System/   OK
+    testing: installer/Driver/minimal/System/qckmBam8998.cat   OK
+    testing: installer/Driver/minimal/System/qckmbam8998.inf   OK
+    testing: installer/Driver/minimal/System/qckmbam8998.sys   OK
+    testing: installer/Driver/minimal/USB/   OK
+    testing: installer/Driver/minimal/USB/USBC/   OK
+    testing: installer/Driver/minimal/USB/USBC/qcusbc8998.cat   OK
+    testing: installer/Driver/minimal/USB/USBC/qcusbc8998.inf   OK
+    testing: installer/Driver/minimal/USB/USBC/qcusbc8998.sys   OK
+    testing: installer/Driver/minimal/USB/XhciFilter/   OK
+    testing: installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat   OK
+    testing: installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf   OK
+    testing: installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys   OK
+    testing: installer/Driver/minimal/VoltageCurrentMonitoring/   OK
+    testing: installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat   OK
+    testing: installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf   OK
+    testing: installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys   OK
+    testing: installer/Driver/root-ca.crt   OK
+    testing: installer/Driver/tools/   OK
+    testing: installer/Driver/tools/DriverUpdater/   OK
+    testing: installer/Driver/tools/DriverUpdater/ARM64/   OK
+    testing: installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe   OK
+    testing: installer/Switch2Android.lnk   OK
+    testing: installer/boot-dumpling.img   OK
+    testing: installer/install.bat    OK
+    testing: installer/pe.img         OK
+    testing: installer/sta.exe        OK
+    testing: installer/uefi.img       OK
+    testing: wininstaller.conf        OK
+    testing: woahelper.apk            OK
+No errors detected in compressed data of /sdcard/Download/dumpling_wininstaller_final.zip.
+ZIP_TEST_EXIT_CODE=0
+
+========== 3. COMPLETE ZIP DIRECTORY ==========
+Archive:  /sdcard/Download/dumpling_wininstaller_final.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2026-12-28 17:27   META-INF/
+        0  2026-12-28 17:27   META-INF/com/
+        0  2026-12-28 17:27   META-INF/com/bin/
+   888824  2026-12-28 16:55   META-INF/com/bin/gdisk
+    35112  2026-12-28 16:55   META-INF/com/bin/ntfsfix
+  1844016  2026-12-28 16:55   META-INF/com/bin/wimlib-imagex
+        0  2026-12-28 17:27   META-INF/com/google/
+        0  2026-12-28 17:27   META-INF/com/google/android/
+    17088  2026-12-28 16:55   META-INF/com/google/android/update-binary
+    17088  2026-12-28 16:55   META-INF/com/google/android/update-binary.before_dumpling_payload
+     6001  2026-12-28 16:55   META-INF/com/google/android/updater-script
+        0  2026-12-28 17:27   ToolBox/
+      354  2026-12-28 16:55   ToolBox/winactivator.bat
+        0  2026-12-28 17:27   installer/
+        0  2026-12-28 17:27   installer/Driver/
+        0  2026-12-28 17:27   installer/Driver/Bluetooth/
+        0  2026-12-28 17:27   installer/Driver/Bluetooth/UART/
+    56180  2022-10-25 15:10   installer/Driver/Bluetooth/UART/crbtfw20.tlv
+   120524  2022-10-25 15:10   installer/Driver/Bluetooth/UART/crbtfw21.tlv
+     3936  2022-10-25 15:10   installer/Driver/Bluetooth/UART/crnv20.bin
+     3936  2022-10-25 15:10   installer/Driver/Bluetooth/UART/crnv20_chain2.bin
+     4493  2022-10-25 15:10   installer/Driver/Bluetooth/UART/crnv21.bin
+     4501  2022-10-25 15:10   installer/Driver/Bluetooth/UART/crnv21_chain2.bin
+     6344  2022-10-25 15:12   installer/Driver/Bluetooth/UART/qcbtfmuart8998.cat
+     8492  2022-10-25 15:10   installer/Driver/Bluetooth/UART/qcbtfmuart8998.inf
+   326856  2022-10-25 15:12   installer/Driver/Bluetooth/UART/qcbtfmuart8998.sys
+        0  2026-12-28 17:27   installer/Driver/Bluetooth/UART_ext/
+     3622  2022-10-25 15:12   installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+     3242  2022-10-25 15:10   installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+        0  2026-12-28 17:27   installer/Driver/Cellular/
+        0  2026-12-28 17:27   installer/Driver/Cellular/DiagBridge/
+     5518  2022-10-25 15:10   installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.inf
+    79560  2022-10-25 15:12   installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.sys
+     3794  2022-10-25 15:12   installer/Driver/Cellular/DiagBridge/qcdiagbridge8998.cat
+        0  2026-12-28 17:27   installer/Driver/Cellular/DiagCSI/
+     3770  2022-10-25 15:12   installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.cat
+     4384  2022-10-25 15:10   installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.inf
+    59592  2022-10-25 15:12   installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.sys
+        0  2026-12-28 17:27   installer/Driver/Cellular/DiagRouter/
+    49648  2022-10-25 15:10   installer/Driver/Cellular/DiagRouter/qcdiaglogging8998.dll
+     4262  2022-10-25 15:12   installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.cat
+     4958  2022-10-25 15:10   installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.inf
+   177864  2022-10-25 15:12   installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.sys
+        0  2026-12-28 17:27   installer/Driver/Cellular/DplBridge/
+     3786  2022-10-25 15:12   installer/Driver/Cellular/DplBridge/qcdplbridge8998.cat
+     3158  2022-10-25 15:10   installer/Driver/Cellular/DplBridge/qcdplbridge8998.inf
+    71368  2022-10-25 15:12   installer/Driver/Cellular/DplBridge/qcdplbridge8998.sys
+        0  2026-12-28 17:27   installer/Driver/Cellular/MBRG/
+     3746  2022-10-25 15:12   installer/Driver/Cellular/MBRG/qcmbrg8998.cat
+     3030  2022-10-25 15:10   installer/Driver/Cellular/MBRG/qcmbrg8998.inf
+    43720  2022-10-25 15:12   installer/Driver/Cellular/MBRG/qcmbrg8998.sys
+        0  2026-12-28 17:27   installer/Driver/Cellular/RemoteAt/
+     4250  2022-10-25 15:12   installer/Driver/Cellular/RemoteAt/qcremoteat8998.cat
+     4654  2022-10-25 15:10   installer/Driver/Cellular/RemoteAt/qcremoteat8998.inf
+    52424  2022-10-25 15:12   installer/Driver/Cellular/RemoteAt/qcremoteat8998.sys
+    41296  2022-10-25 15:10   installer/Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+        0  2026-12-28 17:27   installer/Driver/Cellular/RemoteFS/
+     3778  2022-10-25 15:12   installer/Driver/Cellular/RemoteFS/qcremotefs8998.cat
+     3990  2022-10-25 15:10   installer/Driver/Cellular/RemoteFS/qcremotefs8998.inf
+    63176  2022-10-25 15:12   installer/Driver/Cellular/RemoteFS/qcremotefs8998.sys
+        0  2026-12-28 17:27   installer/Driver/Cellular/RmnetBridge/
+     3802  2022-10-25 15:12   installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+     3170  2022-10-25 15:10   installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+   124616  2022-10-25 15:12   installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+        0  2026-12-28 17:27   installer/Driver/GPU/
+  1502672  2022-10-25 15:10   installer/Driver/GPU/qcdx11arm32um8998.dll
+  1855240  2022-10-25 15:10   installer/Driver/GPU/qcdx11arm64um8998.dll
+  3318840  2022-10-25 15:10   installer/Driver/GPU/qcdx11chpeum8998.dll
+  2354576  2022-10-25 15:10   installer/Driver/GPU/qcdx11x86um8998.dll
+  2744024  2022-10-25 15:10   installer/Driver/GPU/qcdx12arm32um8998.dll
+  4257144  2022-10-25 15:10   installer/Driver/GPU/qcdx12arm64um8998.dll
+  4126360  2022-10-25 15:10   installer/Driver/GPU/qcdx12chpeum8998.dll
+  3393080  2022-10-25 15:10   installer/Driver/GPU/qcdx12x86um8998.dll
+   120988  2022-10-25 15:10   installer/Driver/GPU/qcdx8998.PNF
+   799280  2022-10-25 15:12   installer/Driver/GPU/qcdx8998.cat
+   138380  2022-10-25 15:10   installer/Driver/GPU/qcdx8998.inf
+  8377496  2022-10-25 15:10   installer/Driver/GPU/qcdxarm32compiler8998.DLL
+ 12809496  2022-10-25 15:10   installer/Driver/GPU/qcdxarm64compiler8998.DLL
+ 27254176  2022-10-25 15:10   installer/Driver/GPU/qcdxchpecompiler8998.dll
+  2598600  2022-10-25 15:12   installer/Driver/GPU/qcdxkm8998.sys
+    17204  2022-10-25 15:10   installer/Driver/GPU/qcdxkmsuc8998.mbn
+ 18654240  2022-10-25 15:10   installer/Driver/GPU/qcdxx86compiler8998.DLL
+    74416  2022-10-25 15:10   installer/Driver/GPU/qchdcpumd8998.dll
+   203160  2022-10-25 15:10   installer/Driver/GPU/qcviddecarm64mft8998.DLL
+   169712  2022-10-25 15:10   installer/Driver/GPU/qcviddecmft8998.DLL
+   236624  2022-10-25 15:10   installer/Driver/GPU/qcviddecx86mft8998.DLL
+   477144  2022-10-25 15:10   installer/Driver/GPU/qcvidencarm64mfth2638998.DLL
+   477144  2022-10-25 15:10   installer/Driver/GPU/qcvidencarm64mfth2648998.DLL
+   477144  2022-10-25 15:10   installer/Driver/GPU/qcvidencarm64mfthevc8998.DLL
+   477144  2022-10-25 15:10   installer/Driver/GPU/qcvidencarm64mftmpeg48998.DLL
+   110496  2022-10-25 15:10   installer/Driver/GPU/qcvidencarm64um8998.DLL
+   378272  2022-10-25 15:10   installer/Driver/GPU/qcvidencmfth2638998.DLL
+   378272  2022-10-25 15:10   installer/Driver/GPU/qcvidencmfth2648998.DLL
+   378264  2022-10-25 15:10   installer/Driver/GPU/qcvidencmfthevc8998.DLL
+   378264  2022-10-25 15:10   installer/Driver/GPU/qcvidencmftmpeg48998.DLL
+    91408  2022-10-25 15:10   installer/Driver/GPU/qcvidencum8998.DLL
+   419960  2022-10-25 15:10   installer/Driver/GPU/qcvidencx86mfth2638998.DLL
+   419976  2022-10-25 15:10   installer/Driver/GPU/qcvidencx86mfth2648998.DLL
+   419976  2022-10-25 15:10   installer/Driver/GPU/qcvidencx86mfthevc8998.DLL
+   419984  2022-10-25 15:10   installer/Driver/GPU/qcvidencx86mftmpeg48998.DLL
+   101712  2022-10-25 15:10   installer/Driver/GPU/qcvidencx86um8998.DLL
+   965916  2022-10-25 15:10   installer/Driver/GPU/qcvss8998.mbn
+        0  2026-12-28 17:27   installer/Driver/HexagonLoader/
+     3738  2022-10-25 15:12   installer/Driver/HexagonLoader/qcpil8998.cat
+    21850  2022-10-25 15:10   installer/Driver/HexagonLoader/qcpil8998.inf
+   124104  2022-10-25 15:12   installer/Driver/HexagonLoader/qcpil8998.sys
+        0  2026-12-28 17:27   installer/Driver/PDSR/
+     3746  2022-10-25 15:12   installer/Driver/PDSR/qcpdsr8998.cat
+     9602  2022-10-25 15:10   installer/Driver/PDSR/qcpdsr8998.inf
+    58056  2022-10-25 15:12   installer/Driver/PDSR/qcpdsr8998.sys
+        0  2026-12-28 17:27   installer/Driver/SCM/
+     3738  2022-10-25 15:12   installer/Driver/SCM/qcscm8998.cat
+     4420  2022-10-25 15:10   installer/Driver/SCM/qcscm8998.inf
+    63176  2022-10-25 15:12   installer/Driver/SCM/qcscm8998.sys
+        0  2026-12-28 17:27   installer/Driver/SynapticsTouch-OP5T/
+     3850  2022-10-25 15:12   installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.cat
+     4164  2022-10-25 15:10   installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.inf
+    85192  2022-10-25 15:12   installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.sys
+        0  2026-12-28 17:27   installer/Driver/Tftp/
+     3778  2022-10-25 15:12   installer/Driver/Tftp/QcTftpKmdf8998.cat
+     3494  2022-10-25 15:10   installer/Driver/Tftp/QcTftpKmdf8998.inf
+    54984  2022-10-25 15:12   installer/Driver/Tftp/QcTftpKmdf8998.sys
+        0  2026-12-28 17:27   installer/Driver/TrEE/
+     3746  2022-10-25 15:12   installer/Driver/TrEE/QcTrEE8998.cat
+    15006  2022-10-25 15:10   installer/Driver/TrEE/QcTrEE8998.inf
+   124616  2022-10-25 15:12   installer/Driver/TrEE/QcTrEE8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/
+        0  2026-12-28 17:27   installer/Driver/minimal/ACPI/
+     3738  2022-10-25 15:12   installer/Driver/minimal/ACPI/qcabd8998.cat
+     3914  2022-10-25 15:10   installer/Driver/minimal/ACPI/qcabd8998.inf
+    34504  2022-10-25 15:12   installer/Driver/minimal/ACPI/qcabd8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/BUS/
+     3804  2022-10-25 15:12   installer/Driver/minimal/BUS/qci2c8998.cat
+     3804  2022-10-25 15:10   installer/Driver/minimal/BUS/qci2c8998.inf
+    62664  2022-10-25 15:12   installer/Driver/minimal/BUS/qci2c8998.sys
+     3812  2022-10-25 15:12   installer/Driver/minimal/BUS/qcuart8998.cat
+     2672  2022-10-25 15:10   installer/Driver/minimal/BUS/qcuart8998.inf
+   113352  2022-10-25 15:12   installer/Driver/minimal/BUS/qcuart8998.sys
+        0  2022-10-25 15:12   installer/Driver/minimal/Cellular/
+        0  2026-12-28 17:27   installer/Driver/minimal/Cellular/IPA/
+     3738  2022-10-25 15:12   installer/Driver/minimal/Cellular/IPA/qcgsi8998.cat
+     5208  2022-10-25 15:10   installer/Driver/minimal/Cellular/IPA/qcgsi8998.inf
+    91848  2022-10-25 15:12   installer/Driver/minimal/Cellular/IPA/qcgsi8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/Cellular/IPCRouter/
+     4266  2022-10-25 15:12   installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+    71880  2022-10-25 15:12   installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+     9748  2022-10-25 15:10   installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+    44488  2022-10-25 15:10   installer/Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+        0  2026-12-28 17:27   installer/Driver/minimal/GLINK/
+     3754  2022-10-25 15:12   installer/Driver/minimal/GLINK/qcglink8998.cat
+     8736  2022-10-25 15:10   installer/Driver/minimal/GLINK/qcglink8998.inf
+   174792  2022-10-25 15:12   installer/Driver/minimal/GLINK/qcglink8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/GPIO/
+     3730  2022-10-25 15:12   installer/Driver/minimal/GPIO/qcgpio.cat
+    27336  2022-10-25 15:12   installer/Driver/minimal/GPIO/qcgpio.sys
+     3944  2022-10-25 15:10   installer/Driver/minimal/GPIO/qcgpio8998.inf
+        0  2026-12-28 17:27   installer/Driver/minimal/HALs/
+     3818  2022-10-25 15:12   installer/Driver/minimal/HALs/HalExtQCWdogTimer.cat
+    15856  2022-10-25 15:10   installer/Driver/minimal/HALs/HalExtQCWdogTimer.dll
+     3158  2022-10-25 15:10   installer/Driver/minimal/HALs/HalExtQCWdogTimer8998.inf
+        0  2026-12-28 17:27   installer/Driver/minimal/PEP/
+    18444  2022-10-25 15:10   installer/Driver/minimal/PEP/qcpep.wd8998.inf
+     6184  2022-10-25 15:12   installer/Driver/minimal/PEP/qcpep8998.cat
+  1787592  2022-10-25 15:12   installer/Driver/minimal/PEP/qcpep8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/PMIC/
+     5776  2022-10-25 15:10   installer/Driver/minimal/PMIC/QcPmicApps8998.inf
+    43208  2022-10-25 15:12   installer/Driver/minimal/PMIC/QcPmicApps8998.sys
+     3964  2022-10-25 15:12   installer/Driver/minimal/PMIC/qcpmic8998.cat
+     3978  2022-10-25 15:10   installer/Driver/minimal/PMIC/qcpmic8998.inf
+   250568  2022-10-25 15:12   installer/Driver/minimal/PMIC/qcpmic8998.sys
+     3996  2022-10-25 15:12   installer/Driver/minimal/PMIC/qcpmicapps8998.cat
+     3996  2022-10-25 15:12   installer/Driver/minimal/PMIC/qcpmicgpio8998.cat
+     3900  2022-10-25 15:10   installer/Driver/minimal/PMIC/qcpmicgpio8998.inf
+   102088  2022-10-25 15:12   installer/Driver/minimal/PMIC/qcpmicgpio8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/RNG/
+     3710  2022-10-25 15:10   installer/Driver/minimal/RNG/qcRng8998.inf
+    18120  2022-10-25 15:12   installer/Driver/minimal/RNG/qcRng8998.sys
+     3738  2022-10-25 15:12   installer/Driver/minimal/RNG/qcrng8998.cat
+        0  2026-12-28 17:27   installer/Driver/minimal/ResetPower/
+     3804  2022-10-25 15:12   installer/Driver/minimal/ResetPower/qccdi8998.cat
+    11628  2022-10-25 15:10   installer/Driver/minimal/ResetPower/qccdi8998.inf
+   123592  2022-10-25 15:12   installer/Driver/minimal/ResetPower/qccdi8998.sys
+     3812  2022-10-25 15:12   installer/Driver/minimal/ResetPower/qcrpen8998.cat
+     6364  2022-10-25 15:10   installer/Driver/minimal/ResetPower/qcrpen8998.inf
+    69320  2022-10-25 15:12   installer/Driver/minimal/ResetPower/qcrpen8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/SMMU/
+     3746  2022-10-25 15:12   installer/Driver/minimal/SMMU/qcsmmu8998.cat
+    42840  2022-10-25 15:10   installer/Driver/minimal/SMMU/qcsmmu8998.inf
+   231624  2022-10-25 15:12   installer/Driver/minimal/SMMU/qcsmmu8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/SPMI/
+     3746  2022-10-25 15:12   installer/Driver/minimal/SPMI/qcspmi8998.cat
+     3968  2022-10-25 15:10   installer/Driver/minimal/SPMI/qcspmi8998.inf
+    31432  2022-10-25 15:12   installer/Driver/minimal/SPMI/qcspmi8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/System/
+     3754  2022-10-25 15:12   installer/Driver/minimal/System/qckmBam8998.cat
+     5366  2022-10-25 15:10   installer/Driver/minimal/System/qckmbam8998.inf
+    32968  2022-10-25 15:12   installer/Driver/minimal/System/qckmbam8998.sys
+        0  2022-10-25 15:12   installer/Driver/minimal/USB/
+        0  2026-12-28 17:27   installer/Driver/minimal/USB/USBC/
+     3746  2022-10-25 15:12   installer/Driver/minimal/USB/USBC/qcusbc8998.cat
+     4606  2022-10-25 15:10   installer/Driver/minimal/USB/USBC/qcusbc8998.inf
+    49864  2022-10-25 15:12   installer/Driver/minimal/USB/USBC/qcusbc8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/USB/XhciFilter/
+     3868  2022-10-25 15:12   installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat
+     5276  2022-10-25 15:10   installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf
+    59080  2022-10-25 15:12   installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys
+        0  2026-12-28 17:27   installer/Driver/minimal/VoltageCurrentMonitoring/
+     3738  2022-10-25 15:12   installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat
+     4112  2022-10-25 15:10   installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf
+    75976  2022-10-25 15:12   installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys
+     2508  2022-10-25 15:10   installer/Driver/root-ca.crt
+        0  2026-12-28 17:27   installer/Driver/tools/
+        0  2026-12-28 17:27   installer/Driver/tools/DriverUpdater/
+        0  2026-12-28 17:27   installer/Driver/tools/DriverUpdater/ARM64/
+  1619278  2026-12-28 17:27   installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+      752  2026-12-28 16:55   installer/Switch2Android.lnk
+  6563840  2026-12-28 16:55   installer/boot-dumpling.img
+     5017  2026-12-28 17:27   installer/install.bat
+346292224  2026-12-19 20:27   installer/pe.img
+    35840  2026-12-28 16:55   installer/sta.exe
+  6563840  2026-12-19 21:32   installer/uefi.img
+     1379  2026-12-28 17:56   wininstaller.conf
+  2224514  2026-12-28 16:55   woahelper.apk
+---------                     -------
+473211215                     223 files
+
+========== 4. REQUIRED FILES ==========
+PASS: wininstaller.conf
+PASS: woahelper.apk
+PASS: installer/install.bat
+PASS: installer/pe.img
+PASS: installer/sta.exe
+PASS: installer/uefi.img
+PASS: META-INF/com/bin/wimlib-imagex
+PASS: META-INF/com/bin/gdisk
+PASS: META-INF/com/google/android/update-binary
+PASS: META-INF/com/google/android/updater-script
+
+========== 5. DRIVER DIRECTORY ==========
+installer/Driver/
+installer/Driver/Bluetooth/
+installer/Driver/Bluetooth/UART/
+installer/Driver/Bluetooth/UART/crbtfw20.tlv
+installer/Driver/Bluetooth/UART/crbtfw21.tlv
+installer/Driver/Bluetooth/UART/crnv20.bin
+installer/Driver/Bluetooth/UART/crnv20_chain2.bin
+installer/Driver/Bluetooth/UART/crnv21.bin
+installer/Driver/Bluetooth/UART/crnv21_chain2.bin
+installer/Driver/Bluetooth/UART/qcbtfmuart8998.cat
+installer/Driver/Bluetooth/UART/qcbtfmuart8998.inf
+installer/Driver/Bluetooth/UART/qcbtfmuart8998.sys
+installer/Driver/Bluetooth/UART_ext/
+installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+installer/Driver/Cellular/
+installer/Driver/Cellular/DiagBridge/
+installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.inf
+installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.sys
+installer/Driver/Cellular/DiagBridge/qcdiagbridge8998.cat
+installer/Driver/Cellular/DiagCSI/
+installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.cat
+installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.inf
+installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.sys
+installer/Driver/Cellular/DiagRouter/
+installer/Driver/Cellular/DiagRouter/qcdiaglogging8998.dll
+installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.cat
+installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.inf
+installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.sys
+installer/Driver/Cellular/DplBridge/
+installer/Driver/Cellular/DplBridge/qcdplbridge8998.cat
+installer/Driver/Cellular/DplBridge/qcdplbridge8998.inf
+installer/Driver/Cellular/DplBridge/qcdplbridge8998.sys
+installer/Driver/Cellular/MBRG/
+installer/Driver/Cellular/MBRG/qcmbrg8998.cat
+installer/Driver/Cellular/MBRG/qcmbrg8998.inf
+installer/Driver/Cellular/MBRG/qcmbrg8998.sys
+installer/Driver/Cellular/RemoteAt/
+installer/Driver/Cellular/RemoteAt/qcremoteat8998.cat
+installer/Driver/Cellular/RemoteAt/qcremoteat8998.inf
+installer/Driver/Cellular/RemoteAt/qcremoteat8998.sys
+installer/Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+installer/Driver/Cellular/RemoteFS/
+installer/Driver/Cellular/RemoteFS/qcremotefs8998.cat
+installer/Driver/Cellular/RemoteFS/qcremotefs8998.inf
+installer/Driver/Cellular/RemoteFS/qcremotefs8998.sys
+installer/Driver/Cellular/RmnetBridge/
+installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+installer/Driver/GPU/
+installer/Driver/GPU/qcdx11arm32um8998.dll
+installer/Driver/GPU/qcdx11arm64um8998.dll
+installer/Driver/GPU/qcdx11chpeum8998.dll
+installer/Driver/GPU/qcdx11x86um8998.dll
+installer/Driver/GPU/qcdx12arm32um8998.dll
+installer/Driver/GPU/qcdx12arm64um8998.dll
+installer/Driver/GPU/qcdx12chpeum8998.dll
+installer/Driver/GPU/qcdx12x86um8998.dll
+installer/Driver/GPU/qcdx8998.PNF
+installer/Driver/GPU/qcdx8998.cat
+installer/Driver/GPU/qcdx8998.inf
+installer/Driver/GPU/qcdxarm32compiler8998.DLL
+installer/Driver/GPU/qcdxarm64compiler8998.DLL
+installer/Driver/GPU/qcdxchpecompiler8998.dll
+installer/Driver/GPU/qcdxkm8998.sys
+installer/Driver/GPU/qcdxkmsuc8998.mbn
+installer/Driver/GPU/qcdxx86compiler8998.DLL
+installer/Driver/GPU/qchdcpumd8998.dll
+installer/Driver/GPU/qcviddecarm64mft8998.DLL
+installer/Driver/GPU/qcviddecmft8998.DLL
+installer/Driver/GPU/qcviddecx86mft8998.DLL
+installer/Driver/GPU/qcvidencarm64mfth2638998.DLL
+installer/Driver/GPU/qcvidencarm64mfth2648998.DLL
+installer/Driver/GPU/qcvidencarm64mfthevc8998.DLL
+installer/Driver/GPU/qcvidencarm64mftmpeg48998.DLL
+installer/Driver/GPU/qcvidencarm64um8998.DLL
+installer/Driver/GPU/qcvidencmfth2638998.DLL
+installer/Driver/GPU/qcvidencmfth2648998.DLL
+installer/Driver/GPU/qcvidencmfthevc8998.DLL
+installer/Driver/GPU/qcvidencmftmpeg48998.DLL
+installer/Driver/GPU/qcvidencum8998.DLL
+installer/Driver/GPU/qcvidencx86mfth2638998.DLL
+installer/Driver/GPU/qcvidencx86mfth2648998.DLL
+installer/Driver/GPU/qcvidencx86mfthevc8998.DLL
+installer/Driver/GPU/qcvidencx86mftmpeg48998.DLL
+installer/Driver/GPU/qcvidencx86um8998.DLL
+installer/Driver/GPU/qcvss8998.mbn
+installer/Driver/HexagonLoader/
+installer/Driver/HexagonLoader/qcpil8998.cat
+installer/Driver/HexagonLoader/qcpil8998.inf
+installer/Driver/HexagonLoader/qcpil8998.sys
+installer/Driver/PDSR/
+installer/Driver/PDSR/qcpdsr8998.cat
+installer/Driver/PDSR/qcpdsr8998.inf
+installer/Driver/PDSR/qcpdsr8998.sys
+installer/Driver/SCM/
+installer/Driver/SCM/qcscm8998.cat
+installer/Driver/SCM/qcscm8998.inf
+installer/Driver/SCM/qcscm8998.sys
+installer/Driver/SynapticsTouch-OP5T/
+installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.cat
+installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.inf
+installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.sys
+installer/Driver/Tftp/
+installer/Driver/Tftp/QcTftpKmdf8998.cat
+installer/Driver/Tftp/QcTftpKmdf8998.inf
+installer/Driver/Tftp/QcTftpKmdf8998.sys
+installer/Driver/TrEE/
+installer/Driver/TrEE/QcTrEE8998.cat
+installer/Driver/TrEE/QcTrEE8998.inf
+installer/Driver/TrEE/QcTrEE8998.sys
+installer/Driver/minimal/
+installer/Driver/minimal/ACPI/
+installer/Driver/minimal/ACPI/qcabd8998.cat
+installer/Driver/minimal/ACPI/qcabd8998.inf
+installer/Driver/minimal/ACPI/qcabd8998.sys
+installer/Driver/minimal/BUS/
+installer/Driver/minimal/BUS/qci2c8998.cat
+installer/Driver/minimal/BUS/qci2c8998.inf
+installer/Driver/minimal/BUS/qci2c8998.sys
+installer/Driver/minimal/BUS/qcuart8998.cat
+installer/Driver/minimal/BUS/qcuart8998.inf
+installer/Driver/minimal/BUS/qcuart8998.sys
+installer/Driver/minimal/Cellular/
+installer/Driver/minimal/Cellular/IPA/
+installer/Driver/minimal/Cellular/IPA/qcgsi8998.cat
+installer/Driver/minimal/Cellular/IPA/qcgsi8998.inf
+installer/Driver/minimal/Cellular/IPA/qcgsi8998.sys
+installer/Driver/minimal/Cellular/IPCRouter/
+installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+installer/Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+installer/Driver/minimal/GLINK/
+installer/Driver/minimal/GLINK/qcglink8998.cat
+installer/Driver/minimal/GLINK/qcglink8998.inf
+installer/Driver/minimal/GLINK/qcglink8998.sys
+installer/Driver/minimal/GPIO/
+installer/Driver/minimal/GPIO/qcgpio.cat
+installer/Driver/minimal/GPIO/qcgpio.sys
+installer/Driver/minimal/GPIO/qcgpio8998.inf
+installer/Driver/minimal/HALs/
+installer/Driver/minimal/HALs/HalExtQCWdogTimer.cat
+installer/Driver/minimal/HALs/HalExtQCWdogTimer.dll
+installer/Driver/minimal/HALs/HalExtQCWdogTimer8998.inf
+installer/Driver/minimal/PEP/
+installer/Driver/minimal/PEP/qcpep.wd8998.inf
+installer/Driver/minimal/PEP/qcpep8998.cat
+installer/Driver/minimal/PEP/qcpep8998.sys
+installer/Driver/minimal/PMIC/
+installer/Driver/minimal/PMIC/QcPmicApps8998.inf
+installer/Driver/minimal/PMIC/QcPmicApps8998.sys
+installer/Driver/minimal/PMIC/qcpmic8998.cat
+installer/Driver/minimal/PMIC/qcpmic8998.inf
+installer/Driver/minimal/PMIC/qcpmic8998.sys
+installer/Driver/minimal/PMIC/qcpmicapps8998.cat
+installer/Driver/minimal/PMIC/qcpmicgpio8998.cat
+installer/Driver/minimal/PMIC/qcpmicgpio8998.inf
+installer/Driver/minimal/PMIC/qcpmicgpio8998.sys
+installer/Driver/minimal/RNG/
+installer/Driver/minimal/RNG/qcRng8998.inf
+installer/Driver/minimal/RNG/qcRng8998.sys
+installer/Driver/minimal/RNG/qcrng8998.cat
+installer/Driver/minimal/ResetPower/
+installer/Driver/minimal/ResetPower/qccdi8998.cat
+installer/Driver/minimal/ResetPower/qccdi8998.inf
+installer/Driver/minimal/ResetPower/qccdi8998.sys
+installer/Driver/minimal/ResetPower/qcrpen8998.cat
+installer/Driver/minimal/ResetPower/qcrpen8998.inf
+installer/Driver/minimal/ResetPower/qcrpen8998.sys
+installer/Driver/minimal/SMMU/
+installer/Driver/minimal/SMMU/qcsmmu8998.cat
+installer/Driver/minimal/SMMU/qcsmmu8998.inf
+installer/Driver/minimal/SMMU/qcsmmu8998.sys
+installer/Driver/minimal/SPMI/
+installer/Driver/minimal/SPMI/qcspmi8998.cat
+installer/Driver/minimal/SPMI/qcspmi8998.inf
+installer/Driver/minimal/SPMI/qcspmi8998.sys
+installer/Driver/minimal/System/
+installer/Driver/minimal/System/qckmBam8998.cat
+installer/Driver/minimal/System/qckmbam8998.inf
+installer/Driver/minimal/System/qckmbam8998.sys
+installer/Driver/minimal/USB/
+installer/Driver/minimal/USB/USBC/
+installer/Driver/minimal/USB/USBC/qcusbc8998.cat
+installer/Driver/minimal/USB/USBC/qcusbc8998.inf
+installer/Driver/minimal/USB/USBC/qcusbc8998.sys
+installer/Driver/minimal/USB/XhciFilter/
+installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat
+installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf
+installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys
+installer/Driver/minimal/VoltageCurrentMonitoring/
+installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat
+installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf
+installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys
+installer/Driver/root-ca.crt
+installer/Driver/tools/
+installer/Driver/tools/DriverUpdater/
+installer/Driver/tools/DriverUpdater/ARM64/
+installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+
+========== 6. INSTALLER FILES ==========
+installer/
+installer/Driver/
+installer/Driver/Bluetooth/
+installer/Driver/Bluetooth/UART/
+installer/Driver/Bluetooth/UART/crbtfw20.tlv
+installer/Driver/Bluetooth/UART/crbtfw21.tlv
+installer/Driver/Bluetooth/UART/crnv20.bin
+installer/Driver/Bluetooth/UART/crnv20_chain2.bin
+installer/Driver/Bluetooth/UART/crnv21.bin
+installer/Driver/Bluetooth/UART/crnv21_chain2.bin
+installer/Driver/Bluetooth/UART/qcbtfmuart8998.cat
+installer/Driver/Bluetooth/UART/qcbtfmuart8998.inf
+installer/Driver/Bluetooth/UART/qcbtfmuart8998.sys
+installer/Driver/Bluetooth/UART_ext/
+installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+installer/Driver/Cellular/
+installer/Driver/Cellular/DiagBridge/
+installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.inf
+installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.sys
+installer/Driver/Cellular/DiagBridge/qcdiagbridge8998.cat
+installer/Driver/Cellular/DiagCSI/
+installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.cat
+installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.inf
+installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.sys
+installer/Driver/Cellular/DiagRouter/
+installer/Driver/Cellular/DiagRouter/qcdiaglogging8998.dll
+installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.cat
+installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.inf
+installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.sys
+installer/Driver/Cellular/DplBridge/
+installer/Driver/Cellular/DplBridge/qcdplbridge8998.cat
+installer/Driver/Cellular/DplBridge/qcdplbridge8998.inf
+installer/Driver/Cellular/DplBridge/qcdplbridge8998.sys
+installer/Driver/Cellular/MBRG/
+installer/Driver/Cellular/MBRG/qcmbrg8998.cat
+installer/Driver/Cellular/MBRG/qcmbrg8998.inf
+installer/Driver/Cellular/MBRG/qcmbrg8998.sys
+installer/Driver/Cellular/RemoteAt/
+installer/Driver/Cellular/RemoteAt/qcremoteat8998.cat
+installer/Driver/Cellular/RemoteAt/qcremoteat8998.inf
+installer/Driver/Cellular/RemoteAt/qcremoteat8998.sys
+installer/Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+installer/Driver/Cellular/RemoteFS/
+installer/Driver/Cellular/RemoteFS/qcremotefs8998.cat
+installer/Driver/Cellular/RemoteFS/qcremotefs8998.inf
+installer/Driver/Cellular/RemoteFS/qcremotefs8998.sys
+installer/Driver/Cellular/RmnetBridge/
+installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+installer/Driver/GPU/
+installer/Driver/GPU/qcdx11arm32um8998.dll
+installer/Driver/GPU/qcdx11arm64um8998.dll
+installer/Driver/GPU/qcdx11chpeum8998.dll
+installer/Driver/GPU/qcdx11x86um8998.dll
+installer/Driver/GPU/qcdx12arm32um8998.dll
+installer/Driver/GPU/qcdx12arm64um8998.dll
+installer/Driver/GPU/qcdx12chpeum8998.dll
+installer/Driver/GPU/qcdx12x86um8998.dll
+installer/Driver/GPU/qcdx8998.PNF
+installer/Driver/GPU/qcdx8998.cat
+installer/Driver/GPU/qcdx8998.inf
+installer/Driver/GPU/qcdxarm32compiler8998.DLL
+installer/Driver/GPU/qcdxarm64compiler8998.DLL
+installer/Driver/GPU/qcdxchpecompiler8998.dll
+installer/Driver/GPU/qcdxkm8998.sys
+installer/Driver/GPU/qcdxkmsuc8998.mbn
+installer/Driver/GPU/qcdxx86compiler8998.DLL
+installer/Driver/GPU/qchdcpumd8998.dll
+installer/Driver/GPU/qcviddecarm64mft8998.DLL
+installer/Driver/GPU/qcviddecmft8998.DLL
+installer/Driver/GPU/qcviddecx86mft8998.DLL
+installer/Driver/GPU/qcvidencarm64mfth2638998.DLL
+installer/Driver/GPU/qcvidencarm64mfth2648998.DLL
+installer/Driver/GPU/qcvidencarm64mfthevc8998.DLL
+installer/Driver/GPU/qcvidencarm64mftmpeg48998.DLL
+installer/Driver/GPU/qcvidencarm64um8998.DLL
+installer/Driver/GPU/qcvidencmfth2638998.DLL
+installer/Driver/GPU/qcvidencmfth2648998.DLL
+installer/Driver/GPU/qcvidencmfthevc8998.DLL
+installer/Driver/GPU/qcvidencmftmpeg48998.DLL
+installer/Driver/GPU/qcvidencum8998.DLL
+installer/Driver/GPU/qcvidencx86mfth2638998.DLL
+installer/Driver/GPU/qcvidencx86mfth2648998.DLL
+installer/Driver/GPU/qcvidencx86mfthevc8998.DLL
+installer/Driver/GPU/qcvidencx86mftmpeg48998.DLL
+installer/Driver/GPU/qcvidencx86um8998.DLL
+installer/Driver/GPU/qcvss8998.mbn
+installer/Driver/HexagonLoader/
+installer/Driver/HexagonLoader/qcpil8998.cat
+installer/Driver/HexagonLoader/qcpil8998.inf
+installer/Driver/HexagonLoader/qcpil8998.sys
+installer/Driver/PDSR/
+installer/Driver/PDSR/qcpdsr8998.cat
+installer/Driver/PDSR/qcpdsr8998.inf
+installer/Driver/PDSR/qcpdsr8998.sys
+installer/Driver/SCM/
+installer/Driver/SCM/qcscm8998.cat
+installer/Driver/SCM/qcscm8998.inf
+installer/Driver/SCM/qcscm8998.sys
+installer/Driver/SynapticsTouch-OP5T/
+installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.cat
+installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.inf
+installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.sys
+installer/Driver/Tftp/
+installer/Driver/Tftp/QcTftpKmdf8998.cat
+installer/Driver/Tftp/QcTftpKmdf8998.inf
+installer/Driver/Tftp/QcTftpKmdf8998.sys
+installer/Driver/TrEE/
+installer/Driver/TrEE/QcTrEE8998.cat
+installer/Driver/TrEE/QcTrEE8998.inf
+installer/Driver/TrEE/QcTrEE8998.sys
+installer/Driver/minimal/
+installer/Driver/minimal/ACPI/
+installer/Driver/minimal/ACPI/qcabd8998.cat
+installer/Driver/minimal/ACPI/qcabd8998.inf
+installer/Driver/minimal/ACPI/qcabd8998.sys
+installer/Driver/minimal/BUS/
+installer/Driver/minimal/BUS/qci2c8998.cat
+installer/Driver/minimal/BUS/qci2c8998.inf
+installer/Driver/minimal/BUS/qci2c8998.sys
+installer/Driver/minimal/BUS/qcuart8998.cat
+installer/Driver/minimal/BUS/qcuart8998.inf
+installer/Driver/minimal/BUS/qcuart8998.sys
+installer/Driver/minimal/Cellular/
+installer/Driver/minimal/Cellular/IPA/
+installer/Driver/minimal/Cellular/IPA/qcgsi8998.cat
+installer/Driver/minimal/Cellular/IPA/qcgsi8998.inf
+installer/Driver/minimal/Cellular/IPA/qcgsi8998.sys
+installer/Driver/minimal/Cellular/IPCRouter/
+installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+installer/Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+installer/Driver/minimal/GLINK/
+installer/Driver/minimal/GLINK/qcglink8998.cat
+installer/Driver/minimal/GLINK/qcglink8998.inf
+installer/Driver/minimal/GLINK/qcglink8998.sys
+installer/Driver/minimal/GPIO/
+installer/Driver/minimal/GPIO/qcgpio.cat
+installer/Driver/minimal/GPIO/qcgpio.sys
+installer/Driver/minimal/GPIO/qcgpio8998.inf
+installer/Driver/minimal/HALs/
+installer/Driver/minimal/HALs/HalExtQCWdogTimer.cat
+installer/Driver/minimal/HALs/HalExtQCWdogTimer.dll
+installer/Driver/minimal/HALs/HalExtQCWdogTimer8998.inf
+installer/Driver/minimal/PEP/
+installer/Driver/minimal/PEP/qcpep.wd8998.inf
+installer/Driver/minimal/PEP/qcpep8998.cat
+installer/Driver/minimal/PEP/qcpep8998.sys
+installer/Driver/minimal/PMIC/
+installer/Driver/minimal/PMIC/QcPmicApps8998.inf
+installer/Driver/minimal/PMIC/QcPmicApps8998.sys
+installer/Driver/minimal/PMIC/qcpmic8998.cat
+installer/Driver/minimal/PMIC/qcpmic8998.inf
+installer/Driver/minimal/PMIC/qcpmic8998.sys
+installer/Driver/minimal/PMIC/qcpmicapps8998.cat
+installer/Driver/minimal/PMIC/qcpmicgpio8998.cat
+installer/Driver/minimal/PMIC/qcpmicgpio8998.inf
+installer/Driver/minimal/PMIC/qcpmicgpio8998.sys
+installer/Driver/minimal/RNG/
+installer/Driver/minimal/RNG/qcRng8998.inf
+installer/Driver/minimal/RNG/qcRng8998.sys
+installer/Driver/minimal/RNG/qcrng8998.cat
+installer/Driver/minimal/ResetPower/
+installer/Driver/minimal/ResetPower/qccdi8998.cat
+installer/Driver/minimal/ResetPower/qccdi8998.inf
+installer/Driver/minimal/ResetPower/qccdi8998.sys
+installer/Driver/minimal/ResetPower/qcrpen8998.cat
+installer/Driver/minimal/ResetPower/qcrpen8998.inf
+installer/Driver/minimal/ResetPower/qcrpen8998.sys
+installer/Driver/minimal/SMMU/
+installer/Driver/minimal/SMMU/qcsmmu8998.cat
+installer/Driver/minimal/SMMU/qcsmmu8998.inf
+installer/Driver/minimal/SMMU/qcsmmu8998.sys
+installer/Driver/minimal/SPMI/
+installer/Driver/minimal/SPMI/qcspmi8998.cat
+installer/Driver/minimal/SPMI/qcspmi8998.inf
+installer/Driver/minimal/SPMI/qcspmi8998.sys
+installer/Driver/minimal/System/
+installer/Driver/minimal/System/qckmBam8998.cat
+installer/Driver/minimal/System/qckmbam8998.inf
+installer/Driver/minimal/System/qckmbam8998.sys
+installer/Driver/minimal/USB/
+installer/Driver/minimal/USB/USBC/
+installer/Driver/minimal/USB/USBC/qcusbc8998.cat
+installer/Driver/minimal/USB/USBC/qcusbc8998.inf
+installer/Driver/minimal/USB/USBC/qcusbc8998.sys
+installer/Driver/minimal/USB/XhciFilter/
+installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat
+installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf
+installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys
+installer/Driver/minimal/VoltageCurrentMonitoring/
+installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat
+installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf
+installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys
+installer/Driver/root-ca.crt
+installer/Driver/tools/
+installer/Driver/tools/DriverUpdater/
+installer/Driver/tools/DriverUpdater/ARM64/
+installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+installer/Switch2Android.lnk
+installer/boot-dumpling.img
+installer/install.bat
+installer/pe.img
+installer/sta.exe
+installer/uefi.img
+
+========== 7. SHA256 MANIFEST ==========
+EXTRACT_EXIT_CODE=0
+FAIL: installer/sha256sum missing
+
+========== 8. CONFIGURATION ==========
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================================ Configurations ================================
+
+DEVICE_CODE="dumpling"
+WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+ESP_MIN_SIZE=350
+REQUIRED_BATTERY=50                    #   Minimum battery percentage required to proceed with the installation
+WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+WINDOWS_EDITIONS=(
+  "Windows 11 Pro"
+  "Windows 11 IoT Enterprise LTSC"
+  "Windows 11 Enterprise LTSC"
+  "Windows 11 Enterprise"
+  "Windows 11 Home"
+  "Windows 10 Pro"
+  "Windows 10 Home"
+)                                      #  Priority-ordered list of supported Windows editions.
+DEVICE_NAME="OnePlus 5T"
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+BUILD_DATE="16-Jun-2025"                #  Build date of the installer
+MAINTAINER="Project-Aloha,map220v,remtrik And idk"
+# ============================== Configurations End ==============================
+
+
+========== 9. ZIP FILE DETAILS ==========
+Archive:  /sdcard/Download/dumpling_wininstaller_final.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+346292224  2026-12-19 20:27   installer/pe.img
+    35840  2026-12-28 16:55   installer/sta.exe
+  6563840  2026-12-19 21:32   installer/uefi.img
+  2224514  2026-12-28 16:55   woahelper.apk
+---------                     -------
+355116418                     4 files
+
+========== 10. AUDIT FINISHED ==========
+Original ZIP was not modified.
+No flashing, formatting or partition operations performed.
