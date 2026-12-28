@@ -1,0 +1,88 @@
+开始构建 OnePlus 5T Windows on ARM 安装包
+OnePlus 5T (dumpling) Windows on ARM 构建检查报告
+检查时间：Mon Dec 28 17:26:57 CST 2026
+==============================================
+
+一、输入文件检查
+[PASS] ZIP 完整性：/storage/emulated/0/1Mindows/dumpling_wininstaller_integrated.zip
+617eb52ee73a8822562a49eaef2e7f6d5e7469ff600dbd6a8945d152b48317fe  /storage/emulated/0/1Mindows/dumpling_wininstaller_integrated.zip
+[PASS] ZIP 完整性：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+907a645dca600d69811ad4b9982e3bdda6af3b0da7dd3e659fbb7ed7228b508b  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+[PASS] ZIP 完整性：/storage/emulated/0/1Mindows/dumpling_woa_build/win-arm64-binaries.zip
+05897dfb3a0a296794f34106cdf5db65dacf11e51265c5c38bef4f448f0af6e2  /storage/emulated/0/1Mindows/dumpling_woa_build/win-arm64-binaries.zip
+
+二、解压与基础文件检查
+[PASS] 文件存在：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/install.bat
+[PASS] 文件存在：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+[PASS] 文件存在：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/sta.exe
+[PASS] 文件存在：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+[PASS] 文件存在：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/wininstaller.conf
+
+三、设备驱动检查
+INF 文件数量：38
+SYS 文件数量：36
+CAT 文件数量：38
+含 ARM64 标记的 INF 数量：1
+[PASS] 发现驱动 INF
+[PASS] 发现驱动 SYS
+[PASS] 发现驱动 CAT
+[PASS] 发现 ARM64 标记
+
+四、DriverUpdater 检查
+[PASS] DriverUpdater.exe 已放入 ARM64 目录
+[PASS] 文件存在：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+
+五、安装脚本检查与调整
+已将 XML/DriverUpdater 安装流程替换为 DISM 驱动注入
+[PASS] 安装脚本包含 DISM 驱动注入
+[PASS] 已移除 XML 强制检查
+
+六、设备配置检查
+DEVICE_CODE="dumpling"
+WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+ESP_MIN_SIZE=349                       #   Minimum required size for ESP partition (in MB)
+WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+DEVICE_NAME="OnePlus 5T"
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+[PASS] 设备代码为 dumpling
+[PASS] 设备名称为 OnePlus 5T
+[WARN] 配置中仍有 Nabu 字样，需要确认是否为残留配置
+
+七、WIM 文件检查
+install.wim (3443311486 bytes)
+boot.wim (352754919 bytes)
+[PASS] 发现 Windows 安装镜像
+
+八、打包最终文件
+[PASS] 最终 ZIP 已生成
+
+九、最终 ZIP 完整性检查
+[PASS] 最终 ZIP CRC 检查通过
+8b2258937d72819196c4b5813c73ffb5ea9c18281e3e46aa0fd3ff6d914d4495  /storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+-rw-rw----. 1 u0_a246 media_rw 452M Dec 28 17:27 /storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+
+十、最终目录关键文件检查
+2026-12-28 17:27:10 .....      1619278      1619278  installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+2026-12-28 17:27:10 .....         5017         5017  installer/install.bat
+2026-12-19 20:27:24 .....    346292224    346292224  installer/pe.img
+2026-12-28 16:55:18 .....        35840        35840  installer/sta.exe
+2026-12-19 21:32:18 .....      6563840      6563840  installer/uefi.img
+
+==============================================
+检查统计
+通过：21
+警告：1
+失败：0
+==============================================
+构建检查结论：文件级检查通过。
+注意：文件级检查不等于实机刷入及启动验证。
+
+最终 ZIP：/storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+检查报告：/storage/emulated/0/1Mindows/dumpling_wininstaller_check_report.txt
+
+任务结束。
+最终安装包：/storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+检查报告：/storage/emulated/0/1Mindows/dumpling_wininstaller_check_report.txt
+请把检查报告 TXT 发给我。
