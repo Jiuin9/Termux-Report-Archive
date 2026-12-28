@@ -1,0 +1,105 @@
+================================
+OnePlus 5T Windows on ARM
+构建检查报告
+时间：Mon Dec 28 17:42:43 CST 2026
+================================
+
+========== 一、构建文件 ==========
+[PASS] /storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+大小：473254903 bytes
+8b2258937d72819196c4b5813c73ffb5ea9c18281e3e46aa0fd3ff6d914d4495  /storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+大小：40466960 bytes
+907a645dca600d69811ad4b9982e3bdda6af3b0da7dd3e659fbb7ed7228b508b  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/win-arm64-binaries.zip
+大小：748943 bytes
+05897dfb3a0a296794f34106cdf5db65dacf11e51265c5c38bef4f448f0af6e2  /storage/emulated/0/1Mindows/dumpling_woa_build/win-arm64-binaries.zip
+
+========== 二、ZIP完整性 ==========
+[PASS] ZIP完整性：/storage/emulated/0/1Mindows/dumpling_wininstaller_final.zip
+[PASS] ZIP完整性：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+[PASS] ZIP完整性：/storage/emulated/0/1Mindows/dumpling_woa_build/win-arm64-binaries.zip
+
+========== 三、安装文件 ==========
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/install.bat
+大小：5017 bytes
+e8d4f856b602e28fa89c630149976ff20ba2bb83cdcd54c059472c0d3d279d70  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/install.bat
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+大小：346292224 bytes
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/sta.exe
+大小：35840 bytes
+2224bfbe7093cbb6946283e848c52b2a9510b787ccf7274f106973d1ee56fe41  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/sta.exe
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+大小：6563840 bytes
+dc75c79e2c4be0d1d24ff40406226cab39b3b90c1408e08dc54b3a7ae9052870  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/wininstaller.conf
+大小：1453 bytes
+e13db9f03c1c26817b66031e71af3d6b1ed088b5290895f1ff5ab404681e7b1a  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/wininstaller.conf
+
+========== 四、驱动检查 ==========
+INF：38
+SYS：36
+CAT：38
+ARM64标记INF：1
+[PASS] INF文件
+[PASS] SYS文件
+[PASS] CAT文件
+[PASS] 发现ARM64标记
+[WARN] 仍需验证驱动架构和硬件ID
+
+========== 五、DriverUpdater ==========
+[PASS] /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+大小：1619278 bytes
+ba3cfdaee7d7c0a955b6cec35a992ab46a6372e3d997d4dbb122e5d6c0cc2978  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+
+========== 六、设备配置 ==========
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================================ Configurations ================================
+
+DEVICE_CODE="dumpling"
+WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+ESP_MIN_SIZE=349                       #   Minimum required size for ESP partition (in MB)
+REQUIRED_BATTERY=50                    #   Minimum battery percentage required to proceed with the installation
+WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+WINDOWS_EDITIONS=(
+  "Windows 11 Pro"
+  "Windows 11 IoT Enterprise LTSC"
+  "Windows 11 Enterprise LTSC"
+  "Windows 11 Enterprise"
+  "Windows 11 Home"
+  "Windows 10 Pro"
+  "Windows 10 Home"
+)                                      #  Priority-ordered list of supported Windows editions.
+DEVICE_NAME="OnePlus 5T"
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+BUILD_DATE="16-Jun-2025"                #  Build date of the installer
+MAINTAINER="Project-Aloha,map220v,remtrik And idk"
+# ============================== Configurations End ==============================
+[PASS] 设备代号
+[PASS] 设备名称
+[WARN] 存在Nabu配置，需要核实
+[WARN] Secure Boot尚未验证UEFI兼容性
+
+========== 七、Windows镜像 ==========
+[PASS] /storage/emulated/0/1ROM/Arm_Windows/sources/install.wim
+大小：3443311486 bytes
+639f041cbf6490865fbc68d4b1595449f269645a07336c0392fdf11123f9b5fb  /storage/emulated/0/1ROM/Arm_Windows/sources/install.wim
+[PASS] /storage/emulated/0/1ROM/Arm_Windows/sources/boot.wim
+大小：352754919 bytes
+b6bf38dff716539ac278b2074d2228dce0a2dd0e37424f3ebf33eda652b97055  /storage/emulated/0/1ROM/Arm_Windows/sources/boot.wim
+
+========== 八、检查汇总 ==========
+PASS：20
+WARN：3
+FAIL：0
+[RESULT] 文件级检查通过
+
+[注意] 文件检查通过不代表已经验证实机刷入条件。
