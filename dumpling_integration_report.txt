@@ -1,0 +1,96 @@
+OnePlus 5T dumpling WinInstaller 检查与整合报告
+生成时间：Mon Dec 28 16:55:11 CST 2026
+
+========== 一、输入文件 ==========
+
+文件：/storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+-rw-rw----. 1 u0_a246 media_rw 365M Dec 19 21:32 /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+5472d74f95ee8e7e8f6006dc48a21f819c51eb5dc33310a2e8057f200590f158  /storage/emulated/0/1Mindows/dumpling_wininstaller_preparation.zip
+
+文件：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+-rw-rw----. 1 u0_a246 media_rw 39M Dec 19 19:55 /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+907a645dca600d69811ad4b9982e3bdda6af3b0da7dd3e659fbb7ed7228b508b  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_drivers.zip
+
+文件：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+-rw-rw----. 1 u0_a246 media_rw 331M Dec 19 20:27 /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/pe.img
+
+文件：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+-rw-rw----. 1 u0_a246 media_rw 6.3M Dec 19 21:32 /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+dc75c79e2c4be0d1d24ff40406226cab39b3b90c1408e08dc54b3a7ae9052870  /storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_wininstaller_stage/installer/uefi.img
+
+========== 二、检查原准备包 ==========
+ZIP CRC 检查：通过
+文件条目数量：219
+发现关键条目：installer/install.bat
+发现关键条目：installer/pe.img
+发现关键条目：installer/sta.exe
+发现关键条目：installer/uefi.img
+发现关键条目：wininstaller.conf
+发现关键条目：woahelper.apk
+
+========== 三、检查设备配置 ==========
+配置文件：wininstaller.conf
+  DEVICE_CODE="dumpling"
+  WIN_MIN_SIZE=30                        #   Minimum required size for Windows partition (in GB)
+  ESP_MIN_SIZE=349                       #   Minimum required size for ESP partition (in MB)
+  WIN_PART_NAME="WINNABU"                #   Label/name for the Windows partition to be used during formatting
+  ESP_PART_NAME="ESPNABU"                #   Label/name for the ESP partition to be used during formatting in WinPE
+  SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+  DEVICE_NAME="OnePlus 5T"
+  WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+
+========== 四、整合 PE 和 UEFI ==========
+已写入 installer/pe.img
+PE SHA256：2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a
+已写入 installer/uefi.img
+UEFI SHA256：dc75c79e2c4be0d1d24ff40406226cab39b3b90c1408e08dc54b3a7ae9052870
+
+========== 五、检查并整合驱动 ==========
+驱动 ZIP CRC 检查：通过
+驱动 ZIP 条目数量：159
+驱动目录来源：/storage/emulated/0/1Mindows/dumpling_woa_build/dumpling_integration_work/driver_extract
+驱动已整合至 installer/Driver
+驱动 XML 数量：0
+ARM64 XML 数量：0
+DriverUpdater 文件数量：0
+
+========== 六、其他资源检查 ==========
+woahelper1.8.7.3.apk：未找到
+woahelper.apk：找到
+  路径：woahelper.apk
+sta.exe：找到
+  路径：installer/sta.exe
+
+========== 七、安装脚本检查 ==========
+install.bat：找到
+  路径：installer/install.bat
+wininstaller.conf：找到
+  路径：wininstaller.conf
+updater-script：找到
+  路径：META-INF/com/google/android/updater-script
+update-binary：找到
+  路径：META-INF/com/google/android/update-binary
+
+========== 八、整合结果 ==========
+整合 ZIP 已生成：/storage/emulated/0/1Mindows/dumpling_wininstaller_integrated.zip
+输出文件大小：385895880
+输出 ZIP SHA256：617eb52ee73a8822562a49eaef2e7f6d5e7469ff600dbd6a8945d152b48317fe
+输出 ZIP CRC 检查：通过
+
+========== 九、尚未验证的刷入条件 ==========
+1. dumpling 的实际 GPT 分区布局及分区编号尚未由本脚本验证。
+2. WinInstaller 的 GPT 修复操作是否适用于 dumpling 尚未验证。
+3. UEFI 镜像与当前设备固件、启动槽位的兼容性仍需独立确认。
+4. Secure Boot 配置及启动链尚未验证。
+5. Android 保留约 30GB、Windows 使用剩余空间的分区方案尚未执行或验证。
+6. 本 ZIP 是资源整合检查包，不代表已经通过设备刷入安全验证。
+
+最终状态：资源整合及 ZIP 完整性检查完成；禁止据此直接刷入。
+
+========== 十、最终文件 ==========
+-rw-rw----. 1 u0_a246 media_rw 369M Dec 28 16:55 /storage/emulated/0/1Mindows/dumpling_wininstaller_integrated.zip
+617eb52ee73a8822562a49eaef2e7f6d5e7469ff600dbd6a8945d152b48317fe  /storage/emulated/0/1Mindows/dumpling_wininstaller_integrated.zip
+
+报告路径：/storage/emulated/0/1Txt/dumpling_integration_report.txt
+整合 ZIP 路径：/storage/emulated/0/1Mindows/dumpling_wininstaller_integrated.zip
