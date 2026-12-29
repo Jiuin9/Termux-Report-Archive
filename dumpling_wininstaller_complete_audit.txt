@@ -1,0 +1,2080 @@
+================================================
+DUMPLING WININSTALLER COMPLETE AUDIT
+================================================
+Wed Dec 30 00:18:10 CST 2026
+
+===== 1. 原始 ZIP 检查 =====
+-rw-rw----. 1 u0_a246 media_rw 365M Dec 29 08:41 /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+e318bbb4bb9f8c09b88c5ede8b06a6950664dc85cae0746a27935f50baef630d  /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382377415 bytes (365 MiB)
+
+Testing archive: /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+--
+Path = /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+Type = zip
+Physical Size = 382377415
+
+Everything is Ok
+
+Folders: 50
+Files: 174
+Size:       472236975
+Compressed: 382377415
+
+===== 2. ZIP 文件目录 =====
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382377415 bytes (365 MiB)
+
+Listing archive: /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+--
+Path = /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+Type = zip
+Physical Size = 382377415
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+2026-12-28 17:27:06 D....            0            0  META-INF
+2026-12-28 17:27:06 D....            0            0  META-INF/com
+2026-12-28 17:27:06 D....            0            0  META-INF/com/bin
+2026-12-28 16:55:14 .....       888824       370261  META-INF/com/bin/gdisk
+2026-12-28 16:55:14 .....        35112        16956  META-INF/com/bin/ntfsfix
+2026-12-28 16:55:14 .....      1844016       864417  META-INF/com/bin/wimlib-imagex
+2026-12-28 17:27:06 D....            0            0  META-INF/com/google
+2026-12-28 17:27:06 D....            0            0  META-INF/com/google/android
+2026-12-28 16:55:14 .....        17088         5410  META-INF/com/google/android/update-binary
+2026-12-28 16:55:14 .....        17088         5410  META-INF/com/google/android/update-binary.before_dumpling_payload
+2026-12-28 16:55:14 .....         6001         2207  META-INF/com/google/android/updater-script
+2026-12-28 17:27:02 D....            0            0  ToolBox
+2026-12-28 16:55:14 .....          354          263  ToolBox/winactivator.bat
+2026-12-28 17:27:04 D....            0            0  installer
+2026-12-28 17:27:12 D....            0            0  installer/Driver
+2026-12-28 17:27:06 D....            0            0  installer/Driver/Bluetooth
+2026-12-28 17:27:06 D....            0            0  installer/Driver/Bluetooth/UART
+2022-10-25 15:10:50 .....        56180        40477  installer/Driver/Bluetooth/UART/crbtfw20.tlv
+2022-10-25 15:10:50 .....       120524        85684  installer/Driver/Bluetooth/UART/crbtfw21.tlv
+2022-10-25 15:10:50 .....         3936         1785  installer/Driver/Bluetooth/UART/crnv20.bin
+2022-10-25 15:10:50 .....         3936         1783  installer/Driver/Bluetooth/UART/crnv20_chain2.bin
+2022-10-25 15:10:50 .....         4493         2146  installer/Driver/Bluetooth/UART/crnv21.bin
+2022-10-25 15:10:50 .....         4501         2145  installer/Driver/Bluetooth/UART/crnv21_chain2.bin
+2022-10-25 15:12:10 .....         6344         3186  installer/Driver/Bluetooth/UART/qcbtfmuart8998.cat
+2022-10-25 15:10:50 .....         8492         1989  installer/Driver/Bluetooth/UART/qcbtfmuart8998.inf
+2022-10-25 15:12:10 .....       326856       139516  installer/Driver/Bluetooth/UART/qcbtfmuart8998.sys
+2026-12-28 17:27:06 D....            0            0  installer/Driver/Bluetooth/UART_ext
+2022-10-25 15:12:10 .....         3622         2579  installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+2022-10-25 15:10:50 .....         3242          898  installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+2026-12-28 17:27:06 D....            0            0  installer/Driver/Cellular
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/DiagBridge
+2022-10-25 15:10:50 .....         5518         1503  installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.inf
+2022-10-25 15:12:10 .....        79560        35557  installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.sys
+2022-10-25 15:12:10 .....         3794         2618  installer/Driver/Cellular/DiagBridge/qcdiagbridge8998.cat
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/DiagCSI
+2022-10-25 15:12:10 .....         3770         2613  installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.cat
+2022-10-25 15:10:50 .....         4384         1296  installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.inf
+2022-10-25 15:12:10 .....        59592        27910  installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.sys
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/DiagRouter
+2022-10-25 15:10:50 .....        49648        24444  installer/Driver/Cellular/DiagRouter/qcdiaglogging8998.dll
+2022-10-25 15:12:10 .....         4262         2734  installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.cat
+2022-10-25 15:10:50 .....         4958         1462  installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.inf
+2022-10-25 15:12:10 .....       177864        76347  installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.sys
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/DplBridge
+2022-10-25 15:12:10 .....         3786         2625  installer/Driver/Cellular/DplBridge/qcdplbridge8998.cat
+2022-10-25 15:10:50 .....         3158         1004  installer/Driver/Cellular/DplBridge/qcdplbridge8998.inf
+2022-10-25 15:12:10 .....        71368        32766  installer/Driver/Cellular/DplBridge/qcdplbridge8998.sys
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/MBRG
+2022-10-25 15:12:10 .....         3746         2614  installer/Driver/Cellular/MBRG/qcmbrg8998.cat
+2022-10-25 15:10:50 .....         3030          996  installer/Driver/Cellular/MBRG/qcmbrg8998.inf
+2022-10-25 15:12:12 .....        43720        18748  installer/Driver/Cellular/MBRG/qcmbrg8998.sys
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/RemoteAt
+2022-10-25 15:12:12 .....         4250         2730  installer/Driver/Cellular/RemoteAt/qcremoteat8998.cat
+2022-10-25 15:10:50 .....         4654         1274  installer/Driver/Cellular/RemoteAt/qcremoteat8998.inf
+2022-10-25 15:12:12 .....        52424        24686  installer/Driver/Cellular/RemoteAt/qcremoteat8998.sys
+2022-10-25 15:10:50 .....        41296        21262  installer/Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/RemoteFS
+2022-10-25 15:12:12 .....         3778         2620  installer/Driver/Cellular/RemoteFS/qcremotefs8998.cat
+2022-10-25 15:10:50 .....         3990         1220  installer/Driver/Cellular/RemoteFS/qcremotefs8998.inf
+2022-10-25 15:12:12 .....        63176        30328  installer/Driver/Cellular/RemoteFS/qcremotefs8998.sys
+2026-12-28 17:27:08 D....            0            0  installer/Driver/Cellular/RmnetBridge
+2022-10-25 15:12:12 .....         3802         2619  installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+2022-10-25 15:10:50 .....         3170          997  installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+2022-10-25 15:12:12 .....       124616        52553  installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+2026-12-28 17:27:08 D....            0            0  installer/Driver/GPU
+2022-10-25 15:10:50 .....      1502672       693343  installer/Driver/GPU/qcdx11arm32um8998.dll
+2022-10-25 15:10:50 .....      1855240       747846  installer/Driver/GPU/qcdx11arm64um8998.dll
+2022-10-25 15:10:50 .....      3318840      1142533  installer/Driver/GPU/qcdx11chpeum8998.dll
+2022-10-25 15:10:50 .....      2354576       986799  installer/Driver/GPU/qcdx11x86um8998.dll
+2022-10-25 15:10:50 .....      2744024       517942  installer/Driver/GPU/qcdx12arm32um8998.dll
+2022-10-25 15:10:50 .....      4257144       606762  installer/Driver/GPU/qcdx12arm64um8998.dll
+2022-10-25 15:10:50 .....      4126360       894280  installer/Driver/GPU/qcdx12chpeum8998.dll
+2022-10-25 15:10:50 .....      3393080       796053  installer/Driver/GPU/qcdx12x86um8998.dll
+2022-10-25 15:10:50 .....       120988        12275  installer/Driver/GPU/qcdx8998.PNF
+2022-10-25 15:12:12 .....       799280       776939  installer/Driver/GPU/qcdx8998.cat
+2022-10-25 15:10:50 .....       138380         8523  installer/Driver/GPU/qcdx8998.inf
+2022-10-25 15:10:50 .....      8377496      4521307  installer/Driver/GPU/qcdxarm32compiler8998.DLL
+2022-10-25 15:10:50 .....     12809496      5560988  installer/Driver/GPU/qcdxarm64compiler8998.DLL
+2022-10-25 15:10:50 .....     27254176      9481400  installer/Driver/GPU/qcdxchpecompiler8998.dll
+2022-10-25 15:12:12 .....      2598600      1146911  installer/Driver/GPU/qcdxkm8998.sys
+2022-10-25 15:10:50 .....        17204         4146  installer/Driver/GPU/qcdxkmsuc8998.mbn
+2022-10-25 15:10:50 .....     18654240      7960881  installer/Driver/GPU/qcdxx86compiler8998.DLL
+2022-10-25 15:10:50 .....        74416        31816  installer/Driver/GPU/qchdcpumd8998.dll
+2022-10-25 15:10:50 .....       203160        85759  installer/Driver/GPU/qcviddecarm64mft8998.DLL
+2022-10-25 15:10:50 .....       169712        85661  installer/Driver/GPU/qcviddecmft8998.DLL
+2022-10-25 15:10:50 .....       236624       121109  installer/Driver/GPU/qcviddecx86mft8998.DLL
+2022-10-25 15:10:50 .....       477144       180397  installer/Driver/GPU/qcvidencarm64mfth2638998.DLL
+2022-10-25 15:10:50 .....       477144       180373  installer/Driver/GPU/qcvidencarm64mfth2648998.DLL
+2022-10-25 15:10:50 .....       477144       180399  installer/Driver/GPU/qcvidencarm64mfthevc8998.DLL
+2022-10-25 15:10:50 .....       477144       180342  installer/Driver/GPU/qcvidencarm64mftmpeg48998.DLL
+2022-10-25 15:10:50 .....       110496        45010  installer/Driver/GPU/qcvidencarm64um8998.DLL
+2022-10-25 15:10:50 .....       378272       176352  installer/Driver/GPU/qcvidencmfth2638998.DLL
+2022-10-25 15:10:50 .....       378272       175721  installer/Driver/GPU/qcvidencmfth2648998.DLL
+2022-10-25 15:10:50 .....       378264       176396  installer/Driver/GPU/qcvidencmfthevc8998.DLL
+2022-10-25 15:10:50 .....       378264       176424  installer/Driver/GPU/qcvidencmftmpeg48998.DLL
+2022-10-25 15:10:50 .....        91408        44862  installer/Driver/GPU/qcvidencum8998.DLL
+2022-10-25 15:10:50 .....       419960       179018  installer/Driver/GPU/qcvidencx86mfth2638998.DLL
+2022-10-25 15:10:50 .....       419976       179121  installer/Driver/GPU/qcvidencx86mfth2648998.DLL
+2022-10-25 15:10:50 .....       419976       179134  installer/Driver/GPU/qcvidencx86mfthevc8998.DLL
+2022-10-25 15:10:50 .....       419984       179110  installer/Driver/GPU/qcvidencx86mftmpeg48998.DLL
+2022-10-25 15:10:50 .....       101712        47056  installer/Driver/GPU/qcvidencx86um8998.DLL
+2022-10-25 15:10:50 .....       965916       495887  installer/Driver/GPU/qcvss8998.mbn
+2026-12-28 17:27:10 D....            0            0  installer/Driver/HexagonLoader
+2022-10-25 15:12:12 .....         3738         2609  installer/Driver/HexagonLoader/qcpil8998.cat
+2022-10-25 15:10:50 .....        21850         2924  installer/Driver/HexagonLoader/qcpil8998.inf
+2022-10-25 15:12:12 .....       124104        56032  installer/Driver/HexagonLoader/qcpil8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/PDSR
+2022-10-25 15:12:18 .....         3746         2610  installer/Driver/PDSR/qcpdsr8998.cat
+2022-10-25 15:10:50 .....         9602         1788  installer/Driver/PDSR/qcpdsr8998.inf
+2022-10-25 15:12:18 .....        58056        27934  installer/Driver/PDSR/qcpdsr8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/SCM
+2022-10-25 15:12:18 .....         3738         2610  installer/Driver/SCM/qcscm8998.cat
+2022-10-25 15:10:50 .....         4420         1446  installer/Driver/SCM/qcscm8998.inf
+2022-10-25 15:12:18 .....        63176        28941  installer/Driver/SCM/qcscm8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/SynapticsTouch-OP5T
+2022-10-25 15:12:18 .....         3850         2647  installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.cat
+2022-10-25 15:10:50 .....         4164         1302  installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.inf
+2022-10-25 15:12:18 .....        85192        33241  installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/Tftp
+2022-10-25 15:12:18 .....         3778         2617  installer/Driver/Tftp/QcTftpKmdf8998.cat
+2022-10-25 15:10:50 .....         3494         1015  installer/Driver/Tftp/QcTftpKmdf8998.inf
+2022-10-25 15:12:20 .....        54984        27992  installer/Driver/Tftp/QcTftpKmdf8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/TrEE
+2022-10-25 15:12:20 .....         3746         2610  installer/Driver/TrEE/QcTrEE8998.cat
+2022-10-25 15:10:50 .....        15006         2487  installer/Driver/TrEE/QcTrEE8998.inf
+2022-10-25 15:12:20 .....       124616        54723  installer/Driver/TrEE/QcTrEE8998.sys
+2026-12-28 17:27:06 D....            0            0  installer/Driver/minimal
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/ACPI
+2022-10-25 15:12:12 .....         3738         2612  installer/Driver/minimal/ACPI/qcabd8998.cat
+2022-10-25 15:10:50 .....         3914         1296  installer/Driver/minimal/ACPI/qcabd8998.inf
+2022-10-25 15:12:12 .....        34504        15582  installer/Driver/minimal/ACPI/qcabd8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/BUS
+2022-10-25 15:12:12 .....         3804         2617  installer/Driver/minimal/BUS/qci2c8998.cat
+2022-10-25 15:10:50 .....         3804         1211  installer/Driver/minimal/BUS/qci2c8998.inf
+2022-10-25 15:12:12 .....        62664        28473  installer/Driver/minimal/BUS/qci2c8998.sys
+2022-10-25 15:12:14 .....         3812         2620  installer/Driver/minimal/BUS/qcuart8998.cat
+2022-10-25 15:10:50 .....         2672          851  installer/Driver/minimal/BUS/qcuart8998.inf
+2022-10-25 15:12:14 .....       113352        47097  installer/Driver/minimal/BUS/qcuart8998.sys
+2022-10-25 15:12:24 D....            0            0  installer/Driver/minimal/Cellular
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/Cellular/IPA
+2022-10-25 15:12:14 .....         3738         2609  installer/Driver/minimal/Cellular/IPA/qcgsi8998.cat
+2022-10-25 15:10:50 .....         5208         1617  installer/Driver/minimal/Cellular/IPA/qcgsi8998.inf
+2022-10-25 15:12:14 .....        91848        36927  installer/Driver/minimal/Cellular/IPA/qcgsi8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/Cellular/IPCRouter
+2022-10-25 15:12:14 .....         4266         2761  installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+2022-10-25 15:12:14 .....        71880        32928  installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+2022-10-25 15:10:50 .....         9748         1761  installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+2022-10-25 15:10:50 .....        44488        22432  installer/Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/GLINK
+2022-10-25 15:12:14 .....         3754         2612  installer/Driver/minimal/GLINK/qcglink8998.cat
+2022-10-25 15:10:50 .....         8736         1864  installer/Driver/minimal/GLINK/qcglink8998.inf
+2022-10-25 15:12:14 .....       174792        74928  installer/Driver/minimal/GLINK/qcglink8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/GPIO
+2022-10-25 15:12:14 .....         3730         2620  installer/Driver/minimal/GPIO/qcgpio.cat
+2022-10-25 15:12:14 .....        27336        12308  installer/Driver/minimal/GPIO/qcgpio.sys
+2022-10-25 15:10:50 .....         3944         1232  installer/Driver/minimal/GPIO/qcgpio8998.inf
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/HALs
+2022-10-25 15:12:14 .....         3818         2644  installer/Driver/minimal/HALs/HalExtQCWdogTimer.cat
+2022-10-25 15:10:50 .....        15856         7388  installer/Driver/minimal/HALs/HalExtQCWdogTimer.dll
+2022-10-25 15:10:50 .....         3158         1003  installer/Driver/minimal/HALs/HalExtQCWdogTimer8998.inf
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/PEP
+2022-10-25 15:10:50 .....        18444         2704  installer/Driver/minimal/PEP/qcpep.wd8998.inf
+2022-10-25 15:12:14 .....         6184         2911  installer/Driver/minimal/PEP/qcpep8998.cat
+2022-10-25 15:12:14 .....      1787592       545309  installer/Driver/minimal/PEP/qcpep8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/PMIC
+2022-10-25 15:10:50 .....         5776         1546  installer/Driver/minimal/PMIC/QcPmicApps8998.inf
+2022-10-25 15:12:16 .....        43208        19560  installer/Driver/minimal/PMIC/QcPmicApps8998.sys
+2022-10-25 15:12:14 .....         3964         2660  installer/Driver/minimal/PMIC/qcpmic8998.cat
+2022-10-25 15:10:50 .....         3978         1282  installer/Driver/minimal/PMIC/qcpmic8998.inf
+2022-10-25 15:12:14 .....       250568        97674  installer/Driver/minimal/PMIC/qcpmic8998.sys
+2022-10-25 15:12:16 .....         3996         2667  installer/Driver/minimal/PMIC/qcpmicapps8998.cat
+2022-10-25 15:12:16 .....         3996         2669  installer/Driver/minimal/PMIC/qcpmicgpio8998.cat
+2022-10-25 15:10:50 .....         3900         1249  installer/Driver/minimal/PMIC/qcpmicgpio8998.inf
+2022-10-25 15:12:16 .....       102088        38538  installer/Driver/minimal/PMIC/qcpmicgpio8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/RNG
+2022-10-25 15:10:50 .....         3710         1180  installer/Driver/minimal/RNG/qcRng8998.inf
+2022-10-25 15:12:16 .....        18120         9337  installer/Driver/minimal/RNG/qcRng8998.sys
+2022-10-25 15:12:16 .....         3738         2609  installer/Driver/minimal/RNG/qcrng8998.cat
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/ResetPower
+2022-10-25 15:12:16 .....         3804         2621  installer/Driver/minimal/ResetPower/qccdi8998.cat
+2022-10-25 15:10:50 .....        11628         2034  installer/Driver/minimal/ResetPower/qccdi8998.inf
+2022-10-25 15:12:16 .....       123592        49830  installer/Driver/minimal/ResetPower/qccdi8998.sys
+2022-10-25 15:12:16 .....         3812         2618  installer/Driver/minimal/ResetPower/qcrpen8998.cat
+2022-10-25 15:10:50 .....         6364         1704  installer/Driver/minimal/ResetPower/qcrpen8998.inf
+2022-10-25 15:12:16 .....        69320        28041  installer/Driver/minimal/ResetPower/qcrpen8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/SMMU
+2022-10-25 15:12:16 .....         3746         2610  installer/Driver/minimal/SMMU/qcsmmu8998.cat
+2022-10-25 15:10:50 .....        42840         4790  installer/Driver/minimal/SMMU/qcsmmu8998.inf
+2022-10-25 15:12:16 .....       231624        61556  installer/Driver/minimal/SMMU/qcsmmu8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/SPMI
+2022-10-25 15:12:16 .....         3746         2607  installer/Driver/minimal/SPMI/qcspmi8998.cat
+2022-10-25 15:10:50 .....         3968         1258  installer/Driver/minimal/SPMI/qcspmi8998.inf
+2022-10-25 15:12:16 .....        31432        15721  installer/Driver/minimal/SPMI/qcspmi8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/System
+2022-10-25 15:12:18 .....         3754         2616  installer/Driver/minimal/System/qckmBam8998.cat
+2022-10-25 15:10:50 .....         5366         1648  installer/Driver/minimal/System/qckmbam8998.inf
+2022-10-25 15:12:18 .....        32968        17576  installer/Driver/minimal/System/qckmbam8998.sys
+2022-10-25 15:12:24 D....            0            0  installer/Driver/minimal/USB
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/USB/USBC
+2022-10-25 15:12:18 .....         3746         2610  installer/Driver/minimal/USB/USBC/qcusbc8998.cat
+2022-10-25 15:10:50 .....         4606         1388  installer/Driver/minimal/USB/USBC/qcusbc8998.inf
+2022-10-25 15:12:18 .....        49864        19959  installer/Driver/minimal/USB/USBC/qcusbc8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/USB/XhciFilter
+2022-10-25 15:12:18 .....         3868         2652  installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat
+2022-10-25 15:10:50 .....         5276         1415  installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf
+2022-10-25 15:12:18 .....        59080        20615  installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys
+2026-12-28 17:27:10 D....            0            0  installer/Driver/minimal/VoltageCurrentMonitoring
+2022-10-25 15:12:18 .....         3738         2612  installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat
+2022-10-25 15:10:50 .....         4112         1292  installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf
+2022-10-25 15:12:18 .....        75976        34436  installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys
+2022-10-25 15:10:56 .....         2508         1670  installer/Driver/root-ca.crt
+2026-12-28 17:27:12 D....            0            0  installer/Driver/tools
+2026-12-28 17:27:12 D....            0            0  installer/Driver/tools/DriverUpdater
+2026-12-28 17:27:12 D....            0            0  installer/Driver/tools/DriverUpdater/ARM64
+2026-12-28 17:27:12 .....      1619278       738941  installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+2026-12-28 16:55:16 .....          752          453  installer/Switch2Android.lnk
+2026-12-29 08:40:53 .....      6068224      5731995  installer/boot-dumpling.img
+2026-12-28 17:27:12 .....         5017         1732  installer/install.bat
+2026-12-19 20:27:24 .....    346292224    325831933  installer/pe.img
+2026-12-29 08:40:54 .....        17241         8063  installer/sha256sum
+2026-12-28 16:55:18 .....        35840        17314  installer/sta.exe
+2026-12-29 08:35:21 .....      6068224      5731995  installer/uefi.img
+2026-12-29 07:09:18 .....         1130          553  wininstaller.conf
+2026-12-28 16:55:18 .....      2224514      1805864  woahelper.apk
+------------------- ----- ------------ ------------  ------------------------
+2026-12-29 08:40:54          472236975    382333651  174 files, 50 folders
+
+===== 3. wininstaller.conf =====
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================================ Configurations ================================
+DEVICE_CODE="dumpling"
+WIN_MIN_SIZE=89
+ESP_MIN_SIZE=400
+REQUIRED_BATTERY=50                    #   Minimum battery percentage required to proceed with the installation
+WIN_PART_NAME="WINONEPLUS"
+ESP_PART_NAME="ESPONEPLUS"
+SECURE_BOOT="TRUE"                     #   Set to "FALSE" if the UEFI does not support secure boot
+WINDOWS_EDITIONS=(
+  "Windows 11 Pro"
+  "Windows 11 IoT Enterprise LTSC"
+  "Windows 11 Enterprise LTSC"
+  "Windows 11 Enterprise"
+  "Windows 11 Home"
+  "Windows 10 Pro"
+  "Windows 10 Home"
+)                                      #  Priority-ordered list of supported Windows editions.
+DEVICE_NAME="OnePlus 5T"
+WI_VERSION="WinInstaller_Nabu_R8.3.2"  #  Version-device for the WinInstaller
+BUILD_DATE="16-Jun-2025"                #  Build date of the installer
+MAINTAINER="Project-Aloha,map220v,remtrik And idk"
+# ============================== Configurations End ==============================
+
+===== 4. updater-script =====
+#!/sbin/bash
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================= Load Config =================
+source "$CONFIG_FILE"
+# ======================= UI Prints / Functions / Execution ========================
+# NOTE: 95% of code moved to update-binary functions for modularity/no need changes
+# TO-DO: Add multi-language support for the print.
+#       Will implement this after figuring out proper handling of volume key input
+#       along with a timeout mechanism for user selections
+
+print_line = # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+print_centered "Welcome to WinInstaller for $DEVICE_NAME"
+print_centered "Version: $WI_VERSION"
+print_centered "Build date: $BUILD_DATE"
+print_centered "Made by: Kumar_Jy & ArKT"
+print_centered "Help and suggestions by: Sog, Andre_grams"
+print_centered "Drivers & UEFI: $MAINTAINER"
+print_line =
+verify_device
+print_centered "Verifying required Partitions"
+verify_part
+print_line # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+print_centered "Checking battery status"
+if verify_battery; then
+print_centered "Battery percentage is sufficient: $CURRENT_BATTERY%"
+else
+print_centered "Battery below $REQUIRED_BATTERY%, proceed at your own risk"
+print_centered "Device may brick if battery dies mid-install"
+print_line
+batteryask=("Option 1: Exit" "Option 2: Continue anyway")
+navigate_menu_timeout "${batteryask[@]}"
+case "$selection" in
+  0)
+    abort "Battery is below $REQUIRED_BATTERY%, exiting ..."
+    ;;
+  1)
+    print_line
+    print_centered "Proceeding anyway with $CURRENT_BATTERY% battery"
+    ;;
+esac
+fi
+print_line
+verify_boot
+print_line
+print_centered "Fixing GPT"
+aio_progress 0.5 10   # start progress from 0% to 50% in 10 seconds
+run_gptfix
+print_line
+print_centered "Checking if Windows is already installed"
+print_line
+if is_windows_installed; then
+print_centered "Windows is already installed"
+print_line
+aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+winask=("Option 1: Driver update/install only" "Option 2: Windows re-install (with format)")
+navigate_menu_timeout "${winask[@]}"
+case "$selection" in
+  0)
+    if is_partition_rw; then
+    print_line
+    print_centered "Skipping format and copy steps"
+    print_centered "and processing for driver installation"
+    else
+    print_exit
+    print_centered "Error: Partition is read-only"
+    nl_print_centered "Go to Windows then reboot into Android and try again"
+    umount "$WIN_PATH"
+    exit 1
+    fi
+    ;;
+  1)
+    aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+    print_line
+    print_centered "You chose to reinstall Windows"
+    print_centered "Proceeding with formatting and installation"
+    print_line
+    Windows_Installation
+    ;;
+  esac
+else
+aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+print_centered "Windows is not yet installed"
+print_centered "Proceeding with Windows installation"
+print_line
+Windows_Installation
+fi
+if ! is_windows_installed; then
+print_exit
+print_centered "$SELECTED_EDITION failed to install "
+print_centered "ESD/WIM file may be corrupted..."
+nl_print_centered "Reboot to Android and check the ESD/WIM file."
+umount "$WIN_PATH"
+exit 1
+fi
+# Not sure if I'll make any improvements/modular here, but may be as of now currently doesn't seem necessary
+# Already handled non-A/B device support in a one-liner
+aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+aio_progress 0.95 50  # moves progress from 50% to 95% in 50 seconds
+print_line
+print_centered "Extracting installation File";
+package_extract_folder "installer" "$WIN_MOUNT_FOLDER" || { abort "Error extracting installation file"; }
+print_line
+print_centered "Verifying Checksum for Installer"
+(cd $WIN_MOUNT_FOLDER/installer && sha256sum -c sha256sum) || { abort "Checksum verification failed, zip file is corrupted, download it again"; }
+print_centered "Checksum verification success"
+print_line
+for var in ESP_PART_NAME ESP_PART_NO DEVICE_NAME WI_VERSION BUILD_DATE SECURE_BOOT MAINTAINER; do
+  eval value=\$$var
+  sed -i "s|^set $var=.*|set $var=$value|" "$PE_INSTALLER"
+done
+package_extract_folder "ToolBox" "$WIN_MOUNT_FOLDER"
+mv "$WIN_MOUNT_FOLDER/ToolBox" "$WIN_MOUNT_FOLDER/Toolbox"
+package_extract_file "woahelper.apk" "/sdcard/woahelper.apk"
+print_line
+print_centered "Flashing UEFI image"
+rm -rf /sdcard/UEFI
+mkdir -p /sdcard/UEFI
+dd if="$WIN_MOUNT_FOLDER/installer/uefi.img" of="/sdcard/UEFI/uefi.img" bs=1M || { abort "Error copying uefi.img"; }
+dd if="/sdcard/WinInstaller/backup/boot$(getprop ro.boot.slot_suffix).img" of="$WIN_MOUNT_FOLDER/boot.img" bs=16M || { abort "Error copying boot.img in Windows"; }
+dd if="$WIN_MOUNT_FOLDER/installer/pe.img" of="$BASE_PATH/esp" bs=16M || { abort "Error flashing WinPE.img"; }
+if [ -f "$WIN_MOUNT_FOLDER/installer/uefiboot.img" ]; then
+    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefiboot.img"
+else
+    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefi.img"
+fi
+dd if="$UEFI_IMG" of="$BASE_PATH/boot$(getprop ro.boot.slot_suffix)" bs=1M || { abort "Error flashing uefi on boot partition"; }
+umount "$WIN_PATH" "$ESP_PATH"
+sleep 1
+print_line =
+print_centered "Flashing completed. Now reboot to the system"
+print_centered "Installation will start automatically"
+print_line =
+print_centered "If it fails, don't flash it again"
+print_centered "Ask for help on Telegram: @wininstaller"
+print_centered "Thanks to all WOA Developers & Maintainers"
+print_line =
+exitask=("Option 1: Reboot device" "Option 2: Exit")
+navigate_menu_timeout "${exitask[@]}"
+case "$selection" in
+  0)
+    print_line
+    print_centered "Your device will reboot now!"
+    print_line
+    sleep 1
+	  reboot
+    ;;
+  1)
+    print_line
+    print_centered "WinInstaller nuke done!"
+    print_line
+    exit
+    ;;
+esac
+exit
+
+===== 5. update-binary =====
+#!/sbin/sh
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+UPD_ZIP="$3"
+UPD_INTERFACE="/proc/self/fd/$2"
+UPD_TEMP_FOLDER="/tmp/wininstaller"
+IMG_BACKUP_FOLDER="$UPD_TEMP_FOLDER/backup"
+WIN_MOUNT_FOLDER="$UPD_TEMP_FOLDER/win"
+CONFIG_FILE="$UPD_TEMP_FOLDER/wininstaller.conf"
+PE_INSTALLER="$WIN_MOUNT_FOLDER/installer/install.bat"
+#
+BASE_PATH="/dev/block/by-name"  # Base path for named partition symlinks
+WIN_PATH="$BASE_PATH/win"  # Path to the Windows partition block
+ESP_PATH="$BASE_PATH/esp"  # Path to the EFI System Partition (ESP) block
+ESP_PART_NO=$(realpath "$BASE_PATH/esp" | grep -o '[0-9]*$')
+CURRENT_BATTERY=$(cat /sys/class/power_supply/battery/capacity)  # Read current battery percentage
+PARTITION_BACKUP="boot dtbo vendor_boot fsc fsg modemst1 modemst2 persist"  # Partitions to back up, automatically handles A/B and non-A/B devices
+CHAR_WIDTH=49  # Maximum no. of characters per line for formatted output, char exceeding this will wrap automatically to next line
+SELECTION_TIMEOUT=15  # Timeout (in seconds) before auto-selecting the default option in the volume button menu
+BANNER_EXIT="*---------------------Error!----------------------*"  # Banner to display on exit/abort
+#
+set -o pipefail
+
+ui_print() {
+  while [ -n "$1" ]; do
+    if [ -n "$UPD_INTERFACE" ] && [ -w "$UPD_INTERFACE" ]; then
+      echo "ui_print $1" >> "$UPD_INTERFACE"
+        echo "ui_print" >> "$UPD_INTERFACE"
+      else
+        echo "Warning: UPD_INTERFACE ($UPD_INTERFACE) is not writable" >&2
+      fi
+    shift
+  done
+}
+
+print_centered() {
+  local text="$1"
+  # Use the second argument (if provided) or fall back to char_width, defaulting to 50
+  local width="${2:-${CHAR_WIDTH:-50}}"
+  local inner_width=$((width - 2))
+  local text_length=${#text}
+  while [ ${#text} -gt $inner_width ]; do
+    local line="${text:0:$inner_width}"
+    text="${text:$inner_width}"
+    print_centered_line "$line" "$width"
+  done
+  print_centered_line "$text" "$width"
+}
+
+print_centered_line() {
+  local text="$1"
+  local width="$2"
+  local inner_width=$((width - 2))
+  local text_length=${#text}
+  if [ "$text_length" -gt "$inner_width" ]; then
+    text="${text:0:$inner_width}" 
+    text_length=${#text}
+  fi
+  local padding_total=$((inner_width - text_length))
+  local left_padding=$((padding_total / 2))
+  local right_padding=$((padding_total - left_padding))
+  local line="* "
+  while [ "$left_padding" -gt 0 ]; do
+    line+=" "
+    left_padding=$((left_padding - 1))
+  done
+  line+="$text"
+  while [ "$right_padding" -gt 0 ]; do
+    line+=" "
+    right_padding=$((right_padding - 1))
+  done
+  line+=" *"
+  ui_print "$line"
+}
+
+nl_print_centered() { print_centered "$1"; ui_print " ";}
+ln_print_centered() { ui_print " "; print_centered "$1";}
+nln_print_centered() { ui_print " "; print_centered "$1"; ui_print " ";}
+print_exit() { ui_print " "; ui_print "$BANNER_EXIT";}
+
+print_line() {
+  local char="${1:--}"
+  local width="${CHAR_WIDTH:-50}"
+  local line="*"
+  for _ in $(seq 1 "$width"); do
+    line="${line}${char}"
+  done
+  line="${line}*"
+  ui_print "$line"
+}
+
+abort() {
+  print_exit
+  nl_print_centered "$1"
+  umount "$WIN_PATH" "$ESP_PATH"
+  exit 1
+}
+
+current_progress=0.0
+aio_progress() {
+  if [ $# -ne 2 ]; then
+    ui_print "Error: aio_progress expects 2 arguments, got $#"
+    ui_print "Usage: aio_progress <target_fraction> <duration_in_seconds>"
+    return 1
+  fi
+  local target="$1"
+  local duration="$2"
+  if ! echo "$target" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+    ui_print "Error: Target value '$target' is not a valid number"
+    return 1
+  fi
+  if ! echo "$duration" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+    ui_print "Error: Duration value '$duration' is not a valid number"
+    return 1
+  fi
+  echo "set_progress $current_progress" >> "$UPD_INTERFACE"
+  sleep 0.05
+  local delta=$(awk "BEGIN { print $target - $current_progress }")
+  echo "progress $delta $duration" >> "$UPD_INTERFACE"
+  current_progress=$target
+}
+
+set_progress_percent() {
+  if [ $# -ne 1 ]; then
+    ui_print "Error: set_progress_percent expects 1 argument, got $#"
+    ui_print "Usage: set_progress_percent <percentage_0_to_100>"
+    return 1
+  fi
+  local percent="$1"
+  percent=$(echo "$percent" | tr -d '%')
+  if ! echo "$percent" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+    ui_print "Error: Percentage value '$percent' is not a valid number"
+    return 1
+  fi
+  local fraction=$(awk "BEGIN { printf \"%.2f\", $percent / 100 }")
+  aio_progress "$fraction" 0.2
+}
+
+package_extract_folder() {
+  if [ $# -ne 2 ]; then
+    ui_print " Error: package_extract_folder expects 2 arguments, got $#"
+    ui_print " Usage: package_extract_folder <src-folder> <dst-folder>"
+    return 1
+  fi
+  local src="$1"
+  local dst="$2"
+  command -v unzip >/dev/null || { ui_print "Error: unzip not found"; return 1; }
+  mkdir -p "$dst"
+  unzip -o "$UPD_ZIP" "$src/*" -d "$dst" >/dev/null 2>&1 || {
+  ui_print " Failed to extract folder: $src"
+  return 1
+  }
+}
+
+package_extract_file() {
+  if [ $# -ne 2 ]; then
+    ui_print " Error: package_extract_file expects 2 arguments, got $#"
+    ui_print " Usage: package_extract_file <src-file> <dst-file>"
+    return 1
+  fi
+  command -v unzip >/dev/null || { ui_print "Error: unzip not found"; return 1; }
+  if ! unzip -l "$UPD_ZIP" "$1" | grep -q "$1"; then
+    ui_print " Error: File '$1' not found in package"
+    return 1
+  fi
+  if ! unzip -p "$UPD_ZIP" "$1" > "$2"; then
+    ui_print " Failed to extract $1"
+    return 1
+  fi
+}
+
+volumekey() {
+  while true; do
+    getevent -lc 1 2>&1 | grep VOLUME | grep " DOWN" > "$UPD_TEMP_FOLDER/events"
+    if grep -q "VOLUMEUP" "$UPD_TEMP_FOLDER/events"; then
+      return 1
+    elif grep -q "VOLUMEDOWN" "$UPD_TEMP_FOLDER/events"; then
+      return 0
+    fi
+  done
+}
+
+navigate_menu() {
+  options=("$@")
+  count=${#options[@]}
+  selection=0
+  print_line
+  print_centered "Use volume down to select/change the options,"
+  print_centered "Use volume up to select and confirm"
+  print_line
+  while true; do
+    ui_print " "
+    for i in $(seq 0 $((count - 1))); do
+      if [ "$i" -eq "$selection" ]; then
+        ui_print "-> ${options[i]} <-"
+      else
+        ui_print "   ${options[i]}"
+      fi
+    done
+    if volumekey; then
+      selection=$(( (selection + 1) % count ))
+    else
+      #ui_print " "
+      #print_line
+      #print_centered "You selected: ${options[selection]}"
+      #print_line
+      break
+    fi
+  done
+}
+
+volumekey_timeout() {
+  : > "$UPD_TEMP_FOLDER/events"
+  : > "$UPD_TEMP_FOLDER/raw_events"
+  getevent -lc 1 2>&1 > "$UPD_TEMP_FOLDER/raw_events" &
+  pid=$!
+  sleep 1
+  kill -0 $pid 2>/dev/null && kill $pid 2>/dev/null
+  grep VOLUME "$UPD_TEMP_FOLDER/raw_events" | grep " DOWN" > "$UPD_TEMP_FOLDER/events"
+  if grep -q "VOLUMEUP" "$UPD_TEMP_FOLDER/events"; then
+    echo "Volume up detected" >> "$UPD_TEMP_FOLDER/debug.log"
+    return 1
+  elif grep -q "VOLUMEDOWN" "$UPD_TEMP_FOLDER/events"; then
+    echo "Volume down detected" >> "$UPD_TEMP_FOLDER/debug.log"
+    return 0
+  fi
+  echo "No key detected" >> "$UPD_TEMP_FOLDER/debug.log"
+  return 2  
+}
+
+navigate_menu_timeout() {
+  options=("$@")
+  count=${#options[@]}
+  selection="${selection:-0}"
+  start_time=$(date +%s)
+  timeout_duration="${SELECTION_TIMEOUT:-10}"
+  last_selection=-1
+  last_countdown=-1
+  print_line
+  print_centered "Use volume down to select/change options"
+  print_centered "Use volume up to confirm"
+  print_centered "Auto-confirm in $timeout_duration seconds..."
+  print_line
+  ui_print " "
+  for i in $(seq 0 $((count - 1))); do
+    if [ "$i" -eq "$selection" ]; then
+      ui_print " -> ${options[i]} <-"
+    else
+      ui_print "    ${options[i]}"
+    fi
+  done
+  last_selection=$selection
+  while true; do
+    current_time=$(date +%s)
+    elapsed_time=$((current_time - start_time))
+    remaining_time=$((timeout_duration - elapsed_time))
+    if [ "$remaining_time" -ne "$last_countdown" ] && [ "$remaining_time" -ge 0 ]; then
+      #ui_print "Auto-proceed in $remaining_time seconds..." # (for logging)
+      last_countdown=$remaining_time
+    fi
+    if [ "$elapsed_time" -ge "$timeout_duration" ]; then
+      #ui_print " "
+      #print_line
+      #print_centered "Auto-selected: ${options[selection]}"
+      #print_line
+      ui_print " "
+      break
+    fi
+    volumekey_timeout
+    key_result=$?
+    if [ $key_result -eq 0 ]; then
+      selection=$(( (selection + 1) % count ))
+      start_time=$(date +%s)  # reset timeout on key press
+      if [ "$selection" -ne "$last_selection" ]; then
+        ui_print " "
+        for i in $(seq 0 $((count - 1))); do
+          if [ "$i" -eq "$selection" ]; then
+            ui_print " -> ${options[i]} <-"
+          else
+            ui_print "    ${options[i]}"
+          fi
+        done
+        last_selection=$selection
+      fi
+    elif [ $key_result -eq 1 ]; then
+      #ui_print " "
+      #print_line
+      #print_centered "You selected: ${options[selection]}"
+      #print_line
+      ui_print " "
+      break
+    fi
+  done
+  return $selection
+}
+
+verify_device() {
+  current="$(getprop ro.product.device)"
+  if [ "$current" != "$DEVICE_CODE" ]; then
+    print_exit
+    print_centered "This script is only for $DEVICE_CODE "
+    nl_print_centered "Your device is: $current"
+    exit 1
+  fi
+}
+
+round() { awk "BEGIN {print int($1 + 0.5)}"; }
+
+verify_part() {
+  UD_PATH="$BASE_PATH/userdata" # Userdata partition block name (same for all devices)
+  if [ ! -e "$WIN_PATH" ] || [ ! -e "$ESP_PATH" ]; then
+    abort "Required partition(s) ($WIN_PATH and/or $ESP_PATH) do not exist."
+  fi
+  local UD_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$UD_PATH") / 1e9}")
+  local WIN_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$WIN_PATH") / 1e9}")
+  local ESP_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$ESP_PATH") / 1e6}")
+  local UD_R=$(round "$UD_GB")
+  local WIN_R=$(round "$WIN_GB")
+  local ESP_R=$(round "$ESP_GB")
+  print_centered "Userdata Size: ${UD_R}GB"
+  print_centered "ESP Size: ${ESP_R}MB"
+  print_centered "Windows Size: ${WIN_R}GB"
+  if [ "$WIN_R" -ge "$WIN_MIN_SIZE" ] && [ "$ESP_R" -ge "$ESP_MIN_SIZE" ]; then
+    print_centered "Partitions verified & meets requirements"
+  else
+    print_exit
+    print_centered "Partition size doesn't meet requirements."
+    nl_print_centered "Minimum ${WIN_MIN_SIZE}GB for Windows and ${ESP_MIN_SIZE}MB for ESP partition size are required."
+    exit 1
+  fi
+}
+
+run_gptfix() {
+  for d in /dev/block/sd?; do
+    if [ -b "$d" ]; then print_centered "Fixing GPT on $d"
+        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+    fi
+  done
+}
+
+verify_battery() {
+  [ "$CURRENT_BATTERY" -ge "$REQUIRED_BATTERY" ]
+}
+
+backup_partitions() {
+  slot=$(getprop ro.boot.slot_suffix)
+  for part in "$@"; do
+    if [[ "$part" == "boot" || "$part" == "dtbo" || "$part" == "vendor_boot" ]]; then
+      if [ -n "$slot" ] && [ -e "$BASE_PATH/${part}${slot}" ]; then
+        part="${part}${slot}"
+      fi
+    fi
+
+    if [ -e "$BASE_PATH/$part" ]; then
+      dd if="$BASE_PATH/$part" of="$IMG_BACKUP_FOLDER/$part.img" bs=8M
+    fi
+  done
+  for j in /sdcard /external_sd /usbstorage /usb_otg; do
+    if [ -d "$j" ]; then
+      mkdir -p "$j/WinInstaller"
+      cp -rf "$IMG_BACKUP_FOLDER" "$j/WinInstaller" 2>/dev/null
+    fi
+  done
+}
+
+is_windows_installed() {
+  umount -lf "$WIN_PATH" 2>/dev/null
+  $UPD_TEMP_FOLDER/ntfsfix -b -d "$WIN_PATH"
+  # capture mount output
+  MOUNT_LOG=$(mount.ntfs "$WIN_PATH" "$WIN_MOUNT_FOLDER" 2>&1)
+
+  # check for unclean NTFS mount (hibernated/Fast Startup) warning 
+  if echo "$MOUNT_LOG" | grep -q "unclean file system"; then
+    abort "NTFS is in an unsafe state! Boot into Windows and reboot to Android, then try again."
+  fi
+
+  [ -f "$WIN_MOUNT_FOLDER/Windows/System32/ntoskrnl.exe" ]
+}
+
+is_partition_rw() { touch "$WIN_MOUNT_FOLDER/rw_test" 2>/dev/null && rm "$WIN_MOUNT_FOLDER/rw_test"; }
+
+win_esd_search() {
+  WIN_IMAGE=""
+  for d in /sdcard/Download /external_sd/WOA /usbstorage/WOA /usb_otg/WOA /sdcard /external_sd /usbstorage /usb_otg; do
+    [ -d "$d" ] || continue
+    for depth in "-maxdepth 1" ""; do
+      WIN_IMAGE=$(find "$d" $depth -type f \( -iname "*.wim" -o -iname "*.esd" -o -iname "*.iso" \) ! -path "*/Android/*" 2>/dev/null | head -n 1)
+      [ -n "$WIN_IMAGE" ] && { print_centered " Found: $WIN_IMAGE"; return; }
+    done
+  done
+  [ -n "$WIN_IMAGE" ] || { abort "No wim/esd or iso found!"; }
+}
+
+find_index() {
+  local wim_info_path="$UPD_TEMP_FOLDER/wim_info.txt"
+  "$UPD_TEMP_FOLDER/wimlib-imagex" info "$WIN_IMAGE" > "$wim_info_path" 2>/dev/null
+
+  if ! grep -q "ARM64" "$wim_info_path"; then
+      abort "Incompatible architecture found. Please download the ARM64 version."
+    fi
+  for EDITION in "${WINDOWS_EDITIONS[@]}"; do
+  INDEX=$(grep -B2 "^Name:[[:space:]]*$EDITION$" "$wim_info_path" | awk '/Index:/ {print $2; exit}')
+  if [ -n "$INDEX" ]; then
+    SELECTED_INDEX="$INDEX"
+    SELECTED_EDITION="$EDITION"
+    BUILD=$(grep -m1 "^Build:" "$wim_info_path" | awk '{print $2}')
+    SPBUILD=$(grep -m1 "^Service Pack Build:" "$wim_info_path" | awk '{print $4}')
+    print_centered " Windows Version Details "
+    ui_print " Windows Edition :  $SELECTED_EDITION "
+    ui_print " Architecture    :  ARM64 "
+    ui_print " Build           :  $BUILD.$SPBUILD "
+    ui_print " Index           :  $SELECTED_INDEX "
+    return 0
+  fi
+done
+  ui_print " "
+  print_line
+  print_centered "Auto detection FAILED!"
+  print_centered "Please select edition manually:"
+  print_line
+  menu_options=()
+  wim_indexes=()
+  i=0
+  while IFS= read -r line; do
+    case "$line" in
+	  *Index:*)
+	    idx=$(echo "$line" | awk '{print $2}')
+	    waiting_for_name=1
+	    ;;
+	  *Name:*)
+	    if [ "$waiting_for_name" = "1" ]; then
+		  name=$(echo "$line" | sed 's/^Name:[ \t]*//')
+		  num=$((i + 1))
+		  menu_options+=("Option $num: $name")
+		  wim_indexes+=("$idx")
+		  i=$((i + 1))
+		  waiting_for_name=0
+	    fi
+	    ;;
+	  *)
+	    ;;
+    esac
+  done < "$wim_info_path"
+  if [ "${#menu_options[@]}" -eq 0 ]; then
+    abort "No editions found in $WIN_IMAGE"
+  fi
+  cancel_index=$(( ${#menu_options[@]} + 1 ))
+  menu_options+=("Option $cancel_index: Cancel")
+  selection=$((${#menu_options[@]} - 2))
+  navigate_menu_timeout "${menu_options[@]}"
+  selection=$?
+  if [ "$selection" -eq "${#menu_options[@]}" ] || [ "$selection" -eq $((${#menu_options[@]} - 1)) ]; then
+    abort "Installation cancelled. No edition selected."
+  fi
+  SELECTED_INDEX="${wim_indexes[$selection]}"
+  chosen_label="${menu_options[$selection]}"
+  SELECTED_EDITION="${chosen_label#*: }"
+  print_centered "$SELECTED_EDITION found at Index $SELECTED_INDEX"
+  return 0
+}
+
+format_win() {
+  umount -lf "$WIN_PATH" 2>/dev/null
+  mkfs.ntfs -f "$WIN_PATH" -L "$WIN_PART_NAME"
+  $UPD_TEMP_FOLDER/ntfsfix "$WIN_PATH"
+}
+
+Windows_Installation() {
+    print_centered "Proceeding with formatting and installation"
+    print_line
+    print_centered "Searching for Windows Image"
+    win_esd_search
+    print_line
+    print_centered "Verifying Windows Edition"
+    find_index
+    print_line
+    print_centered "Installing $SELECTED_EDITION...."
+    format_win
+    print_centered "Please wait, this will take a while..."
+    "$UPD_TEMP_FOLDER/wimlib-imagex" apply "$WIN_IMAGE" "$SELECTED_INDEX" "$WIN_PATH" 2>&1 | tr '\r' '\n' | while read -r line; do
+        if echo "$line" | grep -q "Extracting file data.*%"; then
+            percent=$(echo "$line" | grep -o '[0-9]*%' | tr -d '%')
+            if [ -n "$percent" ]; then
+                set_progress_percent "$percent"
+            fi
+        fi
+    done
+}
+
+verify_boot() {
+  print_centered "Verifying current boot partition"
+  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+
+  if [ -n "$size" ] && [ "$size" -lt 5000000 ]; then
+    abort "Active slot has UEFI boot image"
+  else
+    print_centered "Active slot has Android boot image"
+    print_line
+    print_centered "Backing up critical partitions to WinInstaller folder"
+    backup_partitions $PARTITION_BACKUP
+  fi
+}
+
+rm -rf "$UPD_TEMP_FOLDER"
+mkdir -p "$UPD_TEMP_FOLDER"
+mkdir -p "$IMG_BACKUP_FOLDER"
+mkdir -p "$WIN_MOUNT_FOLDER"
+
+package_extract_file "wininstaller.conf" "$CONFIG_FILE" || {
+    ui_print " "
+    ui_print " Error: WinInstaller configuration file not found or empty"
+    ui_print " " 
+    ui_print " Make sure you have the file (wininstaller.conf) in the main directory with all configurations"
+    ui_print " " 
+    exit 1
+}
+
+package_extract_file "META-INF/com/google/android/updater-script" "$UPD_TEMP_FOLDER/updater-script" || {
+    ui_print " Cannot extract updater-script. Do you have it in package?"
+    exit 1
+}
+
+for b in gdisk ntfsfix wimlib-imagex; do
+    package_extract_file "META-INF/com/bin/$b" "$UPD_TEMP_FOLDER/$b"
+done
+
+chmod -R 0777 "$UPD_TEMP_FOLDER"
+
+# Source the updater-script (Only if it's a valid shell script)
+if grep -q "^#!/" "$UPD_TEMP_FOLDER/updater-script"; then
+    . "$UPD_TEMP_FOLDER/updater-script" "$@"
+else
+    ui_print " Error: updater-script is not a shell script"
+    exit 1
+fi
+exit $?
+
+===== 6. install.bat =====
+@echo off
+:: Check if font has already been set because if not then it will loop
+if "%1" neq "nofont" (
+    :: CMD font size set to approx. 34 in hex 0x00220000
+    reg add "HKCU\Console" /v FontSize /t REG_DWORD /d 0x00220000 /f >nul 2>&1
+	:: maximize CMD window
+    reg add "HKCU\Console" /v WindowSize /t REG_DWORD /d 0x00190050 /f >nul 2>&1
+    reg add "HKCU\Console" /v WindowPosition /t REG_DWORD /d 0x00000000 /f >nul 2>&1
+    :: re-run the batch file with a flag so it doesn't loop
+    start "" /wait cmd /c "%~f0" nofont
+    exit /b
+)
+
+setlocal enabledelayedexpansion
+:: Set console max char to 99 (as best for 34 font size) so the text can be wrapped to next line
+::mode con: cols=99
+mode 800
+:: wininstaller.conf variables
+set ESP_PART_NAME=
+set ESP_PART_NO=
+set WI_VERSION=
+set BUILD_DATE=
+set DEVICE_NAME=
+set SECURE_BOOT=
+set MAINTAINER=
+echo(
+echo ============================================================
+echo     Welcome to Windows Installation in %DEVICE_NAME%    
+echo              Version: %WI_VERSION%              
+echo              Date   : %BUILD_DATE%                           
+echo              Made by: Kumar_Jy, ArKT, bibarub                          
+echo     Help and suggestions: Sog, Andre_grams.        
+echo     Drivers And UEFI: %MAINTAINER%
+echo ============================================================
+echo(
+if not exist "%~d0\boot.img" echo Failed to find the boot image. & goto fail
+if not exist "%~dp0sta.exe" echo Failed to find sta.exe. & goto fail
+"%~dp0sta" -p "%~d0\boot.img" -n || echo Failed to flash the boot image. && goto fail
+
+echo(
+echo ============================================================
+echo             Checking for Windows installation...
+echo ============================================================
+echo(
+echo Running CHKDSK to fix NTFS volume...
+chkdsk %~d0 /F /X
+echo CHKDSK complete.
+echo(
+
+rem Check if Windows is already installed
+if exist "%~d0\Windows\explorer.exe" (
+    echo Windows is already installed.
+    goto formatAndAssign
+) else (
+    echo Windows is not installed
+    goto fail
+)
+
+:formatAndAssign
+echo ============================================================
+echo           Formatting and assigning drive letter to bootloader
+echo ============================================================
+echo(
+
+rem Format the volume, assign the drive letter S, and label it accordingly
+(
+    echo select volume %~d0
+    echo select partition %ESP_PART_NO%
+    echo format fs=fat32 quick label=%ESP_PART_NAME%
+    echo assign letter=S
+) | diskpart
+
+echo(
+echo ============================================================
+echo           Creating bootloader files...
+echo ============================================================
+echo(
+
+call :addbootentry %~d0 || goto fail
+
+echo(
+echo ==========================================================
+echo           Now performing driver installation...
+echo ==========================================================
+
+rem Install OnePlus 5T drivers using DISM
+set "repo=%~dp0Driver"
+echo Installing drivers into the offline Windows image...
+dism /Image:%~d0\ /Add-Driver /Driver:"%repo%" /Recurse
+if errorlevel 1 (
+    echo DISM driver injection failed.
+    goto fail
+)
+echo Driver injection completed.
+
+echo(
+echo ==========================================================
+echo           Copying STA and Desktop Shortcut...
+echo ==========================================================
+mkdir "%~d0\ProgramData\sta" "%~d0\Users\Public\Desktop" 2>nul
+copy /y "%~dp0sta.exe" "%~d0\ProgramData\sta\" >nul
+copy /y "%~dp0Switch2Android.lnk" "%~d0\Users\Public\Desktop\" >nul
+
+echo(
+echo ==========================================================
+echo Installation completed. Rebooting into Windows in 5 seconds.
+echo ==========================================================
+"%~dp0sta" -p "%~dp0uefi.img" -n || echo Failed to flash the UEFI image. && goto fail
+
+echo(
+echo ==========================================================
+echo           Cleaning installation files........
+echo ==========================================================
+rmdir /s /q "%~dp0" & wpeutil reboot
+
+:fail
+echo Take a picture of the error, force reboot and ask for help on Telegram @wininstaller or @woahelperchat
+pause
+exit /b 1
+:addbootentry
+bcdboot %~1\Windows /s S: /f UEFI || exit /b 1
+if not "%SECURE_BOOT%"=="TRUE" (
+	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} testsigning on || exit /b 1
+	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} nointegritychecks on || exit /b 1
+	rem bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} recoveryenabled no || exit /b 1
+)
+exit /b
+:indexlookup
+for /f "tokens=2 delims=: " %%a in ('dism /Get-WimInfo /WimFile:%imageFile% ^| findstr /i /c:"Index :"') do (
+    set currentIndex=%%a
+    for /f "delims=" %%b in ('dism /Get-WimInfo /WimFile:%imageFile% /Index:%%a ^| findstr /i /c:"Name : %~1"') do (
+        set index=%%a
+		echo Index value %%a found for %~1
+        exit /b
+    )
+)
+echo %~1 not found in the image file.
+exit /b 1
+
+===== 7. ZIP SHA256 校验清单 =====
+d9afa5d9facd528f437e83bcc8147681afd432296ebbba5e77904c13fab28209  ./Driver/Bluetooth/UART/crbtfw20.tlv
+2e5dd438b56838d88c26b8cac39bd777e834feb696f3d3c74d91f85704c2a7c9  ./Driver/Bluetooth/UART/crbtfw21.tlv
+6c96fe067860a79813b466a1d4644dc2748a4191b21a986a44d2cc0fe6ccaca7  ./Driver/Bluetooth/UART/crnv20.bin
+8f222db40d4356f3034fa9cd7c52fbf2c32eee7e7f2661c9635c067a23dabe21  ./Driver/Bluetooth/UART/crnv20_chain2.bin
+71a78a62b9e7cb4f28d1301479dd98426b4e2550ebb7bd72af2018abb06f2fe3  ./Driver/Bluetooth/UART/crnv21.bin
+3a609043baa63bcc3f6224a808567cb0c026862186adb76d17c281acbbd631dd  ./Driver/Bluetooth/UART/crnv21_chain2.bin
+7241d692f43a311dd0312c4b0a7cf938d3516a7dac304997084d96f7cc7db4f9  ./Driver/Bluetooth/UART/qcbtfmuart8998.cat
+cd9de7a6eabf14e6e5c9fb7e838b9798def751b3a03a64270cd284006262466b  ./Driver/Bluetooth/UART/qcbtfmuart8998.inf
+fc6d05551abcefe049c1abe77df924abdea8aea02f19423dcfc14ae76d533407  ./Driver/Bluetooth/UART/qcbtfmuart8998.sys
+d5fa778f8354bbe4fc1f476e9b4df893ee74d8c969f0096350838146da11b947  ./Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+9963cabd9719bf932555d634912592a58f9ca157a45460d6de4794e9ddf9bbe9  ./Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+a2ed0f003d3383146a1819b3c05f8b8f4c7b93e9acf67a48642d532fd57ee643  ./Driver/Cellular/DiagBridge/QCDiagBridge8998.inf
+e0ddc3fdc78deab3a81999e4742332fd8b7603afa38b7e5270406e7557c0a138  ./Driver/Cellular/DiagBridge/QCDiagBridge8998.sys
+e11f93716eb55dfc6bb622eacbd8dd3dfbe08ad9b28efbc70c56b1e9275223a1  ./Driver/Cellular/DiagBridge/qcdiagbridge8998.cat
+4fe3e786145d1bd8f98a25151b1d18fe656e1e742e9490d8b76626d7f7566074  ./Driver/Cellular/DiagCSI/qcdiagcsi8998.cat
+e20be9890f080e18b97e692356d676c440dfc81d4a52dcda0d753d0a20e0c24d  ./Driver/Cellular/DiagCSI/qcdiagcsi8998.inf
+c704f9d9171696dd0ae5bc49e0a02ae699ff5d5611ea8db9d6508c92cb0a8036  ./Driver/Cellular/DiagCSI/qcdiagcsi8998.sys
+92f49ca5628005eb88d907945be11a55fe638302f29c00be3503541424529d8b  ./Driver/Cellular/DiagRouter/qcdiaglogging8998.dll
+1ad208c4491ef26b3d756e46c6335075a2ade779e848d693e468448ac818dcd8  ./Driver/Cellular/DiagRouter/qcdiagrouter8998.cat
+9c3cb27e03be1920f154a929e92de4fabc580f9d4e885c9dc9d336285c8cb150  ./Driver/Cellular/DiagRouter/qcdiagrouter8998.inf
+9a6913100208f0dfa09d555ff255affd3bf1c869bdf99755792ce365075f3cdf  ./Driver/Cellular/DiagRouter/qcdiagrouter8998.sys
+541cc6cab4e2405cafe7c57b22389c35340894472667539749da485fb1012417  ./Driver/Cellular/DplBridge/qcdplbridge8998.cat
+560bab32d164e31f421487e370ced1a53f87b2f5c9f8b332e353332abf8b63ab  ./Driver/Cellular/DplBridge/qcdplbridge8998.inf
+fd38fab924f9b8fb31f2ae014866ba776d720e196c47cdcd87191c8733e26543  ./Driver/Cellular/DplBridge/qcdplbridge8998.sys
+925dde751daa079b846b4312ac3b7b4d7a7bc88e0372902b03b323cda744ce23  ./Driver/Cellular/MBRG/qcmbrg8998.cat
+018bc51dd28e4a1f402e06e7f1f234f598addc9b8729e33a087e777c7131ce6b  ./Driver/Cellular/MBRG/qcmbrg8998.inf
+f10e5aba750202b97452beafa0aaa2774bf26de6949918ecc96cfa25a74c744e  ./Driver/Cellular/MBRG/qcmbrg8998.sys
+93634aa9a7ab6759c40225261282995e70b5b1f0f52d307d5d49629eb84a891c  ./Driver/Cellular/RemoteAt/qcremoteat8998.cat
+a3b19022b5ee1d4503e2c2c1282832dbc4edd8fc8b64549e013613ee4b9cff77  ./Driver/Cellular/RemoteAt/qcremoteat8998.inf
+68132b6f837f501baa7f909254be9b66b0c344cc54528ef6e1b24466830c1c00  ./Driver/Cellular/RemoteAt/qcremoteat8998.sys
+f8291f4c7c5531c54fdd71a6238fa9c39c87f900162b1a98a84ca34554c46ef3  ./Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+8f2402749b14ff430652613f9cb81de0bf29556c3d2306881b7b464a19aa67e7  ./Driver/Cellular/RemoteFS/qcremotefs8998.cat
+c88efde498f5c2278bf2505050f21a0a1209f246676f5fbc254f5053da03b0f1  ./Driver/Cellular/RemoteFS/qcremotefs8998.inf
+5e131cc1ef71fc60ba2263dd9a0b505e6b6db7b0ae15a8f0b633f3de8ea65397  ./Driver/Cellular/RemoteFS/qcremotefs8998.sys
+7c793f84b8b0bc9845ecec9d0fae7c81cd72efc6706ed396d7c5ae08e59e6601  ./Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+acdd54e4b53fe083b50cc67559eb4b6283a5894794e7f6c5329d6b1cd66b9bf2  ./Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+8e469556bc7d0ec3dde2961404dce8960d012d48e2c481e88d0de76ed7106fd6  ./Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+70a85af5743db4bede2760853786b8ddcd5a594f474b21e630eb3beb120a4d79  ./Driver/GPU/qcdx11arm32um8998.dll
+4c6aeffe18d9b8dfb3ec36342d68da2347fb56f01524caa9d74685f73acbae99  ./Driver/GPU/qcdx11arm64um8998.dll
+2556c4a8fa08ee553b4159363ce218ee9b6fd28131393e3e9cdbdd0a655a3bc0  ./Driver/GPU/qcdx11chpeum8998.dll
+59be58b189a1eead236895341e73209450394ad470e2e1cf2aa1abda0548d390  ./Driver/GPU/qcdx11x86um8998.dll
+e042152770966997c6b186e50492c859f0ece04c2beb1df7c36e801a48a7b96b  ./Driver/GPU/qcdx12arm32um8998.dll
+cc63038a36cc5c83730aece48e3fe0cd5ab93c182854c2498572132474403a9c  ./Driver/GPU/qcdx12arm64um8998.dll
+222e5e8b4051742f66adbddab802a20fc9bdfeabfbfeefbe3f3c3dd8942fd732  ./Driver/GPU/qcdx12chpeum8998.dll
+a8fad73fc7358e46d643d2d97ec4f79b18892640ee8230418ffc59da5bd4d758  ./Driver/GPU/qcdx12x86um8998.dll
+590cc0a573ee11727e096a6c2959f73e989a69166ee67d914abf5a79a9ad0b49  ./Driver/GPU/qcdx8998.PNF
+bd511db9b7727873334253a70e7375c3dc54bf6cbedee688cc92266ba91640fc  ./Driver/GPU/qcdx8998.cat
+9e7436742d93a5b3c9c12cc877bc266370b97a533c91b6373b51da657ec6632e  ./Driver/GPU/qcdx8998.inf
+26dbadf9124786ebc5f04e2247fa40371a03f85136dc85b27124df221111037e  ./Driver/GPU/qcdxarm32compiler8998.DLL
+5049419cd39c13908ccd8ecd290b37f575def88503af5b315e0a1fa61b12cab2  ./Driver/GPU/qcdxarm64compiler8998.DLL
+d58103dacd24e7a5b7ea480c3e1720119573ac13d17cd028e3d9054adf1fa8e0  ./Driver/GPU/qcdxchpecompiler8998.dll
+21a2e51d7e33f4f12132965bbaef3db334669752e7f32d2fbd61549ac777f09a  ./Driver/GPU/qcdxkm8998.sys
+cb14ed3ed82ecce02ffdae9b2b7ca1155040f55807bdcfaae86faa6c78b9ef96  ./Driver/GPU/qcdxkmsuc8998.mbn
+ef5efcd73cc8dda92ce05930f1a36c69c65ce353ac800ae52e89d9ae9c5552fd  ./Driver/GPU/qcdxx86compiler8998.DLL
+6f4073fa6236d703b812882c09312e28aaf5b2351f3d5e080883ebd693c7118b  ./Driver/GPU/qchdcpumd8998.dll
+ed4fc429e456531b3e37cfe49ec8225e54dcf89cdb95496b291a7f0c1442396a  ./Driver/GPU/qcviddecarm64mft8998.DLL
+01454b7ad6fe035c9c75cbb87db2f98b314b871c8b72e97f11ff6527efe388dd  ./Driver/GPU/qcviddecmft8998.DLL
+d2c8df75420bc955d2653dde94be63755c97a06693e867c94f661090d8643333  ./Driver/GPU/qcviddecx86mft8998.DLL
+1f2ada684d6df882cf1a9d7db31aa6afd3343e84987dca64fe041c2244c890d5  ./Driver/GPU/qcvidencarm64mfth2638998.DLL
+db963d3cc2c16c4aedcaa1f2aeb19b914a7e88a0eb6dee9ebf05af3c2f7feaf6  ./Driver/GPU/qcvidencarm64mfth2648998.DLL
+5a512273e7252d38d3090c914c87b79fcc32050b8d16bc68ba1e459430a2b062  ./Driver/GPU/qcvidencarm64mfthevc8998.DLL
+6f878cfc3f20ea3aabe257cdaa964f73714497fe0a5d639bcb79d3e6a19d8721  ./Driver/GPU/qcvidencarm64mftmpeg48998.DLL
+558f01e6a7e1f8ba147103185abaa2018d3aa69a024a45368d64aa94f0b34e8d  ./Driver/GPU/qcvidencarm64um8998.DLL
+c7f5de96c39a08de36d148f0035751205c2c5f3f855bac5065401cf270abc4d3  ./Driver/GPU/qcvidencmfth2638998.DLL
+29f966019625fb01f6fad0ec9052ac18f044814215a1b98b73af18415a2ba0d1  ./Driver/GPU/qcvidencmfth2648998.DLL
+01277dde33b213f01ee36820d1001901c45b2e8b044fa9a4647cb79267d00177  ./Driver/GPU/qcvidencmfthevc8998.DLL
+a239a9f92f0936377deec824eceaa2782d28be935e21dc0086d8a503ad6f5570  ./Driver/GPU/qcvidencmftmpeg48998.DLL
+030514cb37a9efa856543317ff9ff54f3ee176e73795f3a542fff3af18de2cc9  ./Driver/GPU/qcvidencum8998.DLL
+ff3287c7034faa93a738bda606207e46d2dae8323a3eabe45f6feab495edd6b8  ./Driver/GPU/qcvidencx86mfth2638998.DLL
+98e497b8735e6d238c359d70b545829dfba8b5af185394c1bf0a490263815827  ./Driver/GPU/qcvidencx86mfth2648998.DLL
+4d31bfd395b2485bf5faceab236e3e47c92f3cdc2785f6cc2a1e6e2f4209b7d9  ./Driver/GPU/qcvidencx86mfthevc8998.DLL
+4260f846b3ef08190170da11ac42c92521735c7fcb2743dd51c91e24b2a5ecad  ./Driver/GPU/qcvidencx86mftmpeg48998.DLL
+1d50baf3c5611e98de05b3bba9761b3a2db768e92a41e085868a5a75faea7078  ./Driver/GPU/qcvidencx86um8998.DLL
+4ab4c92e2266561585d9648f2939cfeb0ed92bd8dcffa0d50ce9fb5dd4c6f773  ./Driver/GPU/qcvss8998.mbn
+de9660a8a6445aa33864e7ed00e533249f97b44d477ebb43d2e51d29c8980e6d  ./Driver/HexagonLoader/qcpil8998.cat
+100b3f99f5df2a35174311fcacd0f59d37b5a55cf32758898c3ff71654fff47f  ./Driver/HexagonLoader/qcpil8998.inf
+2ea0dfe8a95ed65cbbbea856a42579c6b338700f901ca76ebfcfe9f83aa9dfd6  ./Driver/HexagonLoader/qcpil8998.sys
+1c2753c50f353ba0b6699cb3a962a1f531471f9086a2209e32c799ff2620ec8b  ./Driver/PDSR/qcpdsr8998.cat
+65cacfa3b19330e1ccd696efa933346c28c87e21a982df9e2c238ceb2a60164a  ./Driver/PDSR/qcpdsr8998.inf
+a8427025fd4d3616381c9acb8828c62d537666b94384368d5a67977da3106d7a  ./Driver/PDSR/qcpdsr8998.sys
+7f2cad8a2c3a2c84d80dfda2e14d8054a17dae58c72fd9bba157b50569de0b08  ./Driver/SCM/qcscm8998.cat
+35bcf79ef51cd40e66332dc1b3d8c7ae56154e1793dab0cf52eef5394d5402ec  ./Driver/SCM/qcscm8998.inf
+b9dc7a86844a3d4ed037a68f89a61806af7be54b2e087458298abbd83b8b6c8e  ./Driver/SCM/qcscm8998.sys
+09b99b34b3fba34595c50b92502639e4c6d693fe7df496aab2312a52a5a99eb1  ./Driver/SynapticsTouch-OP5T/SynapticsTouch.cat
+040a88ff3389deeb62c11049c19a191a2a5800eb9a60ee50111dcddbe0ce325a  ./Driver/SynapticsTouch-OP5T/SynapticsTouch.inf
+dc3b31a679a72f6b79c7ba7f22c777d53424074300ac03aab49ea5aa18c88368  ./Driver/SynapticsTouch-OP5T/SynapticsTouch.sys
+3edb9df9311ec9516cd7d751ec0a7680921dddc8da0d04cf3ec8f9862432d3c5  ./Driver/Tftp/QcTftpKmdf8998.cat
+51829727189454f1041548dfd17a827389abdfb6abd9603880936a6d22b94cfe  ./Driver/Tftp/QcTftpKmdf8998.inf
+40a4da3f9e7ca72f04c5a488bc3b47cabeeecd3dd8e6b9bfb479639fa60193f0  ./Driver/Tftp/QcTftpKmdf8998.sys
+61395755267e36ef4fd029d2cd47f4ff97d26c25a7f432777e23b86dd4bedd51  ./Driver/TrEE/QcTrEE8998.cat
+6e2440f99d88af193ef81e5a95190e92077eb94750c868196f3c5423e22a974d  ./Driver/TrEE/QcTrEE8998.inf
+212283f655394f7e43bc5e083a0e557ddbc13eb3857ff5a7f6bde6a37699b30e  ./Driver/TrEE/QcTrEE8998.sys
+44bf1b9c9c091beaa98db43aa5ce1354d03118858f13ebc2a8880e6c6658e889  ./Driver/minimal/ACPI/qcabd8998.cat
+3ac8d4e3a74c4cc283be0d53b14871b8278dbef2ce3b67970736b4c9f6d81a29  ./Driver/minimal/ACPI/qcabd8998.inf
+2db07e296ac87a7697bb9bf43f98c190cada9866a9f094d39c74107ffd708833  ./Driver/minimal/ACPI/qcabd8998.sys
+f45018d2fbe8338d19bfc1c5b2c66ed1cd8f6b4806a723613571199ac8e20992  ./Driver/minimal/BUS/qci2c8998.cat
+d9f049cf9dd4e511debfc617f3247c579ab6ddf906a5cdfb3ae61e38d54239f5  ./Driver/minimal/BUS/qci2c8998.inf
+4d396efff7bb240d4255087a0fa07f6932894d612a2949cf4166f854f5434fd1  ./Driver/minimal/BUS/qci2c8998.sys
+5f86b3a6628781e3d3e1db042a7db734710166f2268a89bdb02bd673789a356e  ./Driver/minimal/BUS/qcuart8998.cat
+7431804178a2dfd62fb74efc9efe3628d1240b56a0089e52527738e5fdb8078e  ./Driver/minimal/BUS/qcuart8998.inf
+b5e16af4047ce5d4d8122b05c09dee2be61beb215d5dfd307a5288a0203e08ee  ./Driver/minimal/BUS/qcuart8998.sys
+4a4120d388aff8ddef8b9ddba76b741612dccbe39a1dfd4ea7ff7513ee6dc20e  ./Driver/minimal/Cellular/IPA/qcgsi8998.cat
+3829e8664346e457f87e2609e0948cddd1df15c517abe0565cf727b1021a36c5  ./Driver/minimal/Cellular/IPA/qcgsi8998.inf
+2d1cae493bf3cba08e6eb0674fd2d273a89d571574f99417e9a4a8e914fcf2ab  ./Driver/minimal/Cellular/IPA/qcgsi8998.sys
+47e1f9c9b47363a67ffb3fc5531fca5d3c823a78398ec9807cb2a598b1c3768d  ./Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+f10a0524b17985cd95e348ba44c63f0ff61833e9219c04336ab5efc47a1f8636  ./Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+09ff6f4ac8d83e9b31ebb2425ef8bffb127a5898b939da78bd8397f81e897329  ./Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+257a87c8fce47c261257542a74f1e157426ad72c53a3dcd7e8fd22abeb169292  ./Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+15c7f8dce3a03a12a602e88a4bda48ac7c9acd5a757d45b5838d6e7d6e4d0ed8  ./Driver/minimal/GLINK/qcglink8998.cat
+2bed98d0b61d488f79a5f95a462c89d3b35b9223174d7fa14d390123201b2152  ./Driver/minimal/GLINK/qcglink8998.inf
+299195a31e5349f71fe013121a27b15113bc18cb85f3d9f795f8dfb1aa91d829  ./Driver/minimal/GLINK/qcglink8998.sys
+756e898ec0df2bd8a468faeae4dc7c087e716f91b6488bfedf8deed57afc733e  ./Driver/minimal/GPIO/qcgpio.cat
+ffce3fb3ff400ebd297fe89ed56f9726afac993a01e5f1acd255cc84291b746c  ./Driver/minimal/GPIO/qcgpio.sys
+eda6ca70c3d2276c21954cb33c49d7a923acc353b358bc2b7b88fd74d1a78292  ./Driver/minimal/GPIO/qcgpio8998.inf
+50df1f8d216405f0a4acdff41456ff2d2325f40d6b4dbcf1811df84a519d326e  ./Driver/minimal/HALs/HalExtQCWdogTimer.cat
+00aeb09796380f618c4ba31c6a9a86021ac16e3d6fb727cf5e0966a7943a3490  ./Driver/minimal/HALs/HalExtQCWdogTimer.dll
+eafa5336222b9cfea60e3975f844341e0e38b2fdab5ca461cbffde07ba52ac7f  ./Driver/minimal/HALs/HalExtQCWdogTimer8998.inf
+9dc02b86a9d92740ce1b8187e63e31c9d3b6c39bc471ca54b206151a5916d604  ./Driver/minimal/PEP/qcpep.wd8998.inf
+596b5682d07ddb5668bc079a778f79ad9a9c042c73d774e8a96da60736564a1c  ./Driver/minimal/PEP/qcpep8998.cat
+ad77c1aeb6664f39746e50d9261e29a85f815d2c4668d21b23109dd49f45e8ac  ./Driver/minimal/PEP/qcpep8998.sys
+4c3374ef7f309a09901f47242b69950400314c01cb4b8987248633216c3b4ca4  ./Driver/minimal/PMIC/QcPmicApps8998.inf
+8676a319e318ef014b70ea62a8aafe6af7d8c8077750fa6cb52e16609ba65ea3  ./Driver/minimal/PMIC/QcPmicApps8998.sys
+bc95119931e082ba89ce2ba4f159160c72462b5cf7fa53f985870195e3e79f3f  ./Driver/minimal/PMIC/qcpmic8998.cat
+63a226a6d3783ba61d63d1c5781b41d0a64ea4e6cc90942159a2e11622919ce6  ./Driver/minimal/PMIC/qcpmic8998.inf
+334f6876fd3ef6022fd6a53ae1756e32e5f65fd4bb41f5adbe19d6ca5075a8a7  ./Driver/minimal/PMIC/qcpmic8998.sys
+2f61758c9a08c5f60216b0274b528a96abbe90c4304378da8d0fa8abe382f4a0  ./Driver/minimal/PMIC/qcpmicapps8998.cat
+e8a2eaf21b101ecbc1828deb6d9b70c44837ea237869a61d2f074ca07e8ad9c8  ./Driver/minimal/PMIC/qcpmicgpio8998.cat
+23c95caf016662b561104dbcc350a9a8461b63696640fbb78cf2d28981c2190f  ./Driver/minimal/PMIC/qcpmicgpio8998.inf
+8392896c67e47c22454a208941b1f2ee0328f38e406bb3103ce4412a4a5df531  ./Driver/minimal/PMIC/qcpmicgpio8998.sys
+37ad3a280bfc6c4216148c1e26c2253dd57ca434785e5c30001586d0dcdcab50  ./Driver/minimal/RNG/qcRng8998.inf
+c736d708a548392f8303e7c5ed3d55dc67377ae9e1d08ce886978159401b78ad  ./Driver/minimal/RNG/qcRng8998.sys
+c5665b83c05210b73a513be4ac403292f5fd2881e503aa6d8da8357e237742db  ./Driver/minimal/RNG/qcrng8998.cat
+cd29b06a1ef3f98a486982254a6e941090011657f6d2fbd634df9e375658d60a  ./Driver/minimal/ResetPower/qccdi8998.cat
+282dfd4e46ffcb427d14ae8e3209886bd1148a303cbe14630d65e17d9fa6d778  ./Driver/minimal/ResetPower/qccdi8998.inf
+1b7c3341d9e968a112b5dc34f4b57b2e1422f6871b34db973567c08e54eeffcf  ./Driver/minimal/ResetPower/qccdi8998.sys
+667e8a3ed25fec2d80a1c07bcd0c893d4ed7dca06ca9d4dca09307ce4fddbbbe  ./Driver/minimal/ResetPower/qcrpen8998.cat
+fa80002593f12ac47506a9a68523ac61b0841575b77625036edbf6edb6f7ff0e  ./Driver/minimal/ResetPower/qcrpen8998.inf
+9657a5973df62d90be789618d9dba0d770cab47aa9ef8bb1a5272f65078684a7  ./Driver/minimal/ResetPower/qcrpen8998.sys
+03496effbf8fbd8969f1fd1f3b036a49f638b73f9813cd6066cc6e9d954573f3  ./Driver/minimal/SMMU/qcsmmu8998.cat
+91460dbdcd1199514be1e0e716811b913a290ab4541807f9eb9d753f366f5427  ./Driver/minimal/SMMU/qcsmmu8998.inf
+ee346bfe2822278874245056277ff14dbfbb0c2d5e130b0357d398a697a602a4  ./Driver/minimal/SMMU/qcsmmu8998.sys
+089092342e605056417830d8a812c70e2c02beb378259e4314e7a0283c3e7d85  ./Driver/minimal/SPMI/qcspmi8998.cat
+3713b1ef0fa9c4ff09bfbaac8d1aeed106fa2213f9c1a18fad8056a8c2d0a8e9  ./Driver/minimal/SPMI/qcspmi8998.inf
+dc709843a92da2edd3947e903886965d32be9dc66cfeb6c960b94a5a0f1ebb4b  ./Driver/minimal/SPMI/qcspmi8998.sys
+a94b7d130ed528dc67f0c6f906336f3454bb67c9daf089ecb35b9e6f041ce886  ./Driver/minimal/System/qckmBam8998.cat
+7af5f8e3c7154c2d0fe7af5309272864cac92505721e9a743cc425f67dd59232  ./Driver/minimal/System/qckmbam8998.inf
+8bb552217a3226ba24b85086eb119b83792666901cd40259d0394009a797b254  ./Driver/minimal/System/qckmbam8998.sys
+749c989439925dcc646dd0a19dab560ed4934a77b65f55a84b4c3dbeb7fed243  ./Driver/minimal/USB/USBC/qcusbc8998.cat
+b79467a42db37ea7319dbaf901d9eb26bd1e40c02b6549b863e5eb7b4a6c6262  ./Driver/minimal/USB/USBC/qcusbc8998.inf
+b1861bce1efcd788dec4724c8ca5a301334a20ec375ebd00bfede32f5e34e7f6  ./Driver/minimal/USB/USBC/qcusbc8998.sys
+2df7a9c7e15520bc983d00b351753c8594110f912669885bacf5b5102aceb182  ./Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat
+96121b1b2c25b7ab4449e5be4cc94c6897723d2df2fff50ebbd615aa2d365740  ./Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf
+1dfb932ad550641d3bd343c59daa1db8864d608039b61446cf2914df56d1b4a7  ./Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys
+c80317157ec87c03ea68c023f68829f1af7aceb378ac26491b37ffa4037fd98d  ./Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat
+71af1e7e55d4e199b748c060e1eff2cb5f55ddd6b2606b80c806468c29f1d303  ./Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf
+3c2dab4010d66d83eb13d067474ff1e822131c772acf01fa1a4b06732d56d565  ./Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys
+3db626c35624d8838a8b2b12c6baca15aba18d1174f472d999685b3b854f3191  ./Driver/root-ca.crt
+ba3cfdaee7d7c0a955b6cec35a992ab46a6372e3d997d4dbb122e5d6c0cc2978  ./Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+7aa01493bc1ae586b0110aa628f988e7fa9aae58cb65104e574f65f986bca40a  ./Switch2Android.lnk
+3ebdf3d3960bbb1c5cf6ae40b8dcd01d7246cda97d0c90ecafce04b632317542  ./boot-dumpling.img
+e8d4f856b602e28fa89c630149976ff20ba2bb83cdcd54c059472c0d3d279d70  ./install.bat
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  ./pe.img
+2224bfbe7093cbb6946283e848c52b2a9510b787ccf7274f106973d1ee56fe41  ./sta.exe
+3ebdf3d3960bbb1c5cf6ae40b8dcd01d7246cda97d0c90ecafce04b632317542  ./uefi.img
+
+===== 8. PE 镜像基本信息 =====
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382377415 bytes (365 MiB)
+
+Listing archive: /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+--
+Path = /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+Type = zip
+Physical Size = 382377415
+
+----------
+Path = installer/pe.img
+Folder = -
+Size = 346292224
+Packed Size = 325831933
+Modified = 2026-12-19 20:27:24.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 08D438A4
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 48953696
+
+
+===== 9. 提取 PE 镜像到临时审计目录 =====
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382377415 bytes (365 MiB)
+
+Extracting archive: /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+--
+Path = /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+Type = zip
+Physical Size = 382377415
+
+Everything is Ok
+
+Size:       346292224
+Compressed: 382377415
+
+===== 10. PE 镜像 SHA256 =====
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  /data/data/com.termux/files/usr/tmp/dumpling_pe_audit/installer/pe.img
+
+===== 11. PE 镜像文件类型 =====
+/data/data/com.termux/files/usr/tmp/dumpling_pe_audit/installer/pe.img: DOS/MBR boot sector, code offset 0x58+2, OEM-ID "mkfs.fat", Bytes/sector 4096, Media descriptor 0xf8, sectors/track 63, heads 255, hidden sectors 21234176, sectors 84544 (volumes > 32 MB), FAT (32 bit), sectors/FAT 83, reserved 0x1, serial number 0xd935821c, label: "PE         "
+
+===== 12. PE 分区表检查 =====
+缺少 mmls，无法执行分区表解析
+
+===== 13. PE 文件系统检查 =====
+缺少 binwalk，无法执行固件签名扫描及提取
+
+===== 14. EFI 启动文件检查 =====
+
+===== 15. PE 内部 WIM 文件检查 =====
+
+===== 16. WIM 架构和版本检查 =====
+
+===== 17. PE 内部驱动文件 =====
+
+===== 18. EFI 和 PE 架构特征 =====
+
+===== 19. PE 内部 Windows 版本特征 =====
+    name="Microsoft.Windows.Boot.BootSect"
+    processorArchitecture="arm64"
+ http://www.microsoft.com/windows0
+%Microsoft Windows Production PCA 2011
+%Microsoft Windows Production PCA 20110
+%targetDrive%\Installer\Driver\tools\DriverUpdater\%PROCESSOR_ARCHITECTURE%\DriverUpdater.exe -r %targetDrive%\Installer\Driver -d %targetDrive%\Installer\Driver\definitions\Desktop\ARM64\Internal\sog.xml -p %targetDrive%
+'Microsoft Windows UEFI Key Exchange Key0
+-Microsoft Windows Secure Boot Variable Signer
+-Microsoft Windows Secure Boot Variable Signer0
+Microsoft Windows0
+Microsoft.Windows.Kernel.BootEnvironment
+Microsoft.Windows.Kernel.BootTools
+MicrosoftWindowsCodeIntegrityAuditTraceLoggingProvider
+MicrosoftWindowsCodeIntegrityTraceLoggingProvider
+ReferrerUrl=C:\Users\gopal\Downloads\Telegram Desktop\winPEpkg.zip
+SETUPLDR.BINBOOTMGRBOOTFIX.BINBOOTI386AMD64;1
+WINDOWS
+http://microsoft.com/windows0
+windowsize
+
+===== 20. 镜像搜索代码审计 =====
+376-  # check for unclean NTFS mount (hibernated/Fast Startup) warning 
+377-  if echo "$MOUNT_LOG" | grep -q "unclean file system"; then
+378-    abort "NTFS is in an unsafe state! Boot into Windows and reboot to Android, then try again."
+379-  fi
+380-
+381-  [ -f "$WIN_MOUNT_FOLDER/Windows/System32/ntoskrnl.exe" ]
+382-}
+383-
+384-is_partition_rw() { touch "$WIN_MOUNT_FOLDER/rw_test" 2>/dev/null && rm "$WIN_MOUNT_FOLDER/rw_test"; }
+385-
+386:win_esd_search() {
+387:  WIN_IMAGE=""
+388-  for d in /sdcard/Download /external_sd/WOA /usbstorage/WOA /usb_otg/WOA /sdcard /external_sd /usbstorage /usb_otg; do
+389-    [ -d "$d" ] || continue
+390-    for depth in "-maxdepth 1" ""; do
+391:      WIN_IMAGE=$(find "$d" $depth -type f \( -iname "*.wim" -o -iname "*.esd" -o -iname "*.iso" \) ! -path "*/Android/*" 2>/dev/null | head -n 1)
+392:      [ -n "$WIN_IMAGE" ] && { print_centered " Found: $WIN_IMAGE"; return; }
+393-    done
+394-  done
+395:  [ -n "$WIN_IMAGE" ] || { abort "No wim/esd or iso found!"; }
+396-}
+397-
+398-find_index() {
+399-  local wim_info_path="$UPD_TEMP_FOLDER/wim_info.txt"
+400:  "$UPD_TEMP_FOLDER/wimlib-imagex" info "$WIN_IMAGE" > "$wim_info_path" 2>/dev/null
+401-
+402-  if ! grep -q "ARM64" "$wim_info_path"; then
+403-      abort "Incompatible architecture found. Please download the ARM64 version."
+404-    fi
+405-  for EDITION in "${WINDOWS_EDITIONS[@]}"; do
+406-  INDEX=$(grep -B2 "^Name:[[:space:]]*$EDITION$" "$wim_info_path" | awk '/Index:/ {print $2; exit}')
+407-  if [ -n "$INDEX" ]; then
+408-    SELECTED_INDEX="$INDEX"
+409-    SELECTED_EDITION="$EDITION"
+410-    BUILD=$(grep -m1 "^Build:" "$wim_info_path" | awk '{print $2}')
+411-    SPBUILD=$(grep -m1 "^Service Pack Build:" "$wim_info_path" | awk '{print $4}')
+412-    print_centered " Windows Version Details "
+413-    ui_print " Windows Edition :  $SELECTED_EDITION "
+414-    ui_print " Architecture    :  ARM64 "
+415-    ui_print " Build           :  $BUILD.$SPBUILD "
+416-    ui_print " Index           :  $SELECTED_INDEX "
+417-    return 0
+418-  fi
+419-done
+420-  ui_print " "
+421-  print_line
+422-  print_centered "Auto detection FAILED!"
+423-  print_centered "Please select edition manually:"
+424-  print_line
+425-  menu_options=()
+426-  wim_indexes=()
+427-  i=0
+428-  while IFS= read -r line; do
+429-    case "$line" in
+430-	  *Index:*)
+431-	    idx=$(echo "$line" | awk '{print $2}')
+432-	    waiting_for_name=1
+433-	    ;;
+434-	  *Name:*)
+435-	    if [ "$waiting_for_name" = "1" ]; then
+--
+439-		  wim_indexes+=("$idx")
+440-		  i=$((i + 1))
+441-		  waiting_for_name=0
+442-	    fi
+443-	    ;;
+444-	  *)
+445-	    ;;
+446-    esac
+447-  done < "$wim_info_path"
+448-  if [ "${#menu_options[@]}" -eq 0 ]; then
+449:    abort "No editions found in $WIN_IMAGE"
+450-  fi
+451-  cancel_index=$(( ${#menu_options[@]} + 1 ))
+452-  menu_options+=("Option $cancel_index: Cancel")
+453-  selection=$((${#menu_options[@]} - 2))
+454-  navigate_menu_timeout "${menu_options[@]}"
+455-  selection=$?
+456-  if [ "$selection" -eq "${#menu_options[@]}" ] || [ "$selection" -eq $((${#menu_options[@]} - 1)) ]; then
+457-    abort "Installation cancelled. No edition selected."
+458-  fi
+459-  SELECTED_INDEX="${wim_indexes[$selection]}"
+460-  chosen_label="${menu_options[$selection]}"
+461-  SELECTED_EDITION="${chosen_label#*: }"
+462-  print_centered "$SELECTED_EDITION found at Index $SELECTED_INDEX"
+463-  return 0
+464-}
+465-
+466-format_win() {
+467-  umount -lf "$WIN_PATH" 2>/dev/null
+468-  mkfs.ntfs -f "$WIN_PATH" -L "$WIN_PART_NAME"
+469-  $UPD_TEMP_FOLDER/ntfsfix "$WIN_PATH"
+470-}
+471-
+472-Windows_Installation() {
+473-    print_centered "Proceeding with formatting and installation"
+474-    print_line
+475-    print_centered "Searching for Windows Image"
+476:    win_esd_search
+477-    print_line
+478-    print_centered "Verifying Windows Edition"
+479-    find_index
+480-    print_line
+481-    print_centered "Installing $SELECTED_EDITION...."
+482-    format_win
+483-    print_centered "Please wait, this will take a while..."
+484:    "$UPD_TEMP_FOLDER/wimlib-imagex" apply "$WIN_IMAGE" "$SELECTED_INDEX" "$WIN_PATH" 2>&1 | tr '\r' '\n' | while read -r line; do
+485-        if echo "$line" | grep -q "Extracting file data.*%"; then
+486-            percent=$(echo "$line" | grep -o '[0-9]*%' | tr -d '%')
+487-            if [ -n "$percent" ]; then
+488-                set_progress_percent "$percent"
+489-            fi
+490-        fi
+491-    done
+492-}
+493-
+494-verify_boot() {
+495-  print_centered "Verifying current boot partition"
+496-  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+497-  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+498-
+499-  if [ -n "$size" ] && [ "$size" -lt 5000000 ]; then
+500-    abort "Active slot has UEFI boot image"
+501-  else
+502-    print_centered "Active slot has Android boot image"
+503-    print_line
+504-    print_centered "Backing up critical partitions to WinInstaller folder"
+505-    backup_partitions $PARTITION_BACKUP
+506-  fi
+507-}
+508-
+509-rm -rf "$UPD_TEMP_FOLDER"
+510-mkdir -p "$UPD_TEMP_FOLDER"
+511-mkdir -p "$IMG_BACKUP_FOLDER"
+512-mkdir -p "$WIN_MOUNT_FOLDER"
+513-
+514-package_extract_file "wininstaller.conf" "$CONFIG_FILE" || {
+515-    ui_print " "
+516-    ui_print " Error: WinInstaller configuration file not found or empty"
+517-    ui_print " " 
+518-    ui_print " Make sure you have the file (wininstaller.conf) in the main directory with all configurations"
+519-    ui_print " " 
+
+===== 21. ARM64 架构判断审计 =====
+388-  for d in /sdcard/Download /external_sd/WOA /usbstorage/WOA /usb_otg/WOA /sdcard /external_sd /usbstorage /usb_otg; do
+389-    [ -d "$d" ] || continue
+390-    for depth in "-maxdepth 1" ""; do
+391-      WIN_IMAGE=$(find "$d" $depth -type f \( -iname "*.wim" -o -iname "*.esd" -o -iname "*.iso" \) ! -path "*/Android/*" 2>/dev/null | head -n 1)
+392-      [ -n "$WIN_IMAGE" ] && { print_centered " Found: $WIN_IMAGE"; return; }
+393-    done
+394-  done
+395-  [ -n "$WIN_IMAGE" ] || { abort "No wim/esd or iso found!"; }
+396-}
+397-
+398:find_index() {
+399-  local wim_info_path="$UPD_TEMP_FOLDER/wim_info.txt"
+400:  "$UPD_TEMP_FOLDER/wimlib-imagex" info "$WIN_IMAGE" > "$wim_info_path" 2>/dev/null
+401-
+402:  if ! grep -q "ARM64" "$wim_info_path"; then
+403:      abort "Incompatible architecture found. Please download the ARM64 version."
+404-    fi
+405-  for EDITION in "${WINDOWS_EDITIONS[@]}"; do
+406-  INDEX=$(grep -B2 "^Name:[[:space:]]*$EDITION$" "$wim_info_path" | awk '/Index:/ {print $2; exit}')
+407-  if [ -n "$INDEX" ]; then
+408-    SELECTED_INDEX="$INDEX"
+409-    SELECTED_EDITION="$EDITION"
+410-    BUILD=$(grep -m1 "^Build:" "$wim_info_path" | awk '{print $2}')
+411-    SPBUILD=$(grep -m1 "^Service Pack Build:" "$wim_info_path" | awk '{print $4}')
+412-    print_centered " Windows Version Details "
+413-    ui_print " Windows Edition :  $SELECTED_EDITION "
+414:    ui_print " Architecture    :  ARM64 "
+415-    ui_print " Build           :  $BUILD.$SPBUILD "
+416-    ui_print " Index           :  $SELECTED_INDEX "
+417-    return 0
+418-  fi
+419-done
+420-  ui_print " "
+421-  print_line
+422-  print_centered "Auto detection FAILED!"
+423-  print_centered "Please select edition manually:"
+424-  print_line
+425-  menu_options=()
+426-  wim_indexes=()
+427-  i=0
+428-  while IFS= read -r line; do
+429-    case "$line" in
+430-	  *Index:*)
+431-	    idx=$(echo "$line" | awk '{print $2}')
+432-	    waiting_for_name=1
+433-	    ;;
+434-	  *Name:*)
+435-	    if [ "$waiting_for_name" = "1" ]; then
+436-		  name=$(echo "$line" | sed 's/^Name:[ \t]*//')
+437-		  num=$((i + 1))
+438-		  menu_options+=("Option $num: $name")
+439-		  wim_indexes+=("$idx")
+440-		  i=$((i + 1))
+441-		  waiting_for_name=0
+442-	    fi
+443-	    ;;
+444-	  *)
+445-	    ;;
+446-    esac
+447-  done < "$wim_info_path"
+448-  if [ "${#menu_options[@]}" -eq 0 ]; then
+449-    abort "No editions found in $WIN_IMAGE"
+--
+469-  $UPD_TEMP_FOLDER/ntfsfix "$WIN_PATH"
+470-}
+471-
+472-Windows_Installation() {
+473-    print_centered "Proceeding with formatting and installation"
+474-    print_line
+475-    print_centered "Searching for Windows Image"
+476-    win_esd_search
+477-    print_line
+478-    print_centered "Verifying Windows Edition"
+479:    find_index
+480-    print_line
+481-    print_centered "Installing $SELECTED_EDITION...."
+482-    format_win
+483-    print_centered "Please wait, this will take a while..."
+484:    "$UPD_TEMP_FOLDER/wimlib-imagex" apply "$WIN_IMAGE" "$SELECTED_INDEX" "$WIN_PATH" 2>&1 | tr '\r' '\n' | while read -r line; do
+485-        if echo "$line" | grep -q "Extracting file data.*%"; then
+486-            percent=$(echo "$line" | grep -o '[0-9]*%' | tr -d '%')
+487-            if [ -n "$percent" ]; then
+488-                set_progress_percent "$percent"
+489-            fi
+490-        fi
+491-    done
+492-}
+493-
+494-verify_boot() {
+495-  print_centered "Verifying current boot partition"
+496-  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+497-  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+498-
+499-  if [ -n "$size" ] && [ "$size" -lt 5000000 ]; then
+500-    abort "Active slot has UEFI boot image"
+501-  else
+502-    print_centered "Active slot has Android boot image"
+503-    print_line
+504-    print_centered "Backing up critical partitions to WinInstaller folder"
+505-    backup_partitions $PARTITION_BACKUP
+506-  fi
+507-}
+508-
+509-rm -rf "$UPD_TEMP_FOLDER"
+510-mkdir -p "$UPD_TEMP_FOLDER"
+511-mkdir -p "$IMG_BACKUP_FOLDER"
+512-mkdir -p "$WIN_MOUNT_FOLDER"
+513-
+514-package_extract_file "wininstaller.conf" "$CONFIG_FILE" || {
+515-    ui_print " "
+516-    ui_print " Error: WinInstaller configuration file not found or empty"
+517-    ui_print " " 
+518-    ui_print " Make sure you have the file (wininstaller.conf) in the main directory with all configurations"
+519-    ui_print " " 
+520-    exit 1
+521-}
+522-
+523-package_extract_file "META-INF/com/google/android/updater-script" "$UPD_TEMP_FOLDER/updater-script" || {
+524-    ui_print " Cannot extract updater-script. Do you have it in package?"
+525-    exit 1
+526-}
+527-
+528:for b in gdisk ntfsfix wimlib-imagex; do
+529-    package_extract_file "META-INF/com/bin/$b" "$UPD_TEMP_FOLDER/$b"
+530-done
+531-
+532-chmod -R 0777 "$UPD_TEMP_FOLDER"
+533-
+534-# Source the updater-script (Only if it's a valid shell script)
+535-if grep -q "^#!/" "$UPD_TEMP_FOLDER/updater-script"; then
+536-    . "$UPD_TEMP_FOLDER/updater-script" "$@"
+537-else
+538-    ui_print " Error: updater-script is not a shell script"
+539-    exit 1
+540-fi
+541-exit $?
+
+===== 22. Windows 镜像部署审计 =====
+2-#
+3-# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+4-#
+5-# Made for Windows Installation on WOA Devices 
+6-#
+7-
+8-UPD_ZIP="$3"
+9-UPD_INTERFACE="/proc/self/fd/$2"
+10-UPD_TEMP_FOLDER="/tmp/wininstaller"
+11-IMG_BACKUP_FOLDER="$UPD_TEMP_FOLDER/backup"
+12-WIN_MOUNT_FOLDER="$UPD_TEMP_FOLDER/win"
+13-CONFIG_FILE="$UPD_TEMP_FOLDER/wininstaller.conf"
+14-PE_INSTALLER="$WIN_MOUNT_FOLDER/installer/install.bat"
+15-#
+16-BASE_PATH="/dev/block/by-name"  # Base path for named partition symlinks
+17:WIN_PATH="$BASE_PATH/win"  # Path to the Windows partition block
+18-ESP_PATH="$BASE_PATH/esp"  # Path to the EFI System Partition (ESP) block
+19-ESP_PART_NO=$(realpath "$BASE_PATH/esp" | grep -o '[0-9]*$')
+20-CURRENT_BATTERY=$(cat /sys/class/power_supply/battery/capacity)  # Read current battery percentage
+21-PARTITION_BACKUP="boot dtbo vendor_boot fsc fsg modemst1 modemst2 persist"  # Partitions to back up, automatically handles A/B and non-A/B devices
+22-CHAR_WIDTH=49  # Maximum no. of characters per line for formatted output, char exceeding this will wrap automatically to next line
+23-SELECTION_TIMEOUT=15  # Timeout (in seconds) before auto-selecting the default option in the volume button menu
+24-BANNER_EXIT="*---------------------Error!----------------------*"  # Banner to display on exit/abort
+25-#
+26-set -o pipefail
+27-
+28-ui_print() {
+29-  while [ -n "$1" ]; do
+30-    if [ -n "$UPD_INTERFACE" ] && [ -w "$UPD_INTERFACE" ]; then
+31-      echo "ui_print $1" >> "$UPD_INTERFACE"
+32-        echo "ui_print" >> "$UPD_INTERFACE"
+33-      else
+34-        echo "Warning: UPD_INTERFACE ($UPD_INTERFACE) is not writable" >&2
+35-      fi
+36-    shift
+37-  done
+38-}
+39-
+40-print_centered() {
+41-  local text="$1"
+42-  # Use the second argument (if provided) or fall back to char_width, defaulting to 50
+--
+84-
+85-print_line() {
+86-  local char="${1:--}"
+87-  local width="${CHAR_WIDTH:-50}"
+88-  local line="*"
+89-  for _ in $(seq 1 "$width"); do
+90-    line="${line}${char}"
+91-  done
+92-  line="${line}*"
+93-  ui_print "$line"
+94-}
+95-
+96-abort() {
+97-  print_exit
+98-  nl_print_centered "$1"
+99:  umount "$WIN_PATH" "$ESP_PATH"
+100-  exit 1
+101-}
+102-
+103-current_progress=0.0
+104-aio_progress() {
+105-  if [ $# -ne 2 ]; then
+106-    ui_print "Error: aio_progress expects 2 arguments, got $#"
+107-    ui_print "Usage: aio_progress <target_fraction> <duration_in_seconds>"
+108-    return 1
+109-  fi
+110-  local target="$1"
+111-  local duration="$2"
+112-  if ! echo "$target" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+113-    ui_print "Error: Target value '$target' is not a valid number"
+114-    return 1
+115-  fi
+116-  if ! echo "$duration" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+117-    ui_print "Error: Duration value '$duration' is not a valid number"
+118-    return 1
+119-  fi
+120-  echo "set_progress $current_progress" >> "$UPD_INTERFACE"
+121-  sleep 0.05
+122-  local delta=$(awk "BEGIN { print $target - $current_progress }")
+123-  echo "progress $delta $duration" >> "$UPD_INTERFACE"
+124-  current_progress=$target
+--
+300-
+301-verify_device() {
+302-  current="$(getprop ro.product.device)"
+303-  if [ "$current" != "$DEVICE_CODE" ]; then
+304-    print_exit
+305-    print_centered "This script is only for $DEVICE_CODE "
+306-    nl_print_centered "Your device is: $current"
+307-    exit 1
+308-  fi
+309-}
+310-
+311-round() { awk "BEGIN {print int($1 + 0.5)}"; }
+312-
+313-verify_part() {
+314-  UD_PATH="$BASE_PATH/userdata" # Userdata partition block name (same for all devices)
+315:  if [ ! -e "$WIN_PATH" ] || [ ! -e "$ESP_PATH" ]; then
+316:    abort "Required partition(s) ($WIN_PATH and/or $ESP_PATH) do not exist."
+317-  fi
+318-  local UD_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$UD_PATH") / 1e9}")
+319:  local WIN_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$WIN_PATH") / 1e9}")
+320-  local ESP_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$ESP_PATH") / 1e6}")
+321-  local UD_R=$(round "$UD_GB")
+322-  local WIN_R=$(round "$WIN_GB")
+323-  local ESP_R=$(round "$ESP_GB")
+324-  print_centered "Userdata Size: ${UD_R}GB"
+325-  print_centered "ESP Size: ${ESP_R}MB"
+326-  print_centered "Windows Size: ${WIN_R}GB"
+327-  if [ "$WIN_R" -ge "$WIN_MIN_SIZE" ] && [ "$ESP_R" -ge "$ESP_MIN_SIZE" ]; then
+328-    print_centered "Partitions verified & meets requirements"
+329-  else
+330-    print_exit
+331-    print_centered "Partition size doesn't meet requirements."
+332-    nl_print_centered "Minimum ${WIN_MIN_SIZE}GB for Windows and ${ESP_MIN_SIZE}MB for ESP partition size are required."
+333-    exit 1
+334-  fi
+335-}
+336-
+337-run_gptfix() {
+338-  for d in /dev/block/sd?; do
+339-    if [ -b "$d" ]; then print_centered "Fixing GPT on $d"
+340-        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+341-    fi
+342-  done
+343-}
+344-
+--
+356-    fi
+357-
+358-    if [ -e "$BASE_PATH/$part" ]; then
+359-      dd if="$BASE_PATH/$part" of="$IMG_BACKUP_FOLDER/$part.img" bs=8M
+360-    fi
+361-  done
+362-  for j in /sdcard /external_sd /usbstorage /usb_otg; do
+363-    if [ -d "$j" ]; then
+364-      mkdir -p "$j/WinInstaller"
+365-      cp -rf "$IMG_BACKUP_FOLDER" "$j/WinInstaller" 2>/dev/null
+366-    fi
+367-  done
+368-}
+369-
+370-is_windows_installed() {
+371:  umount -lf "$WIN_PATH" 2>/dev/null
+372:  $UPD_TEMP_FOLDER/ntfsfix -b -d "$WIN_PATH"
+373-  # capture mount output
+374:  MOUNT_LOG=$(mount.ntfs "$WIN_PATH" "$WIN_MOUNT_FOLDER" 2>&1)
+375-
+376-  # check for unclean NTFS mount (hibernated/Fast Startup) warning 
+377-  if echo "$MOUNT_LOG" | grep -q "unclean file system"; then
+378-    abort "NTFS is in an unsafe state! Boot into Windows and reboot to Android, then try again."
+379-  fi
+380-
+381-  [ -f "$WIN_MOUNT_FOLDER/Windows/System32/ntoskrnl.exe" ]
+382-}
+383-
+384-is_partition_rw() { touch "$WIN_MOUNT_FOLDER/rw_test" 2>/dev/null && rm "$WIN_MOUNT_FOLDER/rw_test"; }
+385-
+386-win_esd_search() {
+387-  WIN_IMAGE=""
+388-  for d in /sdcard/Download /external_sd/WOA /usbstorage/WOA /usb_otg/WOA /sdcard /external_sd /usbstorage /usb_otg; do
+389-    [ -d "$d" ] || continue
+390-    for depth in "-maxdepth 1" ""; do
+391-      WIN_IMAGE=$(find "$d" $depth -type f \( -iname "*.wim" -o -iname "*.esd" -o -iname "*.iso" \) ! -path "*/Android/*" 2>/dev/null | head -n 1)
+392-      [ -n "$WIN_IMAGE" ] && { print_centered " Found: $WIN_IMAGE"; return; }
+393-    done
+394-  done
+395-  [ -n "$WIN_IMAGE" ] || { abort "No wim/esd or iso found!"; }
+396-}
+397-
+398-find_index() {
+399-  local wim_info_path="$UPD_TEMP_FOLDER/wim_info.txt"
+--
+452-  menu_options+=("Option $cancel_index: Cancel")
+453-  selection=$((${#menu_options[@]} - 2))
+454-  navigate_menu_timeout "${menu_options[@]}"
+455-  selection=$?
+456-  if [ "$selection" -eq "${#menu_options[@]}" ] || [ "$selection" -eq $((${#menu_options[@]} - 1)) ]; then
+457-    abort "Installation cancelled. No edition selected."
+458-  fi
+459-  SELECTED_INDEX="${wim_indexes[$selection]}"
+460-  chosen_label="${menu_options[$selection]}"
+461-  SELECTED_EDITION="${chosen_label#*: }"
+462-  print_centered "$SELECTED_EDITION found at Index $SELECTED_INDEX"
+463-  return 0
+464-}
+465-
+466-format_win() {
+467:  umount -lf "$WIN_PATH" 2>/dev/null
+468:  mkfs.ntfs -f "$WIN_PATH" -L "$WIN_PART_NAME"
+469:  $UPD_TEMP_FOLDER/ntfsfix "$WIN_PATH"
+470-}
+471-
+472-Windows_Installation() {
+473-    print_centered "Proceeding with formatting and installation"
+474-    print_line
+475-    print_centered "Searching for Windows Image"
+476-    win_esd_search
+477-    print_line
+478-    print_centered "Verifying Windows Edition"
+479-    find_index
+480-    print_line
+481-    print_centered "Installing $SELECTED_EDITION...."
+482-    format_win
+483-    print_centered "Please wait, this will take a while..."
+484:    "$UPD_TEMP_FOLDER/wimlib-imagex" apply "$WIN_IMAGE" "$SELECTED_INDEX" "$WIN_PATH" 2>&1 | tr '\r' '\n' | while read -r line; do
+485-        if echo "$line" | grep -q "Extracting file data.*%"; then
+486-            percent=$(echo "$line" | grep -o '[0-9]*%' | tr -d '%')
+487-            if [ -n "$percent" ]; then
+488-                set_progress_percent "$percent"
+489-            fi
+490-        fi
+491-    done
+492-}
+493-
+494-verify_boot() {
+495-  print_centered "Verifying current boot partition"
+496-  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+497-  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+498-
+499-  if [ -n "$size" ] && [ "$size" -lt 5000000 ]; then
+500-    abort "Active slot has UEFI boot image"
+501-  else
+502-    print_centered "Active slot has Android boot image"
+503-    print_line
+504-    print_centered "Backing up critical partitions to WinInstaller folder"
+505-    backup_partitions $PARTITION_BACKUP
+506-  fi
+507-}
+508-
+509-rm -rf "$UPD_TEMP_FOLDER"
+
+===== 23. PE 写入和 UEFI 配置审计 =====
+3-# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+4-#
+5-# Made for Windows Installation on WOA Devices 
+6-#
+7-
+8-UPD_ZIP="$3"
+9-UPD_INTERFACE="/proc/self/fd/$2"
+10-UPD_TEMP_FOLDER="/tmp/wininstaller"
+11-IMG_BACKUP_FOLDER="$UPD_TEMP_FOLDER/backup"
+12-WIN_MOUNT_FOLDER="$UPD_TEMP_FOLDER/win"
+13-CONFIG_FILE="$UPD_TEMP_FOLDER/wininstaller.conf"
+14-PE_INSTALLER="$WIN_MOUNT_FOLDER/installer/install.bat"
+15-#
+16-BASE_PATH="/dev/block/by-name"  # Base path for named partition symlinks
+17-WIN_PATH="$BASE_PATH/win"  # Path to the Windows partition block
+18:ESP_PATH="$BASE_PATH/esp"  # Path to the EFI System Partition (ESP) block
+19-ESP_PART_NO=$(realpath "$BASE_PATH/esp" | grep -o '[0-9]*$')
+20-CURRENT_BATTERY=$(cat /sys/class/power_supply/battery/capacity)  # Read current battery percentage
+21-PARTITION_BACKUP="boot dtbo vendor_boot fsc fsg modemst1 modemst2 persist"  # Partitions to back up, automatically handles A/B and non-A/B devices
+22-CHAR_WIDTH=49  # Maximum no. of characters per line for formatted output, char exceeding this will wrap automatically to next line
+23-SELECTION_TIMEOUT=15  # Timeout (in seconds) before auto-selecting the default option in the volume button menu
+24-BANNER_EXIT="*---------------------Error!----------------------*"  # Banner to display on exit/abort
+25-#
+26-set -o pipefail
+27-
+28-ui_print() {
+29-  while [ -n "$1" ]; do
+30-    if [ -n "$UPD_INTERFACE" ] && [ -w "$UPD_INTERFACE" ]; then
+31-      echo "ui_print $1" >> "$UPD_INTERFACE"
+32-        echo "ui_print" >> "$UPD_INTERFACE"
+33-      else
+34-        echo "Warning: UPD_INTERFACE ($UPD_INTERFACE) is not writable" >&2
+35-      fi
+36-    shift
+37-  done
+38-}
+39-
+40-print_centered() {
+41-  local text="$1"
+42-  # Use the second argument (if provided) or fall back to char_width, defaulting to 50
+43-  local width="${2:-${CHAR_WIDTH:-50}}"
+--
+84-
+85-print_line() {
+86-  local char="${1:--}"
+87-  local width="${CHAR_WIDTH:-50}"
+88-  local line="*"
+89-  for _ in $(seq 1 "$width"); do
+90-    line="${line}${char}"
+91-  done
+92-  line="${line}*"
+93-  ui_print "$line"
+94-}
+95-
+96-abort() {
+97-  print_exit
+98-  nl_print_centered "$1"
+99:  umount "$WIN_PATH" "$ESP_PATH"
+100-  exit 1
+101-}
+102-
+103-current_progress=0.0
+104-aio_progress() {
+105-  if [ $# -ne 2 ]; then
+106-    ui_print "Error: aio_progress expects 2 arguments, got $#"
+107-    ui_print "Usage: aio_progress <target_fraction> <duration_in_seconds>"
+108-    return 1
+109-  fi
+110-  local target="$1"
+111-  local duration="$2"
+112-  if ! echo "$target" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+113-    ui_print "Error: Target value '$target' is not a valid number"
+114-    return 1
+115-  fi
+116-  if ! echo "$duration" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+117-    ui_print "Error: Duration value '$duration' is not a valid number"
+118-    return 1
+119-  fi
+120-  echo "set_progress $current_progress" >> "$UPD_INTERFACE"
+121-  sleep 0.05
+122-  local delta=$(awk "BEGIN { print $target - $current_progress }")
+123-  echo "progress $delta $duration" >> "$UPD_INTERFACE"
+124-  current_progress=$target
+--
+300-
+301-verify_device() {
+302-  current="$(getprop ro.product.device)"
+303-  if [ "$current" != "$DEVICE_CODE" ]; then
+304-    print_exit
+305-    print_centered "This script is only for $DEVICE_CODE "
+306-    nl_print_centered "Your device is: $current"
+307-    exit 1
+308-  fi
+309-}
+310-
+311-round() { awk "BEGIN {print int($1 + 0.5)}"; }
+312-
+313-verify_part() {
+314-  UD_PATH="$BASE_PATH/userdata" # Userdata partition block name (same for all devices)
+315:  if [ ! -e "$WIN_PATH" ] || [ ! -e "$ESP_PATH" ]; then
+316:    abort "Required partition(s) ($WIN_PATH and/or $ESP_PATH) do not exist."
+317-  fi
+318-  local UD_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$UD_PATH") / 1e9}")
+319-  local WIN_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$WIN_PATH") / 1e9}")
+320:  local ESP_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$ESP_PATH") / 1e6}")
+321-  local UD_R=$(round "$UD_GB")
+322-  local WIN_R=$(round "$WIN_GB")
+323-  local ESP_R=$(round "$ESP_GB")
+324-  print_centered "Userdata Size: ${UD_R}GB"
+325-  print_centered "ESP Size: ${ESP_R}MB"
+326-  print_centered "Windows Size: ${WIN_R}GB"
+327-  if [ "$WIN_R" -ge "$WIN_MIN_SIZE" ] && [ "$ESP_R" -ge "$ESP_MIN_SIZE" ]; then
+328-    print_centered "Partitions verified & meets requirements"
+329-  else
+330-    print_exit
+331-    print_centered "Partition size doesn't meet requirements."
+332-    nl_print_centered "Minimum ${WIN_MIN_SIZE}GB for Windows and ${ESP_MIN_SIZE}MB for ESP partition size are required."
+333-    exit 1
+334-  fi
+335-}
+336-
+337-run_gptfix() {
+338-  for d in /dev/block/sd?; do
+339-    if [ -b "$d" ]; then print_centered "Fixing GPT on $d"
+340-        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+341-    fi
+342-  done
+343-}
+344-
+345-verify_battery() {
+
+===== 24. ESD/WIM/ISO 最终搜索规则 =====
+固定目录：/storage/emulated/0/Download/
+允许格式：ESD、WIM、ISO
+禁止搜索其他目录
+禁止搜索子目录
+
+===== 25. 审计工具可用性 =====
+7zz : AVAILABLE
+file : AVAILABLE
+strings : AVAILABLE
+mmls : NOT INSTALLED
+fsstat : NOT INSTALLED
+fls : NOT INSTALLED
+icat : NOT INSTALLED
+blkid : NOT INSTALLED
+fdisk : NOT INSTALLED
+binwalk : NOT INSTALLED
+wimlib-imagex : AVAILABLE
+sha256sum : AVAILABLE
+
+===== 审计结束 =====
+报告：/storage/emulated/0/Download/dumpling_wininstaller_complete_audit.txt
