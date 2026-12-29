@@ -1,0 +1,4945 @@
+===== Dumpling WinInstaller ZIP 审计报告 =====
+时间：Tue Dec 29 23:56:31 CST 2026
+ZIP：/storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+===== 1. 文件存在性检查 =====
+-rw-rw----. 1 u0_a246 media_rw 365M Dec 29 08:41 /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+===== 2. 7zz 工具检查 =====
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+
+Formats:
+   C...F..........c.a.m+..  7z       7z            7 z BC AF ' 1C
+    ......................  APFS     apfs img      offset=32 N X S B 00
+
+===== 3. ZIP 完整性验证 =====
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382377415 bytes (365 MiB)
+
+Testing archive: /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+--
+Path = /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+Type = zip
+Physical Size = 382377415
+
+Everything is Ok
+
+Folders: 50
+Files: 174
+Size:       472236975
+Compressed: 382377415
+
+===== 4. ZIP SHA256 =====
+e318bbb4bb9f8c09b88c5ede8b06a6950664dc85cae0746a27935f50baef630d  /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+===== 5. ZIP 内部完整文件清单 =====
+
+7-Zip (z) 26.01 (arm64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-04-27
+ 64-bit arm_v:8-A locale=C.UTF-8 Threads:8 OPEN_MAX:32768
+
+Scanning the drive for archives:
+1 file, 382377415 bytes (365 MiB)
+
+Listing archive: /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+
+--
+Path = /storage/emulated/0/Download/dumpling_wininstaller_final.zip
+Type = zip
+Physical Size = 382377415
+
+----------
+Path = META-INF
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 0
+
+Path = META-INF/com
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39
+
+Path = META-INF/com/bin
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 82
+
+Path = META-INF/com/bin/gdisk
+Folder = -
+Size = 888824
+Packed Size = 370261
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 3B500C0F
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 129
+
+Path = META-INF/com/bin/ntfsfix
+Folder = -
+Size = 35112
+Packed Size = 16956
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 4083BBB4
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 370442
+
+Path = META-INF/com/bin/wimlib-imagex
+Folder = -
+Size = 1844016
+Packed Size = 864417
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 83FF5470
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 387452
+
+Path = META-INF/com/google
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1251929
+
+Path = META-INF/com/google/android
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1251979
+
+Path = META-INF/com/google/android/update-binary
+Folder = -
+Size = 17088
+Packed Size = 5410
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = F5350343
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1252037
+
+Path = META-INF/com/google/android/update-binary.before_dumpling_payload
+Folder = -
+Size = 17088
+Packed Size = 5410
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = F5350343
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1257518
+
+Path = META-INF/com/google/android/updater-script
+Folder = -
+Size = 6001
+Packed Size = 2207
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9C94BC7A
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1263023
+
+Path = ToolBox
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:02.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265302
+
+Path = ToolBox/winactivator.bat
+Folder = -
+Size = 354
+Packed Size = 263
+Modified = 2026-12-28 16:55:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8BFDBC92
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265340
+
+Path = installer
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:04.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265657
+
+Path = installer/Driver
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:12.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265697
+
+Path = installer/Driver/Bluetooth
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265744
+
+Path = installer/Driver/Bluetooth/UART
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265801
+
+Path = installer/Driver/Bluetooth/UART/crbtfw20.tlv
+Folder = -
+Size = 56180
+Packed Size = 40477
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 18D64450
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1265863
+
+Path = installer/Driver/Bluetooth/UART/crbtfw21.tlv
+Folder = -
+Size = 120524
+Packed Size = 85684
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B97B394D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1306414
+
+Path = installer/Driver/Bluetooth/UART/crnv20.bin
+Folder = -
+Size = 3936
+Packed Size = 1785
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = A663150E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1392172
+
+Path = installer/Driver/Bluetooth/UART/crnv20_chain2.bin
+Folder = -
+Size = 3936
+Packed Size = 1783
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B80913FB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1394029
+
+Path = installer/Driver/Bluetooth/UART/crnv21.bin
+Folder = -
+Size = 4493
+Packed Size = 2146
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C4505239
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1395891
+
+Path = installer/Driver/Bluetooth/UART/crnv21_chain2.bin
+Folder = -
+Size = 4501
+Packed Size = 2145
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 509C0C0E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1398109
+
+Path = installer/Driver/Bluetooth/UART/qcbtfmuart8998.cat
+Folder = -
+Size = 6344
+Packed Size = 3186
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8B410468
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1400333
+
+Path = installer/Driver/Bluetooth/UART/qcbtfmuart8998.inf
+Folder = -
+Size = 8492
+Packed Size = 1989
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = AFE00B72
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1403599
+
+Path = installer/Driver/Bluetooth/UART/qcbtfmuart8998.sys
+Folder = -
+Size = 326856
+Packed Size = 139516
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = DD5AAF63
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1405668
+
+Path = installer/Driver/Bluetooth/UART_ext
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1545264
+
+Path = installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.cat
+Folder = -
+Size = 3622
+Packed Size = 2579
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C167BCD7
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1545330
+
+Path = installer/Driver/Bluetooth/UART_ext/qcbtfmuart_ext8998.inf
+Folder = -
+Size = 3242
+Packed Size = 898
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EE1A0437
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1547997
+
+Path = installer/Driver/Cellular
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1548983
+
+Path = installer/Driver/Cellular/DiagBridge
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1549039
+
+Path = installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.inf
+Folder = -
+Size = 5518
+Packed Size = 1503
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8E7E45E8
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1549106
+
+Path = installer/Driver/Cellular/DiagBridge/QCDiagBridge8998.sys
+Folder = -
+Size = 79560
+Packed Size = 35557
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 7AE91B55
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1550696
+
+Path = installer/Driver/Cellular/DiagBridge/qcdiagbridge8998.cat
+Folder = -
+Size = 3794
+Packed Size = 2618
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8A36D08E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1586340
+
+Path = installer/Driver/Cellular/DiagCSI
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1589045
+
+Path = installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.cat
+Folder = -
+Size = 3770
+Packed Size = 2613
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 29834C90
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1589109
+
+Path = installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.inf
+Folder = -
+Size = 4384
+Packed Size = 1296
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B73868F9
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1591803
+
+Path = installer/Driver/Cellular/DiagCSI/qcdiagcsi8998.sys
+Folder = -
+Size = 59592
+Packed Size = 27910
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 46DB1D56
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1593180
+
+Path = installer/Driver/Cellular/DiagRouter
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1621171
+
+Path = installer/Driver/Cellular/DiagRouter/qcdiaglogging8998.dll
+Folder = -
+Size = 49648
+Packed Size = 24444
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 93BD491C
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1621238
+
+Path = installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.cat
+Folder = -
+Size = 4262
+Packed Size = 2734
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 061B53DA
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1645770
+
+Path = installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.inf
+Folder = -
+Size = 4958
+Packed Size = 1462
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = CAD0F391
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1648591
+
+Path = installer/Driver/Cellular/DiagRouter/qcdiagrouter8998.sys
+Folder = -
+Size = 177864
+Packed Size = 76347
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = E4200093
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1650140
+
+Path = installer/Driver/Cellular/DplBridge
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1726574
+
+Path = installer/Driver/Cellular/DplBridge/qcdplbridge8998.cat
+Folder = -
+Size = 3786
+Packed Size = 2625
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 75118590
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1726640
+
+Path = installer/Driver/Cellular/DplBridge/qcdplbridge8998.inf
+Folder = -
+Size = 3158
+Packed Size = 1004
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 079E1F3C
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1729350
+
+Path = installer/Driver/Cellular/DplBridge/qcdplbridge8998.sys
+Folder = -
+Size = 71368
+Packed Size = 32766
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B833AA28
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1730439
+
+Path = installer/Driver/Cellular/MBRG
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1763290
+
+Path = installer/Driver/Cellular/MBRG/qcmbrg8998.cat
+Folder = -
+Size = 3746
+Packed Size = 2614
+Modified = 2022-10-25 15:12:10.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 569C1DE8
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1763351
+
+Path = installer/Driver/Cellular/MBRG/qcmbrg8998.inf
+Folder = -
+Size = 3030
+Packed Size = 996
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B02AFF7A
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1766040
+
+Path = installer/Driver/Cellular/MBRG/qcmbrg8998.sys
+Folder = -
+Size = 43720
+Packed Size = 18748
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = AAD82F5B
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1767111
+
+Path = installer/Driver/Cellular/RemoteAt
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1785934
+
+Path = installer/Driver/Cellular/RemoteAt/qcremoteat8998.cat
+Folder = -
+Size = 4250
+Packed Size = 2730
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 51772B5D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1785999
+
+Path = installer/Driver/Cellular/RemoteAt/qcremoteat8998.inf
+Folder = -
+Size = 4654
+Packed Size = 1274
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 4073B660
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1788812
+
+Path = installer/Driver/Cellular/RemoteAt/qcremoteat8998.sys
+Folder = -
+Size = 52424
+Packed Size = 24686
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = E4BF1EE1
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1790169
+
+Path = installer/Driver/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+Folder = -
+Size = 41296
+Packed Size = 21262
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 897375E0
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1814938
+
+Path = installer/Driver/Cellular/RemoteFS
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1836287
+
+Path = installer/Driver/Cellular/RemoteFS/qcremotefs8998.cat
+Folder = -
+Size = 3778
+Packed Size = 2620
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 3471405A
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1836352
+
+Path = installer/Driver/Cellular/RemoteFS/qcremotefs8998.inf
+Folder = -
+Size = 3990
+Packed Size = 1220
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 1CA7CA0E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1839055
+
+Path = installer/Driver/Cellular/RemoteFS/qcremotefs8998.sys
+Folder = -
+Size = 63176
+Packed Size = 30328
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = E0FF04E0
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1840358
+
+Path = installer/Driver/Cellular/RmnetBridge
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1870769
+
+Path = installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+Folder = -
+Size = 3802
+Packed Size = 2619
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = AE8C95AD
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1870837
+
+Path = installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+Folder = -
+Size = 3170
+Packed Size = 997
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9E87AB91
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1873545
+
+Path = installer/Driver/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+Folder = -
+Size = 124616
+Packed Size = 52553
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B0DCE0FD
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1874631
+
+Path = installer/Driver/GPU
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:08.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1927273
+
+Path = installer/Driver/GPU/qcdx11arm32um8998.dll
+Folder = -
+Size = 1502672
+Packed Size = 693343
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8A908029
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 1927324
+
+Path = installer/Driver/GPU/qcdx11arm64um8998.dll
+Folder = -
+Size = 1855240
+Packed Size = 747846
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = A0AC46AD
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 2620739
+
+Path = installer/Driver/GPU/qcdx11chpeum8998.dll
+Folder = -
+Size = 3318840
+Packed Size = 1142533
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EE25F34F
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 3368657
+
+Path = installer/Driver/GPU/qcdx11x86um8998.dll
+Folder = -
+Size = 2354576
+Packed Size = 986799
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 57240089
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 4511261
+
+Path = installer/Driver/GPU/qcdx12arm32um8998.dll
+Folder = -
+Size = 2744024
+Packed Size = 517942
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 3C5A787F
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 5498130
+
+Path = installer/Driver/GPU/qcdx12arm64um8998.dll
+Folder = -
+Size = 4257144
+Packed Size = 606762
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EA151198
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 6016144
+
+Path = installer/Driver/GPU/qcdx12chpeum8998.dll
+Folder = -
+Size = 4126360
+Packed Size = 894280
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = BFAD5E14
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 6622978
+
+Path = installer/Driver/GPU/qcdx12x86um8998.dll
+Folder = -
+Size = 3393080
+Packed Size = 796053
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = FFCB4EAC
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 7517329
+
+Path = installer/Driver/GPU/qcdx8998.PNF
+Folder = -
+Size = 120988
+Packed Size = 12275
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 907329AE
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 8313452
+
+Path = installer/Driver/GPU/qcdx8998.cat
+Folder = -
+Size = 799280
+Packed Size = 776939
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 49F7B2C2
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 8325790
+
+Path = installer/Driver/GPU/qcdx8998.inf
+Folder = -
+Size = 138380
+Packed Size = 8523
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 879715A7
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 9102792
+
+Path = installer/Driver/GPU/qcdxarm32compiler8998.DLL
+Folder = -
+Size = 8377496
+Packed Size = 4521307
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6E143038
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 9111378
+
+Path = installer/Driver/GPU/qcdxarm64compiler8998.DLL
+Folder = -
+Size = 12809496
+Packed Size = 5560988
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = A23A2F79
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 13632761
+
+Path = installer/Driver/GPU/qcdxchpecompiler8998.dll
+Folder = -
+Size = 27254176
+Packed Size = 9481400
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 1E5277D1
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 19193825
+
+Path = installer/Driver/GPU/qcdxkm8998.sys
+Folder = -
+Size = 2598600
+Packed Size = 1146911
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = DD648158
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 28675300
+
+Path = installer/Driver/GPU/qcdxkmsuc8998.mbn
+Folder = -
+Size = 17204
+Packed Size = 4146
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 885059BE
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 29822276
+
+Path = installer/Driver/GPU/qcdxx86compiler8998.DLL
+Folder = -
+Size = 18654240
+Packed Size = 7960881
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = F6BC4507
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 29826490
+
+Path = installer/Driver/GPU/qchdcpumd8998.dll
+Folder = -
+Size = 74416
+Packed Size = 31816
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B8A4B6A0
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 37787445
+
+Path = installer/Driver/GPU/qcviddecarm64mft8998.DLL
+Folder = -
+Size = 203160
+Packed Size = 85759
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C72B37E3
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 37819329
+
+Path = installer/Driver/GPU/qcviddecmft8998.DLL
+Folder = -
+Size = 169712
+Packed Size = 85661
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EF503FE7
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 37905163
+
+Path = installer/Driver/GPU/qcviddecx86mft8998.DLL
+Folder = -
+Size = 236624
+Packed Size = 121109
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 06EDBA6A
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 37990894
+
+Path = installer/Driver/GPU/qcvidencarm64mfth2638998.DLL
+Folder = -
+Size = 477144
+Packed Size = 180397
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 46188161
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 38112076
+
+Path = installer/Driver/GPU/qcvidencarm64mfth2648998.DLL
+Folder = -
+Size = 477144
+Packed Size = 180373
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = A2063A3F
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 38292552
+
+Path = installer/Driver/GPU/qcvidencarm64mfthevc8998.DLL
+Folder = -
+Size = 477144
+Packed Size = 180399
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 21FAE3CB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 38473004
+
+Path = installer/Driver/GPU/qcvidencarm64mftmpeg48998.DLL
+Folder = -
+Size = 477144
+Packed Size = 180342
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = CFADB424
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 38653482
+
+Path = installer/Driver/GPU/qcvidencarm64um8998.DLL
+Folder = -
+Size = 110496
+Packed Size = 45010
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = CEA8D7BC
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 38833904
+
+Path = installer/Driver/GPU/qcvidencmfth2638998.DLL
+Folder = -
+Size = 378272
+Packed Size = 176352
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6647B4CB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 38878988
+
+Path = installer/Driver/GPU/qcvidencmfth2648998.DLL
+Folder = -
+Size = 378272
+Packed Size = 175721
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 23404676
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39055414
+
+Path = installer/Driver/GPU/qcvidencmfthevc8998.DLL
+Folder = -
+Size = 378264
+Packed Size = 176396
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EBC7AAEE
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39231209
+
+Path = installer/Driver/GPU/qcvidencmftmpeg48998.DLL
+Folder = -
+Size = 378264
+Packed Size = 176424
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 764AE772
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39407679
+
+Path = installer/Driver/GPU/qcvidencum8998.DLL
+Folder = -
+Size = 91408
+Packed Size = 44862
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 2C19D2CA
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39584178
+
+Path = installer/Driver/GPU/qcvidencx86mfth2638998.DLL
+Folder = -
+Size = 419960
+Packed Size = 179018
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8359F137
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39629109
+
+Path = installer/Driver/GPU/qcvidencx86mfth2648998.DLL
+Folder = -
+Size = 419976
+Packed Size = 179121
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EE9172F5
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39808204
+
+Path = installer/Driver/GPU/qcvidencx86mfthevc8998.DLL
+Folder = -
+Size = 419976
+Packed Size = 179134
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 2E4E9611
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 39987402
+
+Path = installer/Driver/GPU/qcvidencx86mftmpeg48998.DLL
+Folder = -
+Size = 419984
+Packed Size = 179110
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 36205AC3
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40166613
+
+Path = installer/Driver/GPU/qcvidencx86um8998.DLL
+Folder = -
+Size = 101712
+Packed Size = 47056
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 4A957A5D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40345801
+
+Path = installer/Driver/GPU/qcvss8998.mbn
+Folder = -
+Size = 965916
+Packed Size = 495887
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 74378D28
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40392929
+
+Path = installer/Driver/HexagonLoader
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40888880
+
+Path = installer/Driver/HexagonLoader/qcpil8998.cat
+Folder = -
+Size = 3738
+Packed Size = 2609
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 981088D0
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40888941
+
+Path = installer/Driver/HexagonLoader/qcpil8998.inf
+Folder = -
+Size = 21850
+Packed Size = 2924
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 15B6FB8E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40891624
+
+Path = installer/Driver/HexagonLoader/qcpil8998.sys
+Folder = -
+Size = 124104
+Packed Size = 56032
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 56E50EC4
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40894622
+
+Path = installer/Driver/PDSR
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40950728
+
+Path = installer/Driver/PDSR/qcpdsr8998.cat
+Folder = -
+Size = 3746
+Packed Size = 2610
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9DABCD99
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40950780
+
+Path = installer/Driver/PDSR/qcpdsr8998.inf
+Folder = -
+Size = 9602
+Packed Size = 1788
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 5C5C08FB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40953456
+
+Path = installer/Driver/PDSR/qcpdsr8998.sys
+Folder = -
+Size = 58056
+Packed Size = 27934
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 669362F6
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40955310
+
+Path = installer/Driver/SCM
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40983310
+
+Path = installer/Driver/SCM/qcscm8998.cat
+Folder = -
+Size = 3738
+Packed Size = 2610
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 5C71B583
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40983361
+
+Path = installer/Driver/SCM/qcscm8998.inf
+Folder = -
+Size = 4420
+Packed Size = 1446
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6E0757D1
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40986035
+
+Path = installer/Driver/SCM/qcscm8998.sys
+Folder = -
+Size = 63176
+Packed Size = 28941
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = BC94576E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 40987545
+
+Path = installer/Driver/SynapticsTouch-OP5T
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41016550
+
+Path = installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.cat
+Folder = -
+Size = 3850
+Packed Size = 2647
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 908B40DC
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41016617
+
+Path = installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.inf
+Folder = -
+Size = 4164
+Packed Size = 1302
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 5A7DFC7C
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41019349
+
+Path = installer/Driver/SynapticsTouch-OP5T/SynapticsTouch.sys
+Folder = -
+Size = 85192
+Packed Size = 33241
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B695A524
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41020736
+
+Path = installer/Driver/Tftp
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41054062
+
+Path = installer/Driver/Tftp/QcTftpKmdf8998.cat
+Folder = -
+Size = 3778
+Packed Size = 2617
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8A355DF1
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41054114
+
+Path = installer/Driver/Tftp/QcTftpKmdf8998.inf
+Folder = -
+Size = 3494
+Packed Size = 1015
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = ABA372BB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41056801
+
+Path = installer/Driver/Tftp/QcTftpKmdf8998.sys
+Folder = -
+Size = 54984
+Packed Size = 27992
+Modified = 2022-10-25 15:12:20.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 1910AA0B
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41057886
+
+Path = installer/Driver/TrEE
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41085948
+
+Path = installer/Driver/TrEE/QcTrEE8998.cat
+Folder = -
+Size = 3746
+Packed Size = 2610
+Modified = 2022-10-25 15:12:20.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 50A3D513
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41086000
+
+Path = installer/Driver/TrEE/QcTrEE8998.inf
+Folder = -
+Size = 15006
+Packed Size = 2487
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = BEFC1E35
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41088676
+
+Path = installer/Driver/TrEE/QcTrEE8998.sys
+Folder = -
+Size = 124616
+Packed Size = 54723
+Modified = 2022-10-25 15:12:20.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = FAFB0A00
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41091229
+
+Path = installer/Driver/minimal
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:06.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41146018
+
+Path = installer/Driver/minimal/ACPI
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41146073
+
+Path = installer/Driver/minimal/ACPI/qcabd8998.cat
+Folder = -
+Size = 3738
+Packed Size = 2612
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8F86F185
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41146133
+
+Path = installer/Driver/minimal/ACPI/qcabd8998.inf
+Folder = -
+Size = 3914
+Packed Size = 1296
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 2DC95A4E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41148818
+
+Path = installer/Driver/minimal/ACPI/qcabd8998.sys
+Folder = -
+Size = 34504
+Packed Size = 15582
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C83B8C1F
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41150187
+
+Path = installer/Driver/minimal/BUS
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41165842
+
+Path = installer/Driver/minimal/BUS/qci2c8998.cat
+Folder = -
+Size = 3804
+Packed Size = 2617
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = BFD999A7
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41165901
+
+Path = installer/Driver/minimal/BUS/qci2c8998.inf
+Folder = -
+Size = 3804
+Packed Size = 1211
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C3666432
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41168590
+
+Path = installer/Driver/minimal/BUS/qci2c8998.sys
+Folder = -
+Size = 62664
+Packed Size = 28473
+Modified = 2022-10-25 15:12:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B99AC927
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41169873
+
+Path = installer/Driver/minimal/BUS/qcuart8998.cat
+Folder = -
+Size = 3812
+Packed Size = 2620
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = FDB94D99
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41198418
+
+Path = installer/Driver/minimal/BUS/qcuart8998.inf
+Folder = -
+Size = 2672
+Packed Size = 851
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9C3CFF3D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41201111
+
+Path = installer/Driver/minimal/BUS/qcuart8998.sys
+Folder = -
+Size = 113352
+Packed Size = 47097
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = D74B4FFF
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41202035
+
+Path = installer/Driver/minimal/Cellular
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2022-10-25 15:12:24.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41249205
+
+Path = installer/Driver/minimal/Cellular/IPA
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41249269
+
+Path = installer/Driver/minimal/Cellular/IPA/qcgsi8998.cat
+Folder = -
+Size = 3738
+Packed Size = 2609
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = CB6C3D9D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41249337
+
+Path = installer/Driver/minimal/Cellular/IPA/qcgsi8998.inf
+Folder = -
+Size = 5208
+Packed Size = 1617
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 97B46F30
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41252027
+
+Path = installer/Driver/minimal/Cellular/IPA/qcgsi8998.sys
+Folder = -
+Size = 91848
+Packed Size = 36927
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6942FD5B
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41253725
+
+Path = installer/Driver/minimal/Cellular/IPCRouter
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41290733
+
+Path = installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.cat
+Folder = -
+Size = 4266
+Packed Size = 2761
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 7E716573
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41290807
+
+Path = installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter8998.sys
+Folder = -
+Size = 71880
+Packed Size = 32928
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9AA039F0
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41293661
+
+Path = installer/Driver/minimal/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+Folder = -
+Size = 9748
+Packed Size = 1761
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 08D63F44
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41326682
+
+Path = installer/Driver/minimal/Cellular/IPCRouter/qsocketipcrum8998.dll
+Folder = -
+Size = 44488
+Packed Size = 22432
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = FDC8EB35
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41328539
+
+Path = installer/Driver/minimal/GLINK
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41351066
+
+Path = installer/Driver/minimal/GLINK/qcglink8998.cat
+Folder = -
+Size = 3754
+Packed Size = 2612
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 76D26BAE
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41351127
+
+Path = installer/Driver/minimal/GLINK/qcglink8998.inf
+Folder = -
+Size = 8736
+Packed Size = 1864
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 29B12DAB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41353815
+
+Path = installer/Driver/minimal/GLINK/qcglink8998.sys
+Folder = -
+Size = 174792
+Packed Size = 74928
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C10B8C56
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41355755
+
+Path = installer/Driver/minimal/GPIO
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41430759
+
+Path = installer/Driver/minimal/GPIO/qcgpio.cat
+Folder = -
+Size = 3730
+Packed Size = 2620
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 3A6409D1
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41430819
+
+Path = installer/Driver/minimal/GPIO/qcgpio.sys
+Folder = -
+Size = 27336
+Packed Size = 12308
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 2459E00C
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41433509
+
+Path = installer/Driver/minimal/GPIO/qcgpio8998.inf
+Folder = -
+Size = 3944
+Packed Size = 1232
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = F4FCDDF5
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41445887
+
+Path = installer/Driver/minimal/HALs
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41447193
+
+Path = installer/Driver/minimal/HALs/HalExtQCWdogTimer.cat
+Folder = -
+Size = 3818
+Packed Size = 2644
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 56D387B2
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41447253
+
+Path = installer/Driver/minimal/HALs/HalExtQCWdogTimer.dll
+Folder = -
+Size = 15856
+Packed Size = 7388
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B88B2B44
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41449978
+
+Path = installer/Driver/minimal/HALs/HalExtQCWdogTimer8998.inf
+Folder = -
+Size = 3158
+Packed Size = 1003
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 0A3969E3
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41457447
+
+Path = installer/Driver/minimal/PEP
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41458535
+
+Path = installer/Driver/minimal/PEP/qcpep.wd8998.inf
+Folder = -
+Size = 18444
+Packed Size = 2704
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = CE6D74E3
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41458594
+
+Path = installer/Driver/minimal/PEP/qcpep8998.cat
+Folder = -
+Size = 6184
+Packed Size = 2911
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 3E19F494
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41461373
+
+Path = installer/Driver/minimal/PEP/qcpep8998.sys
+Folder = -
+Size = 1787592
+Packed Size = 545309
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 72277677
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 41464356
+
+Path = installer/Driver/minimal/PMIC
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42009737
+
+Path = installer/Driver/minimal/PMIC/QcPmicApps8998.inf
+Folder = -
+Size = 5776
+Packed Size = 1546
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 1F50E79E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42009797
+
+Path = installer/Driver/minimal/PMIC/QcPmicApps8998.sys
+Folder = -
+Size = 43208
+Packed Size = 19560
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 076EDB93
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42011421
+
+Path = installer/Driver/minimal/PMIC/qcpmic8998.cat
+Folder = -
+Size = 3964
+Packed Size = 2660
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 543BAE16
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42031059
+
+Path = installer/Driver/minimal/PMIC/qcpmic8998.inf
+Folder = -
+Size = 3978
+Packed Size = 1282
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 801F80E6
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42033793
+
+Path = installer/Driver/minimal/PMIC/qcpmic8998.sys
+Folder = -
+Size = 250568
+Packed Size = 97674
+Modified = 2022-10-25 15:12:14.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EA68AABA
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42035149
+
+Path = installer/Driver/minimal/PMIC/qcpmicapps8998.cat
+Folder = -
+Size = 3996
+Packed Size = 2667
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8BBB551C
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42132897
+
+Path = installer/Driver/minimal/PMIC/qcpmicgpio8998.cat
+Folder = -
+Size = 3996
+Packed Size = 2669
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = A6750408
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42135642
+
+Path = installer/Driver/minimal/PMIC/qcpmicgpio8998.inf
+Folder = -
+Size = 3900
+Packed Size = 1249
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 29826437
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42138389
+
+Path = installer/Driver/minimal/PMIC/qcpmicgpio8998.sys
+Folder = -
+Size = 102088
+Packed Size = 38538
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EC0A216A
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42139716
+
+Path = installer/Driver/minimal/RNG
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42178332
+
+Path = installer/Driver/minimal/RNG/qcRng8998.inf
+Folder = -
+Size = 3710
+Packed Size = 1180
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 16D2EB19
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42178391
+
+Path = installer/Driver/minimal/RNG/qcRng8998.sys
+Folder = -
+Size = 18120
+Packed Size = 9337
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = FF38C115
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42179643
+
+Path = installer/Driver/minimal/RNG/qcrng8998.cat
+Folder = -
+Size = 3738
+Packed Size = 2609
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 19137A0C
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42189052
+
+Path = installer/Driver/minimal/ResetPower
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42191733
+
+Path = installer/Driver/minimal/ResetPower/qccdi8998.cat
+Folder = -
+Size = 3804
+Packed Size = 2621
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8D6D0D51
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42191799
+
+Path = installer/Driver/minimal/ResetPower/qccdi8998.inf
+Folder = -
+Size = 11628
+Packed Size = 2034
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 23AF3156
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42194499
+
+Path = installer/Driver/minimal/ResetPower/qccdi8998.sys
+Folder = -
+Size = 123592
+Packed Size = 49830
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 1617AF8B
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42196612
+
+Path = installer/Driver/minimal/ResetPower/qcrpen8998.cat
+Folder = -
+Size = 3812
+Packed Size = 2618
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8A361625
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42246521
+
+Path = installer/Driver/minimal/ResetPower/qcrpen8998.inf
+Folder = -
+Size = 6364
+Packed Size = 1704
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 8FF569FC
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42249219
+
+Path = installer/Driver/minimal/ResetPower/qcrpen8998.sys
+Folder = -
+Size = 69320
+Packed Size = 28041
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C69A16C7
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42251003
+
+Path = installer/Driver/minimal/SMMU
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42279124
+
+Path = installer/Driver/minimal/SMMU/qcsmmu8998.cat
+Folder = -
+Size = 3746
+Packed Size = 2610
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9551E0BF
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42279184
+
+Path = installer/Driver/minimal/SMMU/qcsmmu8998.inf
+Folder = -
+Size = 42840
+Packed Size = 4790
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 2D8A6F3E
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42281868
+
+Path = installer/Driver/minimal/SMMU/qcsmmu8998.sys
+Folder = -
+Size = 231624
+Packed Size = 61556
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 85079C2D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42286732
+
+Path = installer/Driver/minimal/SPMI
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42348362
+
+Path = installer/Driver/minimal/SPMI/qcspmi8998.cat
+Folder = -
+Size = 3746
+Packed Size = 2607
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = AD21AB57
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42348422
+
+Path = installer/Driver/minimal/SPMI/qcspmi8998.inf
+Folder = -
+Size = 3968
+Packed Size = 1258
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B65E816B
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42351103
+
+Path = installer/Driver/minimal/SPMI/qcspmi8998.sys
+Folder = -
+Size = 31432
+Packed Size = 15721
+Modified = 2022-10-25 15:12:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6DFB9016
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42352435
+
+Path = installer/Driver/minimal/System
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42368230
+
+Path = installer/Driver/minimal/System/qckmBam8998.cat
+Folder = -
+Size = 3754
+Packed Size = 2616
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6C6ED16D
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42368292
+
+Path = installer/Driver/minimal/System/qckmbam8998.inf
+Folder = -
+Size = 5366
+Packed Size = 1648
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 9FDE82BF
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42370985
+
+Path = installer/Driver/minimal/System/qckmbam8998.sys
+Folder = -
+Size = 32968
+Packed Size = 17576
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 655B879F
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42372710
+
+Path = installer/Driver/minimal/USB
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2022-10-25 15:12:24.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42390363
+
+Path = installer/Driver/minimal/USB/USBC
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42390422
+
+Path = installer/Driver/minimal/USB/USBC/qcusbc8998.cat
+Folder = -
+Size = 3746
+Packed Size = 2610
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = C5F0DAB1
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42390486
+
+Path = installer/Driver/minimal/USB/USBC/qcusbc8998.inf
+Folder = -
+Size = 4606
+Packed Size = 1388
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = E20B1287
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42393174
+
+Path = installer/Driver/minimal/USB/USBC/qcusbc8998.sys
+Folder = -
+Size = 49864
+Packed Size = 19959
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 73492227
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42394640
+
+Path = installer/Driver/minimal/USB/XhciFilter
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42414677
+
+Path = installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.cat
+Folder = -
+Size = 3868
+Packed Size = 2652
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = E5F680AB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42414747
+
+Path = installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.inf
+Folder = -
+Size = 5276
+Packed Size = 1415
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 4E8E1EFB
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42417489
+
+Path = installer/Driver/minimal/USB/XhciFilter/QcXhciFilter8998.sys
+Folder = -
+Size = 59080
+Packed Size = 20615
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 6682A459
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42418994
+
+Path = installer/Driver/minimal/VoltageCurrentMonitoring
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:10.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42439699
+
+Path = installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.cat
+Folder = -
+Size = 3738
+Packed Size = 2612
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 3C8DA9C4
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42439779
+
+Path = installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.inf
+Folder = -
+Size = 4112
+Packed Size = 1292
+Modified = 2022-10-25 15:10:50.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 4A6F6772
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42442484
+
+Path = installer/Driver/minimal/VoltageCurrentMonitoring/qcadc8998.sys
+Folder = -
+Size = 75976
+Packed Size = 34436
+Modified = 2022-10-25 15:12:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 652A7F17
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42443869
+
+Path = installer/Driver/root-ca.crt
+Folder = -
+Size = 2508
+Packed Size = 1670
+Modified = 2022-10-25 15:10:56.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 4B1F75CD
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42478398
+
+Path = installer/Driver/tools
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:12.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42480126
+
+Path = installer/Driver/tools/DriverUpdater
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:12.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42480179
+
+Path = installer/Driver/tools/DriverUpdater/ARM64
+Folder = +
+Size = 0
+Packed Size = 0
+Modified = 2026-12-28 17:27:12.0000000
+Created = 
+Accessed = 
+Attributes = D drwxrws---
+Encrypted = -
+Comment = 
+CRC = 
+Method = Store
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42480246
+
+Path = installer/Driver/tools/DriverUpdater/ARM64/DriverUpdater.exe
+Folder = -
+Size = 1619278
+Packed Size = 738941
+Modified = 2026-12-28 17:27:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = BDD976ED
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 42480319
+
+Path = installer/Switch2Android.lnk
+Folder = -
+Size = 752
+Packed Size = 453
+Modified = 2026-12-28 16:55:16.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B49D3876
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 43219350
+
+Path = installer/boot-dumpling.img
+Folder = -
+Size = 6068224
+Packed Size = 5731995
+Modified = 2026-12-29 08:40:53.4741918
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 70AD80F6
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 43219861
+
+Path = installer/install.bat
+Folder = -
+Size = 5017
+Packed Size = 1732
+Modified = 2026-12-28 17:27:12.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = F4348202
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 48951913
+
+Path = installer/pe.img
+Folder = -
+Size = 346292224
+Packed Size = 325831933
+Modified = 2026-12-19 20:27:24.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 08D438A4
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 48953696
+
+Path = installer/sha256sum
+Folder = -
+Size = 17241
+Packed Size = 8063
+Modified = 2026-12-29 08:40:54.3221918
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = EC13A951
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 374785675
+
+Path = installer/sta.exe
+Folder = -
+Size = 35840
+Packed Size = 17314
+Modified = 2026-12-28 16:55:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 0E7FD792
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 374793787
+
+Path = installer/uefi.img
+Folder = -
+Size = 6068224
+Packed Size = 5731995
+Modified = 2026-12-29 08:35:21.0181919
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 70AD80F6
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 374811148
+
+Path = wininstaller.conf
+Folder = -
+Size = 1130
+Packed Size = 553
+Modified = 2026-12-29 07:09:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = B002DA62
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 380543191
+
+Path = woahelper.apk
+Folder = -
+Size = 2224514
+Packed Size = 1805864
+Modified = 2026-12-28 16:55:18.0000000
+Created = 
+Accessed = 
+Attributes =  -rw-rw----
+Encrypted = -
+Comment = 
+CRC = 1A83CF78
+Method = Deflate
+Characteristics = NTFS
+Host OS = Unix
+Version = 20
+Volume Index = 0
+Offset = 380543791
+
+
+===== 6. PE 镜像及安装脚本内容 =====
+
+----- 文件内容：META-INF/com/google/android/update-binary -----
+#!/sbin/sh
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+UPD_ZIP="$3"
+UPD_INTERFACE="/proc/self/fd/$2"
+UPD_TEMP_FOLDER="/tmp/wininstaller"
+IMG_BACKUP_FOLDER="$UPD_TEMP_FOLDER/backup"
+WIN_MOUNT_FOLDER="$UPD_TEMP_FOLDER/win"
+CONFIG_FILE="$UPD_TEMP_FOLDER/wininstaller.conf"
+PE_INSTALLER="$WIN_MOUNT_FOLDER/installer/install.bat"
+#
+BASE_PATH="/dev/block/by-name"  # Base path for named partition symlinks
+WIN_PATH="$BASE_PATH/win"  # Path to the Windows partition block
+ESP_PATH="$BASE_PATH/esp"  # Path to the EFI System Partition (ESP) block
+ESP_PART_NO=$(realpath "$BASE_PATH/esp" | grep -o '[0-9]*$')
+CURRENT_BATTERY=$(cat /sys/class/power_supply/battery/capacity)  # Read current battery percentage
+PARTITION_BACKUP="boot dtbo vendor_boot fsc fsg modemst1 modemst2 persist"  # Partitions to back up, automatically handles A/B and non-A/B devices
+CHAR_WIDTH=49  # Maximum no. of characters per line for formatted output, char exceeding this will wrap automatically to next line
+SELECTION_TIMEOUT=15  # Timeout (in seconds) before auto-selecting the default option in the volume button menu
+BANNER_EXIT="*---------------------Error!----------------------*"  # Banner to display on exit/abort
+#
+set -o pipefail
+
+ui_print() {
+  while [ -n "$1" ]; do
+    if [ -n "$UPD_INTERFACE" ] && [ -w "$UPD_INTERFACE" ]; then
+      echo "ui_print $1" >> "$UPD_INTERFACE"
+        echo "ui_print" >> "$UPD_INTERFACE"
+      else
+        echo "Warning: UPD_INTERFACE ($UPD_INTERFACE) is not writable" >&2
+      fi
+    shift
+  done
+}
+
+print_centered() {
+  local text="$1"
+  # Use the second argument (if provided) or fall back to char_width, defaulting to 50
+  local width="${2:-${CHAR_WIDTH:-50}}"
+  local inner_width=$((width - 2))
+  local text_length=${#text}
+  while [ ${#text} -gt $inner_width ]; do
+    local line="${text:0:$inner_width}"
+    text="${text:$inner_width}"
+    print_centered_line "$line" "$width"
+  done
+  print_centered_line "$text" "$width"
+}
+
+print_centered_line() {
+  local text="$1"
+  local width="$2"
+  local inner_width=$((width - 2))
+  local text_length=${#text}
+  if [ "$text_length" -gt "$inner_width" ]; then
+    text="${text:0:$inner_width}" 
+    text_length=${#text}
+  fi
+  local padding_total=$((inner_width - text_length))
+  local left_padding=$((padding_total / 2))
+  local right_padding=$((padding_total - left_padding))
+  local line="* "
+  while [ "$left_padding" -gt 0 ]; do
+    line+=" "
+    left_padding=$((left_padding - 1))
+  done
+  line+="$text"
+  while [ "$right_padding" -gt 0 ]; do
+    line+=" "
+    right_padding=$((right_padding - 1))
+  done
+  line+=" *"
+  ui_print "$line"
+}
+
+nl_print_centered() { print_centered "$1"; ui_print " ";}
+ln_print_centered() { ui_print " "; print_centered "$1";}
+nln_print_centered() { ui_print " "; print_centered "$1"; ui_print " ";}
+print_exit() { ui_print " "; ui_print "$BANNER_EXIT";}
+
+print_line() {
+  local char="${1:--}"
+  local width="${CHAR_WIDTH:-50}"
+  local line="*"
+  for _ in $(seq 1 "$width"); do
+    line="${line}${char}"
+  done
+  line="${line}*"
+  ui_print "$line"
+}
+
+abort() {
+  print_exit
+  nl_print_centered "$1"
+  umount "$WIN_PATH" "$ESP_PATH"
+  exit 1
+}
+
+current_progress=0.0
+aio_progress() {
+  if [ $# -ne 2 ]; then
+    ui_print "Error: aio_progress expects 2 arguments, got $#"
+    ui_print "Usage: aio_progress <target_fraction> <duration_in_seconds>"
+    return 1
+  fi
+  local target="$1"
+  local duration="$2"
+  if ! echo "$target" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+    ui_print "Error: Target value '$target' is not a valid number"
+    return 1
+  fi
+  if ! echo "$duration" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+    ui_print "Error: Duration value '$duration' is not a valid number"
+    return 1
+  fi
+  echo "set_progress $current_progress" >> "$UPD_INTERFACE"
+  sleep 0.05
+  local delta=$(awk "BEGIN { print $target - $current_progress }")
+  echo "progress $delta $duration" >> "$UPD_INTERFACE"
+  current_progress=$target
+}
+
+set_progress_percent() {
+  if [ $# -ne 1 ]; then
+    ui_print "Error: set_progress_percent expects 1 argument, got $#"
+    ui_print "Usage: set_progress_percent <percentage_0_to_100>"
+    return 1
+  fi
+  local percent="$1"
+  percent=$(echo "$percent" | tr -d '%')
+  if ! echo "$percent" | grep -Eq '^[0-9]+([.][0-9]+)?$'; then
+    ui_print "Error: Percentage value '$percent' is not a valid number"
+    return 1
+  fi
+  local fraction=$(awk "BEGIN { printf \"%.2f\", $percent / 100 }")
+  aio_progress "$fraction" 0.2
+}
+
+package_extract_folder() {
+  if [ $# -ne 2 ]; then
+    ui_print " Error: package_extract_folder expects 2 arguments, got $#"
+    ui_print " Usage: package_extract_folder <src-folder> <dst-folder>"
+    return 1
+  fi
+  local src="$1"
+  local dst="$2"
+  command -v unzip >/dev/null || { ui_print "Error: unzip not found"; return 1; }
+  mkdir -p "$dst"
+  unzip -o "$UPD_ZIP" "$src/*" -d "$dst" >/dev/null 2>&1 || {
+  ui_print " Failed to extract folder: $src"
+  return 1
+  }
+}
+
+package_extract_file() {
+  if [ $# -ne 2 ]; then
+    ui_print " Error: package_extract_file expects 2 arguments, got $#"
+    ui_print " Usage: package_extract_file <src-file> <dst-file>"
+    return 1
+  fi
+  command -v unzip >/dev/null || { ui_print "Error: unzip not found"; return 1; }
+  if ! unzip -l "$UPD_ZIP" "$1" | grep -q "$1"; then
+    ui_print " Error: File '$1' not found in package"
+    return 1
+  fi
+  if ! unzip -p "$UPD_ZIP" "$1" > "$2"; then
+    ui_print " Failed to extract $1"
+    return 1
+  fi
+}
+
+volumekey() {
+  while true; do
+    getevent -lc 1 2>&1 | grep VOLUME | grep " DOWN" > "$UPD_TEMP_FOLDER/events"
+    if grep -q "VOLUMEUP" "$UPD_TEMP_FOLDER/events"; then
+      return 1
+    elif grep -q "VOLUMEDOWN" "$UPD_TEMP_FOLDER/events"; then
+      return 0
+    fi
+  done
+}
+
+navigate_menu() {
+  options=("$@")
+  count=${#options[@]}
+  selection=0
+  print_line
+  print_centered "Use volume down to select/change the options,"
+  print_centered "Use volume up to select and confirm"
+  print_line
+  while true; do
+    ui_print " "
+    for i in $(seq 0 $((count - 1))); do
+      if [ "$i" -eq "$selection" ]; then
+        ui_print "-> ${options[i]} <-"
+      else
+        ui_print "   ${options[i]}"
+      fi
+    done
+    if volumekey; then
+      selection=$(( (selection + 1) % count ))
+    else
+      #ui_print " "
+      #print_line
+      #print_centered "You selected: ${options[selection]}"
+      #print_line
+      break
+    fi
+  done
+}
+
+volumekey_timeout() {
+  : > "$UPD_TEMP_FOLDER/events"
+  : > "$UPD_TEMP_FOLDER/raw_events"
+  getevent -lc 1 2>&1 > "$UPD_TEMP_FOLDER/raw_events" &
+  pid=$!
+  sleep 1
+  kill -0 $pid 2>/dev/null && kill $pid 2>/dev/null
+  grep VOLUME "$UPD_TEMP_FOLDER/raw_events" | grep " DOWN" > "$UPD_TEMP_FOLDER/events"
+  if grep -q "VOLUMEUP" "$UPD_TEMP_FOLDER/events"; then
+    echo "Volume up detected" >> "$UPD_TEMP_FOLDER/debug.log"
+    return 1
+  elif grep -q "VOLUMEDOWN" "$UPD_TEMP_FOLDER/events"; then
+    echo "Volume down detected" >> "$UPD_TEMP_FOLDER/debug.log"
+    return 0
+  fi
+  echo "No key detected" >> "$UPD_TEMP_FOLDER/debug.log"
+  return 2  
+}
+
+navigate_menu_timeout() {
+  options=("$@")
+  count=${#options[@]}
+  selection="${selection:-0}"
+  start_time=$(date +%s)
+  timeout_duration="${SELECTION_TIMEOUT:-10}"
+  last_selection=-1
+  last_countdown=-1
+  print_line
+  print_centered "Use volume down to select/change options"
+  print_centered "Use volume up to confirm"
+  print_centered "Auto-confirm in $timeout_duration seconds..."
+  print_line
+  ui_print " "
+  for i in $(seq 0 $((count - 1))); do
+    if [ "$i" -eq "$selection" ]; then
+      ui_print " -> ${options[i]} <-"
+    else
+      ui_print "    ${options[i]}"
+    fi
+  done
+  last_selection=$selection
+  while true; do
+    current_time=$(date +%s)
+    elapsed_time=$((current_time - start_time))
+    remaining_time=$((timeout_duration - elapsed_time))
+    if [ "$remaining_time" -ne "$last_countdown" ] && [ "$remaining_time" -ge 0 ]; then
+      #ui_print "Auto-proceed in $remaining_time seconds..." # (for logging)
+      last_countdown=$remaining_time
+    fi
+    if [ "$elapsed_time" -ge "$timeout_duration" ]; then
+      #ui_print " "
+      #print_line
+      #print_centered "Auto-selected: ${options[selection]}"
+      #print_line
+      ui_print " "
+      break
+    fi
+    volumekey_timeout
+    key_result=$?
+    if [ $key_result -eq 0 ]; then
+      selection=$(( (selection + 1) % count ))
+      start_time=$(date +%s)  # reset timeout on key press
+      if [ "$selection" -ne "$last_selection" ]; then
+        ui_print " "
+        for i in $(seq 0 $((count - 1))); do
+          if [ "$i" -eq "$selection" ]; then
+            ui_print " -> ${options[i]} <-"
+          else
+            ui_print "    ${options[i]}"
+          fi
+        done
+        last_selection=$selection
+      fi
+    elif [ $key_result -eq 1 ]; then
+      #ui_print " "
+      #print_line
+      #print_centered "You selected: ${options[selection]}"
+      #print_line
+      ui_print " "
+      break
+    fi
+  done
+  return $selection
+}
+
+verify_device() {
+  current="$(getprop ro.product.device)"
+  if [ "$current" != "$DEVICE_CODE" ]; then
+    print_exit
+    print_centered "This script is only for $DEVICE_CODE "
+    nl_print_centered "Your device is: $current"
+    exit 1
+  fi
+}
+
+round() { awk "BEGIN {print int($1 + 0.5)}"; }
+
+verify_part() {
+  UD_PATH="$BASE_PATH/userdata" # Userdata partition block name (same for all devices)
+  if [ ! -e "$WIN_PATH" ] || [ ! -e "$ESP_PATH" ]; then
+    abort "Required partition(s) ($WIN_PATH and/or $ESP_PATH) do not exist."
+  fi
+  local UD_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$UD_PATH") / 1e9}")
+  local WIN_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$WIN_PATH") / 1e9}")
+  local ESP_GB=$(awk "BEGIN {print $(blockdev --getsize64 "$ESP_PATH") / 1e6}")
+  local UD_R=$(round "$UD_GB")
+  local WIN_R=$(round "$WIN_GB")
+  local ESP_R=$(round "$ESP_GB")
+  print_centered "Userdata Size: ${UD_R}GB"
+  print_centered "ESP Size: ${ESP_R}MB"
+  print_centered "Windows Size: ${WIN_R}GB"
+  if [ "$WIN_R" -ge "$WIN_MIN_SIZE" ] && [ "$ESP_R" -ge "$ESP_MIN_SIZE" ]; then
+    print_centered "Partitions verified & meets requirements"
+  else
+    print_exit
+    print_centered "Partition size doesn't meet requirements."
+    nl_print_centered "Minimum ${WIN_MIN_SIZE}GB for Windows and ${ESP_MIN_SIZE}MB for ESP partition size are required."
+    exit 1
+  fi
+}
+
+run_gptfix() {
+  for d in /dev/block/sd?; do
+    if [ -b "$d" ]; then print_centered "Fixing GPT on $d"
+        printf 'x\nj\n\nk\n\nw\nY\n' | "$UPD_TEMP_FOLDER/gdisk" "$d"
+    fi
+  done
+}
+
+verify_battery() {
+  [ "$CURRENT_BATTERY" -ge "$REQUIRED_BATTERY" ]
+}
+
+backup_partitions() {
+  slot=$(getprop ro.boot.slot_suffix)
+  for part in "$@"; do
+    if [[ "$part" == "boot" || "$part" == "dtbo" || "$part" == "vendor_boot" ]]; then
+      if [ -n "$slot" ] && [ -e "$BASE_PATH/${part}${slot}" ]; then
+        part="${part}${slot}"
+      fi
+    fi
+
+    if [ -e "$BASE_PATH/$part" ]; then
+      dd if="$BASE_PATH/$part" of="$IMG_BACKUP_FOLDER/$part.img" bs=8M
+    fi
+  done
+  for j in /sdcard /external_sd /usbstorage /usb_otg; do
+    if [ -d "$j" ]; then
+      mkdir -p "$j/WinInstaller"
+      cp -rf "$IMG_BACKUP_FOLDER" "$j/WinInstaller" 2>/dev/null
+    fi
+  done
+}
+
+is_windows_installed() {
+  umount -lf "$WIN_PATH" 2>/dev/null
+  $UPD_TEMP_FOLDER/ntfsfix -b -d "$WIN_PATH"
+  # capture mount output
+  MOUNT_LOG=$(mount.ntfs "$WIN_PATH" "$WIN_MOUNT_FOLDER" 2>&1)
+
+  # check for unclean NTFS mount (hibernated/Fast Startup) warning 
+  if echo "$MOUNT_LOG" | grep -q "unclean file system"; then
+    abort "NTFS is in an unsafe state! Boot into Windows and reboot to Android, then try again."
+  fi
+
+  [ -f "$WIN_MOUNT_FOLDER/Windows/System32/ntoskrnl.exe" ]
+}
+
+is_partition_rw() { touch "$WIN_MOUNT_FOLDER/rw_test" 2>/dev/null && rm "$WIN_MOUNT_FOLDER/rw_test"; }
+
+win_esd_search() {
+  WIN_IMAGE=""
+  for d in /sdcard/Download /external_sd/WOA /usbstorage/WOA /usb_otg/WOA /sdcard /external_sd /usbstorage /usb_otg; do
+    [ -d "$d" ] || continue
+    for depth in "-maxdepth 1" ""; do
+      WIN_IMAGE=$(find "$d" $depth -type f \( -iname "*.wim" -o -iname "*.esd" -o -iname "*.iso" \) ! -path "*/Android/*" 2>/dev/null | head -n 1)
+      [ -n "$WIN_IMAGE" ] && { print_centered " Found: $WIN_IMAGE"; return; }
+    done
+  done
+  [ -n "$WIN_IMAGE" ] || { abort "No wim/esd or iso found!"; }
+}
+
+find_index() {
+  local wim_info_path="$UPD_TEMP_FOLDER/wim_info.txt"
+  "$UPD_TEMP_FOLDER/wimlib-imagex" info "$WIN_IMAGE" > "$wim_info_path" 2>/dev/null
+
+  if ! grep -q "ARM64" "$wim_info_path"; then
+      abort "Incompatible architecture found. Please download the ARM64 version."
+    fi
+  for EDITION in "${WINDOWS_EDITIONS[@]}"; do
+  INDEX=$(grep -B2 "^Name:[[:space:]]*$EDITION$" "$wim_info_path" | awk '/Index:/ {print $2; exit}')
+  if [ -n "$INDEX" ]; then
+    SELECTED_INDEX="$INDEX"
+    SELECTED_EDITION="$EDITION"
+    BUILD=$(grep -m1 "^Build:" "$wim_info_path" | awk '{print $2}')
+    SPBUILD=$(grep -m1 "^Service Pack Build:" "$wim_info_path" | awk '{print $4}')
+    print_centered " Windows Version Details "
+    ui_print " Windows Edition :  $SELECTED_EDITION "
+    ui_print " Architecture    :  ARM64 "
+    ui_print " Build           :  $BUILD.$SPBUILD "
+    ui_print " Index           :  $SELECTED_INDEX "
+    return 0
+  fi
+done
+  ui_print " "
+  print_line
+  print_centered "Auto detection FAILED!"
+  print_centered "Please select edition manually:"
+  print_line
+  menu_options=()
+  wim_indexes=()
+  i=0
+  while IFS= read -r line; do
+    case "$line" in
+	  *Index:*)
+	    idx=$(echo "$line" | awk '{print $2}')
+	    waiting_for_name=1
+	    ;;
+	  *Name:*)
+	    if [ "$waiting_for_name" = "1" ]; then
+		  name=$(echo "$line" | sed 's/^Name:[ \t]*//')
+		  num=$((i + 1))
+		  menu_options+=("Option $num: $name")
+		  wim_indexes+=("$idx")
+		  i=$((i + 1))
+		  waiting_for_name=0
+	    fi
+	    ;;
+	  *)
+	    ;;
+    esac
+  done < "$wim_info_path"
+  if [ "${#menu_options[@]}" -eq 0 ]; then
+    abort "No editions found in $WIN_IMAGE"
+  fi
+  cancel_index=$(( ${#menu_options[@]} + 1 ))
+  menu_options+=("Option $cancel_index: Cancel")
+  selection=$((${#menu_options[@]} - 2))
+  navigate_menu_timeout "${menu_options[@]}"
+  selection=$?
+  if [ "$selection" -eq "${#menu_options[@]}" ] || [ "$selection" -eq $((${#menu_options[@]} - 1)) ]; then
+    abort "Installation cancelled. No edition selected."
+  fi
+  SELECTED_INDEX="${wim_indexes[$selection]}"
+  chosen_label="${menu_options[$selection]}"
+  SELECTED_EDITION="${chosen_label#*: }"
+  print_centered "$SELECTED_EDITION found at Index $SELECTED_INDEX"
+  return 0
+}
+
+format_win() {
+  umount -lf "$WIN_PATH" 2>/dev/null
+  mkfs.ntfs -f "$WIN_PATH" -L "$WIN_PART_NAME"
+  $UPD_TEMP_FOLDER/ntfsfix "$WIN_PATH"
+}
+
+Windows_Installation() {
+    print_centered "Proceeding with formatting and installation"
+    print_line
+    print_centered "Searching for Windows Image"
+    win_esd_search
+    print_line
+    print_centered "Verifying Windows Edition"
+    find_index
+    print_line
+    print_centered "Installing $SELECTED_EDITION...."
+    format_win
+    print_centered "Please wait, this will take a while..."
+    "$UPD_TEMP_FOLDER/wimlib-imagex" apply "$WIN_IMAGE" "$SELECTED_INDEX" "$WIN_PATH" 2>&1 | tr '\r' '\n' | while read -r line; do
+        if echo "$line" | grep -q "Extracting file data.*%"; then
+            percent=$(echo "$line" | grep -o '[0-9]*%' | tr -d '%')
+            if [ -n "$percent" ]; then
+                set_progress_percent "$percent"
+            fi
+        fi
+    done
+}
+
+verify_boot() {
+  print_centered "Verifying current boot partition"
+  currentslot=/dev/block/by-name/boot$(getprop ro.boot.slot_suffix)
+  size=$(magiskboot verify $currentslot 2>&1 | grep KERNEL_SZ | awk -F'[][]' '{print $2}')
+
+  if [ -n "$size" ] && [ "$size" -lt 5000000 ]; then
+    abort "Active slot has UEFI boot image"
+  else
+    print_centered "Active slot has Android boot image"
+    print_line
+    print_centered "Backing up critical partitions to WinInstaller folder"
+    backup_partitions $PARTITION_BACKUP
+  fi
+}
+
+rm -rf "$UPD_TEMP_FOLDER"
+mkdir -p "$UPD_TEMP_FOLDER"
+mkdir -p "$IMG_BACKUP_FOLDER"
+mkdir -p "$WIN_MOUNT_FOLDER"
+
+package_extract_file "wininstaller.conf" "$CONFIG_FILE" || {
+    ui_print " "
+    ui_print " Error: WinInstaller configuration file not found or empty"
+    ui_print " " 
+    ui_print " Make sure you have the file (wininstaller.conf) in the main directory with all configurations"
+    ui_print " " 
+    exit 1
+}
+
+package_extract_file "META-INF/com/google/android/updater-script" "$UPD_TEMP_FOLDER/updater-script" || {
+    ui_print " Cannot extract updater-script. Do you have it in package?"
+    exit 1
+}
+
+for b in gdisk ntfsfix wimlib-imagex; do
+    package_extract_file "META-INF/com/bin/$b" "$UPD_TEMP_FOLDER/$b"
+done
+
+chmod -R 0777 "$UPD_TEMP_FOLDER"
+
+# Source the updater-script (Only if it's a valid shell script)
+if grep -q "^#!/" "$UPD_TEMP_FOLDER/updater-script"; then
+    . "$UPD_TEMP_FOLDER/updater-script" "$@"
+else
+    ui_print " Error: updater-script is not a shell script"
+    exit 1
+fi
+exit $?
+
+
+----- 文件内容：META-INF/com/google/android/updater-script -----
+#!/sbin/bash
+#
+# Copyright (C) 2025-26 https://github.com/Kumar-jy, https://github.com/ArKT-7
+#
+# Made for Windows Installation on WOA Devices 
+#
+
+# ================= Load Config =================
+source "$CONFIG_FILE"
+# ======================= UI Prints / Functions / Execution ========================
+# NOTE: 95% of code moved to update-binary functions for modularity/no need changes
+# TO-DO: Add multi-language support for the print.
+#       Will implement this after figuring out proper handling of volume key input
+#       along with a timeout mechanism for user selections
+
+print_line = # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+print_centered "Welcome to WinInstaller for $DEVICE_NAME"
+print_centered "Version: $WI_VERSION"
+print_centered "Build date: $BUILD_DATE"
+print_centered "Made by: Kumar_Jy & ArKT"
+print_centered "Help and suggestions by: Sog, Andre_grams"
+print_centered "Drivers & UEFI: $MAINTAINER"
+print_line =
+verify_device
+print_centered "Verifying required Partitions"
+verify_part
+print_line # Prints a banner line using CHAR_WIDTH length of '-' (or custom character), wrapped with '*' on both ends
+print_centered "Checking battery status"
+if verify_battery; then
+print_centered "Battery percentage is sufficient: $CURRENT_BATTERY%"
+else
+print_centered "Battery below $REQUIRED_BATTERY%, proceed at your own risk"
+print_centered "Device may brick if battery dies mid-install"
+print_line
+batteryask=("Option 1: Exit" "Option 2: Continue anyway")
+navigate_menu_timeout "${batteryask[@]}"
+case "$selection" in
+  0)
+    abort "Battery is below $REQUIRED_BATTERY%, exiting ..."
+    ;;
+  1)
+    print_line
+    print_centered "Proceeding anyway with $CURRENT_BATTERY% battery"
+    ;;
+esac
+fi
+print_line
+verify_boot
+print_line
+print_centered "Fixing GPT"
+aio_progress 0.5 10   # start progress from 0% to 50% in 10 seconds
+run_gptfix
+print_line
+print_centered "Checking if Windows is already installed"
+print_line
+if is_windows_installed; then
+print_centered "Windows is already installed"
+print_line
+aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+winask=("Option 1: Driver update/install only" "Option 2: Windows re-install (with format)")
+navigate_menu_timeout "${winask[@]}"
+case "$selection" in
+  0)
+    if is_partition_rw; then
+    print_line
+    print_centered "Skipping format and copy steps"
+    print_centered "and processing for driver installation"
+    else
+    print_exit
+    print_centered "Error: Partition is read-only"
+    nl_print_centered "Go to Windows then reboot into Android and try again"
+    umount "$WIN_PATH"
+    exit 1
+    fi
+    ;;
+  1)
+    aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+    print_line
+    print_centered "You chose to reinstall Windows"
+    print_centered "Proceeding with formatting and installation"
+    print_line
+    Windows_Installation
+    ;;
+  esac
+else
+aio_progress 0.5 0    # instantly moves progress back to 5% (for reset or rewind)
+print_centered "Windows is not yet installed"
+print_centered "Proceeding with Windows installation"
+print_line
+Windows_Installation
+fi
+if ! is_windows_installed; then
+print_exit
+print_centered "$SELECTED_EDITION failed to install "
+print_centered "ESD/WIM file may be corrupted..."
+nl_print_centered "Reboot to Android and check the ESD/WIM file."
+umount "$WIN_PATH"
+exit 1
+fi
+# Not sure if I'll make any improvements/modular here, but may be as of now currently doesn't seem necessary
+# Already handled non-A/B device support in a one-liner
+aio_progress 0.5 0    # instantly moves progress back to 50% (for reset or rewind)
+aio_progress 0.95 50  # moves progress from 50% to 95% in 50 seconds
+print_line
+print_centered "Extracting installation File";
+package_extract_folder "installer" "$WIN_MOUNT_FOLDER" || { abort "Error extracting installation file"; }
+print_line
+print_centered "Verifying Checksum for Installer"
+(cd $WIN_MOUNT_FOLDER/installer && sha256sum -c sha256sum) || { abort "Checksum verification failed, zip file is corrupted, download it again"; }
+print_centered "Checksum verification success"
+print_line
+for var in ESP_PART_NAME ESP_PART_NO DEVICE_NAME WI_VERSION BUILD_DATE SECURE_BOOT MAINTAINER; do
+  eval value=\$$var
+  sed -i "s|^set $var=.*|set $var=$value|" "$PE_INSTALLER"
+done
+package_extract_folder "ToolBox" "$WIN_MOUNT_FOLDER"
+mv "$WIN_MOUNT_FOLDER/ToolBox" "$WIN_MOUNT_FOLDER/Toolbox"
+package_extract_file "woahelper.apk" "/sdcard/woahelper.apk"
+print_line
+print_centered "Flashing UEFI image"
+rm -rf /sdcard/UEFI
+mkdir -p /sdcard/UEFI
+dd if="$WIN_MOUNT_FOLDER/installer/uefi.img" of="/sdcard/UEFI/uefi.img" bs=1M || { abort "Error copying uefi.img"; }
+dd if="/sdcard/WinInstaller/backup/boot$(getprop ro.boot.slot_suffix).img" of="$WIN_MOUNT_FOLDER/boot.img" bs=16M || { abort "Error copying boot.img in Windows"; }
+dd if="$WIN_MOUNT_FOLDER/installer/pe.img" of="$BASE_PATH/esp" bs=16M || { abort "Error flashing WinPE.img"; }
+if [ -f "$WIN_MOUNT_FOLDER/installer/uefiboot.img" ]; then
+    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefiboot.img"
+else
+    UEFI_IMG="$WIN_MOUNT_FOLDER/installer/uefi.img"
+fi
+dd if="$UEFI_IMG" of="$BASE_PATH/boot$(getprop ro.boot.slot_suffix)" bs=1M || { abort "Error flashing uefi on boot partition"; }
+umount "$WIN_PATH" "$ESP_PATH"
+sleep 1
+print_line =
+print_centered "Flashing completed. Now reboot to the system"
+print_centered "Installation will start automatically"
+print_line =
+print_centered "If it fails, don't flash it again"
+print_centered "Ask for help on Telegram: @wininstaller"
+print_centered "Thanks to all WOA Developers & Maintainers"
+print_line =
+exitask=("Option 1: Reboot device" "Option 2: Exit")
+navigate_menu_timeout "${exitask[@]}"
+case "$selection" in
+  0)
+    print_line
+    print_centered "Your device will reboot now!"
+    print_line
+    sleep 1
+	  reboot
+    ;;
+  1)
+    print_line
+    print_centered "WinInstaller nuke done!"
+    print_line
+    exit
+    ;;
+esac
+exit
+
+
+----- 文件内容：installer/install.bat -----
+@echo off
+:: Check if font has already been set because if not then it will loop
+if "%1" neq "nofont" (
+    :: CMD font size set to approx. 34 in hex 0x00220000
+    reg add "HKCU\Console" /v FontSize /t REG_DWORD /d 0x00220000 /f >nul 2>&1
+	:: maximize CMD window
+    reg add "HKCU\Console" /v WindowSize /t REG_DWORD /d 0x00190050 /f >nul 2>&1
+    reg add "HKCU\Console" /v WindowPosition /t REG_DWORD /d 0x00000000 /f >nul 2>&1
+    :: re-run the batch file with a flag so it doesn't loop
+    start "" /wait cmd /c "%~f0" nofont
+    exit /b
+)
+
+setlocal enabledelayedexpansion
+:: Set console max char to 99 (as best for 34 font size) so the text can be wrapped to next line
+::mode con: cols=99
+mode 800
+:: wininstaller.conf variables
+set ESP_PART_NAME=
+set ESP_PART_NO=
+set WI_VERSION=
+set BUILD_DATE=
+set DEVICE_NAME=
+set SECURE_BOOT=
+set MAINTAINER=
+echo(
+echo ============================================================
+echo     Welcome to Windows Installation in %DEVICE_NAME%    
+echo              Version: %WI_VERSION%              
+echo              Date   : %BUILD_DATE%                           
+echo              Made by: Kumar_Jy, ArKT, bibarub                          
+echo     Help and suggestions: Sog, Andre_grams.        
+echo     Drivers And UEFI: %MAINTAINER%
+echo ============================================================
+echo(
+if not exist "%~d0\boot.img" echo Failed to find the boot image. & goto fail
+if not exist "%~dp0sta.exe" echo Failed to find sta.exe. & goto fail
+"%~dp0sta" -p "%~d0\boot.img" -n || echo Failed to flash the boot image. && goto fail
+
+echo(
+echo ============================================================
+echo             Checking for Windows installation...
+echo ============================================================
+echo(
+echo Running CHKDSK to fix NTFS volume...
+chkdsk %~d0 /F /X
+echo CHKDSK complete.
+echo(
+
+rem Check if Windows is already installed
+if exist "%~d0\Windows\explorer.exe" (
+    echo Windows is already installed.
+    goto formatAndAssign
+) else (
+    echo Windows is not installed
+    goto fail
+)
+
+:formatAndAssign
+echo ============================================================
+echo           Formatting and assigning drive letter to bootloader
+echo ============================================================
+echo(
+
+rem Format the volume, assign the drive letter S, and label it accordingly
+(
+    echo select volume %~d0
+    echo select partition %ESP_PART_NO%
+    echo format fs=fat32 quick label=%ESP_PART_NAME%
+    echo assign letter=S
+) | diskpart
+
+echo(
+echo ============================================================
+echo           Creating bootloader files...
+echo ============================================================
+echo(
+
+call :addbootentry %~d0 || goto fail
+
+echo(
+echo ==========================================================
+echo           Now performing driver installation...
+echo ==========================================================
+
+rem Install OnePlus 5T drivers using DISM
+set "repo=%~dp0Driver"
+echo Installing drivers into the offline Windows image...
+dism /Image:%~d0\ /Add-Driver /Driver:"%repo%" /Recurse
+if errorlevel 1 (
+    echo DISM driver injection failed.
+    goto fail
+)
+echo Driver injection completed.
+
+echo(
+echo ==========================================================
+echo           Copying STA and Desktop Shortcut...
+echo ==========================================================
+mkdir "%~d0\ProgramData\sta" "%~d0\Users\Public\Desktop" 2>nul
+copy /y "%~dp0sta.exe" "%~d0\ProgramData\sta\" >nul
+copy /y "%~dp0Switch2Android.lnk" "%~d0\Users\Public\Desktop\" >nul
+
+echo(
+echo ==========================================================
+echo Installation completed. Rebooting into Windows in 5 seconds.
+echo ==========================================================
+"%~dp0sta" -p "%~dp0uefi.img" -n || echo Failed to flash the UEFI image. && goto fail
+
+echo(
+echo ==========================================================
+echo           Cleaning installation files........
+echo ==========================================================
+rmdir /s /q "%~dp0" & wpeutil reboot
+
+:fail
+echo Take a picture of the error, force reboot and ask for help on Telegram @wininstaller or @woahelperchat
+pause
+exit /b 1
+:addbootentry
+bcdboot %~1\Windows /s S: /f UEFI || exit /b 1
+if not "%SECURE_BOOT%"=="TRUE" (
+	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} testsigning on || exit /b 1
+	bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} nointegritychecks on || exit /b 1
+	rem bcdedit /store S:\EFI\Microsoft\BOOT\BCD /set {default} recoveryenabled no || exit /b 1
+)
+exit /b
+:indexlookup
+for /f "tokens=2 delims=: " %%a in ('dism /Get-WimInfo /WimFile:%imageFile% ^| findstr /i /c:"Index :"') do (
+    set currentIndex=%%a
+    for /f "delims=" %%b in ('dism /Get-WimInfo /WimFile:%imageFile% /Index:%%a ^| findstr /i /c:"Name : %~1"') do (
+        set index=%%a
+		echo Index value %%a found for %~1
+        exit /b
+    )
+)
+echo %~1 not found in the image file.
+exit /b 1
+
+
+----- PE 镜像：installer/pe.img -----
+PE 镜像 SHA256：
+2c580f527c40d375956cd81db14a518d4f470c671126f79abcef807e2d0ec43a  -
+
+===== 审计结束 =====
+报告保存位置：/storage/emulated/0/1txt/dumpling_wininstaller_pe_esd_audit.txt
