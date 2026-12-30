@@ -1,0 +1,12 @@
+Dumpling 最终 ZIP 九项只读核验
+目标: /storage/emulated/0/Download/dumpling_wininstaller_dumpling_final.zip
+
+ToolBox/: 存在 | ToolBox/winactivator.bat
+woahelper.apk: 存在 | woahelper.apk
+gdisk: 存在 | META-INF/com/bin/gdisk
+ntfsfix: 存在 | META-INF/com/bin/ntfsfix
+wimlib-imagex: 存在 | META-INF/com/bin/wimlib-imagex
+update-binary: 存在 | META-INF/com/google/android/update-binary
+updater-script: 存在 | META-INF/com/google/android/updater-script
+installer/sha256sum: 存在 | installer/sha256sum
+最终 WI_VERSION: "WinInstaller_Dumpling_R8.3.2"
