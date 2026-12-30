@@ -1,0 +1,367 @@
+Dumpling WOA 驱动结构分析
+WOA 路径：/storage/emulated/0/1Mindows/dumpling_woa_build/source/woares/driver
+PE 路径：/storage/emulated/0/23H2PE/sources/boot.wim
+文件总数：217
+
+===== 文件扩展名统计 =====
+.cat: 45
+.inf: 45
+.sys: 41
+.dll: 37
+.1: 20
+.mbn: 7
+.bin: 5
+.so: 3
+.exe: 2
+.tlv: 2
+.txt: 2
+.pnf: 1
+.b09: 1
+.b0b: 1
+.b33: 1
+.b34: 1
+.msc: 1
+[无扩展名]: 1
+.qdb: 1
+
+===== WOA 全部文件路径 =====
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer.dll
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicapps8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/QcPmicApps8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/QcPmicApps8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep.wd8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmBam8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmbam8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmbam8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss.dll
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.dll
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/qcdiagbridge8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/QCDiagBridge8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/QCDiagBridge8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiaglogging8998.dll
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qsocketipcrum8998.dll
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbbsrvc8998.exe
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteatsrvc8998.exe
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.cat
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.inf
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/libadsprpc.dll
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.sys
+Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.sys
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.cat
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.inf
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.PNF
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxkmsuc8998.mbn
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvss8998.mbn
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11arm32um8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11arm64um8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11chpeum8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx11x86um8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12arm32um8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12arm64um8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12chpeum8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx12x86um8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxarm32compiler8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxarm64compiler8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxchpecompiler8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxkm8998.sys
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxx86compiler8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qchdcpumd8998.dll
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcviddecarm64mft8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcviddecmft8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcviddecx86mft8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mfth2638998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mfth2648998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mfthevc8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64mftmpeg48998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencarm64um8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmfth2638998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmfth2648998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmfthevc8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencmftmpeg48998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencum8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mfth2638998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mfth2648998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mfthevc8998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86mftmpeg48998.DLL
+Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvidencx86um8998.DLL
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.sys
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.sys
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.sys
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.sys
+Device/Dumpling/DEVICE.SOC_MSM8998/Extensions/Bluetooth/qcbtfmuart_ext8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998/Extensions/Bluetooth/qcbtfmuart_ext8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crbtfw20.tlv
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crbtfw21.tlv
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv20.bin
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv20_chain2.bin
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv21.bin
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/crnv21_chain2.bin
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.sys
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/surfacebattery.cat
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/SurfaceBattery.inf
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/SurfaceBattery.sys
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/AlacDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/ApeDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/AudioSphereModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b09
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b0b
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b33
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.b34
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/bdwlan.bin
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/CFCMModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/Data.msc
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/DolbyMobileModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/DolbySurroundModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/DTS_HPX_MODULE.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/EtsiAmrWbPlusDecModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/EtsiEaacPlusEncAndCmnModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/fastrpc_shell_0
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/FlacDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/fluence_voiceplus_module.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/HeaacDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/HpMp2DecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libc++.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libc++abi.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libstability_skel.so
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libsysmondomain_skel.so
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/libsysmon_skel.so
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/map_avs_shared_libs.txt
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/map_SHARED_LIBS_AAAAAAAAQ.txt
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/mmecns_module.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcadsp8998.mbn
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcdsp1v28998.mbn
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcdsp28998.mbn
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcslpi8998.mbn
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qdsp6m.qdb
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/SAPlusCmnModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/VorbisDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WLANMDSP.MBN
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WmaProDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WmaStdDecoderModule.so.1
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.sys
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.cat
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.inf
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.sys
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan8998.cat
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan_wd8998.inf
+Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan8998.sys
+
+===== INF 配置内容分析 =====
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Bluetooth/qcbtfmuart8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/FuelGauge/SurfaceBattery.inf
+[Version]
+[version] Class=Battery
+[version] Provider=%ProviderName%
+[version] CatalogFile=SurfaceBattery.cat
+[DestinationDirs]
+[SourceDisksNames]
+[SourceDisksFiles]
+[sourcedisksfiles] SurfaceBattery.sys  = 1,,
+[Manufacturer]
+[surfacebattery_device.nt] CopyFiles=SurfaceBattery_Device_Drivers
+[surfacebattery_device_drivers] SurfaceBattery.sys
+[SurfaceBattery_Device.NT.Services]
+[surfacebattery_device.nt.services] AddService = SurfaceBattery,%SPSVCINST_ASSOCSERVICE%,SurfaceBattery_Service_Inst
+[surfacebattery_service_inst] ServiceBinary  = %13%\SurfaceBattery.sys
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/SynapticsTouch-OP5T/SynapticsTouch.inf
+[Version]
+[version] CatalogFile = SynapticsTouch.cat
+[DestinationDirs]
+[SourceDisksNames]
+[SourceDisksFiles]
+[sourcedisksfiles] SynapticsTouch.sys  = 1,,
+[Manufacturer]
+[tchdriver_device.nt] CopyFiles = TchDriver_Device.NT.CopyFiles
+[tchdriver_device.nt.copyfiles] SynapticsTouch.sys
+[TchDriver_Device.NT.Services]
+[tchdriver_device.nt.services] AddService = SynapticsTouch, %SPSVCINST_ASSOCSERVICE%, TchDriver_Service_Inst
+[tchdriver_service_inst] ServiceBinary  = %13%\SynapticsTouch.sys
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan_wd8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998/Extensions/Bluetooth/qcbtfmuart_ext8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/I2C/qci2c8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.inf
+
+INF: Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/UART/qcuart8998.inf
+
+INF: Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdx8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpc8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Audio/RPC/qcadsprpcd8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagBridge/QCDiagBridge8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagCSI/qcdiagcsi8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DiagRouter/qcdiagrouter8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/DplBridge/qcdplbridge8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/GSI/qcgsi8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/IPCRouter/qcipcrouter_WP8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBB/qcmbb8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/MBRG/qcmbrg8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteAt/qcremoteat8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RemoteFS/qcremotefs8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Cellular/RmnetBridge/qcrmnetbridge8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/GPS/qcgnss8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Shutdown/qcshutdownsvc8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/Subsystems/qcpdsr8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/USBC/qcusbc8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE/Source/Drivers/USB/XhciFilter/QcXhciFilter8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/HALs/HalExtQCWdogTimer8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ACPI/qcabd8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Buses/qcglink8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/GPIO/qcgpio8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/QcPmicApps8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmic8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PMIC/qcpmicgpio8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/PowerManagement/qcpep.wd8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qccdi8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/ResetPower/qcrpen8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SMMU/qcsmmu8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/SPMI/qcspmi8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qckmbam8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/System/qcscm8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/Transports/QcTftpKmdf8998.inf
+
+INF: Platform/PLATFORM.SOC_MSM8998.BASE_MINIMAL/SOC/VoltageCurrentMonitoring/qcadc8998.inf
+
+===== PE 中相关驱动目录统计 =====
+Windows/System32/drivers: 275 个文件
+Windows/INF: 241 个文件
+Windows/System32/DriverStore/FileRepository: 351 个文件
