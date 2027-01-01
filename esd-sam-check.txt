@@ -1,0 +1,9 @@
+Extracting file data: 8 KiB of 7176 KiB (0%) doneExtracting file data: 7176 KiB of 7176 KiB (100%) done
+Done extracting files.
+total 7200
+drwxrwsrwx 2 root     media_rw    4096 2027-01-01 23:32 .
+drwxrwsrwx 3 media_rw media_rw    4096 2027-01-01 23:32 ..
+-rw-r--r-- 1 root     media_rw    8192 2022-05-07 10:04 SAM
+-rw-r--r-- 1 root     media_rw 7340032 2026-12-21 17:38 SYSTEM
+SIZE SAM=8192
+SIZE SYSTEM=7340032
