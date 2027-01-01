@@ -1,0 +1,306 @@
+=== SOURCE SCRIPTS & INFO.BAT ===
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/info.bat ---
+set andres_ver=2023.10.15-1
+set andres_updatelog=��
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sda-parted.txt ---
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sda: 121920029kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start     End          Size         File system  Name         Flags
+ 1      24.6kB    32.8kB       8.19kB                    ssd
+ 2      32.8kB    33587kB      33554kB      ext4         persist
+ 3      33587kB   302023kB     268435kB     ext4         cache
+ 4      302023kB  303071kB     1049kB                    misc
+ 5      303071kB  303596kB     524kB                     keystore
+ 6      303596kB  304120kB     524kB                     frp
+ 7      304120kB  314606kB     10486kB                   oem_dycnvbk
+ 8      314606kB  325091kB     10486kB                   oem_stanvbk
+ 9      325091kB  326140kB     1049kB                    param
+10      326140kB  334430kB     8290kB                    reserve1
+11      334430kB  351011kB     16581kB                   reserve2
+12      351011kB  351535kB     524kB                     config
+13      351535kB  121920020kB  121568485kB  ext4         userdata
+
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sda-sgdisk.txt ---
+Disk dev/block/sda: 29765632 sectors, 113.5 GiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 2AF18D24-2E0B-11EE-8256-C89CDC7D1D47
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 29765629
+Partitions will be aligned on 2-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6               7   8.0 KiB     FFFF  ssd
+   2               8            8199   32.0 MiB    FFFF  persist
+   3            8200           73735   256.0 MiB   FFFF  cache
+   4           73736           73991   1024.0 KiB  FFFF  misc
+   5           73992           74119   512.0 KiB   FFFF  keystore
+   6           74120           74247   512.0 KiB   FFFF  frp
+   7           74248           76807   10.0 MiB    FFFF  oem_dycnvbk
+   8           76808           79367   10.0 MiB    FFFF  oem_stanvbk
+   9           79368           79623   1024.0 KiB  FFFF  param
+  10           79624           81647   7.9 MiB     FFFF  reserve1
+  11           81648           85695   15.8 MiB    FFFF  reserve2
+  12           85696           85823   512.0 KiB   FFFF  config
+  13           85824        29765629   113.2 GiB   8300  userdata
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdb-parted.txt ---
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdb: 4194kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start   End     Size    File system  Name  Flags
+ 1      24.6kB  4174kB  4149kB               xbl
+
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdb-sgdisk.txt ---
+Disk dev/block/sdb: 1024 sectors, 4.0 MiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 1018
+Partitions will be aligned on 2-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6            1018   4.0 MiB     FFFF  xbl
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdc-parted.txt ---
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdc: 4194kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start   End     Size    File system  Name    Flags
+ 1      24.6kB  4174kB  4149kB               xblbak
+
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdc-sgdisk.txt ---
+Disk dev/block/sdc: 1024 sectors, 4.0 MiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 1018
+Partitions will be aligned on 2-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6            1018   4.0 MiB     FFFF  xblbak
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdd-parted.txt ---
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdd: 134218kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start   End     Size    File system  Name     Flags
+ 1      24.6kB  57.3kB  32.8kB               reserve
+ 2      57.3kB  61.4kB  4.10kB               cdt
+ 3      61.4kB  1110kB  1049kB               ddr
+
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdd-sgdisk.txt ---
+Disk dev/block/sdd: 32768 sectors, 128.0 MiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 32762
+Partitions will be aligned on 1-sector boundaries
+Total free space is 32492 sectors (126.9 MiB)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6              13   32.0 KiB    FFFF  reserve
+   2              14              14   4.0 KiB     FFFF  cdt
+   3              15             270   1024.0 KiB  FFFF  ddr
+   4             271           32762   126.9 MiB   FFFF  last_parti
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sde-parted.txt ---
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sde: 4294967kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start      End        Size       File system  Name           Flags
+ 1      24.6kB     549kB      524kB                   rpm
+ 2      549kB      1073kB     524kB                   rpmbak
+ 3      1073kB     3170kB     2097kB                  tz
+ 4      3170kB     5267kB     2097kB                  tzbak
+ 5      5267kB     5792kB     524kB                   hyp
+ 6      5792kB     6316kB     524kB                   hypbak
+ 7      6316kB     6332kB     16.4kB                  sec
+ 8      6332kB     6857kB     524kB                   pmic
+ 9      6857kB     7381kB     524kB                   pmicbak
+10      7381kB     122724kB   115343kB                modem          msftdata
+11      122724kB   139502kB   16777kB    ext4         dsp
+12      139502kB   143696kB   4194kB                  mdtpsecapp
+13      143696kB   147890kB   4194kB                  mdtpsecappbak
+14      147890kB   148939kB   1049kB                  dip
+15      148939kB   182493kB   33554kB                 mdtp
+16      182493kB   190882kB   8389kB                  abl
+17      190882kB   199270kB   8389kB                  ablbak
+18      199270kB   216048kB   16777kB                 LOGO
+19      216048kB   283156kB   67109kB                 boot
+20      283156kB   350265kB   67109kB                 boot_aging
+21      350265kB   3571491kB  3221225kB  ext2         system
+22      3571491kB  3638600kB  67109kB                 recovery
+23      3638600kB  3638604kB  4.10kB                  devinfo
+24      3638604kB  3639652kB  1049kB                  bluetooth
+25      3639652kB  3640177kB  524kB                   keymaster
+26      3640177kB  3640701kB  524kB                   keymasterbak
+27      3640701kB  3641225kB  524kB                   cmnlib
+28      3641225kB  3641750kB  524kB                   cmnlibbak
+29      3641750kB  3642274kB  524kB                   cmnlib64
+30      3642274kB  3642798kB  524kB                   cmnlib64bak
+31      3642798kB  3643060kB  262kB                   apdp
+32      3643060kB  3643322kB  262kB                   msadp
+33      3643322kB  3643326kB  4.10kB                  dpo
+34      3643326kB  3677553kB  34226kB                 splash
+35      3677553kB  3677557kB  4.10kB                  limits
+36      3677557kB  3678605kB  1049kB                  toolsfv
+37      3678605kB  3686994kB  8389kB                  logfs
+38      3686994kB  3689091kB  2097kB                  sti
+39      3689091kB  3689222kB  131kB                   devcfg
+40      3689222kB  3756331kB  67109kB                 logdump
+41      3756331kB  3756462kB  131kB                   storsec
+42      3756462kB  3756593kB  131kB                   storsecbak
+43      3756593kB  3758690kB  2097kB                  fw_4j1ed
+44      3758690kB  3760787kB  2097kB                  fw_8v1ee
+45      3760787kB  3762885kB  2097kB                  fw_4g9n4
+46      3762885kB  3764982kB  2097kB                  fw_4t0n8
+47      3764982kB  4294947kB  529965kB                minidump
+
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sde-sgdisk.txt ---
+Disk dev/block/sde: 1048576 sectors, 4.0 GiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 64 entries
+First usable sector is 6, last usable sector is 1048570
+Partitions will be aligned on 1-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6             133   512.0 KiB   FFFF  rpm
+   2             134             261   512.0 KiB   FFFF  rpmbak
+   3             262             773   2.0 MiB     FFFF  tz
+   4             774            1285   2.0 MiB     FFFF  tzbak
+   5            1286            1413   512.0 KiB   FFFF  hyp
+   6            1414            1541   512.0 KiB   FFFF  hypbak
+   7            1542            1545   16.0 KiB    FFFF  sec
+   8            1546            1673   512.0 KiB   FFFF  pmic
+   9            1674            1801   512.0 KiB   FFFF  pmicbak
+  10            1802           29961   110.0 MiB   0700  modem
+  11           29962           34057   16.0 MiB    FFFF  dsp
+  12           34058           35081   4.0 MiB     FFFF  mdtpsecapp
+  13           35082           36105   4.0 MiB     FFFF  mdtpsecappbak
+  14           36106           36361   1024.0 KiB  FFFF  dip
+  15           36362           44553   32.0 MiB    FFFF  mdtp
+  16           44554           46601   8.0 MiB     FFFF  abl
+  17           46602           48649   8.0 MiB     FFFF  ablbak
+  18           48650           52745   16.0 MiB    FFFF  LOGO
+  19           52746           69129   64.0 MiB    FFFF  boot
+  20           69130           85513   64.0 MiB    FFFF  boot_aging
+  21           85514          871945   3.0 GiB     FFFF  system
+  22          871946          888329   64.0 MiB    FFFF  recovery
+  23          888330          888330   4.0 KiB     FFFF  devinfo
+  24          888331          888586   1024.0 KiB  FFFF  bluetooth
+  25          888587          888714   512.0 KiB   FFFF  keymaster
+  26          888715          888842   512.0 KiB   FFFF  keymasterbak
+  27          888843          888970   512.0 KiB   FFFF  cmnlib
+  28          888971          889098   512.0 KiB   FFFF  cmnlibbak
+  29          889099          889226   512.0 KiB   FFFF  cmnlib64
+  30          889227          889354   512.0 KiB   FFFF  cmnlib64bak
+  31          889355          889418   256.0 KiB   FFFF  apdp
+  32          889419          889482   256.0 KiB   FFFF  msadp
+  33          889483          889483   4.0 KiB     FFFF  dpo
+  34          889484          897839   32.6 MiB    FFFF  splash
+  35          897840          897840   4.0 KiB     FFFF  limits
+  36          897841          898096   1024.0 KiB  FFFF  toolsfv
+  37          898097          900144   8.0 MiB     FFFF  logfs
+  38          900145          900656   2.0 MiB     FFFF  sti
+  39          900657          900688   128.0 KiB   FFFF  devcfg
+  40          900689          917072   64.0 MiB    FFFF  logdump
+  41          917073          917104   128.0 KiB   FFFF  storsec
+  42          917105          917136   128.0 KiB   FFFF  storsecbak
+  43          917137          917648   2.0 MiB     FFFF  fw_4j1ed
+  44          917649          918160   2.0 MiB     FFFF  fw_8v1ee
+  45          918161          918672   2.0 MiB     FFFF  fw_4g9n4
+  46          918673          919184   2.0 MiB     FFFF  fw_4t0n8
+  47          919185         1048570   505.4 MiB   FFFF  minidump
+  48          927377          927376   0 bytes     FFFF  last_parti
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdf-parted.txt ---
+Fixing, due to --fix
+Model: SAMSUNG KLUDG4U1EA-B0C1 (scsi)
+Disk /dev/block/sdf: 1610613kB
+Sector size (logical/physical): 4096B/4096B
+Partition Table: gpt
+Disk Flags: 
+
+Number  Start      End        Size       File system  Name      Flags
+ 1      24.6kB     2122kB     2097kB                  modemst1
+ 2      2122kB     4219kB     2097kB                  modemst2
+ 3      4219kB     6316kB     2097kB                  fsg
+ 4      6316kB     6320kB     4.10kB                  fsc
+ 5      6320kB     6844kB     524kB                   md5
+ 6      6844kB     1080586kB  1073742kB  ext2         vendor
+ 7      1080586kB  1610478kB  529891kB                reserve3
+
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/andres/opt-128/sdf-sgdisk.txt ---
+Disk dev/block/sdf: 393216 sectors, 1.5 GiB
+Logical sector size: 4096 bytes
+Disk identifier (GUID): 98101B32-BBE2-4BF2-A06E-2BB33D000C20
+Partition table holds up to 32 entries
+First usable sector is 6, last usable sector is 393182
+Partitions will be aligned on 1-sector boundaries
+Total free space is 0 sectors (0 bytes)
+
+Number  Start (sector)    End (sector)  Size       Code  Name
+   1               6             517   2.0 MiB     FFFF  modemst1
+   2             518            1029   2.0 MiB     FFFF  modemst2
+   3            1030            1541   2.0 MiB     FFFF  fsg
+   4            1542            1542   4.0 KiB     FFFF  fsc
+   5            1543            1670   512.0 KiB   FFFF  md5
+   6            1671          263814   1024.0 MiB  FFFF  vendor
+   7          263815          393182   505.3 MiB   FFFF  reserve3
+   8          267863          267862   0 bytes     FFFF  last_parti
+
+
+--- /storage/emulated/0/1Mindows/dumpling_woa_build/source/woares/info.bat ---
+set woares_ver=2023.8.19-1
+set woares_updatelog=��
+
+
+=== FIRMWARE / MBN / BIN IN SOURCE ===
+woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/WLANMDSP.MBN
+woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcadsp8998.mbn
+woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcdsp1v28998.mbn
+woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcdsp28998.mbn
+woares/driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcslpi8998.mbn
+woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcdxkmsuc8998.mbn
+woares/driver/Device/Dumpling/GRAPHICS.SOC_MSM8998_DESKTOP/qcvss8998.mbn
