@@ -1,0 +1,84 @@
+150+0 records in
+150+0 records out
+629145600 bytes (600 M) copied, 5.014157 s, 120 M/s
+PE_OK 629145600/1073741824
+16+0 records in
+16+0 records out
+67108864 bytes (64 M) copied, 0.286206 s, 224 M/s
+1+1 records in
+1+1 records out
+6068224 bytes (5.7 M) copied, 0.044066 s, 131 M/s
+UEFI_OK /sdcard/JXuefi/uefi.img
+WIN=/sdcard/JXwinArm/22631.7714.23H2.esd
+WIM Information:
+----------------
+Path:           /sdcard/JXwinArm/22631.7714.23H2.esd
+GUID:           0x25e46b5c9f64af6aa0350a140bc6c196
+Version:        3584
+Image Count:    2
+Compression:    LZMS
+Chunk Size:     131072 bytes
+Part Number:    1/1
+Boot Index:     0
+Size:           5995452338 bytes
+Attributes:     Relative path junction
+
+Available Images:
+-----------------
+Index:                  1
+Name:                   Windows 11 家庭中文版
+Description:            Windows 11 家庭中文版
+Display Name:           Windows 11 家庭中文版
+Display Description:    Windows 11 家庭中文版
+Directory Count:        39715
+File Count:             138237
+Total Bytes:            26264231385
+Hard Link Bytes:        11063794791
+Creation Time:          Mon Dec 21 16:12:18 2026 UTC
+Last Modification Time: Mon Dec 21 16:57:50 2026 UTC
+Architecture:           ARM64
+Product Name:           Microsoft® Windows® Operating System
+Edition ID:             CoreCountrySpecific
+Installation Type:      Client
+Product Type:           WinNT
+Product Suite:          Terminal Server
+Languages:              zh-CN 
+Default Language:       zh-CN
+System Root:            WINDOWS
+Major Version:          10
+Minor Version:          0
+Build:                  22631
+Service Pack Build:     7714
+Service Pack Level:     0
+Flags:                  CoreCountrySpecific
+WIMBoot compatible:     no
+
+Index:                  2
+Name:                   Windows 11 专业版
+Description:            Windows 11 专业版
+Display Name:           Windows 11 专业版
+Display Description:    Windows 11 专业版
+Directory Count:        39827
+File Count:             139100
+Total Bytes:            26585208658
+Hard Link Bytes:        11348954664
+Creation Time:          Mon Dec 21 16:44:54 2026 UTC
+Last Modification Time: Mon Dec 21 16:58:03 2026 UTC
+Architecture:           ARM64
+Product Name:           Microsoft® Windows® Operating System
+Edition ID:             Professional
+Installation Type:      Client
+Product Type:           WinNT
+Product Suite:          Terminal Server
+Languages:              zh-CN 
+Default Language:       zh-CN
+System Root:            WINDOWS
+Major Version:          10
+Minor Version:          0
+Build:                  22631
+Service Pack Build:     7714
+Service Pack Level:     0
+Flags:                  Professional
+WIMBoot compatible:     no
+
+CH=2
