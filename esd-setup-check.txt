@@ -1,0 +1,116 @@
+=== ESD HIVES SIZE ===
+total 7.1M
+-rw-rw----. 1 10246 1023 8.0K Jan  1 22:34 SAM
+-rw-rw----. 1 10246 1023 7.0M Jan  1 22:34 SYSTEM
+
+=== ESD ORIGINAL SETUP FLAGS (\Setup) ===
+Windows Registry Editor Version 5.00
+
+[\Setup]
+"CloneTag"=hex(7):53,00,61,00,74,00,20,00,4d,00,61,00,79,00,20,00,30,00,37,00,20,00,30,00,38,00,3a,00,30,00,34,00,3a,00,34,00,39,00,20,00,32,00,30,00,32,00,32,00,00,00,00,00
+"CmdLine"=hex(1):6f,00,6f,00,62,00,65,00,5c,00,77,00,69,00,6e,00,64,00,65,00,70,00,6c,00,6f,00,79,00,2e,00,65,00,78,00,65,00,00,00
+"OOBEInProgress"=dword:00000001
+"OsLoaderPath"=hex(1):5c,00,00,00
+"RespecializeCmdLine"=hex(1):53,00,79,00,73,00,70,00,72,00,65,00,70,00,5c,00,73,00,79,00,73,00,70,00,72,00,65,00,70,00,2e,00,65,00,78,00,65,00,20,00,2f,00,72,00,65,00,73,00,70,00,65,00,63,00,69,00,61,00,6c,00,69,00,7a,00,65,00,20,00,2f,00,71,00,75,00,69,00,65,00,74,00,00,00
+"RestartSetup"=dword:00000000
+"SetupPhase"=dword:00000004
+"SetupSupported"=dword:00000001
+"SetupType"=dword:00000001
+"SystemPartition"=hex(1):5c,00,44,00,65,00,76,00,69,00,63,00,65,00,5c,00,48,00,61,00,72,00,64,00,64,00,69,00,73,00,6b,00,56,00,6f,00,6c,00,75,00,6d,00,65,00,31,00,00,00
+"SystemSetupInProgress"=dword:00000001
+
+[\Setup\AllowStart]
+
+[\Setup\AllowStart\AFD]
+
+[\Setup\AllowStart\CoreMessagingRegistrar]
+
+[\Setup\AllowStart\ERSvc]
+
+[\Setup\AllowStart\EventLog]
+
+[\Setup\AllowStart\LSM]
+
+[\Setup\AllowStart\NetSetupSvc]
+
+[\Setup\AllowStart\Power]
+
+[\Setup\AllowStart\ProfSvc]
+
+[\Setup\AllowStart\ProtectedStorage]
+
+[\Setup\AllowStart\RPCSS]
+
+[\Setup\AllowStart\SamSs]
+
+[\Setup\AllowStart\SystemEventsBroker]
+
+[\Setup\AllowStart\WS2IFSL]
+
+[\Setup\AllowStart\sppsvc]
+
+[\Setup\BuildUpdate]
+"SourceOSVersion"=hex(b):22,1e,5d,58,00,00,0a,00
+
+[\Setup\DJOIN]
+
+[\Setup\Pid]
+"Pid"=hex(1):30,00,30,00,30,00,30,00,30,00,32,00,37,00,30,00,00,00
+
+[\Setup\Service Reporting API]
+
+[\Setup\Service Reporting API\Baselines]
+"CurrentVersion"=hex(1):32,00,2e,00,30,00,00,00
+
+[\Setup\Service Reporting API\Baselines\1.0]
+
+[\Setup\Service Reporting API\Baselines\1.0\0]
+"Flags"=dword:00000001
+
+[\Setup\Service Reporting API\Baselines\1.0\0\CoreOS]
+"DisplayName"=hex(1):57,00,69,00,6e,00,64,00,6f,00,77,00,73,00,20,00,43,00,6f,00,72,00,65,00,20,00,4f,00,53,00,20,00,43,00,6f,00,6d,00,70,00,6f,00,6e,00,65,00,6e,00,74,00,73,00,00,00
+"Type"=dword:00000000
+"Version"=hex(1):36,00,2e,00,30,00,2e,00,36,00,30,00,30,00,30,00,2e,00,31,00,36,00,33,00,38,00,36,00,00,00
+
+[\Setup\Service Reporting API\Baselines\2.0]
+
+[\Setup\Service Reporting API\Baselines\2.0\0]
+"Flags"=dword:00000001
+
+[\Setup\Service Reporting API\Baselines\2.0\0\CoreOS]
+"DisplayName"=hex(1):57,00,69,00,6e,00,64,00,6f,00,77,00,73,00,20,00,43,00,6f,00,72,00,65,00,20,00,4f,00,53,00,20,00,43,00,6f,00,6d,00,70,00,6f,00,6e,00,65,00,6e,00,74,00,73,00,00,00
+"Type"=dword:00000000
+"Version"=hex(1):36,00,2e,00,30,00,2e,00,36,00,30,00,30,00,30,00,2e,00,31,00,36,00,33,00,38,00,36,00,00,00
+
+[\Setup\Service Reporting API\Baselines\2.0\1]
+
+[\Setup\Service Reporting API\Baselines\2.0\1\CoreOS]
+"DisplayName"=hex(1):57,00,69,00,6e,00,64,00,6f,00,77,00,73,00,20,00,43,00,6f,00,72,00,65,00,20,00,4f,00,53,00,20,00,43,00,6f,00,6d,00,70,00,6f,00,6e,00,65,00,6e,00,74,00,73,00,00,00
+"Type"=dword:00000000
+"Version"=hex(1):31,00,30,00,2e,00,30,00,2e,00,32,00,32,00,36,00,32,00,31,00,2e,00,31,00,00,00
+
+[\Setup\Service Reporting API\Components]
+
+[\Setup\Service Reporting API\Components\CoreOS]
+"DisplayName"=hex(1):57,00,69,00,6e,00,64,00,6f,00,77,00,73,00,20,00,43,00,6f,00,72,00,65,00,20,00,4f,00,53,00,20,00,43,00,6f,00,6d,00,70,00,6f,00,6e,00,65,00,6e,00,74,00,73,00,00,00
+"Type"=dword:00000000
+"Version"=hex(1):31,00,30,00,2e,00,30,00,2e,00,32,00,32,00,36,00,32,00,31,00,2e,00,31,00,00,00
+
+[\Setup\SetupCl]
+
+[\Setup\SetupCl\PendingRequest]
+"OperationFlags"=dword:0000790b
+
+[\Setup\SetupCl\Session Manager]
+"SupportedOneTimeExecute"=dword:00000001
+
+[\Setup\Status]
+
+[\Setup\Status\SysprepStatus]
+"GeneralizationState"=dword:00000004
+
+
+=== ESD ORIGINAL SAM USERS ===
+\SAM\Domains\Account\Users: path not found in this hive at /usr/bin/hivexregedit line 347.
+Windows Registry Editor Version 5.00
+
