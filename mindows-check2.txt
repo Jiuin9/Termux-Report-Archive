@@ -1,0 +1,417 @@
+=== IMGS ===
+uefi-common.img: 6068224 bytes, magic=b'ANDROID!', sha=d7777f9b9699b967
+msm-common.img: 6567936 bytes, magic=b'ANDROID!', sha=bfa68a00c97c6a06
+uefiboot.img: 6068224 bytes, magic=b'ANDROID!', sha=d7777f9b9699b967
+
+=== KEY INFS ===
+
+--- driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/HexagonLoader/qcpil8998.inf ---
+CatalogFile=qcpil8998.cat
+[SourceDisksFiles]
+qcpil8998.sys  = 1
+CopyFiles=Drivers_Dir
+HKR,,Security,,"D:P(A
+qcpil8998.sys
+HKR ,SubsystemLoad\ADSP,MemoryAlignment,%REG_DWORD%,0x00100000
+HKR ,SubsystemLoad\MODEM,MemoryAlignment,%REG_DWORD%,0x00400000
+HKR ,SubsystemLoad\MBA,MemoryAlignment,%REG_DWORD%,0x00100000
+HKR ,SubsystemLoad\WCNSS,MemoryAlignment,%REG_DWORD%,0x00100000
+HKR ,SubsystemLoad\VENUS,MemoryAlignment,%REG_DWORD%,0
+HKR ,SubsystemLoad\SCSS,MemoryAlignment,%REG_DWORD%,0x00100000
+HKR ,SubsystemLoad\IPA,MemoryAlignment,%REG_DWORD%,0x00100000
+HKR ,SubsystemLoad\GFXSUC,MemoryAlignment,%REG_DWORD%,0x00001000
+HKR ,SubsystemLoad\ADSP,MemoryAddress,%REG_DWORD%,0x8b200000
+HKR ,SubsystemLoad\ADSP,MemoryReservation,%REG_DWORD%,0x1e00000
+HKR ,SubsystemLoad\MODEM,MemoryAddress,%REG_DWORD%,0x8d000000
+HKR ,SubsystemLoad\MODEM,MemoryReservation,%REG_DWORD%,0x7000000
+HKR ,SubsystemLoad\MBA,MemoryReservation,%REG_DWORD%,0x200000
+HKR ,SubsystemLoad\MBA,MemoryAddress,%REG_DWORD%,0x94500000
+HKR ,SubsystemLoad\MBA,CarveoutLength,%REG_DWORD%,0x200000
+HKR ,SubsystemLoad\MBA,IsOverridden,%REG_DWORD%,1
+HKR ,SubsystemLoad\WCNSS,MemoryAddress,%REG_DWORD%,0x95715000
+HKR ,SubsystemLoad\WCNSS,MemoryReservation,%REG_DWORD%,0x100000
+HKR ,SubsystemLoad\VENUS,MemoryAddress,%REG_DWORD%,0x94000000
+HKR ,SubsystemLoad\VENUS,MemoryReservation,%REG_DWORD%,0x00500000
+HKR ,SubsystemLoad\SCSS,MemoryAddress,%REG_DWORD%,0x94700000
+HKR ,SubsystemLoad\SCSS,MemoryReservation,%REG_DWORD%,0x00F00000
+HKR ,SubsystemLoad\IPA,MemoryAddress,%REG_DWORD%,0x95600000
+HKR ,SubsystemLoad\IPA,MemoryReservation,%REG_DWORD%,0x00100000
+HKR ,SubsystemLoad\GFXSUC,MemoryReservation,%REG_DWORD%,0x00005000
+HKR,PilConfig,CryptoClockAddress,%REG_DWORD%,0
+HKR,PilConfig,CryptoClockEnableMask,%REG_DWORD%,0
+HKR,PilConfig,DisableMasterMPU,%REG_DWORD%,0
+HKR,PilConfig,HypProtectionEnabled,%REG_DWORD%,1
+HKR,PilConfig,MBAGuid,%REG_SZ%,"{BA58766D-ABF2-4402-88D7-90AB243F6C77}"
+HKR,MSAL,Type,%REG_DWORD%,1
+HKR,PGCM,BaseAddress,%REG_DWORD%,0x8AB00000
+HKR,PGCM,Size,%REG_DWORD%,0x0B315000
+HKR,IMEM,BaseAddress,%REG_DWORD%,0x146BF000
+HKR,IMEM,Offset,%REG_DWORD%,0x94C
+HKR,DPOP,GUID,%REG_SZ%,"{ED9E8101-05FA-46B7-82AA-8D58770D200B}"
+AddService = qcPILC,%SPSVCINST_ASSOCSERVICE%, PIL_Service_Inst
+StartType      = 0
+ServiceBinary  = %12%\qcpil8998.sys
+
+--- driver/Device/Dumpling/DEVICE.SOC_MSM8998_MINIMAL/TrEE/QcTrEE8998.inf ---
+CatalogFile=QcTrEE8998.cat
+CopyFiles=QcTrEE.NT.Copy
+QcTrEE8998.sys
+AddService = QcTrEE, %SPSVCINST_ASSOCSERVICE%, QcTrEE_Service_Inst
+StartType      = 0
+ServiceBinary  = %12%\QcTrEE8998.sys
+HKR,%PassThroughService.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%PassThroughService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%PassThroughService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%PassThroughService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%
+HKR,%TPMService.RegKey%,Enabled,%REG_DWORD%,0
+HKR,%TPMService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%TPMService.RegKey%,MinorVersion,%REG_DWORD%,1
+HKR,%TPMService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%
+HKR,%EFIVarService.RegKey%,Enabled,%REG_DWORD%,0
+HKR,%EFIVarService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%EFIVarService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%EFIVarService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%
+HKR,%WinSecAppService.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%WinSecAppService.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%WinSecAppService.RegKey%,LoadApp,%REG_DWORD%,0
+HKR,%WinSecAppService.RegKey%,AppName,,"qcom.tz.winsecapp"
+HKR,%WinSecAppService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%WinSecAppService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%WinSecAppService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%
+HKR,%AptTestAppService.RegKey%,Enabled,%REG_DWORD%,0
+HKR,%AptTestAppService.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%AptTestAppService.RegKey%,LoadApp,%REG_DWORD%,1
+HKR,%AptTestAppService.RegKey%,AppName,,"qcom.tz.apttestapp"
+HKR,%AptTestAppService.RegKey%,FileName,,"apttestapp.mbn"
+HKR,%AptTestAppService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%AptTestAppService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%AptTestAppService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%,%TzAppsOsService%
+HKR,%AptTestAppService.RegKey%,Enabled,%REG_DWORD%,0
+HKR,%AptTestAppService.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%AptTestAppService.RegKey%,LoadApp,%REG_DWORD%,1
+HKR,%AptTestAppService.RegKey%,AppName,,"qcom.tz.apttestapp"
+HKR,%AptTestAppService.RegKey%,FileName,,"apttestapp.mbn"
+HKR,%AptTestAppService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%AptTestAppService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%AptTestAppService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%,%TzAppsOsService%
+HKR,%PlayReadyService.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%PlayReadyService.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%PlayReadyService.RegKey%,LoadApp,%REG_DWORD%,1
+HKR,%PlayReadyService.RegKey%,AppName,,"playread"
+HKR,%PlayReadyService.RegKey%,FileName,,"pr_3_0.mbn"
+HKR,%PlayReadyService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%PlayReadyService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%PlayReadyService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%TzAppsOsService%
+HKR,%DxHdcp2Service.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%DxHdcp2Service.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%DxHdcp2Service.RegKey%,LoadApp,%REG_DWORD%,0
+HKR,%DxHdcp2Service.RegKey%,AppName,,"dxhdcp2"
+HKR,%DxHdcp2Service.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%DxHdcp2Service.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%DxHdcp2Service.RegKey%,OSDependencies,%REG_MULTI_SZ%,%TzAppsOsService%
+HKR,%Hdcp2p2Service.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%Hdcp2p2Service.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%Hdcp2p2Service.RegKey%,LoadApp,%REG_DWORD%,1
+HKR,%Hdcp2p2Service.RegKey%,AppName,,"qcom.tz.hdcp2p2"
+HKR,%Hdcp2p2Service.RegKey%,FileName,,"hdcp2p2.mbn"
+HKR,%Hdcp2p2Service.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%Hdcp2p2Service.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%Hdcp2p2Service.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%,%TzAppsOsService%
+HKR,%Hdcp1Service.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%Hdcp1Service.RegKey%,SecureApp,%REG_DWORD%,1
+HKR,%Hdcp1Service.RegKey%,LoadApp,%REG_DWORD%,1
+HKR,%Hdcp1Service.RegKey%,AppName,,"hdcp1"
+HKR,%Hdcp1Service.RegKey%,FileName,,"hdcp1.mbn"
+HKR,%Hdcp1Service.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%Hdcp1Service.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%Hdcp1Service.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%,%TzAppsOsService%
+HKR,%InlineCryptoService.RegKey%,Enabled,%REG_DWORD%,1
+HKR,%InlineCryptoService.RegKey%,MajorVersion,%REG_DWORD%,1
+HKR,%InlineCryptoService.RegKey%,MinorVersion,%REG_DWORD%,0
+HKR,%InlineCryptoService.RegKey%,OSDependencies,%REG_MULTI_SZ%,%RpmbOsService%
+HKR,%OsServices.RegKey%,,%REG_KEY_ONLY%,
+[SourceDisksFiles]
+QcTrEE8998.sys = 1,,
+
+--- driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/Subsystems/qcsubsys8998.inf ---
+CatalogFile=qcsubsys8998.cat
+[SourceDisksFiles]
+WLANMDSP.MBN = 1,,
+qcslpi8998.mbn = 1,,
+qcdsp28998.mbn = 1,,
+qcdsp1v28998.mbn = 1,,
+qcadsp8998.mbn = 1,,
+qcsubsys8998.sys = 1
+CopyFiles=Drivers_Dir, System_Dir,SOFiles,bdwlanFiles,WlanFWFiles
+CopyFiles=Drivers_Dir, System_Dir,SOFiles,QDBFiles
+HKR,Desktop,"NumChildren",%REG_DWORD%,0x00000002
+HKR,Desktop\0,"_HID",%REG_SZ%,"QCOM00EA"
+HKR,Desktop\0,"DeviceType",%REG_DWORD%,0x00000012
+HKR,Desktop\0,"_UID",%REG_DWORD%,0
+HKR,Desktop\0,"SupriseRemoval",%REG_DWORD%,1
+HKR,Desktop\0,"ChildRemoval",%REG_DWORD%,1
+HKR,Desktop\0,"_ADR",%REG_DWORD%,0
+HKR,Desktop\0,"FriendlyName",%REG_SZ%,"WLAN Device"
+HKR,Desktop\1,"_HID",%REG_SZ%,"QCOM00F7"
+HKR,Desktop\1,"DeviceType",%REG_DWORD%,0x0000002B
+HKR,Desktop\1,"_UID",%REG_DWORD%,0
+HKR,Desktop\1,"SupriseRemoval",%REG_DWORD%,1
+HKR,Desktop\1,"ChildRemoval",%REG_DWORD%,2
+HKR,Desktop\1,"_ADR",%REG_DWORD%,1
+HKR,Desktop\1,"FriendlyName",%REG_SZ%,"MBB QBI Device"
+HKR,Mobile,"NumChildren",%REG_DWORD%,0x00000003
+HKR,Mobile\0,"_HID",%REG_SZ%,"QCOM00EA"
+HKR,Mobile\0,"DeviceType",%REG_DWORD%,0x00000012
+HKR,Mobile\0,"_UID",%REG_DWORD%,0
+HKR,Mobile\0,"SupriseRemoval",%REG_DWORD%,1
+HKR,Mobile\0,"ChildRemoval",%REG_DWORD%,1
+HKR,Mobile\0,"_ADR",%REG_DWORD%,0
+HKR,Mobile\0,"FriendlyName",%REG_SZ%,"WLAN Device"
+HKR,Mobile\1,"_HID",%REG_SZ%,"QCOM0EA0"
+HKR,Mobile\1,"DeviceType",%REG_DWORD%,0x0000002B
+HKR,Mobile\1,"_UID",%REG_DWORD%,0
+HKR,Mobile\1,"SupriseRemoval",%REG_DWORD%,2
+HKR,Mobile\1,"ChildRemoval",%REG_DWORD%,1
+HKR,Mobile\1,"_ADR",%REG_DWORD%,1
+HKR,Mobile\1,"FriendlyName",%REG_SZ%,"MBB Device 0"
+HKR,Mobile\2,"_HID",%REG_SZ%,"QCOM0EA0"
+HKR,Mobile\2,"DeviceType",%REG_DWORD%,0x0000002B
+HKR,Mobile\2,"_UID",%REG_DWORD%,1
+HKR,Mobile\2,"SupriseRemoval",%REG_DWORD%,2
+HKR,Mobile\2,"ChildRemoval",%REG_DWORD%,1
+HKR,Mobile\2,"_ADR",%REG_DWORD%,2
+HKR,Mobile\2,"FriendlyName",%REG_SZ%,"MBB Device 1"
+HKR,Desktop,"NumChildren",%REG_DWORD%,0x00000002
+HKR,Desktop\0,"_HID",%REG_SZ%,"QCOM001E"
+HKR,Desktop\0,"_UID",%REG_DWORD%,0
+HKR,Desktop\0,"_ADR",%REG_DWORD%,0
+HKR,Desktop\0,"DeviceType",%REG_DWORD%,0x0000001D
+HKR,Desktop\0,"SupriseRemoval",%REG_DWORD%,1
+HKR,Desktop\0,"ChildRemoval",%REG_DWORD%,1
+HKR,Desktop\0,"FriendlyName",%REG_SZ%,"Slimbus Device 0"
+HKR,Desktop\1,"_HID",%REG_SZ%,"QCOM001E"
+HKR,Desktop\1,"_UID",%REG_DWORD%,1
+HKR,Desktop\1,"_ADR",%REG_DWORD%,1
+HKR,Desktop\1,"DeviceType",%REG_DWORD%,0x0000001D
+HKR,Desktop\1,"SupriseRemoval",%REG_DWORD%,1
+HKR,Desktop\1,"ChildRemoval",%REG_DWORD%,1
+HKR,Desktop\1,"FriendlyName",%REG_SZ%,"Slimbus Device 1"
+HKR,Mobile,"NumChildren",%REG_DWORD%,0x00000002
+HKR,Mobile\0,"_HID",%REG_SZ%,"QCOM001E"
+HKR,Mobile\0,"_UID",%REG_DWORD%,0
+HKR,Mobile\0,"_ADR",%REG_DWORD%,0
+HKR,Mobile\0,"DeviceType",%REG_DWORD%,0x0000001D
+HKR,Mobile\0,"SupriseRemoval",%REG_DWORD%,1
+HKR,Mobile\0,"ChildRemoval",%REG_DWORD%,1
+HKR,Mobile\0,"FriendlyName",%REG_SZ%,"Slimbus Device 0"
+HKR,Mobile\1,"_HID",%REG_SZ%,"QCOM001E"
+HKR,Mobile\1,"_UID",%REG_DWORD%,1
+HKR,Mobile\1,"_ADR",%REG_DWORD%,1
+HKR,Mobile\1,"DeviceType",%REG_DWORD%,0x0000001D
+HKR,Mobile\1,"SupriseRemoval",%REG_DWORD%,1
+HKR,Mobile\1,"ChildRemoval",%REG_DWORD%,1
+HKR,Mobile\1,"FriendlyName",%REG_SZ%,"Slimbus Device 0"
+CopyFiles=Drivers_Dir, System_Dir
+HKR,,Security,,"D:P(A
+qcsubsys8998.sys
+HKR,,"ScssImagePath",%REG_SZ%,"\SystemRoot\system32\qcslpi8998.mbn"
+HKR,0\SCSS,"RPEC",%REG_MULTI_SZ%,"{2c17a886-fe66-4e10-a6ec-9e9ea942eb24}","{E4639FA4-FACB-4054-A287-F6803E94B377}"
+HKR,,"AmssFwImagePath",%REG_SZ%,"\SystemRoot\system32\qcdsp1v28998.mbn"
+HKR,,"AmssSwImagePath",%REG_SZ%,"\SystemRoot\system32\qcdsp28998.mbn"
+HKR,319\AMSS,"RPEC",%REG_MULTI_SZ%,"{2eaf5c83-4fa9-49b3-a247-bfdd66e5655b}","{0C25C0B1-F2B9-4688-B403-51CD34E8BB23}"
+HKR,0\AMSS,"RPEC",%REG_MULTI_SZ%,"{2eaf5c83-4fa9-49b3-a247-bfdd66e5655b}","{0C25C0B1-F2B9-4688-B403-51CD34E8BB23}","{184C009C-42CC-83FF-8725-13A57C3201EF}"
+HKR,AMSS,"SHUT",%REG_DWORD%,0
+HKR,AMSS,"VLMT",%REG_BINARY%,0x21,0x03,0x42,0x02,0x63,0x01,0x64,0x00
+HKR,,"AdspImagePath",%REG_SZ%,"\SystemRoot\system32\qcadsp8998.mbn"
+HKR,0\ADSP,"RPEC",%REG_MULTI_SZ%,"{99CA9C16-4E1E-4970-B49E-2CA56753588B}","{56182959-C41E-47A5-9BEB-69929D65463C}"
+HKR,ADSP,"MANU",%REG_DWORD%,0x06be0baf
+HKR,QSM,"DHMS",%REG_MULTI_SZ%,"Diag","{00000000-0000-0000-0000-000000000000}","0"
+HKR,QSM,"QSMG",%REG_DWORD%,2
+AddService = qcsubsys,%SPSVCINST_ASSOCSERVICE%, SUBSYS_Service_Inst
+AddService = qcsubsys,%SPSVCINST_ASSOCSERVICE%, SUBSYS_Service_Inst
+AddService = qcsubsys,%SPSVCINST_ASSOCSERVICE%, SUBSYS_Service_Inst
+StartType      = 3
+ServiceBinary  = %12%\qcsubsys8998.sys
+HKR,Parameters\DIAG,"FreeReservedMemory",%REG_DWORD%,1
+HKR,Parameters,"DogBiteRegDump",%REG_DWORD%,1
+HKR,Parameters,"DebugSmp2pTimeout",%REG_DWORD%,1
+HKR,Parameters,"ADSPRestartEnabled",%REG_DWORD%,1
+HKR,Parameters,"AMSSRestartEnabled",%REG_DWORD%,1
+HKR,Parameters,"SCSSRestartEnabled",%REG_DWORD%,1
+qcslpi8998.mbn
+qcdsp28998.mbn
+qcdsp1v28998.mbn
+qcadsp8998.mbn
+WLANMDSP.MBN
+
+--- driver/Device/Dumpling/DEVICE.SOC_MSM8998/Drivers/WLAN/qcwlan_wd8998.inf ---
+CatalogFile = qcwlan8998.cat
+Needs              = VWiFiBus.CopyFiles
+CopyFiles          = QcWlan.CopyFiles
+AddService      = qcwlan, 2, QcWlan.Service, QcWlan.EventLog
+HKR, Ndi\Interfaces, UpperRange, 0, "ndis5"
+HKR, Ndi\Interfaces, LowerRange, 0, "wlan,ethernet,vwifi"
+HKR, Ndi\Interfaces, DefUpper,   0, "ndis5"
+HKR, Ndi\Interfaces, DefLower,   0, "ethernet"
+HKR, Ndi,            Service,    0, %QcWlan.Service.Name%
+[SourceDisksFiles]
+qcwlan8998.sys=1
+[SourceDisksFiles.ARM64]
+qcwlan8998.sys=1
+QcWlan.CopyFiles = 12
+[QcWlan.CopyFiles]
+qcwlan8998.sys,,,2
+StartType       = 3
+ServiceBinary   = %12%\qcwlan8998.sys
+HKR, Ndi\params\*ReceiveBuffers,    ParamDesc,  0, "Receive Buffers"
+HKR, Ndi\params\*ReceiveBuffers,    default,    0, "256"
+HKR, Ndi\params\*ReceiveBuffers,    min,        0, "1"
+HKR, Ndi\params\*ReceiveBuffers,    max,        0, "00000512"
+HKR, Ndi\params\*ReceiveBuffers,    step,       0, "1"
+HKR, Ndi\params\*ReceiveBuffers,    Base,       0, "10"
+HKR, Ndi\params\*ReceiveBuffers,    type,       0, "int"
+HKR, Ndi\params\*TransmitBuffers,   ParamDesc,  0, "Transmit Buffers"
+HKR, Ndi\params\*TransmitBuffers,   default,    0, "896"
+HKR, Ndi\params\*TransmitBuffers,   min,        0, "1"
+HKR, Ndi\params\*TransmitBuffers,   max,        0, "00002400"
+HKR, Ndi\params\*TransmitBuffers,   step,       0, "1"
+HKR, Ndi\params\*TransmitBuffers,   Base,       0, "10"
+HKR, Ndi\params\*TransmitBuffers,   type,       0, "int"
+HKR, Ndi\Params\EnableACS,          ParamDesc,  0, "EnableACS"
+HKR, Ndi\Params\EnableACS,          Type,       0, "enum"
+HKR, Ndi\Params\EnableACS\enum,     "1",        0, "Enable"
+HKR, Ndi\Params\EnableACS\enum,     "0",        0, "Disable"
+HKR, Ndi\Params\EnableACS,          Default,    0, "0"
+HKR, Ndi\Params\PreferredSapBand,      ParamDesc,  0, "PreferredSapBand"
+HKR, Ndi\Params\PreferredSapBand,      Type,       0, "enum"
+HKR, Ndi\Params\PreferredSapBand\enum, "0",        0, "2.4GAp"
+HKR, Ndi\Params\PreferredSapBand\enum, "1",        0, "5GAp"
+HKR, Ndi\Params\PreferredSapBand,      Default,    0, "0"
+HKR, Ndi\Params\roamPolicy,         ParamDesc,  0, "RoamAggressive"
+HKR, Ndi\Params\roamPolicy,         Type,       0, "enum"
+HKR, Ndi\Params\roamPolicy\enum,    "5",        0, "RssiHighest"
+HKR, Ndi\Params\roamPolicy\enum,    "4",        0, "RssiMedium-high"
+HKR, Ndi\Params\roamPolicy\enum,    "3",        0, "RssiMedium"
+HKR, Ndi\Params\roamPolicy\enum,    "2",        0, "RssiMedium-low"
+HKR, Ndi\Params\roamPolicy\enum,    "1",        0, "RssiLowest"
+HKR, Ndi\Params\roamPolicy,         Default,    0, "3"
+HKR, Ndi\params\NetworkAddress,     ParamDesc,  0,  "Network Address"
+HKR, Ndi\params\NetworkAddress,     default,    0,  ""
+HKR, Ndi\params\NetworkAddress,     LimitText,  0,  "12"
+HKR, Ndi\params\NetworkAddress,     UpperCase,  0,  "1"
+HKR, Ndi\params\NetworkAddress,     optional,   0,  "1"
+HKR, Ndi\params\NetworkAddress,     type,       0,  "edit"
+HKR, Ndi\params\shortPreamble,      ParamDesc,  0,  "shortPreamble"
+HKR, Ndi\params\shortPreamble,      Base,       0,  "10"
+HKR, Ndi\params\shortPreamble,      default,    0,  "1"
+HKR, Ndi\params\shortPreamble,      type,       0,  "enum"
+HKR, Ndi\params\shortPreamble\enum, "1",        0,  "shortPreambleEnable"
+HKR, Ndi\params\shortPreamble\enum, "0",        0,  "shortPreambleDisable"
+HKR, Ndi\params\scanTimeValid,      ParamDesc,  0,  "scanTimeValid"
+HKR, Ndi\params\scanTimeValid,      default,    0,  "60"
+HKR, Ndi\params\scanTimeValid,      min,        0,  "20"
+HKR, Ndi\params\scanTimeValid,      max,        0,  "120"
+HKR, Ndi\params\scanTimeValid,      step,       0,  "5"
+HKR, Ndi\params\scanTimeValid,      base,       0,  "10"
+HKR, Ndi\params\scanTimeValid,      type,       0,  "int"
+HKR,Ndi\Params\tpc
+HKR,,tpc
+HKR,,AdHocBand
+HKR,,AwakeTimePerf
+HKR,,beaconInterval
+HKR,,bkScanEnable
+HKR,,ccode
+HKR,,FragThreshold
+HKR,,HwTxRetries
+HKR,,rateCtrlEnable
+HKR,,RTSThreshold
+HKR,,halPcieClockReq
+HKR,Ndi\params,sleepMode,0x2000
+HKR,,gpioFunc0ActHi
+HKR,,gpioFunc1ActHi
+HKR,,gpioLedCustom
+HKR,,gpioPinFunc0
+HKR,,gpioPinFunc1
+HKR, Ndi\params\NetworkAddress
+HKR,,NetworkAddress
+HKR, Ndi\params\*ReceiveBuffers
+HKR,,*ReceiveBuffers
+HKR, Ndi\params\*TransmitBuffers
+HKR,,*TransmitBuffers
+HKR, Ndi\params\EnableACS
+HKR,,EnableACS
+HKR, Ndi\params\PreferredSapBand
+HKR,,PreferredSapBand
+HKR, Ndi\params\roamPolicy
+HKR,,roamPolicy
+HKR,,rxChainMask
+HKR,,txChainMaskLegacy
+HKR,,rxChainMaskLegacy
+HKR,,rxChainDetect
+HKR,,rxChainDetectRef
+HKR,,rxChainDetectThreshA
+HKR,,rxChainDetectThreshG
+HKR,,rxChainDetectDeltaA
+HKR,,rxChainDetectDeltaG
+HKR, Ndi\params\D0PCEnable
+HKR, Ndi\params\*RscIPv4
+HKR, Ndi\params\*RscIPv6
+HKR, Ndi\params\*LsoV2IPv4
+HKR, Ndi\params\*LsoV2IPv6
+HKR, Ndi\params\shortPreamble
+HKR, Ndi\params\scanTimeValid
+HKR,,wmeEnabled
+HKR,,halPcieWaen
+HKR,,halPcieDetach
+HKR,,ampEnable
+HKR,,btCoexAntDivEnable
+HKR,,wowEnable
+HKR,,ProtocolPS
+HKR,,TxBfeeEnable
+HKR,,translateNullSsid
+HKR,,defaultIbssChannel
+HKR,,paprdEnable
+HKR,,lnaDivUseBtAntEnable
+HKR,,antCtrlComm2gSwitchEnable
+HKR,,extLnaCtlGpio
+HKR,,rateCtrlTxFastDrop
+HKR,,antDivLowRssiCfg
+HKR,,btCoexDivDefVal
+HKR,,antDivFastDivBias
+HKR,,extAttenMarginCfg
+HKR,,NetBand
+HKR,,wModeSelect
+HKR, NDI\params\D0PCEnable,ParamDesc,,          "D0 PacketCoalescing"
+HKR, NDI\params\D0PCEnable,type,,               "enum"
+HKR, NDI\params\D0PCEnable,Default,,            "1"
+HKR, NDI\params\D0PCEnable\enum,0,,             "Disable"
+HKR, NDI\params\D0PCEnable\enum,1,,             "Enable"
+HKR, ,                                  wowEnable,                      0x00010001,  "1"
+HKR, ,                                  gAOACSupported,                 0x00010001,  "1"
+HKR, ,                                  TxBfeeEnable,                           0x00010001,  "1"
+HKR, ,                                  AdaptiveSchedulerEnable,        0x00010001,1
+HKR, ,                                   DriverMode,                      0x00010001,0
+HKR, ,                                   NetBand,                         0x00010001, 0xFFFE6F
+HKR, ,                                   wModeSelect,                     0x00010001, 0xFFFE6F
+HKR, NDI\params\*RscIPv4,ParamDesc,,          "Recv Segment Coalescing IPv4"
+HKR, NDI\params\*RscIPv4,type,,               "enum"
+HKR, NDI\params\*RscIPv4,Default,,            "1"
+HKR, NDI\params\*RscIPv4\enum,0,,             "Disable"
+HKR, NDI\params\*RscIPv4\enum,1,,             "Enable"
+HKR, NDI\params\*RscIPv6,ParamDesc,,          "Recv Segment Coalescing IPv6"
+HKR, NDI\params\*RscIPv6,type,,               "enum"
+HKR, NDI\params\*RscIPv6,Default,,            "1"
+HKR, NDI\params\*RscIPv6\enum,0,,             "Disable"
+HKR, NDI\params\*RscIPv6\enum,1,,             "Enable"
+HKR, NDI\params\*LsoV2IPv4,ParamDesc,,          "Large Send Offload V2 (IPv4)"
+HKR, NDI\params\*LsoV2IPv4,type,,               "enum"
+HKR, NDI\params\*LsoV2IPv4,Default,,            "1"
+HKR, NDI\params\*LsoV2IPv4\enum,0,,             "Disable"
+HKR, NDI\params\*LsoV2IPv4\enum,1,,             "Enable"
+HKR, NDI\params\*LsoV2IPv6 ,ParamDesc,,         "Large Send Offload V2 (IPv6)"
+HKR, NDI\params\*LsoV2IPv6 ,type,,              "enum"
+HKR, NDI\params\*LsoV2IPv6 ,Default,,           "1"
+HKR, NDI\params\*LsoV2IPv6\enum,0,,             "Disable"
+HKR, NDI\params\*LsoV2IPv6\enum,1,,             "Enable"
+HKR, , EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll"
+HKR, , TypesSupported,   0x00010001, 7
